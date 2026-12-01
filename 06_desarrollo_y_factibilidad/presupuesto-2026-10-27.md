@@ -16,6 +16,23 @@ El proyecto tiene tres presupuestos distintos, y conviene no mezclarlos:
 
 El trabajo del autor se valoriza aparte: 186 horas en total —114 medidas en el repositorio y 72 estimadas del primer semestre—, que a valor de referencia equivalen a entre 1 070 000 y 1 577 000 pesos.
 
+## Actualización del 1 de diciembre de 2026
+
+La memoria final usa estas cifras, que reemplazan a las de las secciones 1 y 4 de este documento:
+
+| Ítem | Valor (CLP) | De dónde sale |
+| --- | --- | --- |
+| Cuatro Tags con pila | 37 960 | Tres comprados juntos (7990 cada uno más 3000 de envío, 26 970) para la prueba, uno por persona, y uno comprado aparte (10 990) para el examen, que sirve de repuesto. Datos del autor, 1 de diciembre de 2026. |
+| Herramientas de inteligencia artificial | unos 100 000 | Un mes de Cursor, uno de ChatGPT Plus (Codex) y tres de Claude Pro, a unos 20 dólares al mes y al dólar observado del 27 de octubre (994,29). Es la cifra de la memoria v8. |
+| **Total desembolsado** | **unos 138 000** | Suma de los dos anteriores. |
+| Trabajo de diseño | unos 784 000 | 255 horas × 3075 pesos. |
+| **Total con el trabajo** | **unos 922 000** | Desembolso más trabajo. |
+
+- **Horas:** 72 del primer semestre (estimación del autor), 114 medidas del 23 de agosto al 27 de octubre y 69 medidas del 28 de octubre al 26 de noviembre, con el mismo método de la sección 4 (sesiones de confirmaciones en todas las ramas, con 90 minutos de corte y 20 minutos por sesión). Suman 255.
+- **Valor de la hora de un estudiante:** el ingreso mínimo mensual, 553 553 pesos desde el 1 de mayo de 2026 (Ley 21830, 22 de junio de 2026), dividido en las 180 horas al mes de una jornada de 42 horas semanales, vigente desde el 26 de abril de 2026 (Ley 21561, 26 de abril de 2023). Son 3075 pesos por hora. Las dos leyes se comprobaron el 1 de diciembre en Ley Chile, de la Biblioteca del Congreso.
+- **Por qué el ingreso mínimo:** el autor es estudiante de último año y no hay una cifra oficial de lo que gana un practicante de Diseño. El ingreso mínimo es el piso legal de una jornada completa. Para comparar, las mismas horas al ingreso del primer año tras titularse (5750 pesos la hora, Mi Futuro) valen unos 1 466 000.
+- **Pila:** con el Tag siempre encendido duró cerca de un mes. Se agotó unas tres semanas después de la etapa con el Tag y es reemplazable.
+
 ## 1. Prototipo académico
 
 El prototipo no exigió fabricación: su parte física es un producto terminado, comprado una vez. Por eso la lista es corta.
@@ -130,6 +147,12 @@ Todas se consultaron el 27 de octubre de 2026, salvo las fechadas antes.
 **Límites.** El monto de las suscripciones usa precios de lista y un tipo de cambio de un solo día, así que es aproximado; los precios de comercio varían y no se pactó ninguno; el mínimo de impresión es de un solo servicio y no reemplaza una cotización; el ingreso de referencia es un promedio nacional por carrera, no una tarifa del autor.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Cuatro Tags y el trabajo de un estudiante
+
+- **Qué cambió:** se suma una actualización con el precio de los cuatro Tags, la duración de la pila, las horas hasta el 26 de noviembre y el valor del trabajo de un estudiante de último año.
+- **Cómo estaba antes:** contaba un solo Tag, 186 horas hasta el 27 de octubre y el valor solo según el ingreso de quienes se titulan.
+- **Por qué:** el autor informó que compró tres Tags para la prueba y uno más para el examen, y pidió sumar el costo de su trabajo con datos reales y considerando que sigue siendo estudiante, como pidió Aarón en el examen del primer semestre.
 
 ### 2026-10-27 — Primer semestre
 

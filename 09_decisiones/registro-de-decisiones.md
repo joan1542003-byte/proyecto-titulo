@@ -2658,7 +2658,33 @@ Las decisiones se ordenan por identificador. Cada estado indica si la regla sigu
 - **Alternativas descartadas:** seguir en Figma Slides, donde los GIF solo se mueven en el modo presentación y no en el PDF, y el PDF animado para Acrobat Reader (D-189).
 - **Documentos:** [presentación oficial del examen](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md) y su [carpeta](../10_recursos_visuales/53_presentacion-oficial-examen/README.md).
 
+## D-196 — La memoria final: Relevo aparece en su definición, ninguna lámina corta un párrafo y los enlaces llevan a su fuente
+
+- **Fecha:** 2026-12-01.
+- **Estado:** decidida.
+- **Contexto:** el autor revisó la memoria compuesta antes de la entrega final y dejó unas treinta notas: párrafos que no se entendían, Relevo adelantado en figuras del marco teórico y del estado del arte, nombres distintos para lo mismo, láminas de figuras que cortaban un párrafo, un fondo que se confundía con el de la app, hallazgos que repetían lo que dijo cada persona y un presupuesto incompleto.
+- **Decisión:**
+  - Relevo se nombra por primera vez en “Definición y alcance de Relevo” (capítulo 10). Las figuras anteriores usan ejemplos generales y el mapa con Relevo es una figura nueva, la 17;
+  - una página sin texto nunca corta un párrafo: si no cabe, pasa entero a la página siguiente;
+  - el papel es `#FDFCFB`, más blanco que el fondo de la app (`#F6F4F3`), y las fichas blancas llevan un borde fino;
+  - cada dirección y cada cita del PDF llevan a su fuente;
+  - el presupuesto cuenta los cuatro Tags y el trabajo de diseño, valorado con el ingreso mínimo legal porque el autor es estudiante de último año;
+  - los hallazgos se organizan por lo que significan; lo que hizo y dijo cada persona va en los anexos.
+- **Consecuencias:**
+  - las figuras 17 a 39 pasan a ser 18 a 40;
+  - Affinity no importa hipervínculos de un IDML: el PDF que se exporte desde ahí se completa con [`poner-enlaces.py`](../08_memoria/memoria-1920x1080/poner-enlaces.py);
+  - la presentación del examen y el material de estudio citan cifras y números de figura anteriores y deben actualizarse.
+- **Fundamento:** la comisión lee la memoria de corrido: cada idea debe entenderse sola, en orden y con un solo nombre. El ingreso mínimo es el piso legal y verificable de una jornada, y no hay una cifra oficial para un practicante de Diseño.
+- **Alternativas descartadas:** quitar la Figura 14 o duplicarla sin Relevo en otro capítulo; valorar el trabajo solo con el ingreso de quienes se titulan; mandar más texto a los anexos, porque la memoria está lejos del tope de 20 000 palabras.
+- **Documentos:** [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md), [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md) y [presupuesto](../06_desarrollo_y_factibilidad/presupuesto-2026-10-27.md).
+
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — D-196
+
+- **Qué cambió:** se suma D-196, con las decisiones de la memoria final.
+- **Cómo estaba antes:** el registro llegaba hasta D-195.
+- **Por qué:** el autor revisó la memoria completa antes de la entrega.
 
 ### 2026-11-26 — D-195, animaciones solas y respaldo aparte
 

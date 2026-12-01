@@ -1,0 +1,620 @@
+[
+ {
+  "nombre": "Albers",
+  "anio": "2013",
+  "url": null,
+  "inicio": "Albers, J. (2013)."
+ },
+ {
+  "nombre": "Android Open Source Project",
+  "anio": "s. f.",
+  "url": "https://github.com/androidx/androidx/blob/androidx-main/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/tokens/TypeScaleTokens.kt",
+  "inicio": "Android Open Source Project. (s. f.)."
+ },
+ {
+  "nombre": "Apple",
+  "anio": "s. f.-a",
+  "url": "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.family-controls.app-and-website-usage",
+  "inicio": "Apple. (s. f.-a)."
+ },
+ {
+  "nombre": "Apple",
+  "anio": "s. f.-b",
+  "url": "https://support.apple.com/en-ie/guide/iphone/iphbfa595995/ios",
+  "inicio": "Apple. (s. f.-b)."
+ },
+ {
+  "nombre": "Apple",
+  "anio": "2024",
+  "url": "https://developer.apple.com/news/?id=5mcfho5g",
+  "inicio": "Apple. (2024, 8 de febrero)."
+ },
+ {
+  "nombre": "Apple",
+  "anio": "2025a",
+  "url": "https://developer.apple.com/videos/play/wwdc2025/356/",
+  "inicio": "Apple. (2025a)."
+ },
+ {
+  "nombre": "Apple",
+  "anio": "2025b",
+  "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+  "inicio": "Apple. (2025b, 16 de diciembre)."
+ },
+ {
+  "nombre": "Apple",
+  "anio": "2025c",
+  "url": "https://developer.apple.com/design/human-interface-guidelines/writing",
+  "inicio": "Apple. (2025c, 16 de diciembre)."
+ },
+ {
+  "nombre": "Ball et al.",
+  "anio": "2025",
+  "url": "https://doi.org/10.1037/pag0000844",
+  "inicio": "Ball, B. H., Peper, P. y Robison, M. K. (2025)."
+ },
+ {
+  "nombre": "Brick LLC",
+  "anio": "s. f.-a",
+  "url": "https://getbrick.com/",
+  "inicio": "Brick LLC. (s. f.-a)."
+ },
+ {
+  "nombre": "Brick LLC",
+  "anio": "s. f.-b",
+  "url": "https://getbrick.com/pages/brick-zone",
+  "inicio": "Brick LLC. (s. f.-b)."
+ },
+ {
+  "nombre": "Chiu y Gilbert",
+  "anio": "2024",
+  "url": "https://doi.org/10.1177/17470218231199977",
+  "inicio": "Chiu, G. y Gilbert, S. J. (2024)."
+ },
+ {
+  "nombre": "Corporación de Fomento de la Producción",
+  "anio": "s. f.",
+  "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/semilla_inicia/",
+  "inicio": "Corporación de Fomento de la Producción. (s. f.)."
+ },
+ {
+  "nombre": "Covington et al.",
+  "anio": "2016",
+  "url": "https://doi.org/10.1145/2959100.2959190",
+  "inicio": "Covington, P., Adams, J. y Sargin, E. (2016)."
+ },
+ {
+  "nombre": "de Segovia Vicente et al.",
+  "anio": "2024",
+  "url": "https://doi.org/10.1093/jcmc/zmad056",
+  "inicio": "de Segovia Vicente, D., Van Gaeveren, K., Murphy, S. L. y Vanden Abeele, M. M. P. (2024)."
+ },
+ {
+  "nombre": "Driver y Nasgowitz",
+  "anio": "2026",
+  "url": "https://patents.google.com/patent/US20260082231A1/en",
+  "inicio": "Driver, T. J. K. y Nasgowitz, Z. M. (2026)."
+ },
+ {
+  "nombre": "Edworthy et al.",
+  "anio": "1991",
+  "url": "https://doi.org/10.1177/001872089103300206",
+  "inicio": "Edworthy, J., Loxley, S. y Dennis, I. (1991)."
+ },
+ {
+  "nombre": "Elliot y Maier",
+  "anio": "2014",
+  "url": "https://doi.org/10.1146/annurev-psych-010213-115035",
+  "inicio": "Elliot, A. J. y Maier, M. A. (2014)."
+ },
+ {
+  "nombre": "Focusaur",
+  "anio": "s. f.",
+  "url": "https://www.focusaur.com/products/focusaur-the-phone-free-focus-device-for-deep-work-habits",
+  "inicio": "Focusaur. (s. f.)."
+ },
+ {
+  "nombre": "Fogg",
+  "anio": "2009",
+  "url": "https://doi.org/10.1145/1541948.1541999",
+  "inicio": "Fogg, B. J. (2009)."
+ },
+ {
+  "nombre": "Fuenzalida y Egstad",
+  "anio": "s. f.",
+  "url": "https://fonts.google.com/specimen/Instrument+Sans/about",
+  "inicio": "Fuenzalida, R. y Egstad, J. (s. f.)."
+ },
+ {
+  "nombre": "Gembali",
+  "anio": "2023",
+  "url": "https://hdl.handle.net/1721.1/151254",
+  "inicio": "Gembali, S. (2023)."
+ },
+ {
+  "nombre": "Goldsmith",
+  "anio": "2021",
+  "url": "https://doi.org/10.46743/2160-3715/2021.5011",
+  "inicio": "Goldsmith, L. J. (2021)."
+ },
+ {
+  "nombre": "Gollwitzer y Sheeran",
+  "anio": "2006",
+  "url": "https://doi.org/10.1016/S0065-2601(06)38002-1",
+  "inicio": "Gollwitzer, P. M. y Sheeran, P. (2006)."
+ },
+ {
+  "nombre": "Google",
+  "anio": "s. f.",
+  "url": "https://support.google.com/pixelphone/answer/9137850?hl=en",
+  "inicio": "Google. (s. f.)."
+ },
+ {
+  "nombre": "Google",
+  "anio": "2026a",
+  "url": "https://developer.android.com/develop/connectivity/bluetooth/ble/background",
+  "inicio": "Google. (2026a, 26 de febrero)."
+ },
+ {
+  "nombre": "Google",
+  "anio": "2026b",
+  "url": "https://developer.android.com/reference/android/app/usage/UsageStatsManager",
+  "inicio": "Google. (2026b, 28 de agosto)."
+ },
+ {
+  "nombre": "Grüning et al.",
+  "anio": "2023",
+  "url": "https://doi.org/10.1073/pnas.2213114120",
+  "inicio": "Grüning, D. J., Riedel, F. y Lorenz-Spreen, P. (2023)."
+ },
+ {
+  "nombre": "Guynn et al.",
+  "anio": "1998",
+  "url": "https://doi.org/10.3758/BF03201140",
+  "inicio": "Guynn, M. J., McDaniel, M. A. y Einstein, G. O. (1998)."
+ },
+ {
+  "nombre": "Haliburton et al.",
+  "anio": "2024",
+  "url": "https://doi.org/10.1145/3613904.3642370",
+  "inicio": "Haliburton, L., Grüning, D. J., Riedel, F., Schmidt, A. y Terzimehić, N. (2024)."
+ },
+ {
+  "nombre": "Hays",
+  "anio": "2026",
+  "url": "https://codelabs.developers.google.com/codelabs/material-communication-guidance",
+  "inicio": "Hays, A. (2026, 27 de marzo)."
+ },
+ {
+  "nombre": "Hellier et al.",
+  "anio": "1993",
+  "url": "https://doi.org/10.1177/001872089303500408",
+  "inicio": "Hellier, E. J., Edworthy, J. y Dennis, I. (1993)."
+ },
+ {
+  "nombre": "Herman y Akmal",
+  "anio": "2023",
+  "url": "https://patents.google.com/patent/US20230267422A1/en",
+  "inicio": "Herman, B. K. y Akmal, S. (2023)."
+ },
+ {
+  "nombre": "Hermann et al.",
+  "anio": "2007",
+  "url": "https://doi.org/10.1049/cp:20070359",
+  "inicio": "Hermann, M., Mahler, T., de Melo, G. y Weber, M. (2007)."
+ },
+ {
+  "nombre": "Hofmann et al.",
+  "anio": "2012",
+  "url": "https://doi.org/10.1177/0956797612437426",
+  "inicio": "Hofmann, W., Vohs, K. D. y Baumeister, R. F. (2012)."
+ },
+ {
+  "nombre": "Indian Type Foundry",
+  "anio": "s. f.",
+  "url": "https://www.fontshare.com/fonts/chillax",
+  "inicio": "Indian Type Foundry. (s. f.)."
+ },
+ {
+  "nombre": "International Organization for Standardization",
+  "anio": "2011",
+  "url": "https://www.iso.org/standard/51021.html",
+  "inicio": "International Organization for Standardization. (2011)."
+ },
+ {
+  "nombre": "Ishii y Ullmer",
+  "anio": "1997",
+  "url": "https://doi.org/10.1145/258549.258715",
+  "inicio": "Ishii, H. y Ullmer, B. (1997)."
+ },
+ {
+  "nombre": "Jiang et al.",
+  "anio": "2016",
+  "url": "https://doi.org/10.1093/jcr/ucv049",
+  "inicio": "Jiang, Y., Gorn, G. J., Galli, M. y Chattopadhyay, A. (2016)."
+ },
+ {
+  "nombre": "Jonauskaite et al.",
+  "anio": "2024",
+  "url": "https://doi.org/10.1111/bjop.12687",
+  "inicio": "Jonauskaite, D., Epicoco, D., Al-Rasheed, A. S., Aruta, J. J. B. R., Bogushevskaya, V., Brederoo, S. G., Corona, V., Fomins, S., Gizdic, A., Griber, Y. A., Havelka, J., Hirnstein, M., John, G., Jopp, D. S., Karlsson, B., Konstantinou, N., Laurent, É., Marquardt, L., Mefoh, P. C., … Mohr, C. (2024)."
+ },
+ {
+  "nombre": "Keppel et al.",
+  "anio": "2025",
+  "url": "https://doi.org/10.1145/3715336.3735690",
+  "inicio": "Keppel, J., Strauss, M., Haliburton, L., Weingärtner, H., Dominiak, J., Faltaous, S., Gruenefeld, U., Mayer, S., Woźniak, P. W. y Schneegass, S. (2025)."
+ },
+ {
+  "nombre": "Kirsh",
+  "anio": "1995",
+  "url": "https://doi.org/10.1016/0004-3702(94)00017-U",
+  "inicio": "Kirsh, D. (1995)."
+ },
+ {
+  "nombre": "Kitchen Safe",
+  "anio": "s. f.",
+  "url": "https://www.thekitchensafe.com/",
+  "inicio": "Kitchen Safe. (s. f.)."
+ },
+ {
+  "nombre": "Kleinberg et al.",
+  "anio": "2024",
+  "url": "https://doi.org/10.1287/mnsc.2022.03683",
+  "inicio": "Kleinberg, J., Mullainathan, S. y Raghavan, M. (2024)."
+ },
+ {
+  "nombre": "Kolko",
+  "anio": "2011",
+  "url": null,
+  "inicio": "Kolko, J. (2011)."
+ },
+ {
+  "nombre": "Ley 19628",
+  "anio": "1999",
+  "url": "https://www.bcn.cl/leychile/navegar?idNorma=141599",
+  "inicio": "Ley 19628. (1999, 28 de agosto)."
+ },
+ {
+  "nombre": "Ley 21561",
+  "anio": "2023",
+  "url": "https://www.bcn.cl/leychile/navegar?idNorma=1191554",
+  "inicio": "Ley 21561. (2023, 26 de abril)."
+ },
+ {
+  "nombre": "Ley 21719",
+  "anio": "2024",
+  "url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
+  "inicio": "Ley 21719. (2024, 13 de diciembre)."
+ },
+ {
+  "nombre": "Ley 21830",
+  "anio": "2026",
+  "url": "https://www.bcn.cl/leychile/navegar?idNorma=1225354",
+  "inicio": "Ley 21830. (2026, 22 de junio)."
+ },
+ {
+  "nombre": "Lucide Contributors",
+  "anio": "s. f.-a",
+  "url": "https://lucide.dev/contribute/icons/design-principles",
+  "inicio": "Lucide Contributors. (s. f.-a)."
+ },
+ {
+  "nombre": "Lucide Contributors",
+  "anio": "s. f.-b",
+  "url": "https://lucide.dev/license",
+  "inicio": "Lucide Contributors. (s. f.-b)."
+ },
+ {
+  "nombre": "Lukoff et al.",
+  "anio": "2021",
+  "url": "https://doi.org/10.1145/3411764.3445467",
+  "inicio": "Lukoff, K., Lyngs, U., Zade, H., Liao, J. V., Choi, J., Fan, K., Munson, S. A. y Hiniker, A. (2021)."
+ },
+ {
+  "nombre": "Lukoff et al.",
+  "anio": "2018",
+  "url": "https://doi.org/10.1145/3191754",
+  "inicio": "Lukoff, K., Yu, C., Kientz, J. y Hiniker, A. (2018)."
+ },
+ {
+  "nombre": "Lyngs et al.",
+  "anio": "2019",
+  "url": "https://doi.org/10.1145/3290605.3300361",
+  "inicio": "Lyngs, U., Lukoff, K., Slovak, P., Binns, R., Slack, A., Inzlicht, M., Van Kleek, M. y Shadbolt, N. (2019)."
+ },
+ {
+  "nombre": "Machado et al.",
+  "anio": "2009",
+  "url": "https://doi.org/10.1109/TVCG.2009.113",
+  "inicio": "Machado, G. M., Oliveira, M. M. y Fernandes, L. A. F. (2009)."
+ },
+ {
+  "nombre": "McDaniel y Einstein",
+  "anio": "2000",
+  "url": "https://doi.org/10.1002/acp.775",
+  "inicio": "McDaniel, M. A. y Einstein, G. O. (2000)."
+ },
+ {
+  "nombre": "MCI Electronics",
+  "anio": "s. f.",
+  "url": "https://mcielectronics.cl/shop/product/pila-boton-cr2032-de-lithium-para-reloj-9838/",
+  "inicio": "MCI Electronics. (s. f.)."
+ },
+ {
+  "nombre": "Meier y Reinecke",
+  "anio": "2021",
+  "url": "https://doi.org/10.1177/0093650220958224",
+  "inicio": "Meier, A. y Reinecke, L. (2021)."
+ },
+ {
+  "nombre": "Microsoft",
+  "anio": "2021",
+  "url": "https://download.microsoft.com/download/4/3/1/431d9836-40dc-4f2b-aafc-def5c7b5d0f3/spa-neu-StyleGuide.pdf",
+  "inicio": "Microsoft. (2021)."
+ },
+ {
+  "nombre": "Middlebrooks y Green",
+  "anio": "1991",
+  "url": "https://doi.org/10.1146/annurev.ps.42.020191.001031",
+  "inicio": "Middlebrooks, J. C. y Green, D. M. (1991)."
+ },
+ {
+  "nombre": "Miller et al.",
+  "anio": "2007",
+  "url": "https://doi.org/10.1111/j.1468-2958.2007.00297.x",
+  "inicio": "Miller, C. H., Lane, L. T., Deatrick, L. M., Young, A. M. y Potts, K. A. (2007)."
+ },
+ {
+  "nombre": "Mindicador",
+  "anio": "2026",
+  "url": "https://mindicador.cl/api/dolar",
+  "inicio": "Mindicador. (2026)."
+ },
+ {
+  "nombre": "Ministerio de Educación",
+  "anio": "s. f.",
+  "url": "https://www.mifuturo.cl/buscador-de-estadisticas-por-carrera/",
+  "inicio": "Ministerio de Educación. (s. f.)."
+ },
+ {
+  "nombre": "Ministerio de las Culturas, las Artes y el Patrimonio",
+  "anio": "s. f.",
+  "url": "https://www.fondosdecultura.cl/fondos/fondart-nacional/lineas-de-concurso/investigacion-fondart-nacional-2027/",
+  "inicio": "Ministerio de las Culturas, las Artes y el Patrimonio. (s. f.)."
+ },
+ {
+  "nombre": "Monge Roffarello y De Russis",
+  "anio": "2023",
+  "url": "https://doi.org/10.1145/3571810",
+  "inicio": "Monge Roffarello, A. y De Russis, L. (2023)."
+ },
+ {
+  "nombre": "Montag et al.",
+  "anio": "2019",
+  "url": "https://doi.org/10.3390/ijerph16142612",
+  "inicio": "Montag, C., Lachmann, B., Herrlich, M. y Zweig, K. (2019)."
+ },
+ {
+  "nombre": "Moore",
+  "anio": "2016",
+  "url": "https://doi.org/10.3389/fpsyg.2016.01272",
+  "inicio": "Moore, J. W. (2016)."
+ },
+ {
+  "nombre": "Newman y Newman",
+  "anio": "2022",
+  "url": "https://patents.google.com/patent/US11321677B1/en",
+  "inicio": "Newman, J. J. y Newman, R. G. (2022)."
+ },
+ {
+  "nombre": "Nielsen",
+  "anio": "1993",
+  "url": null,
+  "inicio": "Nielsen, J. (1993)."
+ },
+ {
+  "nombre": "Norman",
+  "anio": "1988/2002",
+  "url": null,
+  "inicio": "Norman, D. A. (2002)."
+ },
+ {
+  "nombre": "one sec",
+  "anio": "s. f.",
+  "url": "https://one-sec.app/",
+  "inicio": "one sec. (s. f.)."
+ },
+ {
+  "nombre": "O’Rear y Radvansky",
+  "anio": "2019",
+  "url": "https://doi.org/10.1177/1747021818758608",
+  "inicio": "O’Rear, A. E. y Radvansky, G. A. (2019)."
+ },
+ {
+  "nombre": "Ottosson",
+  "anio": "2020",
+  "url": "https://bottosson.github.io/posts/oklab/",
+  "inicio": "Ottosson, B. (2020, 23 de diciembre)."
+ },
+ {
+  "nombre": "Peña-Albert et al.",
+  "anio": "2026",
+  "url": "https://doi.org/10.2196/85349",
+  "inicio": "Peña-Albert, A. K., Ingram, S., Khazaal, Y., Litrico, L., Farah, J. C. y Gillet, D. (2026)."
+ },
+ {
+  "nombre": "Rabbit Hole",
+  "anio": "s. f.",
+  "url": "https://rabbithole.cl/",
+  "inicio": "Rabbit Hole. (s. f.)."
+ },
+ {
+  "nombre": "Radtke et al.",
+  "anio": "2022",
+  "url": "https://doi.org/10.1177/20501579211028647",
+  "inicio": "Radtke, T., Apel, T., Schenkel, K., Keller, J. y von Lindern, E. (2022)."
+ },
+ {
+  "nombre": "Reinecke y Hofmann",
+  "anio": "2016",
+  "url": "https://doi.org/10.1111/hcre.12082",
+  "inicio": "Reinecke, L. y Hofmann, W. (2016)."
+ },
+ {
+  "nombre": "Risko y Gilbert",
+  "anio": "2016",
+  "url": "https://doi.org/10.1016/j.tics.2016.07.002",
+  "inicio": "Risko, E. F. y Gilbert, S. J. (2016)."
+ },
+ {
+  "nombre": "Riveros Oltra",
+  "anio": "2023",
+  "url": "https://doi.org/10.58011/khxf-cq52",
+  "inicio": "Riveros Oltra, J. (2023)."
+ },
+ {
+  "nombre": "Rosenberg",
+  "anio": "2009",
+  "url": "https://patents.google.com/patent/US7577522B2/en",
+  "inicio": "Rosenberg, L. B. (2009)."
+ },
+ {
+  "nombre": "Ryan y Deci",
+  "anio": "2000",
+  "url": "https://doi.org/10.1037/0003-066X.55.1.68",
+  "inicio": "Ryan, R. M. y Deci, E. L. (2000)."
+ },
+ {
+  "nombre": "Sanders y Stappers",
+  "anio": "2012",
+  "url": null,
+  "inicio": "Sanders, E. B.-N. y Stappers, P. J. (2012)."
+ },
+ {
+  "nombre": "Sanders",
+  "anio": "2026",
+  "url": "https://blog.google/products-and-platforms/platforms/android/pause-point/",
+  "inicio": "Sanders, S. (2026, 12 de mayo)."
+ },
+ {
+  "nombre": "Screenless",
+  "anio": "s. f.",
+  "url": "https://screenlessapp.com/en",
+  "inicio": "Screenless. (s. f.)."
+ },
+ {
+  "nombre": "Servicio de Cooperación Técnica",
+  "anio": "s. f.",
+  "url": "https://www.sercotec.cl/convocatoria/capital-semilla-emprende-region-metropolitana-de-santiago-2026/",
+  "inicio": "Servicio de Cooperación Técnica. (s. f.)."
+ },
+ {
+  "nombre": "Sheeran y Webb",
+  "anio": "2016",
+  "url": "https://doi.org/10.1111/spc3.12265",
+  "inicio": "Sheeran, P. y Webb, T. L. (2016)."
+ },
+ {
+  "nombre": "Silverman y Barasch",
+  "anio": "2023",
+  "url": "https://doi.org/10.1093/jcr/ucac029",
+  "inicio": "Silverman, J. y Barasch, A. (2023)."
+ },
+ {
+  "nombre": "Smit et al.",
+  "anio": "2019",
+  "url": "https://doi.org/10.2196/14074",
+  "inicio": "Smit, E. S., Zeidler, C., Resnicow, K. y de Vries, H. (2019)."
+ },
+ {
+  "nombre": "Sohn et al.",
+  "anio": "2005",
+  "url": "https://doi.org/10.1007/11551201_14",
+  "inicio": "Sohn, T., Li, K. A., Lee, G., Smith, I., Scott, J. y Griswold, W. G. (2005)."
+ },
+ {
+  "nombre": "Stapley et al.",
+  "anio": "2022",
+  "url": "https://doi.org/10.1177/16094069221100633",
+  "inicio": "Stapley, E., O’Keeffe, S. y Midgley, N. (2022)."
+ },
+ {
+  "nombre": "Subsecretaría de Telecomunicaciones",
+  "anio": "2025",
+  "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/02/Informe-Final-Acceso-y-Uso-Internet-2025_03.pdf",
+  "inicio": "Subsecretaría de Telecomunicaciones. (2025)."
+ },
+ {
+  "nombre": "Supabase",
+  "anio": "s. f.",
+  "url": "https://supabase.com/pricing",
+  "inicio": "Supabase. (s. f.)."
+ },
+ {
+  "nombre": "Terzimehić et al.",
+  "anio": "2022",
+  "url": "https://doi.org/10.1145/3532106.3533575",
+  "inicio": "Terzimehić, N., Haliburton, L., Greiner, P., Schmidt, A., Hussmann, H. y Mäkelä, V. (2022)."
+ },
+ {
+  "nombre": "Tonietto et al.",
+  "anio": "2021",
+  "url": "https://doi.org/10.1016/j.jesp.2021.104198",
+  "inicio": "Tonietto, G. N., Malkoc, S. A., Reczek, R. W. y Norton, M. I. (2021)."
+ },
+ {
+  "nombre": "Unpluq",
+  "anio": "s. f.",
+  "url": "https://www.unpluq.com/",
+  "inicio": "Unpluq. (s. f.)."
+ },
+ {
+  "nombre": "Venegas Álvarez",
+  "anio": "2026",
+  "url": "https://repositorio.uchile.cl/handle/2250/216623",
+  "inicio": "Venegas Álvarez, S. A. (2026)."
+ },
+ {
+  "nombre": "Waggoner et al.",
+  "anio": "2026",
+  "url": "https://doi.org/10.1007/s00799-025-00436-6",
+  "inicio": "Waggoner, J., Lucky, S., Redick, S., Rizki, A. y Yu, J.-C. (2026)."
+ },
+ {
+  "nombre": "Weiser y Brown",
+  "anio": "1997",
+  "url": "https://doi.org/10.1007/978-1-4612-0685-9_6",
+  "inicio": "Weiser, M. y Brown, J. S. (1997)."
+ },
+ {
+  "nombre": "Wilms y Oberfeld",
+  "anio": "2018",
+  "url": "https://doi.org/10.1007/s00426-017-0880-8",
+  "inicio": "Wilms, L. y Oberfeld, D. (2018)."
+ },
+ {
+  "nombre": "World Wide Web Consortium",
+  "anio": "2024",
+  "url": "https://www.w3.org/TR/2024/REC-WCAG22-20241212/",
+  "inicio": "World Wide Web Consortium. (2024, 12 de diciembre)."
+ },
+ {
+  "nombre": "Yablonski",
+  "anio": "s. f.",
+  "url": "https://lawsofux.com/",
+  "inicio": "Yablonski, J. (s. f.)."
+ },
+ {
+  "nombre": "Zekveld et al.",
+  "anio": "2017",
+  "url": "https://doi.org/10.1145/3024969.3024984",
+  "inicio": "Zekveld, J., Bakker, S., Zijlema, A. y van den Hoven, E. (2017)."
+ },
+ {
+  "nombre": "Zimmerman et al.",
+  "anio": "2007",
+  "url": "https://doi.org/10.1145/1240624.1240704",
+  "inicio": "Zimmerman, J., Forlizzi, J. y Evenson, S. (2007)."
+ }
+]

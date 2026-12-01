@@ -27,7 +27,7 @@ LETRA = '../../memoria-1920x1080/letra/estaticas'  # relativa a esta carpeta, do
 ICONOS = json.load(open(os.path.join(AQUI, '..', '..', 'memoria-1920x1080', 'marca-e-iconos.json'), encoding='utf-8'))['icons']
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 
-TINTA, GRIS, LINEA, PAPEL = '#141312', '#6E6964', '#E4DED6', '#F7F4F0'
+TINTA, GRIS, LINEA, PAPEL = '#141312', '#6E6964', '#E4DED6', '#FDFCFB'
 LUZ = {'Neutro': '#ECE7E0', 'Amarillo': '#F4E496', 'Cielo': '#B3E5FC', 'Lima': '#C6EEAE', 'Rubor': '#FAC8D9', 'Lila': '#DFD1FC', 'Durazno': '#FBD1B3'}
 # Degradados sutiles, como los anillos de la app (Sky.ring): tres tonos vecinos de cada papel, de una luminosidad
 # parecida, para que el color se vea vivo sin cambiar de peso. Las barras van del papel al tono intenso de la
@@ -104,7 +104,7 @@ CSS = f"""
 *{{box-sizing:border-box;margin:0;padding:0;background-repeat:no-repeat !important;background-size:100% 100% !important}}  /* sin repetir: Chrome dibuja el degradado como vector, no como imagen */
 html,body{{background:transparent;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 body{{font-family:'IS';color:{TINTA};font-size:20.6pt;line-height:28pt;font-feature-settings:'kern';-webkit-font-smoothing:antialiased}}
-.ficha{{background:#fff;border-radius:26.7pt;padding:26.7pt;position:relative}}
+.ficha{{background:#fff;border-radius:26.7pt;padding:26.7pt;position:relative;box-shadow:inset 0 0 0 1.25pt #EAE5DE}}  /* borde fino: el papel es casi blanco desde el 1 de diciembre de 2026 */
 .ficha.col{{padding:22.3pt}}
 .sb{{font-weight:600}} .gris{{color:{GRIS}}}
 .cab{{font-size:19.9pt;line-height:25pt;font-weight:600;color:{GRIS}}}
@@ -192,33 +192,35 @@ def figura(clave):
     return reg
 
 
-# =============================================================== Figura 7 · Método Framework (dos columnas)
+# =============================================================== Figura 8 · Método Framework (todo el ancho, a página completa)
 @figura('framework')
 def framework():
-    """Arriba, los cinco momentos del método. Al centro, la matriz con los códigos de cada entrevista (Anexo A, Tabla A4):
-    una fila por persona y una columna por tema. El color marca los códigos que acercan un episodio a cada tipo ideal
-    —rosado, el usuario principal; verde, el usuario límite—, así la lectura por tema muestra de dónde salen los dos
-    tipos. Pedido del autor del 25 de noviembre de 2026: la matriz vacía no se entendía."""
-    momentos = [('Familiarización', 'Leer las ocho transcripciones'),
-                ('Marco analítico', 'Temas previos y temas nuevos'),
-                ('Indexación', 'Asignar un tema a cada fragmento'),
-                ('Matriz', 'Resumir cada caso por tema'),
-                ('Interpretación', 'Leerla por persona y por tema')]
-    temas = ['Uso del teléfono', 'Intención', 'Recuerdo', 'Cierre', 'Obligación pendiente', 'Otra actividad valorada']
+    """A la izquierda, los cinco pasos del método, cada uno con lo que se hizo. A la derecha, la matriz que resultó: una
+    fila por entrevista y una columna por tema, con la pregunta que responde cada tema. El color dice a qué tipo acerca
+    cada código, y debajo están los dos tipos con sus casos centrales (Anexo A, Tablas A3 y A4). Rehecha el 1 de diciembre
+    de 2026 a pedido del autor: se veía amontonada, se explicaba poco y «ambivalente» no se entendía; ahora dice «Mixto o
+    negativo», que es lo que significa el código, y va a todo el ancho de la página."""
+    pasos = [('Leer', 'Se leyeron completas las ocho transcripciones.'),
+             ('Definir los temas', 'Unos venían de la investigación y otros aparecieron al leer.'),
+             ('Asignar', 'Cada fragmento de una entrevista se asignó a un tema.'),
+             ('Resumir en una matriz', 'Cada persona quedó en una fila y cada tema en una columna.'),
+             ('Interpretar', 'Por fila se entiende cada caso. Por columna se ve qué se repite y qué cambia. Así aparecen los dos tipos.')]
+    temas = [('Uso del teléfono', '¿Qué hacía?'), ('Intención', '¿Era lo que quería hacer?'), ('Recuerdo', '¿Recuerda ese rato?'),
+             ('Cierre', '¿Cómo terminó?'), ('Obligación', '¿Tenía algo pendiente?'), ('Otra actividad', '¿Valora hacer otra cosa?')]
+    M = 'Mixto o negativo'
     casos = [('Dirigido', 'Clara', 'Débil', 'Positivo', '—', 'Sí'),
-             ('Continuidad', 'Desplazada', 'Claro', 'Ambivalente', 'Sí', 'Sí'),
-             ('Continuidad', 'Desplazada', 'Débil', 'Ambivalente', 'Sí', 'Sí'),
+             ('Continuidad', 'Desplazada', 'Claro', M, 'Sí', 'Sí'),
+             ('Continuidad', 'Desplazada', 'Débil', M, 'Sí', 'Sí'),
              ('Dirigido y continuidad', 'Clara', 'Débil', 'Positivo', '—', '—'),
-             ('Continuidad', '—', 'Débil', 'Ambivalente', '—', 'Sí'),
+             ('Continuidad', '—', 'Débil', M, '—', 'Sí'),
              ('Relacional y continuidad', 'Clara', 'Claro', 'Positivo', '—', 'Sí'),
              ('Dirigido', 'Clara', 'Claro', 'Positivo', 'No', '—'),
              ('Continuidad', '—', 'Débil', 'Positivo', 'No', 'Sí')]
     # Columna, valor → tipo al que acerca el código.
-    tono = {(1, 'Desplazada'): 'Rubor', (3, 'Ambivalente'): 'Rubor', (4, 'Sí'): 'Rubor',
+    tono = {(1, 'Desplazada'): 'Rubor', (3, M): 'Rubor', (4, 'Sí'): 'Rubor',
             (1, 'Clara'): 'Lima', (3, 'Positivo'): 'Lima', (4, 'No'): 'Lima'}
-    pasos = ''.join(f'<div class="paso"><div class="pc"><span class="n">{k + 1}</span><span class="sb">{t}</span></div><div class="gris">{d}</div></div>'
-                    + (f'<div class="sep">{flecha(24)}</div>' if k < 4 else '') for k, (t, d) in enumerate(momentos))
-    g = '<div></div>' + ''.join(f'<div class="th">{t}</div>' for t in temas)
+    izq = ''.join(f'<div class="paso"><span class="n" id="n{k}">{k + 1}</span><div><div class="sb">{t}</div><div class="gris">{d}</div></div></div>' for k, (t, d) in enumerate(pasos))
+    g = '<div></div>' + ''.join(f'<div class="th"><div class="sb">{t}</div><div class="gris">{q}</div></div>' for t, q in temas)
     for p, fila in enumerate(casos, 1):
         g += f'<div class="pr">Persona {p}</div>'
         for k, v in enumerate(fila):
@@ -226,29 +228,34 @@ def framework():
                 g += '<div class="c"><span class="nada">—</span></div>'
                 continue
             color = tono.get((k, v))
-            fondo = f'linear-gradient(100deg,{DEGRADE[color][0]},{DEGRADE[color][1]})' if color else PAPEL
+            fondo = f'linear-gradient(100deg,{DEGRADE[color][0]},{DEGRADE[color][1]})' if color else '#F3EFE9'
             g += f'<div class="c"><span class="cod" style="background:{fondo}">{v}</span></div>'
     tipos = ('<div class="tipos">'
-             f'<div class="tipo">{punto("Rubor", 26)}<div><div class="sb">Usuario principal</div><div class="gris">La sesión sigue sin una nueva decisión y otra actividad deja de estar presente</div></div></div>'
-             f'<div class="tipo">{punto("Lima", 26)}<div><div class="sb">Usuario límite</div><div class="gris">El ocio digital conserva sentido o no hay otra intención: no corresponde intervenir</div></div></div>'
+             f'<div class="tipo">{punto("Rubor", 26)}<div><div><span class="sb">Usuario principal</span> <span class="gris">Casos centrales: personas 2, 3 y 5</span></div><div class="gris">La sesión sigue sin una nueva decisión y otra actividad deja de estar presente</div></div></div>'
+             f'<div class="tipo">{punto("Lima", 26)}<div><div><span class="sb">Usuario límite</span> <span class="gris">Casos centrales: personas 6 y 7</span></div><div class="gris">El ocio digital conserva sentido o no hay otra intención: no corresponde intervenir</div></div></div>'
              '</div>')
+    voc = [('Dirigido', 'con un propósito'), ('Continuidad', 'el contenido sigue sin un final'), ('Relacional', 'para estar con alguien'), ('Desplazada', 'quería o necesitaba hacer otra cosa y no la hizo')]
+    vocab = '<div class="voc">' + ''.join(f'<span><span class="sb">{a}:</span> {b}</span>' for a, b in voc) + '</div>'
     css = f"""
-    .pasos{{display:flex;align-items:flex-start;margin-bottom:28pt}}
-    .paso{{flex:1;display:flex;flex-direction:column;gap:3pt}} .pc{{display:flex;gap:8pt;align-items:baseline;white-space:nowrap}} .pc .n{{color:{GRIS}}}
-    .sep{{padding:0 8pt;margin-top:3pt}}
-    .mz{{display:grid;grid-template-columns:118pt 1.75fr repeat(5,1fr);column-gap:8pt;row-gap:7pt;align-items:center}}
-    .th{{font-size:19.9pt;line-height:24pt;font-weight:600;color:{GRIS};padding-bottom:8pt;align-self:end}}
-    .pr{{font-size:19.9pt;line-height:24pt;font-weight:600;color:{GRIS}}}
+    .ficha{{padding:26pt 34pt}}
+    .dos{{display:grid;grid-template-columns:372pt 1fr;column-gap:56pt}}
+    .cabz{{font-size:23pt;line-height:30pt;font-weight:600;padding-bottom:10pt;margin-bottom:16pt;border-bottom:2.4pt solid {TINTA}}}
+    .izq{{display:flex;flex-direction:column}} .pasos{{display:flex;flex-direction:column;justify-content:space-between;flex:1}}
+    .paso{{display:grid;grid-template-columns:30pt 1fr;column-gap:8pt}} .paso .n{{font-size:23pt;line-height:28pt}}
+    .mz{{display:grid;grid-template-columns:118pt 246pt 182pt 152pt 190pt 148pt 1fr;column-gap:8pt;row-gap:6pt;align-items:center}}
+    .th{{align-self:start;padding-bottom:8pt}} .th .sb{{line-height:27pt}} .th .gris{{font-size:19.9pt;line-height:24pt}}
+    .pr{{font-size:20.6pt;line-height:24pt;font-weight:600}}
     .c{{display:flex}}
-    .cod{{display:inline-block;font-size:19.9pt;line-height:24pt;padding:6pt 12pt;border-radius:9pt;white-space:nowrap}}
-    .nada{{font-size:19.9pt;line-height:36pt;color:#B9B2AA;padding-left:12pt}}
-    .baja{{display:flex;align-items:center;gap:12pt;margin:26pt 0 14pt;padding-top:20pt;border-top:1.4pt solid {LINEA}}} .baja .gris{{margin-left:4pt}}
-    .tipos{{display:grid;grid-template-columns:1fr 1fr;column-gap:36pt}}
-    .tipo{{display:flex;gap:14pt;align-items:flex-start}} .tipo .pto{{margin-top:1pt}}
+    .cod{{display:inline-block;font-size:19.9pt;line-height:24pt;padding:5pt 12pt;border-radius:9pt;white-space:nowrap}}
+    .nada{{font-size:19.9pt;line-height:34pt;color:#B9B2AA;padding-left:12pt}}
+    .voc{{display:flex;flex-wrap:wrap;column-gap:30pt;row-gap:2pt;margin-top:14pt;padding-top:12pt;border-top:1.4pt solid {LINEA};color:{GRIS};font-size:19.9pt;line-height:25pt}} .voc .sb{{color:{TINTA}}}
+    .tipos{{display:grid;grid-template-columns:1fr 1fr;column-gap:36pt;margin-top:16pt;padding-top:16pt;border-top:2.4pt solid {TINTA}}}
+    .tipo{{display:flex;gap:14pt;align-items:flex-start}} .tipo .pto{{margin-top:1pt}} .tipo .gris .sb{{color:{TINTA}}}
     """
-    resultado = f'<div class="baja"><span class="sb">Dos tipos ideales</span><span class="gris">Situaciones que reúnen casos parecidos</span></div>{tipos}'
-    cuerpo = f'<div class="ficha"><div class="pasos">{pasos}</div><div class="mz">{g}</div>{resultado}</div>'
-    return 'figura-v8-framework', cuerpo, css, DOBLE, ''
+    cuerpo = (f'<div class="ficha"><div class="dos"><div class="izq"><div class="cabz">Cómo se analizaron</div><div class="pasos">{izq}</div></div>'
+              f'<div><div class="cabz">Qué mostró la matriz</div><div class="mz">{g}</div>{vocab}{tipos}</div></div></div>')
+    return 'figura-v8-framework', cuerpo, css, ANCHO, ''
+
 
 # =============================================================== Figura 13 · Cadena de la formulación (dos columnas)
 @figura('formulacion')

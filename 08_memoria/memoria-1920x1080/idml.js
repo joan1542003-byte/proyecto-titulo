@@ -80,6 +80,7 @@ class Idml {
     this.colores = []; this.pStyles = []; this.cStyles = []; this.historias = []; this.paginas = []; this.maestra = [];
     this.capas = ['Papel', 'Imágenes', 'Texto', 'Folios'];
     this.n = 0;
+    this.enlaces = []; this.destinos = new Map(); this.enlazador = null; this.paginaDe = () => null;   // hipervínculos
   }
   id(p = 'u') { return p + (++this.n).toString(16); }
   color(nombre, rgb) { this.colores.push({ nombre, rgb }); return `Color/${nombre}`; }
@@ -151,11 +152,28 @@ ${cs}
 
   // -------- Historias
   runs(partes) {
-    return partes.map((r) => {
+    return (this.enlazador ? this.enlazador(partes) : partes).map((r) => {
       const cs = r.estilo ? `CharacterStyle/${x(r.estilo)}` : 'CharacterStyle/$ID/[No character style]';
       const contenido = r.folio ? '<Content><?ACE 18?></Content>' : `<Content>${x(r.texto.replace(/\u200B/g, ''))}</Content>`;   // U+200B: corte posible en el HTML; Affinity corta solo tras la barra
-      return `<CharacterStyleRange AppliedCharacterStyle="${cs}">${contenido}`;
+      const en = r.url ? this.enlace(r.url, r.texto) : null;
+      return `<CharacterStyleRange AppliedCharacterStyle="${cs}">${en ? `<HyperlinkTextSource Self="${en}" Name="${en}" Hidden="false" AppliedCharacterStyle="n">${contenido}</HyperlinkTextSource>` : contenido}`;
     });
+  }
+  /** Un hipervínculo de texto: su destino (una dirección o una página del documento) se escribe una sola vez. */
+  enlace(url) {
+    const pag = /^#/.test(url) ? this.paginaDe(url) : null;
+    if (/^#/.test(url) && !pag) return null;
+    if (!this.destinos.has(url)) this.destinos.set(url, { id: this.id(pag ? 'hp' : 'hu'), url, pag, clave: this.destinos.size + 1 });
+    const fuente = this.id('ht');
+    this.enlaces.push({ id: this.id('hl'), fuente, destino: this.destinos.get(url) });
+    return fuente;
+  }
+  enlacesXml() {
+    const dest = [...this.destinos.values()].map((d) => (d.pag
+      ? `<HyperlinkPageDestination Self="${d.id}" DestinationPage="pg${d.pag}" ViewSetting="FitWindow" ViewPercentage="100" ViewBounds="0 0 0 0" NameManually="true" Name="Página ${d.pag} · ${d.clave}" Hidden="false" DestinationUniqueKey="${d.clave}"/>`
+      : `<HyperlinkURLDestination Self="${d.id}" DestinationURL="${x(d.url)}" Name="${x(d.url)}" Hidden="false" DestinationUniqueKey="${d.clave}"/>`)).join('\n');
+    const en = this.enlaces.map((e, i) => `<Hyperlink Self="${e.id}" Source="${e.fuente}" Visible="false" Highlight="None" Width="Thin" BorderStyle="Solid" Hidden="false" Name="Enlace ${i + 1}" DestinationUniqueKey="${e.destino.clave}"><Properties><BorderColor type="enumeration">Black</BorderColor><Destination type="object">${e.destino.id}</Destination></Properties></Hyperlink>`).join('\n');
+    return dest + '\n' + en;
   }
   tablaXml(t) {
     const id = this.id('tb'); const filas = t.filas.length; const cols = t.anchos.length;
@@ -288,7 +306,7 @@ ${cs}
       `<idPkg:Graphic src="Resources/Graphic.xml"/>\n<idPkg:Fonts src="Resources/Fonts.xml"/>\n<idPkg:Styles src="Resources/Styles.xml"/>\n<idPkg:Preferences src="Resources/Preferences.xml"/>\n<idPkg:Tags src="XML/Tags.xml"/>\n${capas}\n` +
       `<idPkg:MasterSpread src="MasterSpreads/MasterSpread_uMA.xml"/>\n${spreads.map((s) => `<idPkg:Spread src="Spreads/Spread_${s}.xml"/>`).join('\n')}\n` +
       `<Section Self="uSec" Length="${this.paginas.length}" Name="" ComponentName="" AlternateLayoutLength="${this.paginas.length}" AlternateLayout="" IncludeSectionPrefix="false" Marker="" PageStart="pg1" SectionPrefix="" PageNumberStyle="Arabic" ContinueNumbering="true" PageNumberStart="1"/>\n` +
-      `<idPkg:BackingStory src="XML/BackingStory.xml"/>\n${this.historias.map((h) => `<idPkg:Story src="Stories/Story_${h.id}.xml"/>`).join('\n')}\n</Document>`;
+      `<idPkg:BackingStory src="XML/BackingStory.xml"/>\n${this.historias.map((h) => `<idPkg:Story src="Stories/Story_${h.id}.xml"/>`).join('\n')}\n${this.enlacesXml()}\n</Document>`;
     archivos.splice(1, 0, { name: 'designmap.xml', data: Buffer.from(design) });
     fs.writeFileSync(salida, zip(archivos));
   }

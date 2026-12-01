@@ -344,7 +344,7 @@ Se codificó con ocho reglas:
 | Recuerdo claro | El episodio se narra con contenido, secuencia o contexto específicos. | Persona 2, pregunta 6; Persona 6, preguntas 3 y 6. |
 | Recuerdo débil | El episodio queda reducido a una fórmula general, una rutina o una dificultad explícita para describirlo. | Personas 4 y 8, pregunta 8. |
 | Cierre positivo | El episodio termina con satisfacción, descanso, conexión, concentración o ganas de repetirlo. | Persona 1, pregunta 5; personas 4 y 6, preguntas 5 y 7. |
-| Cierre ambivalente o negativo | El cierre es neutro, ambivalente o negativo: aburrimiento, pérdida, autocrítica o descanso incompleto. | Persona 2, preguntas 5 y 7; Persona 3, pregunta 5; Persona 5, preguntas 5 a 7. |
+| Cierre mixto o negativo | El cierre es neutro, mixto o negativo: aburrimiento, pérdida, autocrítica o descanso incompleto. | Persona 2, preguntas 5 y 7; Persona 3, pregunta 5; Persona 5, preguntas 5 a 7. |
 | **Normas sobre el ocio** |  |  |
 | Ocio medido por su productividad | La persona jerarquiza el ocio según productividad, aprendizaje, salud o beneficio. | Personas 3 y 5, preguntas 9 y 10. |
 | Autonomía del ocio | La persona considera legítimo su ocio y rechaza una jerarquía universal. | Persona 7, preguntas 9 y 10; Persona 8, pregunta 9. |
@@ -396,10 +396,10 @@ Antes de comparar entre personas, cada entrevista se leyó como un caso completo
 | Caso | Códigos | Confianza |
 | --- | --- | --- |
 | Persona 1 | Uso dirigido, alternativa valorada, intención clara, recuerdo débil, cierre positivo, autonomía del ocio, teléfono cerca, separación física, aceptación con condiciones y señal breve | Media-alta |
-| Persona 2 | Uso de continuidad, alternativa valorada, recuerdo claro, intención desplazada, obligación pendiente, cierre ambivalente o negativo, ocio medido por su productividad, teléfono cerca, separación física, ajuste digital y aceptación con condiciones | Alta |
-| Persona 3 | Uso de continuidad, alternativa valorada, intención desplazada, pérdida de la noción del tiempo, recuerdo débil, cierre ambivalente o negativo, obligación pendiente, ocio medido por su productividad, teléfono cerca, separación física, ajuste digital, estrategia frágil, aceptación con condiciones y señal breve | Alta para el conflicto; media para atribuir el recuerdo débil a ese episodio |
+| Persona 2 | Uso de continuidad, alternativa valorada, recuerdo claro, intención desplazada, obligación pendiente, cierre mixto o negativo, ocio medido por su productividad, teléfono cerca, separación física, ajuste digital y aceptación con condiciones | Alta |
+| Persona 3 | Uso de continuidad, alternativa valorada, intención desplazada, pérdida de la noción del tiempo, recuerdo débil, cierre mixto o negativo, obligación pendiente, ocio medido por su productividad, teléfono cerca, separación física, ajuste digital, estrategia frágil, aceptación con condiciones y señal breve | Alta para el conflicto; media para atribuir el recuerdo débil a ese episodio |
 | Persona 4 | Uso dirigido, uso de continuidad, intención clara, recuerdo débil, cierre positivo, ocio medido por su productividad, separación física, ajuste digital, aceptación con condiciones y señal breve | Alta |
-| Persona 5 | Uso de continuidad, alternativa valorada, recuerdo débil, cierre ambivalente o negativo, ocio medido por su productividad, teléfono cerca, separación física, estrategia frágil, aceptación con condiciones, señal breve y dificultad para separar el teléfono | Alta para la valoración ambivalente y la estrategia frágil; media para la intención desplazada, porque no nombra una meta concreta durante el episodio |
+| Persona 5 | Uso de continuidad, alternativa valorada, recuerdo débil, cierre mixto o negativo, ocio medido por su productividad, teléfono cerca, separación física, estrategia frágil, aceptación con condiciones, señal breve y dificultad para separar el teléfono | Alta para la valoración mixta y la estrategia frágil; media para la intención desplazada, porque no nombra una meta concreta durante el episodio |
 | Persona 6 | Uso relacional, uso de continuidad, intención clara, recuerdo claro, cierre positivo, alternativa valorada, sin necesidad de intervenir y aceptación con condiciones | Alta |
 | Persona 7 | Uso dirigido, intención clara, recuerdo claro, sin obligaciones pendientes, autonomía del ocio, cierre positivo, separación física, ajuste digital, sin necesidad de intervenir y aceptación con condiciones | Alta para el episodio; media para otros contextos apenas mencionados |
 | Persona 8 | Uso de continuidad, recuerdo débil, cierre positivo, sin obligaciones pendientes, autonomía del ocio, alternativa valorada, ajuste digital, aceptación con condiciones, señal breve y dificultad para separar el teléfono | Alta para la ausencia de malestar; media para la necesidad futura del objeto |
@@ -408,9 +408,9 @@ Antes de comparar entre personas, cada entrevista se leyó como un caso completo
 
 Leídos juntos, los ocho casos dejan cuatro hallazgos:
 
-1. El *feed* continuo aparece con pérdida de la noción del tiempo, dificultad para narrar o un cierre ambivalente, pero no siempre con malestar.
+1. El *feed* continuo aparece con pérdida de la noción del tiempo, dificultad para narrar o un cierre mixto, pero no siempre con malestar.
 2. Las actividades digitales dirigidas o relacionales pueden recordarse, descansar y coincidir con la intención.
-3. El conflicto que importa ocurre cuando una intención ya reconocida deja de orientar la acción.
+3. El conflicto que importa ocurre cuando la persona reconoce una intención y aun así no la lleva a la acción.
 4. La aceptación del objeto depende de que sea selectivo, simple, tranquilo y sin castigo.
 
 ## A.6 Dos tipos de usuario
@@ -447,11 +447,11 @@ El sistema no puede decidir desde fuera que una pantalla es un problema. Relevo 
 
 ### Usuario principal: continuidad digital con intención desplazada
 
-Una sesión de ocio digital empieza o continúa mientras una intención, necesidad o alternativa valorada deja de orientar la acción: la persona sabe que quiere dormir, hacer otra cosa o cerrar la sesión, y la continuidad del teléfono sostiene lo que ya está haciendo. No requiere olvido, ni que el episodio haya sido desagradable.
+Una sesión de ocio digital empieza o continúa mientras una intención, necesidad o alternativa valorada queda de lado: la persona sabe que quiere dormir, hacer otra cosa o cerrar la sesión, y la continuidad del teléfono sostiene lo que ya está haciendo. No requiere olvido, ni que el episodio haya sido desagradable.
 
 - **Evidencia central:** Persona 2, que reconoce su sueño y sigue; Persona 3, que pierde la noción del tiempo y tiene mejores cosas que hacer, y Persona 5, que pasa del entretenimiento al aburrimiento, con estrategias frágiles.
 - **Evidencia complementaria:** Persona 4 con TikTok; Persona 6 cuando mira redes sin pensar; Persona 8 cuando abre Instagram sin darse cuenta teniendo tareas, y Persona 1 cuando el teléfono queda cerca.
-- **Condiciones de presencia:** convergen una sesión en continuidad, una intención o alternativa reconocible, la dificultad para convertirla en una transición y una consecuencia que importa a la persona, como un cierre ambivalente, malestar, tiempo perdido o una estrategia fallida. No basta con observar una app o una duración.
+- **Condiciones de presencia:** convergen una sesión en continuidad, una intención o alternativa reconocible, la dificultad para convertirla en una transición y una consecuencia que importa a la persona, como un cierre mixto, malestar, tiempo perdido o una estrategia fallida. No basta con observar una app o una duración.
 - **Necesidades:** recuperar a tiempo una intención ya formulada, una transición breve entre reconocer y actuar, poder seguir sin sanción, depender menos de la fuerza de voluntad y una señal comprensible que no convierta el ocio en rendimiento.
 - **Aporte de Relevo:** apoyar una transición que la persona definió antes, haciendo perceptible su intención.
 - **Supuestos que el sistema debe evitar:** que toda sesión larga es indeseada, que toda red social produce conflicto, que la persona quiere ser interrumpida cada vez, que una actividad no productiva no vale, que el recuerdo débil es un daño o que seguir es siempre un error.
@@ -496,7 +496,7 @@ La Tabla A6 resume en qué se diferencian, y qué debe hacer Relevo en cada caso
 | --- | --- | --- |
 | Relación con la sesión | Quiere o necesita cambiar, pero continúa | Quiere continuar o acepta la actividad |
 | Recuerdo | Claro o débil | Claro o débil |
-| Afecto | Entretenimiento y luego ambivalencia | Positivo o neutro |
+| Afecto | Entretenimiento y luego una valoración mixta | Positivo o neutro |
 | Obligación | Hay una necesidad o alternativa activa | No hay, o ya se resolvió |
 | Estrategia | Frágil o dependiente del autocontrol | Puede no necesitar ninguna |
 | Acción de Relevo | Devolver la intención y apoyar la transición | Callar, o quedar disponible si se pide |
@@ -511,6 +511,12 @@ Goldsmith, L. J. (2021). Using framework analysis in applied qualitative researc
 Stapley, E., O’Keeffe, S. y Midgley, N. (2022). Developing typologies in qualitative research: The use of ideal-type analysis. *International Journal of Qualitative Methods, 21*, Artículo 16094069221100633. https://doi.org/10.1177/16094069221100633
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Nombre del código de cierre
+
+- **Qué cambió:** el código “Cierre ambivalente o negativo” pasa a llamarse “Cierre mixto o negativo”, en el libro de códigos, los casos y los hallazgos, sin cambiar a quién se asignó. Dos frases dejan de decir que una intención “deja de orientar la acción”.
+- **Cómo estaba antes:** el código usaba “ambivalente”, y las dos frases usaban esa fórmula.
+- **Por qué:** el autor señaló que “ambivalente” no se entendía en la Figura 8 de la memoria, que muestra estos códigos, y que costaba entender esa fórmula.
 
 ### 2026-11-25 — Comillas
 

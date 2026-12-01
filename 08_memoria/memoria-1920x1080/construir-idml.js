@@ -110,17 +110,23 @@ for (const e of Object.values(E)) { const k = (e.tamano + MAS) / e.tamano; e.tam
 /** Lo mismo para los cuerpos fijos de las piezas (figuras, tablas, paneles): un punto más y su interlineado. */
 const masUno = (css) => css.replace(/font-size:([\d.]+)pt/g, (_, n) => `font-size:${(+n + MAS).toFixed(2)}pt`).replace(/line-height:([\d.]+)pt/g, (_, n) => `line-height:${(+n * (1 + MAS / 13)).toFixed(2)}pt`);
 const AIRE_SUBTITULO = { 'Subtítulo': 15, 'Subtítulo menor': 6 };   // aire extra sobre un subtítulo: lo lleva el párrafo anterior
+// Desde el 1 de diciembre de 2026 el papel es más blanco que el fondo de la app (#F6F4F3), para que las capturas no se
+// confundan con la página (pedido del autor). Las fichas blancas llevan un borde fino, que antes daba el contraste del papel.
+const PAPEL_HEX = '#FDFCFB', PAPEL_RGB = [253, 252, 251], BORDE_FICHA = 'inset 0 0 0 .28mm #EAE5DE';
 const LUCES = [['Amarillo', [244, 228, 150]], ['Cielo', [179, 229, 252]], ['Lima', [198, 238, 174]], ['Rubor', [250, 200, 217]], ['Lila', [223, 209, 252]], ['Durazno', [251, 209, 179]]];
 const rgb = (n) => 'rgb(' + LUCES.find((l) => l[0] === n)[1].join(',') + ')';
 // Degradados sutiles, como los de la app (21 de noviembre de 2026, pedido del autor): tres tonos vecinos de cada papel,
 // de luminosidad parecida, para superficies; y, en barras y puntos, del papel al tono intenso de la identidad.
 const INTENSO = { Amarillo: '#FFD54A', Cielo: '#9DD6F4', Lima: '#B3E788', Rubor: '#F6A3CB', Lila: '#C5B2F6', Durazno: '#F9B68A' };
+// Degradados marcados para barras y puntos (1 de diciembre de 2026, pedido del autor: «no se siente tan marcado»): del tono
+// claro de cada color al mismo color, más profundo. Se usan solo donde el color llena una medida.
+const FUERTE = { Amarillo: ['#FFEFB0', '#FFC21F'], Cielo: ['#CDEBFD', '#5DB4EC'], Lima: ['#DCF5C6', '#84D148'], Rubor: ['#FDDCE9', '#EE73AA'], Lila: ['#E6DBFE', '#A285EE'], Durazno: ['#FDE0CB', '#F58E4B'] };
 const DEGRADE = {
   Amarillo: ['#FBF0C0', '#F4E496', '#F6D9A0'], Cielo: ['#D9F2FE', '#B3E5FC', '#BCD9FA'], Lima: ['#E3F6D6', '#C6EEAE', '#BDE8C2'],
   Rubor: ['#FDE3EC', '#FAC8D9', '#EEC9EC'], Lila: ['#EEE7FE', '#DFD1FC', '#D2D8FB'], Durazno: ['#FDE7D6', '#FBD1B3', '#F9C9C2'],
 };
 const grad = (n, ang = 135) => `linear-gradient(${ang}deg,${DEGRADE[n].join(',')})`;
-const gradIntenso = (n, ang = 90) => `linear-gradient(${ang}deg,${rgb(n)},${INTENSO[n]})`;
+const gradIntenso = (n, ang = 90) => `linear-gradient(${ang}deg,${FUERTE[n][0]},${FUERTE[n][1]})`;
 // Affinity apoya la primera línea de un marco en la altura de las mayúsculas; Chrome la centra en su interlineado.
 // Esta es la diferencia (mm) para un estilo: se usa para que el texto vivo caiga donde Chrome lo dibujó.
 const baja = (estilo) => { const e = E[estilo]; return ((e.interlineado - 1.22 * e.tamano) / 2 + 0.25 * e.tamano) * PT; };
@@ -135,6 +141,8 @@ function tramos(s) {
   s = s.replace(/(\d) %/g, '$1\u00A0%');                                 // «51,4 %»
   s = s.replace(/\b(pp?\.) (?=S?\d)/g, '$1\u00A0');                     // «p. 296», «pp. 7–8», «p. S138»
   s = s.replace(/\bs\. f\./g, 's.\u00A0f.');                             // «s. f.»
+  // «Figura 21», «Tabla 3», «capítulo 9», «criterio 4» y «Anexo I» tampoco se separan de su número o su letra (1 de diciembre de 2026).
+  s = s.replace(/(?<![\p{L}])(Figuras?|Tablas?|Anexos?|[Cc]apítulos?|[Cc]riterios?) (?=\d|[A-I](?![\p{L}]))/gu, '$1\u00A0');
   s = s.replace(/\b(?:[A-ZÁÉÍÓÚÑ]\.[ -]?){1,3} ?(?=[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)/g, (m) => m.replace(/ /g, '\u00A0'));   // «E. B.-N. Sanders», «D. Parra»
   // Una dirección se puede cortar después de cada barra, salvo en «https://». Chrome no corta ahí por sí solo y Affinity sí:
   // con esta marca (U+200B; <wbr> en el HTML, nada en el IDML) los dos cortan en los mismos lugares, no a mitad de palabra.
@@ -271,13 +279,14 @@ ${tieneCursiva ? `@font-face{font-family:"Instrument Sans";src:url("${CURSIVA}")
 html,body{background:transparent}
 body{font-family:"Instrument Sans",sans-serif;color:#141312;font-kerning:normal;-webkit-font-smoothing:antialiased}
 b{font-weight:600}i{font-style:italic}.cf{background:#F4E496;border-radius:1.2mm;-webkit-box-decoration-break:clone;box-decoration-break:clone}.pd{color:#6E6964}.dr{font-size:18pt;font-weight:500;color:#6E6964;letter-spacing:0}.nc{white-space:nowrap}
+a{color:inherit;text-decoration:none}
 svg.ic{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;display:block}
 `);
 // Una clase por estilo de párrafo, con los números del IDML.
 const CSS_E = Object.entries(E).map(([n, e], i) => `.e${i}{font-size:${e.tamano}pt;line-height:${e.interlineado}pt;font-weight:${PESO[e.estilo] || 400};${e.estilo === 'Italic' ? 'font-style:italic;' : ''}${e.color === 'Color/Gris' ? 'color:#6E6964;' : ''}${e.seguimiento ? `letter-spacing:${e.seguimiento / 1000}em;` : ''}${e.alineacion === 'RightAlign' ? 'text-align:right;' : e.alineacion === 'CenterAlign' ? 'text-align:center;' : ''}padding-left:${e.sangria || 0}pt;text-indent:${e.primera || 0}pt;tab-size:${e.sangria || 22}pt;white-space:pre-wrap;overflow-wrap:break-word}`).join('\n') + '\n';
 // Piezas de la marca: fichas blancas, círculos de tinta, cápsulas, barras, paneles de aura.
 const CSS_PIEZAS = masUno(`.n{padding-right:3%}
-.cir{flex:none;width:9.5mm;height:9.5mm;border-radius:50%;background:#141312;color:#F7F4F0;display:flex;align-items:center;justify-content:center;font-size:10pt;font-weight:600;line-height:1}
+.cir{flex:none;width:9.5mm;height:9.5mm;border-radius:50%;background:#141312;color:${PAPEL_HEX};display:flex;align-items:center;justify-content:center;font-size:10pt;font-weight:600;line-height:1}
 .cir svg{width:5.6mm;height:5.6mm}
 .fic{flex:none;min-width:7mm;font-size:12pt;font-weight:600;line-height:1.2}
 .num{flex:none;min-width:5.5mm;font-size:12pt;line-height:15pt;font-weight:600}
@@ -372,8 +381,8 @@ const CSS_PIEZAS = masUno(`.n{padding-right:3%}
 .cro-v{display:grid;row-gap:2.6mm;position:relative;padding-left:7mm}.cro-v::before{content:"";position:absolute;left:2.05mm;top:2.4mm;bottom:2.4mm;width:.45mm;background:#141312}
 .cro-vi{position:relative}.cro-vi::before{content:"";position:absolute;left:-7mm;top:1.25mm;width:4.5mm;height:4.5mm;border-radius:50%;background:#141312;border:1.05mm solid #fff;box-sizing:border-box}
 .cro-r{display:flex;flex-direction:column;gap:.8mm;padding:0 3mm 2mm 0}.cro-r.ar{grid-row:1;align-self:end;padding-bottom:3mm}.cro-r.ab{grid-row:3;padding-top:3mm}
-.cro-l{grid-row:2;align-self:center;height:.5mm;background:#141312}.cro-p{grid-row:2;align-self:center;width:5mm;height:5mm;border-radius:50%;background:#141312;border:1.2mm solid #F7F4F0;box-sizing:content-box;margin-left:-1.2mm}
-.idn{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:4mm}
+.cro-l{grid-row:2;align-self:center;height:.5mm;background:#141312}.cro-p{grid-row:2;align-self:center;width:5mm;height:5mm;border-radius:50%;background:#141312;border:1.2mm solid ${PAPEL_HEX};box-sizing:content-box;margin-left:-1.2mm}
+.idn{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto auto;gap:4mm}
 .idn-logo{grid-row:1 / span 2;display:flex;align-items:center;justify-content:center;padding:14mm}.idn-logo svg{width:100%;height:auto;display:block}
 .idn-luces{grid-column:2 / span 2;display:grid;grid-template-columns:1fr 1fr;gap:3mm}
 .idn-luz{display:flex;gap:4mm;align-items:center;background:#fff;border-radius:5mm;padding:3.5mm}.idn-luz .tx,.idn-letra .tx{display:flex;flex-direction:column;gap:.6mm;flex:1;min-width:0}
@@ -399,11 +408,11 @@ const CSS_PIEZAS = masUno(`.n{padding-right:3%}
 .pf{display:grid;grid-template-columns:80mm 1fr;column-gap:12mm;align-items:center}.fcol .pf{grid-template-columns:1fr;row-gap:6mm}
 .pf-a{position:relative;width:78mm;height:78mm}.fcol .pf-a{margin:0 auto}
 .pf-o{position:absolute;inset:0;border-radius:50%;background:${rgb('Cielo')}}
-.pf-i{position:absolute;inset:24mm;border-radius:50%;background:#F7F4F0;border:.4mm solid #141312}
+.pf-i{position:absolute;inset:24mm;border-radius:50%;background:${PAPEL_HEX};border:.4mm solid #141312}
 .pf-s{position:absolute;left:5mm;top:34.5mm;width:9mm;height:9mm;border-radius:50%;background:${rgb('Durazno')};border:.4mm solid #141312}
 .pf-f{position:absolute;left:15mm;top:35.5mm;width:8mm;height:7mm;color:#141312}.pf-f svg{width:100%;height:100%}
 .pf-t{display:grid;gap:3mm}.pf-r{display:grid;grid-template-columns:6mm 1fr;column-gap:3mm;align-items:start}
-.pf-m{width:5mm;height:5mm;border-radius:50%;margin-top:.8mm}.pf-m.m0{background:#F7F4F0;border:.4mm solid #141312}.pf-m.m1{background:${rgb('Cielo')}}.pf-m.m2{background:${rgb('Durazno')};border:.4mm solid #141312}
+.pf-m{width:5mm;height:5mm;border-radius:50%;margin-top:.8mm}.pf-m.m0{background:${PAPEL_HEX};border:.4mm solid #141312}.pf-m.m1{background:${rgb('Cielo')}}.pf-m.m2{background:${rgb('Durazno')};border:.4mm solid #141312}
 .at{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}.fcol .at{grid-template-columns:1fr}
 .at-p{display:grid;gap:2.6mm}.fcol .at-p+.at-p{border-top:.25mm solid #E4DED6;padding-top:4mm}
 .at-h{display:flex;gap:3mm;align-items:baseline;border-bottom:.35mm solid #141312;padding-bottom:2.4mm}
@@ -428,7 +437,7 @@ const CSS_PIEZAS = masUno(`.n{padding-right:3%}
 .ir{display:grid;grid-template-columns:auto 1fr 12mm;align-items:center;column-gap:3.5mm;background:#fff;border-radius:4.4mm;padding:1.5mm 6.5mm 1.5mm 5mm;margin-bottom:1.7mm;min-height:11.5mm}
 .ir.m{padding:1.9mm 4.5mm 1.9mm 3.2mm;min-height:10.2mm}.ir .irl{min-width:19mm}
 .ir.m.c{background:none;border-radius:0;padding:1.1mm 0;min-height:0;margin-bottom:0}
-.fic.vacia{background:#fff;border:.3mm solid #E4DED6}
+.fic.vacia{background:none;border:0}
 .anx{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm ${MED}mm;align-items:start}
 .anexo{display:grid;grid-template-columns:12mm 1fr;gap:4mm;background:#fff;border-radius:5.5mm;padding:4.5mm 5mm 5mm 4.5mm}
 .anexo .fic{width:12mm;font-size:14pt}                                  /* la letra sola: sin cuadro de color dentro de la ficha blanca */
@@ -438,7 +447,7 @@ const CSS_PIEZAS = masUno(`.n{padding-right:3%}
 .portada .p-marca{position:absolute;left:22mm;top:44mm;width:130mm}.portada .p-marca svg{width:100%;height:auto;display:block}
 .portada .p-tit{position:absolute;left:22mm;top:88mm;width:230mm}
 .portada .p-datos{position:absolute;left:22mm;bottom:18mm;width:300mm}
-.prog{display:flex;height:3.6mm;margin-top:5mm;border-radius:1.8mm;background:#EEE9E3;overflow:hidden}.prog span{display:block;height:100%;background:linear-gradient(90deg,var(--c0),var(--c))}.prog span.m{opacity:.45}.fcol .prog{margin-top:4mm}
+.prog{display:flex;height:4.6mm;margin-top:5mm;border-radius:2.3mm;background:#EEE9E3;overflow:hidden}.prog span{display:block;height:100%;background:linear-gradient(90deg,var(--c0),var(--c))}.prog span.m{opacity:.45}.fcol .prog{margin-top:4mm}
 .fot.nat.boc img,.fot.grande.nat.boc img{max-height:84mm}
 .fcol .fot:not(.nat) img{height:64mm}
 .lc{display:flex}.lc.enfila{flex-direction:column;justify-content:space-between}.lc .rot{margin-bottom:0}
@@ -456,6 +465,12 @@ const CSS_PIEZAS = masUno(`.n{padding-right:3%}
 .lc.arriba{flex-direction:column;justify-content:space-between}.lc-cuerpo{flex:1;display:flex;align-items:center;justify-content:center;padding:6mm 0}
 .lc-par{display:flex;align-items:stretch;justify-content:space-between;width:100%}.lc-sola{width:${COL}mm;display:flex;flex-direction:column;justify-content:space-between}.lc-fig{width:${DOBLE}mm}.lc-fig .mp-a{height:146mm}
 .lc-t{display:flex;flex-direction:column}.lc-tb{flex:1;display:flex;flex-direction:column;min-height:0;margin-bottom:3mm}.lc-tb>.tb{flex:1}.lc-tb>.tb>.fila{flex:1;align-items:center}
+.fila,.pc,.fb,.dc,.fcol .dt.lista,.blanco,.etapa,.idn-luz,.ir,.anexo{box-shadow:${BORDE_FICHA}}.ir.m.c{box-shadow:none}
+.fila.total{box-shadow:inset 0 0 0 .35mm #141312}.etapa.inicio,.etapa.cierre{box-shadow:none}
+.mp-z{position:absolute;transform:translate(-50%,-50%);border:.35mm dashed #8A847D;border-radius:5mm;padding:3mm 5mm;white-space:nowrap}.mp-z .n{padding-right:0;white-space:nowrap}
+.idn-vars{grid-column:1 / -1;display:grid;grid-template-columns:repeat(6,1fr);gap:4mm}
+.idn-v{display:flex;flex-direction:column;gap:2mm}.idn-vm{aspect-ratio:462.214/141.314;border-radius:4mm;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff;box-shadow:${BORDE_FICHA}}
+.idn-vm img{display:block;width:87.9%;height:auto}.idn-vm.lleno{box-shadow:none}.idn-vm.lleno img{width:100%}
 .mp-p.yo{transform:translate(-3.6mm,-50%)}.mp-p.yo.l{transform:translate(calc(-100% + 3.6mm),-50%)}.mp-m{flex:none;width:7.2mm;height:7.2mm;display:block}.mp-m svg{width:100%;height:100%;display:block}
 `);
 
@@ -507,7 +522,62 @@ document.fonts.ready.then(()=>{const o={};document.querySelectorAll('.medida').f
   }));
 }
 
-const htmlTramos = (partes) => partes.map((r) => { const t = h(r.texto).replace(/\u200B/g, '<wbr>'); return r.estilo === 'Negrita' ? `<b>${t}</b>` : r.estilo === 'Cursiva' ? `<i>${t}</i>` : r.estilo === 'Negrita cursiva' ? `<b><i>${t}</i></b>` : r.estilo === 'Dato resto' ? `<span class="dr">${t}</span>` : r.estilo === 'Confirmar' ? `<span class="cf">${t}</span>` : r.estilo === 'Pendiente' ? `<span class="pd">${t}</span>` : r.estilo === 'Sin corte' ? `<span class="nc">${t}</span>` : t; }).join('');
+// ---------------------------------------------------------------- Enlaces (1 de diciembre de 2026, pedido del autor)
+// Cada dirección y cada cita del texto llevan a su fuente: en el PDF, como enlaces de Chrome; en el IDML, como
+// hipervínculos. Una cita se reconoce por el autor y el año de su entrada en Referencias. Una obra sin dirección, como un
+// libro, lleva a su entrada en Referencias. Los enlaces se ponen al escribir, sobre los tramos ya armados: no cambian el
+// texto ni sus cortes de línea.
+let CITAS = [];                                            // { re, anios: Map año → destino }
+const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function prepararCitas(lineas) {
+  const porNombre = new Map();
+  lineas.filter((l) => l.trim() && !/^<!--|^#/.test(l)).forEach((l, k) => {
+    const s = l.trim(); const m = s.match(/^(.*?)\.? \((s\. f\.(?:-[a-z])?|\d{4}[a-z]?)(?:,[^)]*)?\)\. /); if (!m) { console.log(`Atención: no se pudo leer la referencia «${s.slice(0, 50)}».`); return; }
+    const autores = m[1], original = (s.match(/\(Obra original publicada en (\d{4})\)/) || [])[1];
+    const url = (s.match(/https?:\/\/\S+$/) || [])[0] || `#ref-${k}`;
+    const ap = [...(autores + '.').matchAll(/(?:^|, | y |… )([^,…]+?), (?:[A-ZÁÉÍÓÚÑ]\.(?:[ -](?=[A-ZÁÉÍÓÚÑ]\.))?)+/g)].map((x) => x[1].trim());
+    const n = ap.length, nombre = !n ? autores : n === 1 ? ap[0] : n === 2 ? `${ap[0]} y ${ap[1]}` : `${ap[0]} et al.`;
+    if (!porNombre.has(nombre)) porNombre.set(nombre, new Map());
+    porNombre.get(nombre).set(original ? `${original}/${m[2]}` : m[2], url);
+  });
+  CITAS = [...porNombre].map(([nombre, anios]) => {
+    const a = [...anios.keys()].sort((x, y) => y.length - x.length).map(escRe).join('|');
+    const [ini, resto] = [nombre[0], nombre.slice(1)];
+    return { anios, nombre, re: new RegExp(`(?<![\\p{L}])(?:[A-ZÁÉÍÓÚÑ]\\.(?:[ -]?[A-ZÁÉÍÓÚÑ]\\.)* )?[${ini.toUpperCase()}${ini.toLowerCase()}]${escRe(resto)}(?:,? \\(|, )((?:${a})(?:, (?:${a}))*)(?![\\d/a-z-])`, 'gu') };
+  });
+}
+const SIN_CITA = new Map();
+/** Los enlaces de un texto plano: [{ ini, fin, url }], en orden. */
+function buscarEnlaces(s) {
+  const out = [];
+  for (const m of s.matchAll(/https?:\/\/[^\s«»“”]+/g)) { const u = m[0].replace(/[.,;:)]+$/, ''); out.push({ ini: m.index, fin: m.index + u.length, url: u }); }
+  if (/\d{4}|s\. f\./.test(s)) for (const { re, anios } of CITAS) for (const m of s.matchAll(re)) {
+    const lista = m[1].split(', '); let p = m.index + m[0].length - m[1].length;
+    lista.forEach((a, i) => { const fin = p + a.length; out.push({ ini: i ? p : m.index, fin, url: anios.get(a) }); p = fin + 2; });
+  }
+  return out.sort((a, b) => a.ini - b.ini || b.fin - a.fin).filter((e, i, v) => !v.slice(0, i).some((x) => e.ini < x.fin && e.fin > x.ini));
+}
+/** Los mismos tramos, partidos donde empieza y termina cada enlace; el tramo enlazado lleva «url». */
+function enlaces(partes) {
+  if (partes.some((p) => p.url)) return partes;
+  const plano = partes.map((p) => p.texto).join('');
+  if (!/https?:|\d{4}|s\.[ \u00A0]f\./.test(plano)) return partes;
+  let limpio = ''; const pos = [];
+  for (let i = 0; i < plano.length; i++) { const ch = plano[i]; if (ch === '\u200B') continue; if (ch === '\u2028' && /https?:\/\/\S*$/.test(limpio)) continue; limpio += ch === '\u00A0' || ch === '\u2028' ? ' ' : ch; pos.push(i); }
+  const es = buscarEnlaces(limpio); if (!es.length) return partes;
+  const de = new Array(plano.length).fill(null);
+  es.forEach((e) => { for (let i = pos[e.ini]; i <= pos[e.fin - 1]; i++) de[i] = e.url; });
+  const out = []; let k = 0;
+  for (const p of partes) {
+    let j = 0;
+    while (j < p.texto.length) { let f = j; while (f < p.texto.length && de[k + f] === de[k + j]) f++; out.push({ ...p, texto: p.texto.slice(j, f), ...(de[k + j] ? { url: de[k + j] } : {}) }); j = f; }
+    k += p.texto.length;
+  }
+  return out;
+}
+const conEnlace = (r, html) => (r.url ? `<a href="${h(r.url).replace(/"/g, '&quot;')}">${html}</a>` : html);
+const htmlTramos = (partes) => enlaces(partes).map((r) => conEnlace(r, htmlTramo(r))).join('');
+const htmlTramo = (r) => { const t = h(r.texto).replace(/\u200B/g, '<wbr>'); return r.estilo === 'Negrita' ? `<b>${t}</b>` : r.estilo === 'Cursiva' ? `<i>${t}</i>` : r.estilo === 'Negrita cursiva' ? `<b><i>${t}</i></b>` : r.estilo === 'Dato resto' ? `<span class="dr">${t}</span>` : r.estilo === 'Confirmar' ? `<span class="cf">${t}</span>` : r.estilo === 'Pendiente' ? `<span class="pd">${t}</span>` : r.estilo === 'Sin corte' ? `<span class="nc">${t}</span>` : t; };
 const conUrl = (b) => b.partes && b.partes.some((p) => /https?:\/\//.test(p.texto));
 const htmlParrafo = (b) => `<div class="${clase(b.estilo)}">${htmlTramos(b.partes)}</div>`;
 
@@ -730,13 +800,13 @@ function fichasDatos(b, T) {
   if (b.columna && !b.doble) {
     return `<div class="dt lista">${datos.map(([, k, n, t]) => {
       const [, , color] = ROL_DATO.find(([re]) => re.test(t));
-      return `<div class="dl" style="--c:${INTENSO[color]};--c0:${rgb(color)}">${T('Subtítulo', [{ texto: k }, { texto: ` de ${n}`, estilo: 'Dato resto' }])}${T('Celda', mayus(t))}<div class="prog"><span style="width:${((100 * +k) / +n).toFixed(2)}%"></span></div></div>`;
+      return `<div class="dl" style="--c:${FUERTE[color][1]};--c0:${FUERTE[color][0]}">${T('Subtítulo', [{ texto: k }, { texto: ` de ${n}`, estilo: 'Dato resto' }])}${T('Celda', mayus(t))}<div class="prog"><span style="width:${((100 * +k) / +n).toFixed(2)}%"></span></div></div>`;
     }).join('')}</div>`;
   }
   return `<div class="dt" style="grid-template-columns:repeat(${datos.length},1fr)">${datos.map(([, k, n, t]) => {
     const [, ic, color] = ROL_DATO.find(([re]) => re.test(t)); const medias = (t.match(/y (\d+) a medias/) || [])[1];
     const ancho = (x) => ((100 * x) / +n).toFixed(2) + '%';
-    return `<div class="dc" style="--c:${INTENSO[color]};--c0:${rgb(color)}">${circulo(svgIcono(ic))}${T('Dato', [{ texto: k }, { texto: ` de ${n}`, estilo: 'Dato resto' }])}${T('Celda', mayus(t), 'dx')}<div class="prog"><span style="width:${ancho(+k)}"></span>${medias ? `<span class="m" style="width:${ancho(+medias)}"></span>` : ''}</div></div>`;
+    return `<div class="dc" style="--c:${FUERTE[color][1]};--c0:${FUERTE[color][0]}">${circulo(svgIcono(ic))}${T('Dato', [{ texto: k }, { texto: ` de ${n}`, estilo: 'Dato resto' }])}${T('Celda', mayus(t), 'dx')}<div class="prog"><span style="width:${ancho(+k)}"></span>${medias ? `<span class="m" style="width:${ancho(+medias)}"></span>` : ''}</div></div>`;
   }).join('')}</div>`;
 }
 
@@ -808,6 +878,11 @@ const ALTO_COMPLETA = BOTTOM - TOP - 0.4;
 const PANTALLA = 1080 / 2400;                         // proporción de las capturas de la app
 const COLOR_MOMENTO = ['Cielo', 'Amarillo', 'Lima', 'Rubor'];   // preparar, seguir en el teléfono, oír la señal y decidir
 function piezaCompleta(b) {
+  if (b.v8 && b.v8.ancho > 1400) {
+    const pzw = pieza(`figura-${b.n}`, ANCHO, (T) => `<div class="lc arriba" style="height:${ALTO_COMPLETA.toFixed(2)}mm"><div class="rot">${T('Rótulo', `Figura ${b.n}`)}${T('Título de pieza', b.titulo, 'tp')}</div>` +
+      `<div class="lc-cuerpo" style="padding:2mm 0"><div style="width:100%">${figuraV8(b)}</div></div>${b.nota ? `<div class="nota dos" style="margin-top:0">${T('Nota', b.nota, 'dos')}</div>` : ''}</div>`);
+    pzw.v8 = b.v8; return pzw;
+  }
   if (b.v8 || !b.fotos) {
     const pzc = pieza(`figura-${b.n}`, ANCHO, (T) => `<div class="lc lado" style="height:${ALTO_COMPLETA.toFixed(2)}mm"><div class="lc-par">` +
       `<div class="lc-sola"><div class="rot">${T('Rótulo', `Figura ${b.n}`)}${T('Título de pieza', b.titulo, 'tp')}</div>${b.nota ? T('Nota', b.nota) : ''}</div>` +
@@ -876,6 +951,7 @@ function piezaPaginaCompleta(b) {
 function mapa(b, T) {
   const [[izq, der, abajo, arriba], ...pts] = partes(b);
   const punto = ([nom, x, y]) => {
+    if (/^Espacio/.test(nom)) return `<div class="mp-z" style="left:${+x * 10}%;top:${100 - +y * 10}%">${T('Celda suave', nom)}</div>`;
     const yo = /^Relevo/.test(nom), l = +x >= 7.5 || (+x > 4 && +x < 5);   // la etiqueta no cruza el eje vertical
     return `<div class="mp-p${yo ? ' yo' : ''}${l ? ' l' : ''}" style="left:${+x * 10}%;top:${100 - +y * 10}%">${yo ? `<span class="mp-m">${marca()}</span>` : '<i></i>'}${T(yo ? 'Celda primera' : 'Celda', nom)}</div>`;
   };
@@ -942,7 +1018,7 @@ const coloresEsquema = (d) => (/^esquema de recorrido/.test(d) ? ['Cielo', 'Amar
   : /^esquema de tensión/.test(d) ? ['Lila', 'Amarillo', 'Lima', 'Rubor']
   : /^esquema de necesidades/.test(d) ? ['Cielo', 'Lima', 'Rubor']                // preparar, oír la señal y decidir
   : ['Lila', 'Cielo', 'Amarillo', 'Lima', 'Rubor', 'Durazno']);
-const puntoColor = (c) => `linear-gradient(135deg,${DEGRADE[c][0]},${INTENSO[c]})`;
+const puntoColor = (c) => `linear-gradient(135deg,${FUERTE[c][0]},${FUERTE[c][1]})`;
 // Flechas como las de las figuras nuevas: trazo de 2,2 pt y punta abierta.
 const flechaSvg = (vertical) => (vertical
   ? '<svg class="eq-fs v" viewBox="0 0 4.4 8"><path d="M2.2 .3V7.6M.58 5.69L2.2 7.6L3.82 5.69"/></svg>'
@@ -984,12 +1060,16 @@ function pruebaAplicada(b, T) {
 
 /** La identidad en una lámina: logo, los cuatro círculos con su parte, la tipografía y una muestra de íconos. */
 function identidad(T) {
-  const luces = [['#FFD54A', 'tiempo', 'Tiempo'], ['#9DD6F4', 'comence', 'Primer paso'], ['#B3E788', 'lugar', 'Lugar'], ['#F6A3CB', 'decision', 'Decisión']];
-  const iconos = ['objeto', 'suena', 'comence', 'lugar', 'tiempo', 'leer', 'decision'];
+  const luces = [['#FFD54A', 'tiempo', 'Tiempo'], ['#9DD6F4', 'primer-paso', 'Primer paso'], ['#B3E788', 'lugar', 'Lugar'], ['#F6A3CB', 'decision', 'Decisión']];
+  const iconos = ['objeto', 'suena', 'primer-paso', 'meditar', 'estirar', 'tiempo', 'lugar', 'leer', 'dibujar', 'guitarra', 'musica', 'caminar', 'cocinar', 'plantas'];
+  // Variantes del 23 de noviembre (../../10_recursos_visuales/logo-relevo-variantes-2026-11-23): las 18 están en el Anexo H.
+  const V = '../../10_recursos_visuales/logo-relevo-variantes-2026-11-23/svg/relevo-logo-';
+  const variantes = [['01-actual', 'Vigente'], ['02-marca-tres-tonos', 'Tres tonos'], ['03-marca-pasa-el-turno', 'Pasa el turno'], ['09-fondo-tinta-logotipo-blanco', 'Sobre tinta', 1], ['10-fondo-tinta-logotipo-cuatro-colores', 'Sobre tinta, en color', 1], ['15-fondo-cuatro-colores', 'Sobre los cuatro colores', 1]];
   return `<div class="idn"><div class="blanco idn-logo">${lockup()}</div>` +
     `<div class="idn-luces">${luces.map(([c, ic, tx]) => `<div class="idn-luz"><span class="cuad" style="background:${c}">${svgIcono(ic)}</span><div class="tx">${T('Celda primera', tx)}${T('Celda cabecera', c)}</div></div>`).join('')}</div>` +
     `<div class="blanco idn-letra">${T('Dato', 'Aa')}<div class="tx">${T('Celda primera', 'Instrument Sans')}${T('Celda suave', 'Regular, Medium y SemiBold')}</div></div>` +
-    `<div class="blanco idn-iconos"><div class="ics">${iconos.map((k) => `<span class="cuad">${svgIcono(k)}</span>`).join('')}</div>${T('Celda suave', 'Íconos de Lucide y propios con sus reglas: retícula de 24, trazo de 1,6')}</div></div>`;
+    `<div class="blanco idn-iconos"><div class="ics">${iconos.map((k) => `<span class="cuad">${svgIcono(k)}</span>`).join('')}</div>${T('Celda suave', 'Íconos de Lucide, seis adaptados y tres propios: retícula de 24, trazo de 1,6')}</div>` +
+    `<div class="idn-vars">${variantes.map(([f, n, ll]) => `<div class="idn-v"><div class="idn-vm${ll ? ' lleno' : ''}"><img src="${V}${f}.svg" alt=""></div>${T('Celda suave', n)}</div>`).join('')}</div></div>`;
 }
 
 /** Resultados por persona: un punto por respuesta; lleno, si declaró haber empezado. */
@@ -1015,6 +1095,7 @@ function panelHtml({ n, titulo, secciones = [], aura, alto }) {
 
 const secciones = leer();
 const sec = (titulo) => secciones.find((s) => s.titulo === titulo);
+prepararCitas(sec('Referencias').lineas);
 // Antes de «# Relevo»: en la v6, la institución; en la v8, los logos de la portada (FaAAD y DIP), que no son texto.
 const lineasInicio = secciones[0].lineas.filter((l) => l.trim());
 const inicio = lineasInicio.filter((l) => !/^!\[|^<!--/.test(l));
@@ -1045,6 +1126,7 @@ const entradas = [
   { titulo: 'Resumen', aura: 'panel-2', bloques: entradaDe('Resumen', /^Palabras clave/) },
   { titulo: 'Abstract', aura: 'panel-4', bloques: entradaDe('Abstract', /^Keywords/) },
 ].filter((e) => e.bloques);
+cuerpo.filter((c) => c.titulo === 'Referencias').forEach((c) => c.bloques.filter((b) => b.partes).forEach((b, k) => { b.ancla = `ref-${k}`; }));
 const PRIMERA = entradas.length + (INDICE_AL_FINAL ? 3 : 4);          // portada + entradas + una o dos páginas de índice; número de la primera página del cuerpo
 
 fs.mkdirSync(GEN, { recursive: true });
@@ -1340,6 +1422,22 @@ function componer(c) {
     }
     return false;
   };
+  // Ninguna página sin texto corta un párrafo (1 de diciembre de 2026): si el párrafo no termina en esta página y la
+  // siguiente página con texto no es la que sigue, el párrafo pasa entero a ella y la página actual termina antes.
+  const simular = (fn) => { const g = cur; cur = { ...cur }; const v = fn(); cur = g; return v; };
+  /** Líneas de interlineado L que caben desde y (pt) hasta el final de esta página, y la página con texto que sigue. */
+  const hastaElFinal = (yDesde, L) => {
+    const p0 = cur.p; let total = Math.max(0, Math.floor((cap() - yDesde + 0.5) / L));
+    return simular(() => {
+      for (let v = 0; v < 8; v++) { siguiente(); if (cur.p !== p0) break; total += Math.floor((altoCol(cur.p, cur.k) / PT + 0.5) / L); }
+      return { total, p: cur.p };
+    });
+  };
+  const loCortaria = (x, yDesde) => {
+    const L = E[x.estilo].interlineado, { total, p } = hastaElFinal(yDesde, L);
+    return p > cur.p + 1 && x.lineas > total;
+  };
+  const pasarDePagina = () => { const p0 = cur.p; for (let v = 0; v < 8 && cur.p === p0; v++) saltar(); };
   const pendientes = new Map();
   c.bloques.filter((f) => f.columna && !f.cola && !f.reservada && !f.reserva).forEach((f) => {
     const re = reMencion(f);
@@ -1370,13 +1468,21 @@ function componer(c) {
       // Un subtítulo pide sitio para el primer trozo que de verdad puede quedar debajo: el párrafo entero si es corto, o tres líneas.
       // El primer trozo que de verdad puede quedar: el párrafo entero si no se puede cortar aquí (al pasar de página lleva cuatro líneas).
       const minimo = (x) => { const lleva = cur.k === 2 ? 4 : 3; return x.lineas < 6 || x.lineas - lleva < 3 ? x.lineas : 3; };
-      const pide = aire + n * L + despues + (anuncia(sig) || (sig ? minimo(sig) * E[sig.estilo].interlineado : 0));
-      if (y + pide > cap() + 0.5 && y > 0) {
+      // Si lo que sigue es una frase destacada, el subtítulo va con ella (1 de diciembre de 2026: quedaba solo al pie de una
+      // columna, con la frase en otra página).
+      const vecino = c.bloques.slice(c.bloques.indexOf(b) + 1).find((x) => !x.flotante);
+      const fraseAlto = vecino && vecino.frase ? vecino.pieza.alto / PT + 5 : 0;
+      const pide = aire + n * L + despues + (fraseAlto || anuncia(sig) || (sig ? minimo(sig) * E[sig.estilo].interlineado : 0));
+      // Si el párrafo que sigue pasaría entero a otra página, el subtítulo va con él.
+      const textoSig = sig && !(sig.estilo in AIRE_SUBTITULO) ? sig : null;
+      if (textoSig && (y > 0 || cur.k > 0) && loCortaria(textoSig, y + aire + n * L + despues)) pasarDePagina();
+      else if (y + pide > cap() + 0.5 && y > 0) {
         // Al saltar pueden entrar figuras que esperaban: si el subtítulo ya no cabe con dos líneas debajo, salta otra vez.
         saltar(); for (let v = 0; v < 6 && y > 0 && y + pide - aire > cap() + 0.5; v++) saltar();
       } else if (aire) { previo.extra = aire; y += aire; }
     } else if (anuncia(b) && y + anuncia(b) > cap() + 0.5 && y > 0) saltar();
     let resto = n, desde = 0;
+    if (!titulo && (y > 0 || cur.k > 0) && loCortaria(b, y)) pasarDePagina();
     const porColocar = pendientes.get(b) || [];
     while (resto > 0) {
       for (const x of porColocar) {
@@ -1545,6 +1651,20 @@ function costo(det, hasta) {
   // En la misma página, también en orden de lectura: una figura de columna se lee según su columna; una al pie, al final.
   const lugarEn = (b) => { const pie = b.columna && pag(b.pagina).pies.find((x) => x.b === b); if (pie) return pie.k + 0.5; if (!b.columna || pag(b.pagina).flotDer.includes(b)) return 9; const f = figCols(b.pagina).find((x) => x.items.includes(b)); return f ? f.k + f.items.indexOf(b) * 0.1 : 0; };
   ['tabla', 'figura'].forEach((t) => { const fs = flot.filter((b) => b.flotante === t && !b.continua); fs.forEach((b, i) => { if (i && flot.indexOf(b) <= iTope && b.pagina === fs[i - 1].pagina && lugarEn(b) < lugarEn(fs[i - 1])) suma(200, `${t} ${b.n} antes que la anterior en su página`); }); });
+  cuerpo.forEach((c) => {
+    const ms = c.marcos || [];
+    for (let i = 1; i < ms.length; i++) {
+      const u = ms[i - 1].cont[ms[i - 1].cont.length - 1], x = ms[i].cont[0];
+      if (!u || !x || ms[i].p > pTope) continue;
+      if (ms[i].p > ms[i - 1].p + 1 && u.b === x.b) suma(300, `${c.titulo}: la página ${ms[i - 1].p + 1 + PRIMERA} corta un párrafo`);
+      if (ms[i].p > ms[i - 1].p + 1) {
+        const blanco = altoCol(ms[i - 1].p, ms[i - 1].k) - (ms[i - 1].y0 + ms[i - 1].usado) * PT;
+        const cols = [0, 1, 2].filter((kk) => kk > ms[i - 1].k && libre(ms[i - 1].p, kk)).length;
+        if (cols) suma(60 * cols, `${c.titulo}: la página ${ms[i - 1].p + PRIMERA} deja ${cols} columna en blanco`);
+        if (blanco > 60) suma(Math.round((blanco - 60) / 4), `${c.titulo}: la página ${ms[i - 1].p + PRIMERA} termina ${Math.round(blanco)} mm antes`);
+      }
+    }
+  });
   return k + (hasta ? 0 : paginas.length);
 }
 // Reparto de tablas y figuras (pedidos del autor del 11 y del 21 de noviembre de 2026): cada pieza en la página de su
@@ -1727,7 +1847,8 @@ const numPag = (q) => q + PRIMERA;
 
 // Índice: se compone ahora, con los números de página ya fijos.
 const pIndice = pieza('indice', DOBLE, (T) => {
-  const fila = (ficha, titulo, n) => `<div class="ir">${ficha}${T('Índice', titulo)}${T('Índice página', String(n))}</div>`;
+  const aPagina = (texto, n) => tramos(texto).map((r) => ({ ...r, url: `#hoja-${n}` }));
+  const fila = (ficha, titulo, n) => `<div class="ir">${ficha}${T('Índice', aPagina(titulo, n))}${T('Índice página', aPagina(String(n), n))}</div>`;
   const menor = (rot, titulo, n) => `<div class="ir m"><span class="pil clara">${rot}</span>${T('Índice menor', titulo)}${T('Índice menor página', String(n))}</div>`;
   const filas = [...cuerpo.map((c) => fila(c.n != null ? `<span class="fic">${c.n}</span>` : '<span class="fic vacia"></span>', c.titulo, numPag(c.pagina))), fila('<span class="fic vacia"></span>', 'Anexos', numPag(pgAnexos))];
   if (!INDICE_DE_PIEZAS) {
@@ -1740,7 +1861,8 @@ const pIndice = pieza('indice', DOBLE, (T) => {
 });
 // Tablas y figuras en dos columnas: las figuras se reparten donde las dos columnas quedan más parejas, medidas.
 const indicePiezas = (k, id) => pieza(id, INDICE_AL_FINAL ? ANCHO : DOBLE, (T) => {
-  const fila = (b, nombre) => `<div class="ir m c"><span class="irl">${T('Índice rótulo', `${nombre} ${b.n}`)}</span>${T('Índice menor', b.titulo)}${T('Índice menor página', String(numPag(b.pagina)))}</div>`;
+  const aPagina = (texto, n) => tramos(texto).map((r) => ({ ...r, url: `#hoja-${n}` }));
+  const fila = (b, nombre) => `<div class="ir m c"><span class="irl">${T('Índice rótulo', aPagina(`${nombre} ${b.n}`, numPag(b.pagina)))}</span>${T('Índice menor', aPagina(b.titulo, numPag(b.pagina)))}${T('Índice menor página', aPagina(String(numPag(b.pagina)), numPag(b.pagina)))}</div>`;
   const porNumero = (x, y) => x.n - y.n;   // en orden de número, aunque una figura de cierre vaya más abajo en el borrador
   const tablas = flot.filter((b) => b.flotante === 'tabla' && !b.continua).sort(porNumero).map((b) => fila(b, 'Tabla'));
   const figuras = flot.filter((b) => b.flotante === 'figura').sort(porNumero).map((b) => fila(b, 'Figura'));
@@ -1899,8 +2021,17 @@ const DESCRIPTOR = 'Hazle lugar a lo que quieres hacer';
 // ---------------------------------------------------------------- IDML
 
 const doc = new Idml({ ancho: W, alto: H, sangrado: 3, margenes: [TOP, MX, H - BOTTOM, MX], columnas: 3, medianil: MED, escala: ESCALA });
+// Los hipervínculos del IDML quedan apagados (1 de diciembre de 2026): el importador de Affinity los pierde —conserva el
+// texto, no el destino—, así que no aportan ahí. Para InDesign, que sí los lee: IDML_ENLACES=1. En el PDF exportado desde
+// Affinity se ponen con poner-enlaces.py.
+if (process.env.IDML_ENLACES) doc.enlazador = enlaces;
+doc.paginaDe = (url) => {
+  const m = url.match(/^#hoja-(\d+)$/); if (m) return +m[1];
+  for (const c of cuerpo) for (const mk of c.marcos || []) for (const x of mk.cont) if (!x.desde && `#${x.b.ancla}` === url) return numPag(mk.p);
+  return null;
+};
 doc.color('Tinta', [20, 19, 18]);
-const PAPEL = doc.color('Papel Relevo', [247, 244, 240]);
+const PAPEL = doc.color('Papel Relevo', PAPEL_RGB);
 doc.color('Gris', [110, 105, 100]);
 doc.color('Línea', [204, 198, 190]);
 doc.color('Blanco', [255, 255, 255]);
@@ -2106,7 +2237,7 @@ function htmlMarco(m) {
   const primero = m.cont[0].b.estilo;
   const dentro = m.cont.map(({ b, desde, n, fin }) => {
     const L = E[b.estilo].interlineado; const mb = fin ? (E[b.estilo].despues || 0) + (b.extra || 0) : 0;
-    return `<div style="height:${n * L}pt;overflow:hidden;margin-bottom:${mb}pt"><div class="${clase(b.estilo)}"${desde ? ` style="margin-top:-${desde * L}pt"` : ''}>${htmlTramos(b.partes)}</div></div>`;
+    return `<div${b.ancla && !desde ? ` id="${b.ancla}"` : ''} style="height:${n * L}pt;overflow:hidden;margin-bottom:${mb}pt"><div class="${clase(b.estilo)}"${desde ? ` style="margin-top:-${desde * L}pt"` : ''}>${htmlTramos(b.partes)}</div></div>`;
   }).join('');
   return cajaMm(m.x, m.y - baja(primero), m.ancho, null, dentro);   // sube lo que Affinity sube: las mayúsculas quedan a ras del marco
 }
@@ -2120,11 +2251,12 @@ const htmlHojas = hojas.map((hj, i) => {
   }
   if (hj.contra) s += cajaMm((W - 170) / 2, H / 2 - 30, 170, null, lockup().replace('<svg ', '<svg style="width:170mm;height:auto;display:block" ')) + cajaMm((W - 260) / 2, H / 2 + 18, 260, null, `<div class="${clase('Contraportada')}">${DESCRIPTOR}</div>`);
   if (!hj.sinMaestra) s += cajaMm(MX, Y_ENCABEZADO, 150, null, `<div class="${clase('Encabezado')}">Relevo · Memoria de título</div>`) + cajaMm(W - MX - 200, Y_ENCABEZADO, 200, null, `<div class="${clase('Encabezado sección')}">${h(hj.rotulo || '')}</div>`) + cajaMm(W - MX - 30, Y_FOLIO, 30, null, `<div class="${clase('Folio')}">${i + 1}</div>`);
-  return `<section class="hoja">${s}</section>`;
+  return `<section class="hoja" id="hoja-${i + 1}">${s}</section>`;
 }).join('\n');
 fs.writeFileSync(SALIDA_HTML, `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Relevo · Memoria de título</title><style>${CSS_BASE}${CSS_E}${CSS_PIEZAS}
-@page{size:${W * ESCALA}mm ${H * ESCALA}mm;margin:0}html,body{background:#F7F4F0}
-.hoja{width:${W}mm;height:${H}mm;zoom:${ESCALA};position:relative;overflow:hidden;background:#F7F4F0;break-after:page}.it{position:absolute}
+@page{size:${W * ESCALA}mm ${H * ESCALA}mm;margin:0}html,body{background:${PAPEL_HEX}}
+.hoja{width:${W}mm;height:${H}mm;zoom:${ESCALA};position:relative;overflow:hidden;background:${PAPEL_HEX};break-after:page}.it{position:absolute}
+a{color:inherit;text-decoration:none}
 @media screen{body{background:#D9D4CE;padding:8mm 0}.hoja{margin:0 auto 8mm;box-shadow:0 2mm 8mm rgba(0,0,0,.12)}}
 </style></head><body>
 ${htmlHojas}

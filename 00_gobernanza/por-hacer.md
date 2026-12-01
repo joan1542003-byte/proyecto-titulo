@@ -2,7 +2,11 @@
 
 Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entrega final y el examen; abajo, el detalle de cada tarea, de la 1 a la 16. Al cerrar una tarea, se marca, se enlaza el commit y se registra en el [registro de pedidos](registro-de-pedidos-a-la-ia.md).
 
-## Lo que queda, en orden (al 25 de noviembre de 2026)
+## Lo que queda, en orden (al 1 de diciembre de 2026)
+
+**Memoria final (1 de diciembre):** el autor revisó la memoria compuesta y dejó unas treinta notas. Todas están aplicadas o respondidas en los [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md) (D-196). El [PDF](../08_memoria/memoria-1920x1080/memoria-relevo-v8-1920x1080.pdf), de 78 páginas, 14,4 MB y con enlaces, se puede entregar. El autor hará otra revisión completa en Affinity desde el IDML; el PDF que exporte se completa con [`poner-enlaces.py`](../08_memoria/memoria-1920x1080/poner-enlaces.py). Falta actualizar la presentación del examen, Repaso Relevo y los documentos 49 a 51 con las cifras nuevas (138 000 pesos, 255 horas, 784 000 pesos de trabajo, cuatro Tags) y los números de figura, que suben uno desde la 17.
+
+### Antes de la entrega (al 25 de noviembre de 2026)
 
 **Fechas:**
 
@@ -1054,6 +1058,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto (en Repaso Relevo, “Revísala y hazla tuya”).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Memoria final
+
+- **Qué cambió:** se suma el estado de la memoria final y lo que falta actualizar en la presentación y el material de estudio.
+- **Cómo estaba antes:** la lista estaba al 25 de noviembre.
+- **Por qué:** el autor revisó la memoria antes de la entrega del 1 de diciembre (D-196).
 
 ### 2026-11-26 — Animaciones solas y más app
 

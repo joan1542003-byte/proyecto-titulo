@@ -16,7 +16,7 @@ Claude ayudó, además, a modelar el objeto en 3D a partir de bocetos propios, y
 
 Ayudaron en cinco tareas:
 
-1. **Programar la app y su base de datos.** Es la intervención de mayor alcance. El autor no programa en Kotlin, el lenguaje de Android: la app existe porque estas herramientas escribieron su código a partir de prototipos y especificaciones propias, que decían qué debía ocurrir, en qué pantalla y con qué palabras. Cada versión se instaló y se probó, sus fallas se informaron y se decidió qué se incorporaba (Anexo G).
+1. **Programar la app y su base de datos.** Es la intervención de mayor alcance. No había experiencia previa en Kotlin, el lenguaje de Android: la app existe porque estas herramientas escribieron su código a partir de prototipos y especificaciones propias, que decían qué debía ocurrir, en qué pantalla y con qué palabras. Cada versión se instaló y se probó, sus fallas se informaron y se decidió qué se incorporaba (Anexo G).
 2. **Modelar el objeto en 3D**, a partir de los bocetos y las especificaciones del proyecto.
 3. **Revisar la redacción.** Los textos son propios; la herramienta señaló errores, repeticiones y palabras que podían confundir, y en cada caso se decidió qué cambiar. Es el uso que acepta la editorial académica Springer Nature: un modelo de lenguaje puede pulir o afinar la redacción, porque la inteligencia artificial apoya y no reemplaza el criterio de las personas, y una persona responde siempre por el trabajo (Springer Nature, s. f.).
 4. **Buscar fuentes y verificar citas.** La herramienta propuso fuentes sin muro de pago, cada una con su ficha; se revisaron una por una, y las que servían se leyeron antes de incorporarlas. También se revisó que cada cita tuviera su referencia, y cada referencia su cita, y el formato APA 7 de la lista.
@@ -24,13 +24,19 @@ Ayudaron en cinco tareas:
 
 ## E.3 Trabajo propio
 
-Son del autor la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, los íconos, los prototipos y los *wireframes* en Figma, a partir de sus bocetos; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
+Son trabajo propio la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, los íconos, los prototipos y los *wireframes* en Figma, a partir de sus bocetos; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
 
 ## Referencias
 
 Springer Nature. (s. f.). *AI guidance for researchers, editors and reviewers*. Recuperado el 8 de noviembre de 2026, de https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Redacción sin “el autor”
+
+- **Qué cambió:** dos frases dejan de nombrar al autor en tercera persona.
+- **Cómo estaba antes:** decían “El autor no programa en Kotlin” y “Son del autor la definición del problema”.
+- **Por qué:** el autor pidió evitar esa forma de hablar en la memoria, y el anexo la sigue.
 
 ### 2026-11-18 — Texto del PDF de anexos del Pase
 

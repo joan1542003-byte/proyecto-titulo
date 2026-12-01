@@ -47,6 +47,12 @@ Con una clave, solo esa figura, por ejemplo `python3 construir-figuras.py sistem
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-01 — La Figura 8, rehecha
+
+- **Qué cambió:** la figura del método Framework va a todo el ancho (1742 pt): a la izquierda, los cinco pasos con lo que se hizo; a la derecha, la matriz con la pregunta que responde cada tema, el vocabulario y los dos tipos con sus casos centrales. “Ambivalente” pasa a “Mixto o negativo”. Todas las fichas llevan un borde fino, porque el papel de la memoria es casi blanco.
+- **Cómo estaba antes:** iba en dos columnas, con los pasos en una fila sobre la matriz.
+- **Por qué:** el autor dijo que se veía amontonada, que se podía explicar mejor y que “ambivalente” no se entendía (D-196).
+
 ### 2026-11-25 — Framework con datos, estados más claros y el sistema en pasos
 
 - **Qué cambió:** el método Framework muestra los códigos de cada entrevista (Anexo A, Tabla A4), con el color del tipo al que acercan; los estados de un relevo van en dos columnas, bajo los cuatro momentos, con “En preparación” en vez de “Borrador” y los otros caminos en palabras; cómo funciona Relevo son ocho pasos numerados, con quién actúa en cada uno; lo que se registró va en dos columnas, una lista sobre otra, para ir a página completa. La formulación y el método dicen “tres personas”.

@@ -430,6 +430,7 @@
 | 26 nov. | Corrección | Aclaró que no tenía que ser en Figma: debía verse bien, con un PDF de 15 MB como máximo, y el otro formato podía ser más animado. | La presentación es una [página HTML animada](../10_recursos_visuales/53_presentacion-oficial-examen/README.md) que funciona sin internet, con vista del presentador, guion y cronómetro, y un PDF de respaldo de 42 páginas y unos 4 MB generado desde la misma página. | D-195 |
 | 26 nov. | Corrección | Pidió seguir y perfeccionarla, y sumar los GIF de la app a 1,2 veces su velocidad. | Tres grabaciones de la app 4.8.2, aceleradas a 1,2 veces, en Preparar, Seguir en el teléfono y Decidir. En Preparar, la lista de preguntas sigue a la grabación. Se corrigió el orden de Decidir según la memoria, se quitaron indicadores y cápsulas, y el guion quedó en unos 14 min 8 s. | D-195 |
 | 26 nov. | Corrección | Preguntó qué era lo que venía después de “Gracias”. Pidió animaciones más suaves y lentas que se reproduzcan solas, salvo las que pasan a otra lámina, ver más de la app en el teléfono a 1,2 veces y un diseño a nivel de Apple. | Lo que venía era el respaldo: ahora la presentación se detiene en “Gracias”, el respaldo se abre con R y va en un PDF aparte. Todo entra solo, con un resorte lento y sin rebote; la tecla solo cambia de lámina. Hay ocho grabaciones: una en cada momento de Relevo y cuatro en una lámina nueva, “La aplicación, más allá de un relevo”. Los teléfonos son más grandes y tienen el marco de un equipo real. Guion de unos 13 min 59 s. | D-195 |
+| 1 dic. | Corrección | Revisó la memoria compuesta completa antes de la entrega y dejó unas treinta notas, entre cambios y preguntas: párrafos que no se entienden, nombres distintos para lo mismo, Relevo adelantado, la Figura 8 amontonada, láminas que cortan un párrafo, el fondo, los degradados, el presupuesto con cuatro Tags y su trabajo, los hallazgos, los enlaces y la figura de identidad. Pidió la versión que leerá la comisión, editable y sin errores. | La memoria quedó en 78 páginas, con 40 figuras y 4 tablas: cada nota, con su cambio o su respuesta, está en [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md). Se rehicieron los textos de los capítulos 3, 4, 5, 7, 12 y 13, siete figuras y el presupuesto. El generador suma una regla para no cortar párrafos y los enlaces, y los anexos A, E, G e I se actualizaron. | D-196 |
 
 ## Lo que muestra el registro
 
@@ -440,6 +441,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Revisión final de la memoria
+
+- **Qué cambió:** se suma el pedido de la revisión final.
+- **Cómo estaba antes:** el registro llegaba hasta el 26 de noviembre.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-11-26 — Animaciones solas y más app
 

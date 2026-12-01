@@ -6,6 +6,10 @@
 
 **Desde el 21 de noviembre (D-186):** el generador compone el [borrador v8](../borrador-memoria-v8-2026-11-21.md), con los comentarios de los profesores y las siete figuras nuevas de [`../figuras/v8/`](../figuras/v8/README.md). Resultado: [memoria-relevo-v8-1920x1080.pdf](memoria-relevo-v8-1920x1080.pdf), de 75 páginas, su [HTML](memoria-relevo-v8-1920x1080.html) y su IDML para Affinity, con los fondos de cada pieza en `figuras/idml-v8/`. Si el autor hizo ajustes de diseño a mano en su Affinity, hay que repetirlos sobre esta versión. La versión del 11 de noviembre queda con sus archivos y se obtiene con `FUENTE=borrador-memoria-v6-2026-10-28.md node construir-idml.js`.
 
+**Memoria final (1 de diciembre de 2026, D-196):** 78 páginas, 40 figuras y 4 tablas, con los [cambios de la revisión del autor](../cambios-memoria-final-2026-12-01.md). El papel es `#FDFCFB`, las fichas blancas llevan un borde fino, los degradados de barras y puntos son más marcados y ninguna página sin texto corta un párrafo. El PDF tiene 543 enlaces: las direcciones y las citas llevan a su fuente, los libros a su referencia y los índices a su página. Se compone con `BUSQUEDA_PRUEBAS=8000 HAZ=16 node construir-idml.js`.
+
+**Enlaces en un PDF exportado desde Affinity:** el importador de Affinity pierde los hipervínculos de un IDML (conserva el texto, no el destino). Por eso el IDML va sin ellos, salvo con `IDML_ENLACES=1`, que sirve para InDesign. [`poner-enlaces.py`](poner-enlaces.py) los agrega al PDF ya exportado: `python3 poner-enlaces.py memoria.pdf`. Busca las direcciones, las citas y las filas de los índices en el texto del PDF, así que funciona aunque el texto se haya corregido en Affinity. Agrega los enlaces al final del archivo y deja intacto el resto. Necesita `pdftotext` (Poppler) y [`enlaces.json`](enlaces.json), que sale de las referencias con `python3 poner-enlaces.py --crear-datos ../borrador-memoria-v8-2026-11-21.md`. Se probó con un PDF exportado desde Affinity 3.2, leído después con Poppler y con PDFKit.
+
 **Para leer (11 de noviembre):** [memoria-relevo-1920x1080.pdf](memoria-relevo-1920x1080.pdf), de 68 páginas de 1920 × 1080 puntos (los píxeles de una pantalla, a 72 ppp). La [versión HTML](memoria-relevo-1920x1080.html) es la misma composición.
 
 **Para editar en Affinity (desde el 25 de noviembre):** `memoria-relevo-v8-1920x1080.idml`. Todo su texto es editable: el cuerpo, los títulos de los paneles, y los rótulos, leyendas, números, letras y notas de cada tabla y figura, también los de las siete figuras dibujadas aparte. Cada pieza va como un fondo vectorial sin texto, con sus textos vivos encima, en su lugar y con sus estilos. Exportado desde Affinity 3.2, el IDML da el mismo PDF: las 25 153 palabras quedan en el mismo lugar (ver Verificación; `python3 comparar-pdf-affinity.py <pdf de Chrome> <pdf de Affinity>` repite la comparación). Para trabajar en otro computador, `python3 empaquetar-idml.py <idml> .. <carpeta>` copia los vínculos a `<carpeta>/vinculos` y los enlaza ahí. Antes, instala las tipografías de [`letra/estaticas/`](letra/estaticas/) (ver [letra](letra/LEEME.md)).
@@ -106,6 +110,12 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 - La Biblioteca exige los índices de tablas y de figuras para el depósito.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Memoria final, enlaces y párrafos enteros
+
+- **Qué cambió:** el generador usa un papel más blanco con fichas de borde fino, degradados más marcados, un mapa que puede señalar una zona, la lámina de identidad con variantes del logo y figuras dibujadas aparte a todo el ancho. Una página sin texto ya no corta un párrafo y un subtítulo no queda solo antes de una frase destacada. “Figura”, “Tabla”, “capítulo”, “criterio” y “Anexo” no se separan de su número o letra. El PDF lleva enlaces, y se suman `poner-enlaces.py` y `enlaces.json`.
+- **Cómo estaba antes:** el papel era `#F7F4F0`, los párrafos podían quedar partidos por una página de figuras y el PDF no tenía enlaces.
+- **Por qué:** la revisión del autor antes de la entrega final (D-196).
 
 ### 2026-11-25 — Pantalla de la señal y encuadre de una foto
 
