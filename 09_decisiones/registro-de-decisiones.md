@@ -2679,7 +2679,31 @@ Las decisiones se ordenan por identificador. Cada estado indica si la regla sigu
 - **Alternativas descartadas:** quitar la Figura 14 o duplicarla sin Relevo en otro capítulo; valorar el trabajo solo con el ingreso de quienes se titulan; mandar más texto a los anexos, porque la memoria está lejos del tope de 20 000 palabras.
 - **Documentos:** [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md), [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md) y [presupuesto](../06_desarrollo_y_factibilidad/presupuesto-2026-10-27.md).
 
+## D-197 — Las visuales del examen son gráfica en movimiento plana, con pantallas reales y pocas palabras
+
+- **Fecha:** 2026-12-01.
+- **Estado:** decidida.
+- **Contexto:** el autor pidió visuales en loop para el fondo o una pantalla secundaria del examen. Descartó una primera versión abstracta y una segunda en 3D. Pidió frases breves, capturas reales de apps, un loop perfecto y el minimalismo y la comunicación de Apple, sin modo oscuro, sin palitos y sin mostrar la construcción del logo.
+- **Decisión:**
+  - un solo loop de 87 segundos con dos historias, leer y dibujar;
+  - el sistema se entiende por lo que pasa: la frase “Querías leer.” queda tapada por el flujo, vuelve como “Quieres leer.” y se completa con las respuestas de la app;
+  - el punto final de la frase es Relevo: junta el tiempo, suena y cambia la pantalla de color;
+  - los textos son los de la app y la frase de marca, y las pantallas son capturas reales.
+- **Consecuencias:**
+  - no hay 3D, ilustraciones ni modo oscuro;
+  - los videos de TikTok y YouTube y el MP4 no van en el repositorio;
+  - Instagram no aparece porque pide iniciar sesión.
+- **Fundamento:** una segunda pantalla acompaña a quien habla. Pocas palabras y una sola idea por cuadro se leen de un vistazo.
+- **Alternativas descartadas:** la pieza abstracta con degradados, vidrio y testigos; la escena 3D con libro, teléfono y luz de ventana.
+- **Documentos:** [visuales para el examen](../10_recursos_visuales/54_visuales-examen/README.md).
+
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — D-197
+
+- **Qué cambió:** se suma D-197, sobre las visuales del examen.
+- **Cómo estaba antes:** el registro llegaba hasta D-196.
+- **Por qué:** el autor pidió visuales para el fondo o una pantalla secundaria.
 
 ### 2026-12-01 — D-196, segunda lectura
 

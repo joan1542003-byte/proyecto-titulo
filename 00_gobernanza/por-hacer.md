@@ -38,10 +38,11 @@ Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entreg
 7. **La presentación** y las respuestas a las preguntas probables de la comisión (tarea 7). Desde la noche del 24 de noviembre se trabaja en una copia del archivo de Figma del 23 de noviembre. Desde el 25 de noviembre tiene 26 láminas, con el sistema completo y un cierre que dice qué respondió el proyecto, y un guion de unos 14 minutos ([documentos 48](../10_recursos_visuales/48_presentacion-examen-2026-12.md) y [49](../10_recursos_visuales/49_guion-presentacion-examen-2026-12.md)). La versión de 46 láminas en PDF ([documento 47](../10_recursos_visuales/47_presentacion-examen-2026-11-23.md)) queda en el archivo original. Desde el 26 de noviembre la presentación oficial es una página animada con un PDF de respaldo ([documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), D-195).
 8. **El video de respaldo** del ciclo completo con el Tag, una pila nueva y un segundo Tag para la demostración (tarea 7). Los videos de la 4.8.2 son del emulador, que no tiene Bluetooth: muestran la app, pero no el Tag sonando.
 9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7).
+10. **Las visuales de fondo** (D-197): hechas el 1 de diciembre, en [10_recursos_visuales/54_visuales-examen](../10_recursos_visuales/54_visuales-examen/README.md). Falta probarlas en la sala, con la pantalla secundaria y el proyector.
 
 **Después del examen:**
 
-10. **El depósito en la Biblioteca** (tarea 8) y las proyecciones: la prueba externa con Martin Bravo, *taskscape* y la publicación de la aplicación (tarea 16, E).
+11. **El depósito en la Biblioteca** (tarea 8) y las proyecciones: la prueba externa con Martin Bravo, *taskscape* y la publicación de la aplicación (tarea 16, E).
 
 **Sin fecha, cuando el autor decida:** los pendientes menores de la tarea 9: la revisión ética de la Escuela, los correos de validación por expertos y las mejoras opcionales. En GitHub: cerrar el Issue #14 (tarea 1) y decidir los PR #12 y #13 (tarea 9). La rama `iconos-lucide` (PR #22) se unió a `main` el 25 de noviembre (tarea 17).
 
@@ -1058,6 +1059,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto (en Repaso Relevo, “Revísala y hazla tuya”).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Visuales de fondo
+
+- **Qué cambió:** la lista hasta el examen suma las visuales de fondo, con lo que falta probar, y el depósito en la Biblioteca pasa a ser el punto 11.
+- **Cómo estaba antes:** la lista terminaba en el ensayo con cronómetro.
+- **Por qué:** el autor pidió visuales para el fondo o una pantalla secundaria del examen.
 
 ### 2026-12-01 — Presentación y Repaso al día
 

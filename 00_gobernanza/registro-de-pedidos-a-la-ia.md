@@ -432,6 +432,9 @@
 | 26 nov. | Corrección | Preguntó qué era lo que venía después de “Gracias”. Pidió animaciones más suaves y lentas que se reproduzcan solas, salvo las que pasan a otra lámina, ver más de la app en el teléfono a 1,2 veces y un diseño a nivel de Apple. | Lo que venía era el respaldo: ahora la presentación se detiene en “Gracias”, el respaldo se abre con R y va en un PDF aparte. Todo entra solo, con un resorte lento y sin rebote; la tecla solo cambia de lámina. Hay ocho grabaciones: una en cada momento de Relevo y cuatro en una lámina nueva, “La aplicación, más allá de un relevo”. Los teléfonos son más grandes y tienen el marco de un equipo real. Guion de unos 13 min 59 s. | D-195 |
 | 1 dic. | Corrección | Revisó la memoria compuesta completa antes de la entrega y dejó unas treinta notas, entre cambios y preguntas: párrafos que no se entienden, nombres distintos para lo mismo, Relevo adelantado, la Figura 8 amontonada, láminas que cortan un párrafo, el fondo, los degradados, el presupuesto con cuatro Tags y su trabajo, los hallazgos, los enlaces y la figura de identidad. Pidió la versión que leerá la comisión, editable y sin errores. | La memoria quedó en 78 páginas, con 40 figuras y 4 tablas: cada nota, con su cambio o su respuesta, está en [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md). Se rehicieron los textos de los capítulos 3, 4, 5, 7, 12 y 13, siete figuras y el presupuesto. El generador suma una regla para no cortar párrafos y los enlaces, y los anexos A, E, G e I se actualizaron. | D-196 |
 | 1 dic. | Corrección | Pidió dejar el párrafo de 43 de 47 si lo habían pedido los profesores, revisar la memoria página por página, actualizar la presentación y el Repaso, volver a intentar Affinity y pedirle el acceso a GitHub sin el conector de Claude. | El párrafo vuelve al capítulo 5: lo pidieron los profesores el 18 de noviembre. La segunda lectura corrigió siete detalles de la memoria y cinco de los anexos, anotados en los [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md). La presentación, sus PDF, el Repaso y los documentos 49 a 53 usan las cifras, las figuras y los nombres nuevos. El autor dio el acceso a GitHub en una ventana de su Mac, sin pasar el token por la IA: todo quedó subido a `main` y el Repaso, publicado. | D-196 |
+| 1 dic. | Encargo | Pidió que las subidas a GitHub se hagan solas, sin que tenga que ejecutar nada. Dijo que revisará los textos y encargó visuales profesionales para el fondo o una pantalla secundaria del examen: en loop, con variantes, conectadas, casi sin texto, con gráfica en movimiento y sin ilustraciones. | Las subidas quedan a cargo de la IA. Se hizo una primera versión abstracta, que el autor descartó antes de publicarla. | D-197 |
+| 1 dic. | Corrección | Pidió sacar el modo oscuro, los palitos y la construcción del logo, usar palabras o frases breves que no suenen a IA, explicar el sistema de forma orgánica, mostrar capturas reales de apps como Instagram y TikTok y no gastar en detalles menores. Recordó que el repositorio tiene capturas de la app. | Se hizo una segunda versión, una escena 3D con las pantallas reales de la app, TikTok y YouTube. El autor la descartó por ser 3D. | D-197 |
+| 1 dic. | Corrección | Pidió no trabajar con 3D, solo gráfica en movimiento y shaders, con el minimalismo y la comunicación de Apple. | Las [visuales](../10_recursos_visuales/54_visuales-examen/README.md) son un loop plano de 87 segundos con dos historias, textos de la app y pantallas reales. Falta probarlas en la sala. | D-197 |
 
 ## Lo que muestra el registro
 
@@ -442,6 +445,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Visuales para el examen
+
+- **Qué cambió:** se suma el encargo de las visuales y el de subir a GitHub sin intervención del autor.
+- **Cómo estaba antes:** el registro llegaba hasta la segunda lectura de la memoria.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-01 — Segunda lectura, presentación y Repaso
 

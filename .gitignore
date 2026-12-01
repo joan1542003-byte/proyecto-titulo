@@ -32,3 +32,8 @@ desktop.ini
 
 # IDML de la memoria: sus enlaces a imágenes llevan la ruta del computador donde se generó
 08_memoria/memoria-a3/memoria-relevo-a3.idml
+
+# Videos de las visuales del examen: pesan cerca de 1 GB y se rehacen con grabar.sh
+10_recursos_visuales/54_visuales-examen/videos/
+10_recursos_visuales/54_visuales-examen/**/*.mp4
+10_recursos_visuales/54_visuales-examen/clips/
