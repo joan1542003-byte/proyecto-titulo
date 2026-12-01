@@ -2679,16 +2679,16 @@ Las decisiones se ordenan por identificador. Cada estado indica si la regla sigu
 - **Alternativas descartadas:** quitar la Figura 14 o duplicarla sin Relevo en otro capítulo; valorar el trabajo solo con el ingreso de quienes se titulan; mandar más texto a los anexos, porque la memoria está lejos del tope de 20 000 palabras.
 - **Documentos:** [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md), [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md) y [presupuesto](../06_desarrollo_y_factibilidad/presupuesto-2026-10-27.md).
 
-## D-197 — Las visuales del examen son gráfica en movimiento con efectos, pantallas reales y casi sin palabras
+## D-197 — Las visuales del examen son gráfica en movimiento con efectos, pantallas reales y poco texto
 
 - **Fecha:** 2026-12-01.
 - **Estado:** decidida.
-- **Contexto:** el autor pidió visuales en loop para el fondo o una pantalla secundaria del examen. Descartó una versión abstracta, una en 3D y una de frases grandes. Pidió un loop perfecto, minimalismo y comunicación de Apple, más efecto, apps reales y las grabaciones de la app. No quiere modo oscuro, palitos, construcción del logo, textos de la app ni frases vacías.
+- **Contexto:** el autor pidió visuales en loop para el fondo o una pantalla secundaria del examen. Descartó una versión abstracta, una en 3D y una de frases grandes. Pidió un loop perfecto, minimalismo y comunicación de Apple, más efecto, apps reales y las grabaciones de la app. No quiere modo oscuro, palitos, construcción del logo, textos de la app ni frases vacías. De la versión con efectos pidió sumar contexto, escribir las opciones y que el logotipo no se vea como el objeto.
 - **Decisión:**
-  - un loop de 1 minuto y 48 segundos con dos vueltas, leer y dibujar;
-  - el sistema se entiende por lo que pasa: el flujo se vuelve líneas de color, las líneas se juntan en Relevo, la app le entrega tres respuestas, el anillo junta el tiempo y la señal inunda la pantalla con el color de la actividad;
-  - la decisión son tres círculos de vidrio iguales, con los íconos de la app;
-  - las únicas palabras son la frase de marca y el logotipo.
+  - un loop de 2 minutos y 6 segundos con dos vueltas, leer y dibujar, que se repite durante todo el examen;
+  - parte con una idea en una nube de pensamiento (“Quiero leer un libro”) que el flujo deshace. Relevo aparece con su descriptor, la app le entrega tres respuestas, el anillo junta el tiempo y la señal inunda la pantalla con el color de la actividad;
+  - la decisión son tres preguntas en cápsulas de vidrio iguales: “¿Quieres seguir viendo reels?”, “¿Empezamos a leer?” y “¿Cambiaste de idea?”;
+  - termina en “Relevo te devuelve la agencia” y el logotipo, que siempre es plano.
 - **Consecuencias:**
   - no hay 3D, ilustraciones ni modo oscuro;
   - las capturas de TikTok, Instagram, Shorts y YouTube y el MP4 no van en el repositorio;
