@@ -83,6 +83,7 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 
 ## Verificación
 
+- **El IDML en Affinity, el 1 de diciembre de 2026 (memoria final):** se abrió en Affinity 3.2 con sus 78 páginas y sus 82 vínculos, y se exportó con el ajuste PDF (digital, calidad alta): 12,5 MB. De las 26 333 palabras del PDF de Chrome, ninguna quedó en otro lugar. Con `poner-enlaces.py`, los 803 trozos de enlace del PDF de Chrome tienen su par, con el mismo destino, en el de Affinity.
 - **El IDML en Affinity, el 25 de noviembre de 2026 (v8):** se abrió en Affinity 3.2, con sus 75 páginas y sus 81 vínculos, y se exportó a PDF. Ese PDF se comparó palabra por palabra con el de Chrome (`pdftotext -bbox`): de 25 153 palabras, 25 151 quedan en el mismo lugar, con 0,02 pt de desvío horizontal típico; las otras dos son una sola palabra que cada programa divide distinto (“tiempo,”). En vertical, el texto de Affinity queda a menos de 1 pt del de Chrome (2 pt en una columna), en una hoja de 1080 pt. La primera exportación tenía 3294 palabras corridas: textos de figuras que Affinity cortaba más tarde, un subtítulo que saltaba al marco siguiente y direcciones que Affinity cortaba tras “https://” o tras un punto. Las 264 palabras sacadas de los fondos (números, letras y títulos de panel) coinciden con el PDF. Se repitió la comparación después de cambiar las Figuras 21 y 32, con el mismo resultado; el PDF pesa 13,6 MB.
 - **Duodécima ronda, el 24 de noviembre de 2026 (v8):** 40 figuras y 4 tablas: 24 quedan en la página de su mención y 20 en la siguiente, todas en orden. Seis imágenes reales rellenan los finales de los capítulos 2, 6, 8, 10, 13 y 14; el glosario ya no termina en una columna diminuta. El capítulo 4 termina en una columna casi llena, que el autor acepta. El índice de tablas y figuras cabe en su página (199,5 de 201,8 mm).
 - **Duodécima ronda, el 25 de noviembre de 2026 (v8):** 73 páginas, PDF de 12,6 MB. De 41 figuras y 4 tablas, todas quedan en la página de su mención o en la siguiente, en orden. La nueva Figura 16, «Dónde actúa Relevo en la tensión de la decisión», es un esquema de tensión: una secuencia con número y flechas, en lila, amarillo, verde y rosa. Las referencias se compusieron con un interlineado de 13,4 y 1,2 de espacio entre ellas, para que terminen en una página llena. El capítulo 4 sigue terminando en una columna casi llena.
@@ -110,6 +111,12 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 - La Biblioteca exige los índices de tablas y de figuras para el depósito.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Affinity comprobado y enlaces completos
+
+- **Qué cambió:** los fondos de la portada y la contraportada van en el IDML dentro de un PDF. `poner-enlaces.py` lee cada página columna por columna y tiene un modo nuevo, `--limpiar`, que el generador usa al final para quitar del PDF los enlaces sin texto debajo. La nota de una figura a todo el ancho va en un solo bloque.
+- **Cómo estaba antes:** Affinity convertía esas dos imágenes a 8000 × 4500 píxeles y el PDF exportado pesaba 24 MB. En el PDF de Affinity se perdían las citas que seguían en otra línea, 19 de 280 destinos, y el de Chrome tenía cuatro enlaces invisibles de más en la página 55. La nota de la Figura 8 se partía en dos columnas.
+- **Por qué:** el autor pidió volver a intentar Affinity y revisar todo página por página.
 
 ### 2026-12-01 — Memoria final, enlaces y párrafos enteros
 

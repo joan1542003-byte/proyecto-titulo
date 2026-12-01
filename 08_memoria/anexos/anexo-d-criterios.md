@@ -13,7 +13,7 @@ La Tabla D1 se lee de izquierda a derecha: de dónde viene cada criterio, cómo 
 | Criterio | Evidencia | Aplicación en Relevo | Resultado de la prueba |
 | --- | --- | --- | --- |
 | **1. La persona elige qué quiere hacer** | Lukoff et al. (2018); Meier y Reinecke (2021). En las entrevistas, las personas 2 y 3 reconocieron otra cosa que querían hacer y siguieron en el teléfono, mientras las personas 6, 7 y 8 vivieron su sesión como el descanso que buscaban. | La persona elige o escribe su actividad; la app no la deduce del uso. | Cada persona eligió las suyas: estudiar, ordenar su pieza, dibujar y tocar guitarra. |
-| **2. Cada actividad empieza con un paso concreto** | Gollwitzer y Sheeran (2006). La Persona 2 asoció una tarde bien aprovechada con tener sus materiales a mano (pregunta 10), y en la encuesta 42 de 43 personas nombraron un primer paso. | Dos preguntas al preparar: “¿Cómo empiezas?” y “¿Dónde empiezas?”. | En las 21 respuestas, la persona recordó cómo empezar. |
+| **2. Cada actividad empieza con un paso concreto** | Gollwitzer y Sheeran (2006). La Persona 2 asoció una tarde bien aprovechada con tener sus materiales a mano (pregunta 10), y en la encuesta 42 de 43 personas nombraron un primer paso. | Dos preguntas al preparar: “¿Cómo empiezas la actividad?” y “¿En qué lugar empieza?”. | En las 21 respuestas, la persona recordó cómo empezar. |
 | **3. La persona decide cuándo suena** | Google (2026): Android permite consultar el uso de cada app, con permiso. En la encuesta, 18 de 53 valoraron el teléfono para aprender o resolver algo. | Suena cuando las apps que la persona eligió suman el tiempo que ella fijó, y lo cambia en un toque. | Cada persona fijó su límite, de 15 a 45 minutos, y una bajó el suyo de 45 a 35. |
 | **4. La persona decide qué hacer cuando suena** | Grüning et al. (2023); Silverman y Barasch (2023). | La señal no bloquea nada. Empezar, dejarlo para después o cambiar de idea pesan lo mismo, sin rachas ni premios. | Se usaron las tres respuestas: empezaron en 10 de 21, lo dejaron para después en 9 y cambiaron de idea en 2. |
 | **5. El sistema interviene solo cuando hace falta** | Tonietto et al. (2021). En las entrevistas, las personas 6 y 7 valoraron una videollamada y un pódcast. | Sin un relevo preparado, Relevo no suena; la activación automática es opcional y viene apagada. | Las personas usaron Relevo a su gusto, cuando quisieron, y activaron 31 relevos en dos semanas. |
@@ -64,6 +64,12 @@ Silverman, J. y Barasch, A. (2023). On or off track: How (broken) streaks affect
 Tonietto, G. N., Malkoc, S. A., Reczek, R. W. y Norton, M. I. (2021). Viewing leisure as wasteful undermines enjoyment. *Journal of Experimental Social Psychology, 97*, Artículo 104198. https://doi.org/10.1016/j.jesp.2021.104198
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Preguntas de la app vigente
+
+- **Qué cambió:** el criterio 2 cita las dos preguntas como están en la app 4.8.2.
+- **Cómo estaba antes:** decía “¿Cómo empiezas?” y “¿Dónde empiezas?”, de una versión anterior.
+- **Por qué:** la memoria cita los textos de la app vigente.
 
 ### 2026-11-25 — Comillas
 

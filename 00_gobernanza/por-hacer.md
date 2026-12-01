@@ -4,7 +4,7 @@ Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entreg
 
 ## Lo que queda, en orden (al 1 de diciembre de 2026)
 
-**Memoria final (1 de diciembre):** el autor revisó la memoria compuesta y dejó unas treinta notas. Todas están aplicadas o respondidas en los [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md) (D-196). El [PDF](../08_memoria/memoria-1920x1080/memoria-relevo-v8-1920x1080.pdf), de 78 páginas, 14,4 MB y con enlaces, se puede entregar. El autor hará otra revisión completa en Affinity desde el IDML; el PDF que exporte se completa con [`poner-enlaces.py`](../08_memoria/memoria-1920x1080/poner-enlaces.py). Falta actualizar la presentación del examen, Repaso Relevo y los documentos 49 a 51 con las cifras nuevas (138 000 pesos, 255 horas, 784 000 pesos de trabajo, cuatro Tags) y los números de figura, que suben uno desde la 17.
+**Memoria final (1 de diciembre):** el autor revisó la memoria compuesta y dejó unas treinta notas. Todas están aplicadas o respondidas en los [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md) (D-196). El [PDF](../08_memoria/memoria-1920x1080/memoria-relevo-v8-1920x1080.pdf), de 78 páginas, 14,4 MB y con enlaces, se puede entregar. El autor hará otra revisión completa en Affinity desde el IDML; el PDF que exporte se completa con [`poner-enlaces.py`](../08_memoria/memoria-1920x1080/poner-enlaces.py). Después de una segunda lectura, la presentación del examen, Repaso Relevo y los documentos 49 a 53 usan las cifras nuevas (138 000 pesos, 255 horas, 784 000 pesos de trabajo, cuatro Tags), los números de figura, que suben uno desde la 17, y los nombres de la memoria final. El Word y el PDF del guion (documento 49) conservan las cifras anteriores: el guion vigente es el del documento 53.
 
 ### Antes de la entrega (al 25 de noviembre de 2026)
 
@@ -1058,6 +1058,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto (en Repaso Relevo, “Revísala y hazla tuya”).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Presentación y Repaso al día
+
+- **Qué cambió:** el estado dice que la presentación, el Repaso y los documentos de estudio usan las cifras, las figuras y los nombres de la memoria final.
+- **Cómo estaba antes:** quedaban por actualizar.
+- **Por qué:** el autor pidió actualizarlos.
 
 ### 2026-12-01 — Memoria final
 

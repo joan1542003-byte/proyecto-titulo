@@ -60,7 +60,7 @@ Cuatro partes, como pidió el autor el 25 de noviembre: el problema, lo que inve
 | 21 | Prueba en los hogares | Las etapas y las tres personas |
 | 22 y 23 | Resultados | Con el Tag, puntos por respuesta; con el teléfono, los segundos para responder |
 | 24 | Qué respondió el proyecto | La pregunta, la hipótesis y los supuestos |
-| 25 | Dos hallazgos | La casa con 23 de 24 señales y la matriz de motivación y facilidad |
+| 25 | Dos límites para el diseño | La casa con 23 de 24 señales y la matriz de motivación y facilidad |
 | 26 | Lo que sigue | El orden de la próxima prueba y la factibilidad en tres etapas |
 | 27 y 28 | Aporte y gracias | El cierre; la presentación se detiene aquí |
 | R1 a R9 | Respaldo (tecla R y PDF aparte) | Del Seminario a hoy, objetivos, método, la señal, los cambios, los planos, Chile, la continuidad y el sistema por dentro |
@@ -188,13 +188,13 @@ Después vino la etapa con el celular. Recordaron igual de bien. Lo que cambió 
 
 Entonces, ¿qué respondió el proyecto? A la pregunta: casi siempre recordaron a tiempo. Pero no puedo atribuirlo al Tag, porque con el celular recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad. Por eso la hipótesis, que era la respuesta que yo esperaba, queda compatible con los resultados, pero no probada: fueron tres personas, y el celular vino siempre después. De los supuestos: la asociación se cumplió casi siempre, la decisión se cumplió, y el soporte, en parte, porque el pitido molestó a otros.
 
-**25. Dos hallazgos para el diseño**
+**25. Dos límites para el diseño**
 
-Me quedo con dos hallazgos. A la izquierda: la señal depende del objeto. El único relevo que no sonó fue fuera de la casa. A la derecha: recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con las ganas y con lo fácil que es empezar. Relevo actúa sobre lo fácil: deja la señal junto a un primer paso concreto. Las ganas y la decisión siguen siendo de la persona.
+Me quedo con dos límites para el diseño. A la izquierda: la señal depende del objeto. El único relevo que no sonó fue fuera de la casa. A la derecha: recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con las ganas y con lo fácil que es empezar. Relevo actúa sobre lo fácil: deja la señal junto a un primer paso concreto. Las ganas y la decisión siguen siendo de la persona.
 
 **26. Lo que sigue**
 
-¿Qué sigue? A la izquierda, la próxima prueba: seis personas, tres semanas en distinto orden. Una semana con el objeto junto al primer paso, otra con el mismo objeto en otro lugar y otra con una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas: el prototipo, que ya existe y costó unos 111 mil pesos más mi trabajo; un piloto en seis hogares; y el producto. Cada etapa parte solo si la anterior da evidencia.
+¿Qué sigue? A la izquierda, la próxima prueba: seis personas, tres semanas en distinto orden. Una semana con el objeto junto al primer paso, otra con el mismo objeto en otro lugar y otra con una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas: el prototipo, que ya existe y costó unos 138 mil pesos más mi trabajo, 255 horas; un piloto en seis hogares; y el producto. Cada etapa parte solo si la anterior da evidencia.
 
 
 ### Cierre (desde el minuto 13:41)
@@ -237,6 +237,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Cifras y figuras de la memoria final
+
+- **Qué cambió:** la lámina “Lo que sigue” y su guion dicen 138 000 pesos y 255 horas de trabajo de diseño, unos 784 000 pesos. El respaldo “Del Seminario a hoy” remite a las Figuras 21 a 23 y 31 y dice dónde está lo que vale el trabajo de diseño. El mapa de referentes suma a Wobble, la lámina 18 usa los nombres de la Tabla 1 y la 25 se llama “Dos límites para el diseño”, como en el capítulo 13. La lámina 17 y el respaldo “Por dentro” dicen que lo que la persona escribe se guarda con un código y que nada de eso llega al Tag.
+- **Cómo estaba antes:** decían 111 000 pesos, “el trabajo del autor” y las Figuras 20 a 22 y 30. El mapa no tenía a Wobble, la tabla abreviaba cuatro nombres y la lámina 25 decía “Dos hallazgos para el diseño”. La lámina 17 y el respaldo decían que lo que la persona escribe se queda en el teléfono, pero con el consentimiento una copia va a la base de datos.
+- **Por qué:** la memoria final cuenta cuatro Tags y el trabajo de un estudiante de último año, y sus figuras suben un número desde la 17 (D-196).
 
 ### 2026-11-26 — Animaciones solas, más app y el respaldo aparte
 

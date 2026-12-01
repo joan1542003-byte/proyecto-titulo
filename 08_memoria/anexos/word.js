@@ -492,7 +492,7 @@ ${titulo(4, cursiva, 12, 200, 60)}
 ${parrafo('Portada', 'Portada', { ppr: '<w:spacing w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/>' })}
 ${parrafo('TituloIndice', 'Título del índice', { siguiente: 'Normal', ppr: '<w:keepNext/><w:spacing w:after="360" w:line="240" w:lineRule="auto"/>', rpr: negrita + tam(28) })}
 ${parrafo('TOC1', 'toc 1', { siguiente: 'Normal', oculto: true, prioridad: 39, integrado: true, ppr: '<w:spacing w:before="120" w:after="40" w:line="276" w:lineRule="auto"/>', rpr: negrita })}
-${parrafo('TableofFigures', 'table of figures', { siguiente: 'Normal', oculto: true, prioridad: 99, integrado: true, ppr: '<w:spacing w:after="40" w:line="276" w:lineRule="auto"/>' })}
+${parrafo('TableofFigures', 'table of figures', { siguiente: 'Normal', oculto: true, prioridad: 99, integrado: true, ppr: '<w:spacing w:after="20" w:line="252" w:lineRule="auto"/>' })}
 ${parrafo('TOC2', 'toc 2', { siguiente: 'Normal', oculto: true, prioridad: 39, integrado: true, ppr: '<w:spacing w:after="40" w:line="276" w:lineRule="auto"/><w:ind w:left="284"/>' })}
 ${parrafo('Lista', 'Lista', { ppr: '<w:spacing w:after="60"/>' })}
 ${parrafo('ListaFin', 'Lista, último elemento', { basado: 'Lista', ppr: '<w:spacing w:after="160"/>' })}

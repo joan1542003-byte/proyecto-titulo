@@ -102,7 +102,7 @@ En la tercera aparece el concepto: los cuatro pasos de un relevo se vuelven cuat
 - **Logo descriptivo.** Los logotipos que muestran lo que hace la marca se evalúan mejor, sobre todo en marcas nuevas (Luffarelli et al., 2019). Por eso la marca dibuja cómo funciona el sistema, y donde Relevo todavía no se conoce va con su descriptor.
 - **Formas planas.** Slack rehízo su logo en 2019 con su equipo de diseño y con Michael Bierut, de Pentagram: el anterior tenía once colores, solo podía ir sobre blanco y con una inclinación exacta de 18°, y era muy fácil de hacer mal; el nuevo usa una paleta más simple y escala con facilidad (Slack, 2019). Relevo toma esa lección: cortes y colores planos, sin transparencias, para que la marca se reproduzca igual en pantalla, en papel y en una sola tinta. Por eso reemplazó a una marca anterior cuyos círculos se mezclaban y daban un centro turbio.
 
-**Variantes.** El 23 de noviembre de 2026, el logo se revisó para probar degradados sutiles en los colores de la marca y color en el logotipo, que hasta entonces iba en negro o en blanco. Los trazados son los mismos; cambian los rellenos y el fondo, y cada degradado va del tono claro de un color de la marca a su color original, sin oscurecerlo. Son 18 variantes: el logo vigente, para comparar; cuatro con otros degradados en la marca; cinco con el logotipo de color sobre fondo claro; seis sobre fondo negro, con el logotipo en blanco o de color, y dos con la marca en blanco sobre un fondo de color (Figura H6). Sobre fondo claro, el logotipo de color se lee menos que en negro, con un contraste de 1,3:1 a 1,7:1: sirve en tamaño grande, como en una portada, y en tamaño chico conviene el negro o un fondo oscuro, sobre el que los cuatro colores se leen muy bien. Son variantes para elegir: el logo vigente, el de la Figura H1, no cambia hasta que el autor escoja una.
+**Variantes.** El 23 de noviembre de 2026, el logo se revisó para probar degradados sutiles en los colores de la marca y color en el logotipo, que hasta entonces iba en negro o en blanco. Los trazados son los mismos; cambian los rellenos y el fondo, y cada degradado va del tono claro de un color de la marca a su color original, sin oscurecerlo. Son 18 variantes: el logo vigente, para comparar; cuatro con otros degradados en la marca; cinco con el logotipo de color sobre fondo claro; seis sobre fondo negro, con el logotipo en blanco o de color, y dos con la marca en blanco sobre un fondo de color (Figura H6). Sobre fondo claro, el logotipo de color se lee menos que en negro, con un contraste de 1,3:1 a 1,7:1: sirve en tamaño grande, como en una portada, y en tamaño chico conviene el negro o un fondo oscuro, sobre el que los cuatro colores se leen muy bien. Son variantes para elegir: el logo vigente, el de la Figura H1, no cambia mientras no se elija una.
 
 **Animaciones.** El logo también tiene versiones animadas, en GIF y en video, que cuentan que el turno pasa de un círculo al siguiente: la marca se despliega y el logotipo aparece letra por letra, o la marca gira y el círculo que sigue sube a tomar el turno. Un documento impreso no puede mostrarlas.
 
@@ -217,7 +217,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 *Paleta cromática: colores de las partes y colores de base*
 
-![Paleta cromática: colores de las partes y colores de base](imagenes/pase-H9-paleta.png)
+![Paleta cromática: colores de las partes y colores de base](imagenes/paleta-app-4.8.2.png)
 
 *Nota.* Elaboración propia.
 
@@ -449,6 +449,12 @@ Wilms, L. y Oberfeld, D. (2018). Color and emotion: Effects of hue, saturation, 
 World Wide Web Consortium. (2024, 12 de diciembre). *Web content accessibility guidelines (WCAG) 2.2*. https://www.w3.org/TR/2024/REC-WCAG22-20241212/
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Figura H10 con los íconos y los neutros de la 4.8.2
+
+- **Qué cambió:** la Figura H10 se rehízo con los íconos de la app 4.8.2 —el primer paso es una huella, como dice el texto— y con los seis colores de base que usa desde la 4.5. Además, se quitó una mención a “el autor”.
+- **Cómo estaba antes:** era la figura del Pase, con los íconos y los neutros anteriores (`#F7F4F0`, `#EEE9E3`, `#E4DED6`, `#6B655F`, `#141312`).
+- **Por qué:** la memoria muestra la app vigente, y el fondo de sus pantallas es `#F6F4F3`.
 
 ### 2026-11-26 — Planos, corte y piezas del objeto
 

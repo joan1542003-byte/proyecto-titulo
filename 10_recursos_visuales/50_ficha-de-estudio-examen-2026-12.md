@@ -91,13 +91,19 @@ Tres personas mayores de edad, en sus hogares, del 7 de octubre al 10 de noviemb
 - **La pregunta:** casi siempre recordaron a tiempo. Pero no se puede afirmar que se deba al Tag, porque con el celular recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad.
 - **La hipótesis:** compatible con los resultados, pero no probada. Fueron tres personas y la etapa con el celular vino siempre después de la del Tag.
 - **Los supuestos:** la asociación se cumplió casi siempre; la decisión se cumplió; el soporte, el Tag, se cumplió en parte, porque su sonido molestó más a quienes estaban cerca.
-- **Dos hallazgos:** la señal depende del objeto, y recordar no obliga a empezar.
+- **Dos límites para el diseño:** la señal depende del objeto, y recordar no obliga a empezar.
 
 ## 10. Lo que sigue
 
 Una comparación con seis personas y tres semanas en distinto orden: el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Algunos relevos se cumplirían sin señal, para medir cuánto se debe solo a haberlo preparado. Para validar Relevo, el objeto propio, se probaría su forma, su sonido y su ubicación.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Nombre de los dos límites
+
+- **Qué cambió:** “Dos hallazgos” pasa a “Dos límites para el diseño”.
+- **Cómo estaba antes:** usaba el nombre anterior de esa parte del capítulo 13.
+- **Por qué:** es el nombre que usa la memoria final (D-196).
 
 ### 2026-11-25 — Creación
 

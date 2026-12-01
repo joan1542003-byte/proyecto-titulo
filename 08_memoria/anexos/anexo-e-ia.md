@@ -24,13 +24,19 @@ Ayudaron en cinco tareas:
 
 ## E.3 Trabajo propio
 
-Son trabajo propio la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, los íconos, los prototipos y los *wireframes* en Figma, a partir de sus bocetos; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
+Son trabajo propio la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, la elección y la adaptación de los íconos, los prototipos y los *wireframes* en Figma, a partir de bocetos propios; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
 
 ## Referencias
 
 Springer Nature. (s. f.). *AI guidance for researchers, editors and reviewers*. Recuperado el 8 de noviembre de 2026, de https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Bocetos propios e íconos
+
+- **Qué cambió:** E.3 dice “a partir de bocetos propios” y “la elección y la adaptación de los íconos”.
+- **Cómo estaba antes:** decía “a partir de sus bocetos”, sin sujeto desde que se quitó “del autor”, y “los íconos”, aunque 109 de los 118 son de Lucide tal cual (Anexo H).
+- **Por qué:** segunda lectura de la memoria y los anexos antes de la entrega.
 
 ### 2026-12-01 — Redacción sin “el autor”
 

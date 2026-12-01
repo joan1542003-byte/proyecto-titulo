@@ -266,14 +266,17 @@ Con tres personas, cada caso dice más que una cifra en conjunto. La Tabla I7 re
 
 *Respuestas después de cada señal, por persona y soporte*
 
-| Persona | Soporte | Relevos | Sonaron | Respuestas | Supo qué quería hacer | Recordó cómo empezar | Empezó / después / cambió de idea | Sonido bien / normal / mal | Notó el aviso enseguida / tarde / no | Segundos hasta responder (mediana) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Primera | Tag | 7 | 7 | 7 | 6, y 1 a medias | 7 | 5 / 2 / 0 | 6 / 1 / 0 | — | 7 |
-| Primera | Teléfono | 12 | 11 | 10 | 10 | 10 | 7 / 3 / 0 | 7 / 2 / 1 | 8 / 1 / 1 | 4 |
-| Segunda | Tag | 8 | 8 | 7 | 7 | 7 | 3 / 3 / 1 | 2 / 4 / 1 | — | 15 |
-| Segunda | Teléfono | 8 | 8 | 7 | 7 | 7 | 4 / 2 / 1 | 4 / 2 / 1 | 3 / 4 / 0 | 63 |
-| Tercera | Tag | 9 | 8 | 7 | 6, y 1 a medias | 7 | 2 / 4 / 1 | 2 / 4 / 1 | — | 22 |
-| Tercera | Teléfono | 5 | 5 | 4 | 4 | 4 | 2 / 2 / 0 | 2 / 2 / 0 | 0 / 2 / 2 | 69 |
+| Registro o respuesta | Primera, Tag | Primera, teléfono | Segunda, Tag | Segunda, teléfono | Tercera, Tag | Tercera, teléfono |
+| --- | --- | --- | --- | --- | --- | --- |
+| Relevos | 7 | 12 | 8 | 8 | 9 | 5 |
+| Sonaron | 7 | 11 | 8 | 8 | 8 | 5 |
+| Respuestas | 7 | 10 | 7 | 7 | 7 | 4 |
+| Supo qué quería hacer | 6, y 1 a medias | 10 | 7 | 7 | 6, y 1 a medias | 4 |
+| Recordó cómo empezar | 7 | 10 | 7 | 7 | 7 | 4 |
+| Empezó / después / cambió de idea | 5 / 2 / 0 | 7 / 3 / 0 | 3 / 3 / 1 | 4 / 2 / 1 | 2 / 4 / 1 | 2 / 2 / 0 |
+| Sonido bien / normal / mal | 6 / 1 / 0 | 7 / 2 / 1 | 2 / 4 / 1 | 4 / 2 / 1 | 2 / 4 / 1 | 2 / 2 / 0 |
+| Notó el aviso enseguida / tarde / no | — | 8 / 1 / 1 | — | 3 / 4 / 0 | — | 0 / 2 / 2 |
+| Segundos hasta responder (mediana) | 7 | 4 | 15 | 63 | 22 | 69 |
 
 *Nota.* Elaboración propia a partir de los registros de la aplicación. Las personas se numeran como en el capítulo 13 de la memoria; no son las de las entrevistas del Anexo A. No se cuentan los relevos eliminados antes de sonar: siete con el Tag y dos con el teléfono. La pregunta sobre el aviso se hizo solo con el teléfono. Una respuesta es la que la persona dio después de una señal; las que quedaron sin responder no se cuentan.
 
@@ -308,6 +311,12 @@ En las tres, empezar dependió de las ganas, la hora y el lugar donde estaban, y
 Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009. https://doi.org/10.1002/ejsp.674
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Tabla I7 por columnas
+
+- **Qué cambió:** la Tabla I7 pone a cada persona y soporte en una columna y cada dato en una fila. Los valores son los mismos.
+- **Cómo estaba antes:** tenía once columnas y en el Word y el PDF las palabras se partían por la mitad.
+- **Por qué:** segunda lectura de la memoria y los anexos antes de la entrega.
 
 ### 2026-12-01 — Lo que hizo y dijo cada persona
 

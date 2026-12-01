@@ -2673,12 +2673,19 @@ Las decisiones se ordenan por identificador. Cada estado indica si la regla sigu
 - **Consecuencias:**
   - las figuras 17 a 39 pasan a ser 18 a 40;
   - Affinity no importa hipervínculos de un IDML: el PDF que se exporte desde ahí se completa con [`poner-enlaces.py`](../08_memoria/memoria-1920x1080/poner-enlaces.py);
-  - la presentación del examen y el material de estudio citan cifras y números de figura anteriores y deben actualizarse.
+  - la presentación del examen y el material de estudio se actualizaron el mismo día con las cifras, los números de figura y los nombres nuevos;
+  - el párrafo del capítulo 5 con las cifras de la encuesta se conserva, porque responde al comentario de los profesores sobre el planteamiento como universo.
 - **Fundamento:** la comisión lee la memoria de corrido: cada idea debe entenderse sola, en orden y con un solo nombre. El ingreso mínimo es el piso legal y verificable de una jornada, y no hay una cifra oficial para un practicante de Diseño.
 - **Alternativas descartadas:** quitar la Figura 14 o duplicarla sin Relevo en otro capítulo; valorar el trabajo solo con el ingreso de quienes se titulan; mandar más texto a los anexos, porque la memoria está lejos del tope de 20 000 palabras.
 - **Documentos:** [cambios de la memoria final](../08_memoria/cambios-memoria-final-2026-12-01.md), [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md) y [presupuesto](../06_desarrollo_y_factibilidad/presupuesto-2026-10-27.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — D-196, segunda lectura
+
+- **Qué cambió:** las consecuencias de D-196 dicen que la presentación y el material de estudio están al día y que el párrafo de los profesores se conserva en el capítulo 5.
+- **Cómo estaba antes:** quedaban por actualizar y el párrafo iba sin cifras.
+- **Por qué:** el autor lo pidió después de leer las respuestas a sus notas.
 
 ### 2026-12-01 — D-196
 

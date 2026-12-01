@@ -880,7 +880,7 @@ const COLOR_MOMENTO = ['Cielo', 'Amarillo', 'Lima', 'Rubor'];   // preparar, seg
 function piezaCompleta(b) {
   if (b.v8 && b.v8.ancho > 1400) {
     const pzw = pieza(`figura-${b.n}`, ANCHO, (T) => `<div class="lc arriba" style="height:${ALTO_COMPLETA.toFixed(2)}mm"><div class="rot">${T('Rótulo', `Figura ${b.n}`)}${T('Título de pieza', b.titulo, 'tp')}</div>` +
-      `<div class="lc-cuerpo" style="padding:2mm 0"><div style="width:100%">${figuraV8(b)}</div></div>${b.nota ? `<div class="nota dos" style="margin-top:0">${T('Nota', b.nota, 'dos')}</div>` : ''}</div>`);
+      `<div class="lc-cuerpo" style="padding:2mm 0"><div style="width:100%">${figuraV8(b)}</div></div>${b.nota ? T('Nota', b.nota) : ''}</div>`);
     pzw.v8 = b.v8; return pzw;
   }
   if (b.v8 || !b.fotos) {
@@ -2017,6 +2017,11 @@ conV8.forEach((pz) => { pz.v8textos = textosV8(path.basename(pz.v8.src, '.svg'))
 hojas.forEach((hj) => hj.items.forEach((it) => { if (it.tipo === 'panel') it.fondo = pdf(it.nombre, COL, it.alto, it.html + (it.resto ? OCULTAR_RESTO : '')); }));
 const logo = pdf('logo', 150, 31.5, lockup().replace('<svg ', '<svg style="width:150mm;height:31.5mm;display:block" '));
 const DESCRIPTOR = 'Hazle lugar a lo que quieres hacer';
+// Los fondos de la portada y la contraportada van en el IDML dentro de un PDF (1 de diciembre de 2026): al exportar, Affinity
+// rasteriza a 300 ppp una imagen puesta directo en la página —8000 × 4500 px y unos 6 MB cada una, con lo que el PDF pasaba
+// de 24 MB—, y la misma imagen dentro de un PDF conserva sus píxeles.
+const fondoEnPdf = (it) => pdf('fondo-' + path.basename(it.archivo, path.extname(it.archivo)), it.rect[2], it.rect[3],
+  `<img src="${it.archivo}" alt="" style="display:block;width:${it.rect[2]}mm;height:${it.rect[3]}mm;object-fit:cover">`);
 
 // ---------------------------------------------------------------- IDML
 
@@ -2212,7 +2217,7 @@ hojas.forEach((hj, iHoja) => {
   HOJA_VIVA = iHoja + 1;
   const items = [];
   for (const it of hj.items) {
-    if (it.tipo === 'imagen') items.push({ tipo: 'imagen', archivo: abs(it.archivo), rect: it.rect, nombre: it.nombre });
+    if (it.tipo === 'imagen') items.push({ tipo: 'imagen', archivo: fondoEnPdf(it), rect: it.rect, nombre: it.nombre });
     else if (it.tipo === 'pieza') items.push(...itemsPieza(it));
     else if (it.tipo === 'panel') { items.push({ tipo: 'imagen', archivo: it.fondo, rect: [it.x, it.y, COL, it.alto], ajuste: 'contener', nombre: 'Panel' }); if (it.resto) items.push(...marcosDeBloques(it.x, it.y, 25.4 / 96, 0.75 * ESCALA, it.resto, 'Panel')); }
     else { const m = it.marco; items.push({ tipo: 'texto', rect: [m.x, m.y, m.ancho, m.alto], historia: historiaDe.get(m.c), nombre: m.c.titulo }); }
@@ -2264,6 +2269,9 @@ ${htmlHojas}
 if (fs.existsSync(SALIDA_PDF)) fs.unlinkSync(SALIDA_PDF);
 chrome(['--no-pdf-header-footer', '--run-all-compositor-stages-before-draw', '--virtual-time-budget=20000', `--print-to-pdf=${SALIDA_PDF}`, url(SALIDA_HTML)]);
 temporales.forEach((f) => { if (fs.existsSync(f)) fs.unlinkSync(f); });
+// Chrome repite, corridos, los enlaces de una nota en dos columnas: se quitan los que no tienen texto debajo (1 de diciembre
+// de 2026). Necesita python3 y pdftotext; sin ellos, el PDF queda como salió de Chrome.
+try { console.log(execFileSync('python3', [abs('poner-enlaces.py'), '--limpiar', SALIDA_PDF]).toString().trim()); } catch (e) { console.log('No se revisaron los enlaces sin texto debajo: faltan python3 o pdftotext.'); }
 
 if (process.env.DIAG) flot.forEach((b) => console.log('PIEZA', `${b.flotante[0]}${b.n}${b.continua ? 'b' : ''}`, 'página', numPag(b.pagina), 'rel', b.rel || '-', 'alto', Math.round(b.pieza.alto)));
 if (process.env.DIAG) paginas.forEach((pg, q) => console.log('PAG', numPag(q), 'banda', Math.round(pg.banda), pg.flot.map((b) => `${b.flotante[0]}${b.n}:${Math.round(b.pieza.alto)}`).join(' '), '| paneles', pg.paneles.map((x) => x.k).join(','), '| marcos', pg.marcos.map((m) => `${m.k != null ? m.k : 'L'}@${Math.round(m.y)}+${Math.round(m.alto)}/${Math.round(m.usado * PT)}`).join(' ')));

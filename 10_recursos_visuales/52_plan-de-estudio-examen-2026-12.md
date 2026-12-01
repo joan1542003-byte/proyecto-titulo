@@ -42,7 +42,7 @@ Siete lugares, en el orden de la presentación. El autor puede cambiar cada uno 
 | El espejo | 3 · La propuesta | La pregunta y la hipótesis tal cual, sus tres supuestos y los objetivos. | A-D-S: ADióS al olvido. |
 | El escritorio | 3 · La propuesta | Relevo: los cuatro momentos, el sistema, el objeto y la identidad. | Pon Su Oído y Decide. |
 | El dormitorio | 4 · La prueba | Las tres personas, las etapas y las cifras. | 21 es la base: 19, 21 y 10. |
-| La ventana | 4 · La prueba | Qué respondió el proyecto, los dos hallazgos, lo que sigue y la factibilidad. | Respondí la pregunta; la hipótesis era mi apuesta. |
+| La ventana | 4 · La prueba | Qué respondió el proyecto, los dos límites para el diseño, lo que sigue y la factibilidad. | Respondí la pregunta; la hipótesis era mi apuesta. |
 
 ## Cómo responder a la comisión
 
@@ -78,6 +78,12 @@ Cada día la herramienta muestra la misión y arma la sesión según el tiempo q
 - La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla. El avance no es público: sin la clave, el servidor no lo muestra.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Nombre de los dos límites
+
+- **Qué cambió:** la ventana nombra “los dos límites para el diseño”. El Repaso usa las cifras, las figuras y los nombres de la memoria final.
+- **Cómo estaba antes:** decía “los dos hallazgos” y las cifras anteriores.
+- **Por qué:** la memoria final cambió esos nombres y el presupuesto (D-196).
 
 ### 2026-11-26 — El avance, en un servidor
 

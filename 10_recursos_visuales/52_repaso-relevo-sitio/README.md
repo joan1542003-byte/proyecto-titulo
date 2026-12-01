@@ -39,6 +39,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-01 — Contenido de la memoria final
+
+- **Qué cambió:** el Repaso usa las cifras, los números de figura y los nombres de la memoria final, y la copia sin internet cambia de versión para que el teléfono baje el contenido nuevo.
+- **Cómo estaba antes:** decía 111 000 pesos, 186 horas, un Tag, figuras de la versión anterior y “dos hallazgos”.
+- **Por qué:** la memoria final cambió el presupuesto, sumó una figura y renombró partes del capítulo 13 (D-196).
+
 ### 2026-11-26 — Servidor para el avance
 
 - **Qué cambió:** se creó el proyecto de Supabase `repaso-relevo` con dos tablas y dos funciones que guardan el avance con la clave del autor, y la página se conecta a él.

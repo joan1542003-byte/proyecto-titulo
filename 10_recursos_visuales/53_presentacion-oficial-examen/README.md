@@ -81,6 +81,12 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-01 — Cifras de la memoria final
+
+- **Qué cambió:** la página y sus dos PDF usan las cifras y los números de figura de la memoria final.
+- **Cómo estaba antes:** decían 111 000 pesos y las figuras anteriores.
+- **Por qué:** la memoria final cambió el presupuesto y sumó una figura (D-196).
+
 ### 2026-11-26 — Animaciones solas, más app y el respaldo aparte
 
 - **Qué cambió:** lo de cada lámina entra solo y la tecla solo cambia de lámina, salvo en la rueda de las tres palabras y en los cuatro momentos de Relevo. Las animaciones son más lentas y suaves. Se suman la lámina 15, “La aplicación, más allá de un relevo”, con cuatro grabaciones, y una grabación en “Oír la señal”. Los teléfonos de la lámina 14 son más grandes y tienen el marco de un equipo real. La presentación termina en “Gracias”: el respaldo se abre con R y va en un PDF aparte.

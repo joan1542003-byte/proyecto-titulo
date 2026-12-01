@@ -235,9 +235,9 @@ Juntas, esas condiciones dejan una idea de diseño: una ayuda podría devolver a
 
 # 5. Planteamiento del problema
 
-El proyecto nace de una situación cotidiana (capítulo 1): seguir en una aplicación más de lo previsto y notar, al cerrarla, que otra cosa que se quería hacer dejó de estar presente (Figura 6).
+El proyecto nace de una experiencia propia, contada en la motivación (capítulo 1): seguir en una aplicación más de lo previsto y notar, al cerrarla, que otra cosa que se quería hacer dejó de estar presente (Figura 6).
 
-No es una experiencia aislada. Se repitió en las entrevistas y en la encuesta del proyecto, que el capítulo 7 presenta en detalle. La última vez que siguieron en una aplicación más de lo que querían, casi todas las personas estaban en su casa, querían hacer otra cosa y sabían cómo la habrían empezado.
+No es una experiencia aislada. En las entrevistas y en la encuesta del proyecto (capítulo 7), la situación se repitió. La última vez que siguieron en una aplicación más de lo que querían, 43 de 47 personas querían hacer otra cosa y 44 de 47 estaban en casa. Casi todas sabían cómo la habrían empezado.
 
 Además, ocurre en un contexto que la facilita. En Chile el teléfono es el principal medio de acceso a internet: entre los hogares conectados, el teléfono inteligente fue el dispositivo más extendido, presente en el 99,1 % (Subsecretaría de Telecomunicaciones, 2025). Las aplicaciones con que se descansa están hechas para continuar, con desplazamiento infinito y reproducción automática (Montag et al., 2019). En YouTube, la reproducción automática y las recomendaciones reducen el sentido de agencia de quienes la usan (Lukoff et al., 2021). Aun así, descansar con el teléfono puede ser justo lo que la persona necesita (Reinecke y Hofmann, 2016).
 
@@ -507,7 +507,7 @@ La pregunta relaciona el sistema con el recuerdo. La investigación y los criter
 
 Relevo es un sistema *phygital*: una aplicación para Android y un objeto que se deja junto al primer paso de una actividad. En la aplicación la persona anota qué quiere hacer, cómo empieza y cuánto tiempo quiere darse en ciertas aplicaciones. Cuando ese tiempo se cumple, el objeto suena unos 30 segundos desde ese lugar y ella decide qué hacer. Para probar la señal y el lugar antes de fabricar el objeto propio, el prototipo usa un llavero Bluetooth comercial, un Tag. El alcance es doméstico y personal: una persona, la actividad, las aplicaciones que ella elige y un lugar de su casa. La aplicación es solo para Android. El capítulo 12 explica por qué se descartó el iPhone.
 
-En el mapa de los referentes, Relevo ocupa el espacio que había quedado casi vacío: recuerda lo que la persona quería hacer y lo hace desde fuera de la pantalla (Figura 17). The Tangible Reminder y Wobble son los más cercanos y hay tres diferencias. The Tangible Reminder avisa un plazo; Relevo trae algo que la persona puede decidir no hacer. Wobble recuerda sin decir qué; Relevo suena junto al primer paso, que dice qué era. Las dos dependen del reloj; Relevo, del tiempo que la persona quiso darse en el teléfono.
+En el mapa de los referentes, Relevo ocupa el espacio que había quedado casi vacío: recuerda lo que la persona quería hacer y lo hace desde fuera de la pantalla (Figura 17). The Tangible Reminder y Wobble son los más cercanos y hay tres diferencias. The Tangible Reminder avisa un plazo; Relevo trae algo que la persona puede decidir no hacer. Wobble recuerda sin decir qué; Relevo suena junto al primer paso, que dice qué era. Los dos dependen del reloj; Relevo, del tiempo que la persona quiso darse en el teléfono.
 
 **Figura 17**
 
@@ -690,7 +690,7 @@ Las palabras también son parte de la interfaz. Los textos de Relevo partieron d
 
 *Nota.* Elaboración propia a partir de Apple (2024, 2025c), Hays (2026) y Microsoft (2021). Los ejemplos son textos de la aplicación.
 
-El tono es el mismo en toda la aplicación, pero se ajusta al momento: acogedor la primera vez, práctico al preparar, sereno mientras cuenta, neutro cuando suena y sobrio al hablar de datos. Relevo habla de tú en frases cortas y con palabras cotidianas —“querer” antes que “desear”, “usar” antes que “utilizar”—, como recomienda la guía de estilo en español de Microsoft (2021). Sigue además la regla del equipo de escritura de Apple que dice tan largo como haga falta y tan corto como se pueda (Apple, 2024). También pregunta en vez de rotular (“¿Cómo empiezas?”). Sus botones empiezan con un verbo que dice qué va a pasar, como “Activar el relevo” (Apple, 2025c).
+El tono es el mismo en toda la aplicación, pero se ajusta al momento: acogedor la primera vez, práctico al preparar, sereno mientras cuenta, neutro cuando suena y sobrio al hablar de datos. Relevo habla de tú en frases cortas y con palabras cotidianas —“querer” antes que “desear”, “usar” antes que “utilizar”—, como recomienda la guía de estilo en español de Microsoft (2021). Sigue además la regla del equipo de escritura de Apple que dice tan largo como haga falta y tan corto como se pueda (Apple, 2024). También pregunta en vez de rotular (“¿Cómo empiezas la actividad?”). Sus botones empiezan con un verbo que dice qué va a pasar, como “Activar el relevo” (Apple, 2025c).
 
 El vocabulario también es una decisión. La aplicación habla de “actividad” y de “sonar”, palabras que dejan la intención en manos de la persona; *meta*, *tarea* o *alarma* la convertirían en un deber y por eso se evitan a toda costa. Por la misma razón evita el lenguaje de la obligación, como “debes” o “tienes que”, que despierta rechazo (Miller et al., 2007). Cuando hay opciones las nombra con el mismo peso porque un texto amable no reemplaza la posibilidad real de que la persona decida (Smit et al., 2019).
 
@@ -800,7 +800,7 @@ Cada una de estas decisiones responde a un criterio y deja atrás otras opciones
 | Funcionamiento | Aplicación, objeto y lugar. | La señal llega desde fuera de la pantalla. | Bloquear o pausar; solo notificar. |
 | Recorrido | Una pregunta por pantalla. | Prepararlo pide poco esfuerzo. | Un formulario único. |
 | Condición | Tiempo en las aplicaciones elegidas. | Es fácil de entender y de ajustar. | Uso continuo y franjas horarias. |
-| Arquitectura de información | Inicio, Actividades y Perfil. | Acompaña a lo esencial del usuario. | Todo a la vez, al mismo tiempo. |
+| Arquitectura de información | Inicio, Actividades y Perfil. | Acompaña a lo esencial del usuario. | Todo a la vez. |
 | Lenguaje visual | Pautas de Apple como referencia. | Equilibran belleza y legibilidad. | Interfaz plana. |
 | Tono de comunicación | De tú, con preguntas cotidianas. | Una orden presiona; una pregunta, no. | Rachas, puntos y apuros. |
 | Identidad | Seis colores pastel de igual peso. | Ningún momento se impone a otro. | Colores por emoción. |
@@ -816,7 +816,7 @@ Cada una de estas decisiones responde a un criterio y deja atrás otras opciones
 
 Relevo funciona en teléfonos Android porque ese sistema permite las dos cosas que necesita: saber cuánto tiempo se usan otras aplicaciones, con un permiso que la persona concede en los ajustes, y comunicarse por Bluetooth con un objeto cercano (Google, 2026a, 2026b). La Figura 31 muestra cómo se reparten el trabajo la persona, la aplicación y el Tag. El iPhone se descartó en esta etapa porque allí consultar el uso de otras aplicaciones exige una autorización especial de Apple (Apple, s. f.-a) y trabajar en los dos sistemas habría duplicado el desarrollo.
 
-Entre el teléfono y el objeto solo viajan dos órdenes: sonar y callar. Lo que la persona escribe se queda en el teléfono. La aplicación se instala como archivo sin pasar por una tienda. Los datos de la prueba caben en el plan gratuito del servicio que los guarda (Supabase, s. f.), de modo que la escala de esta etapa no exige infraestructura propia.
+Entre el teléfono y el objeto solo viajan dos órdenes: sonar y callar. Nada de lo que la persona escribe llega al objeto. La aplicación se instala como archivo sin pasar por una tienda. Los datos de la prueba caben en el plan gratuito del servicio que los guarda (Supabase, s. f.), de modo que la escala de esta etapa no exige infraestructura propia.
 
 **Figura 31**
 
@@ -1432,13 +1432,15 @@ Este glosario explica el sentido que tiene cada término en esta memoria. Cuando
   - el capítulo 4 refuerza los dos primeros ámbitos, y sus figuras 3 y 4 llevan ejemplos de Norman en lugar de Relevo. La Figura 5 usa los nombres de los tres ámbitos;
   - Relevo no se nombra hasta su definición, en el capítulo 10: cambian el capítulo 8, la Figura 14, los criterios del 9 y la Figura 16. La Figura 17, nueva, muestra a Relevo en el mapa de los referentes, y las figuras siguientes suben un número;
   - desaparece la fórmula “una intención deja de orientar lo que se hace” y no se habla “del autor”;
-  - el capítulo 5 ya no adelanta las cifras de la encuesta; el 7 explica el método Framework paso a paso, con la Figura 8 rehecha, y presenta los hallazgos como patrones;
+  - el capítulo 5 nace de la experiencia propia, contada en la motivación, y conserva el párrafo con las cifras de la encuesta, que responde al comentario de los profesores;
+  - el capítulo 7 explica el método Framework paso a paso, con la Figura 8 rehecha, y presenta los hallazgos como patrones;
   - la Figura 21, el recorrido, va en “Recorrido del usuario”;
   - el presupuesto cuenta los cuatro Tags, la duración de la pila y el trabajo de diseño de un estudiante de último año;
   - los “Hallazgos” del capítulo 13 son analíticos, y lo que hizo y dijo cada persona queda en el Anexo I;
   - los criterios se llaman igual en la Figura 38 que en el capítulo 9, y la Tabla 1 usa los títulos del capítulo 11;
   - los párrafos más largos se dividieron, sin cambiar su texto;
-  - la lista de referencias suma las leyes 21561 y 21830.
+  - la lista de referencias suma las leyes 21561 y 21830;
+  - en la última lectura se corrigieron cuatro detalles: “Los dos dependen del reloj” (capítulo 10), “Todo a la vez” (Tabla 1), la pregunta “¿Cómo empiezas la actividad?” como está en la app (capítulo 11) y que nada de lo que la persona escribe llega al objeto (capítulo 12). El texto anterior decía que se quedaba en el teléfono, pero con el consentimiento una copia va a la base de datos.
 - **Cómo estaba antes:** el texto del 25 de noviembre, con 39 figuras y 101 referencias.
 - **Por qué:** el autor revisó la memoria completa antes de la entrega final y pidió corregir lo que no se entendía, ordenar lo que se adelantaba y mantener los nombres iguales en todo el documento.
 

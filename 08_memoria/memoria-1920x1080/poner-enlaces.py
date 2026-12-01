@@ -13,6 +13,7 @@ enlaces al final del archivo y deja intacto todo lo demás (una actualización i
 
 Uso:   python3 poner-enlaces.py memoria.pdf            → escribe «memoria con enlaces.pdf» al lado
        python3 poner-enlaces.py --crear-datos borrador.md   → vuelve a escribir enlaces.json desde las referencias
+       python3 poner-enlaces.py --limpiar memoria.pdf       → quita de ese PDF los enlaces que no tienen texto debajo
 Necesita pdftotext (Poppler). Lee enlaces.json, en la misma carpeta que este archivo.
 """
 import html
@@ -316,13 +317,45 @@ class Pdf:
 def palabras(pdf):
     x = subprocess.run(['pdftotext', '-bbox-layout', pdf, '-'], capture_output=True, check=True).stdout.decode('utf-8')
     pags = []
-    for p in re.findall(r'<page[^>]*>(.*?)</page>', x, re.S):
-        ws = []
-        for li, l in enumerate(re.findall(r'<line[^>]*>(.*?)</line>', p, re.S)):
-            for a, b, c, e, t in re.findall(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>', l, re.S):
-                ws.append((float(a), float(b), float(c), float(e), html.unescape(t), li))
-        pags.append(ws)
+    for ancho, p in re.findall(r'<page width="([\d.]+)"[^>]*>(.*?)</page>', x, re.S):
+        lineas = []
+        for l in re.findall(r'<line[^>]*>(.*?)</line>', p, re.S):
+            ws = [(float(a), float(b), float(c), float(e), html.unescape(t)) for a, b, c, e, t in
+                  re.findall(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>', l, re.S)]
+            if ws:
+                lineas.append(ws)
+        pags.append([(*w, li) for li, ws in enumerate(por_columnas(lineas, float(ancho))) for w in ws])
     return pags
+
+
+def por_columnas(lineas, ancho):
+    """Las líneas en el orden en que se leen, columna por columna.
+
+    En el PDF de Affinity cada línea es un bloque aparte y Poppler las devuelve fila por fila, de una columna a la otra:
+    una cita que sigue en la línea de abajo quedaría cortada. Cada línea se une a la que tiene justo debajo en su misma
+    columna, y las cadenas se ordenan por columna y por altura."""
+    cajas = [(min(w[0] for w in ws), min(w[1] for w in ws), max(w[2] for w in ws), max(w[3] for w in ws)) for ws in lineas]
+    pares = []
+    for i, (x0, y0, x1, y1) in enumerate(cajas):
+        for j, (a0, b0, a1, b1) in enumerate(cajas):
+            salto = (b0 + b1) / 2 - (y0 + y1) / 2
+            comun = min(x1, a1) - max(x0, a0)
+            if i != j and (y1 - y0) * 0.6 < salto < (y1 - y0) * 1.9 and comun > 0.4 * min(x1 - x0, a1 - a0):
+                pares.append((abs(a0 - x0) > 60, salto, i, j))
+    sig, previa = {}, {}
+    for _, _, i, j in sorted(pares):
+        if i not in sig and j not in previa:
+            sig[i], previa[j] = j, i
+    cadenas = []
+    for i in range(len(lineas)):
+        if i not in previa:
+            cad, k = [], i
+            while k is not None:
+                cad.append(k)
+                k = sig.get(k)
+            cadenas.append(cad)
+    cadenas.sort(key=lambda cad: (int((cajas[cad[0]][0] + 20) / (ancho / 3)), cajas[cad[0]][1]))
+    return [lineas[k] for cad in cadenas for k in cad]
 
 
 def rectangulos(ws, i, j):
@@ -348,7 +381,7 @@ def main(entrada):
         a = '|'.join(re.escape(y) for y in sorted(anios, key=len, reverse=True))
         ini = nombre[0]
         pre = r'(?<!\w)(?:[A-ZÁÉÍÓÚÑ]\.(?:[ -]?[A-ZÁÉÍÓÚÑ]\.)* )?'
-        citas.append((anios, re.compile(f'{pre}[{ini.upper()}{ini.lower()}]{re.escape(nombre[1:])}(?:,? \\(|, )((?:{a})(?:, (?:{a}))*)(?![\\d/a-z-])')))
+        citas.append((anios, re.compile(f'{pre}[{ini.upper()}{ini.lower()}]{re.escape(nombre[1:]).replace(chr(92) + "-", chr(92) + "- ?")}(?:,? \\(|, )((?:{a})(?:, (?:{a}))*)(?![\\d/a-z-])')))
     d = open(entrada, 'rb').read()
     pdf = Pdf(d)
     pags = pdf.paginas()
@@ -455,9 +488,35 @@ def main(entrada):
     return salida
 
 
+def limpiar(entrada):
+    """Quita los enlaces sin texto debajo. Chrome los repite, corridos, cuando una nota con enlaces va en dos columnas."""
+    d = open(entrada, 'rb').read()
+    pdf = Pdf(d)
+    nuevos, quitados = {}, 0
+    for (n, dic, caja), ws in zip(pdf.paginas(), palabras(entrada)):
+        anotaciones = pdf.valor(dic[b'/Annots']) if b'/Annots' in dic else []
+        quedan = []
+        for ref in anotaciones:
+            a = pdf.valor(ref)
+            if a.get(b'/Subtype') == b'/Link' and b'/Rect' in a:
+                r = [float(v) for v in pdf.valor(a[b'/Rect'])]
+                x0, x1, y0, y1 = min(r[0], r[2]), max(r[0], r[2]), caja[3] - max(r[1], r[3]), caja[3] - min(r[1], r[3])
+                if x1 - x0 > 12 and not any(min(x1, w[2]) - max(x0, w[0]) > 2 and y0 < (w[1] + w[3]) / 2 < y1 for w in ws):
+                    quitados += 1
+                    continue
+            quedan.append(ref)
+        if len(quedan) < len(anotaciones):
+            nuevos[n] = escribir({**dic, b'/Annots': quedan})
+    if nuevos:
+        open(entrada, 'wb').write(pdf.agregar(nuevos))
+    print(f'Enlaces sin texto debajo quitados del PDF: {quitados}.')
+
+
 if __name__ == '__main__':
     if len(sys.argv) >= 3 and sys.argv[1] == '--crear-datos':
         crear_datos(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == '--limpiar':
+        limpiar(sys.argv[2])
     elif len(sys.argv) >= 2:
         main(sys.argv[1])
     else:

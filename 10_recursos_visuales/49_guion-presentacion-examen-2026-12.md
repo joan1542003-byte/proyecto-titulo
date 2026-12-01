@@ -117,7 +117,7 @@ A la izquierda está el Tag de la prueba. Es un llavero Bluetooth, de esos para 
 
 ### 20. Factibilidad en tres etapas
 
-¿Se puede hacer? Sí, en tres etapas, y cada una empieza solo si la anterior entrega evidencia. El prototipo académico ya existe y costó unos 111 000 pesos, más mi trabajo. Después viene un piloto en seis hogares con Relevo impreso. Costaría entre 10 100 y 12 150 pesos por hogar y podría postular al Fondart. Y al final viene el producto, con costos por cotizar.
+¿Se puede hacer? Sí, en tres etapas, y cada una empieza solo si la anterior entrega evidencia. El prototipo académico ya existe y costó unos 138 000 pesos, más mi trabajo. Después viene un piloto en seis hogares con Relevo impreso. Costaría entre 10 100 y 12 150 pesos por hogar y podría postular al Fondart. Y al final viene el producto, con costos por cotizar.
 
 #### Parte 4 · La prueba
 
@@ -264,7 +264,7 @@ Las tres personas son mayores de edad y participaron de forma voluntaria y sin p
 ### Factibilidad y lo que sigue
 
 **¿Cuánto costó y cómo se financia lo que sigue?**  
-El prototipo costó unos 111 000 pesos: el Tag, unos 11 000, y las herramientas de inteligencia artificial, unos 100 000. A eso se suma mi trabajo. El piloto costaría entre 10 100 y 12 150 pesos por hogar y podría postular a la línea de Investigación de Fondart Nacional. Para el producto están Semilla Inicia de Corfo y el Capital Semilla de Sercotec. *(Lámina 20 y memoria, capítulo 12.)*
+El prototipo costó unos 138 000 pesos: cuatro Tags, unos 38 000, y las herramientas de inteligencia artificial, unos 100 000. A eso se suma mi trabajo: 255 horas. Como soy estudiante, las valoré con el ingreso mínimo legal, unos 784 000 pesos; recién titulado serían unos 1 466 000. El piloto costaría entre 10 100 y 12 150 pesos por hogar y podría postular a la línea de Investigación de Fondart Nacional. Para el producto están Semilla Inicia de Corfo y el Capital Semilla de Sercotec. *(Lámina 20 y memoria, capítulo 12.)*
 
 ### Objetivos, método y cambios
 
@@ -278,6 +278,12 @@ Investigación a través del diseño: diseñar la aplicación y el objeto fue ta
 Durante la prueba agregué editar un relevo activo y callar el Tag con confirmación. Después, el rediseño de la aplicación incorporó nueve cambios que salieron de la prueba, como pasar de once pantallas iniciales a tres, con un primer relevo guiado. *(Respaldo: lámina 40.)*
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Cifras de la memoria final
+
+- **Qué cambió:** las respuestas usan el presupuesto de la memoria final: 138 000 pesos, cuatro Tags, 255 horas y 784 000 pesos de trabajo. El Word y el PDF para imprimir conservan las cifras anteriores: el guion vigente es el del documento 53.
+- **Cómo estaba antes:** decían 111 000 pesos y un Tag.
+- **Por qué:** la memoria final cambió el presupuesto (D-196).
 
 ### 2026-11-26 — El guion vigente pasa al documento 53
 

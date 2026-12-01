@@ -18,7 +18,7 @@ Este documento ayuda a preparar el examen de título. Reúne el perfil profesion
 
 Los capítulos, figuras y láminas son los de la memoria v8 y del documento 48 al 25 de noviembre de 2026. Si cambia la numeración, hay que revisar estas referencias.
 
-**El Seminario en breve.** El examen de Seminario fue el 20 de julio de 2026 (Figura 19 de la memoria). Su registro escrito tiene notas atribuidas a cada integrante, dos notas atribuidas a Sergio (Majluf, profesor del taller), una síntesis y una deliberación. Este documento usa solo las notas atribuidas. El resultado fue aprobado, con nota 5,0. La nota no está en `01_contexto_y_fuentes/feedback-e15.md`, que dice que no va en la memoria. Está en el registro normalizado y en la matriz de trazabilidad de `99_archivo/fuentes-locales/semestre-1/e15/`, que están en el repositorio aunque no en esta copia de trabajo. La deliberación vio como problema principal haber presentado un prototipo HTML como si fuera el producto, sin *wireframes*, maquetas ni flujos de usuario. Valoró que dos dispositivos se comunicaran por una base de datos. También registró dos énfasis: uno valoraba la base teórica y otro advertía que la teoría ocultaba el objeto. El registro no dice de quién era cada uno. El desafío para el semestre siguiente fue retroceder para planificar, separar flujos y construir representaciones intermedias. Las apreciaciones personales de ese registro no se usan aquí.
+**El Seminario en breve.** El examen de Seminario fue el 20 de julio de 2026 (Figura 20 de la memoria). Su registro escrito tiene notas atribuidas a cada integrante, dos notas atribuidas a Sergio (Majluf, profesor del taller), una síntesis y una deliberación. Este documento usa solo las notas atribuidas. El resultado fue aprobado, con nota 5,0. La nota no está en `01_contexto_y_fuentes/feedback-e15.md`, que dice que no va en la memoria. Está en el registro normalizado y en la matriz de trazabilidad de `99_archivo/fuentes-locales/semestre-1/e15/`, que están en el repositorio aunque no en esta copia de trabajo. La deliberación vio como problema principal haber presentado un prototipo HTML como si fuera el producto, sin *wireframes*, maquetas ni flujos de usuario. Valoró que dos dispositivos se comunicaran por una base de datos. También registró dos énfasis: uno valoraba la base teórica y otro advertía que la teoría ocultaba el objeto. El registro no dice de quién era cada uno. El desafío para el semestre siguiente fue retroceder para planificar, separar flujos y construir representaciones intermedias. Las apreciaciones personales de ese registro no se usan aquí.
 
 La matriz de incorporación (`08_memoria/matriz-incorporacion-feedback-e15.md`) refleja el estado al 30 de agosto. Varios puntos que figuran allí como pendientes hoy tienen respuesta. Por eso las tablas de abajo se contrastan con la memoria v8.
 
@@ -82,10 +82,10 @@ Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y 
 | --- | --- | --- | --- |
 | Acotar los problemas y priorizar un contexto viable (E15-03). | Resuelto. | Cap. 5: enunciado del problema y desafío. Cap. 10: alcance doméstico y personal. Cap. 12: “Seguridad y alcance”. Láminas 3 y 6. | El marco creció con la memoria prospectiva, la *calm technology* y la interacción tangible. Desde el 25 de noviembre suma el sentido de agencia. Hay que poder decir el problema en una frase. |
 | Definir la plataforma y justificar Android frente a iOS (E15-13). | Resuelto. | Cap. 12, “Tecnología”. Lámina 16 y respaldo 39. Respuesta en el guion. | La app es solo para Android y se instala como archivo, sin tienda. |
-| Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 31. Lámina 20. | No hay precio de venta. El costo del producto está por cotizar. La instalación es un archivo APK. |
-| Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 111 000 pesos. Piloto: entre 10 100 y 12 150 pesos por hogar. Sección “Financiamiento”. | Falta una lista de materiales de Relevo Home y Go. |
-| Definir el rol y el valor del diseñador (E15-16). | En parte. | Nota de la Tabla 2: unas 186 horas de trabajo. Cap. 10, “Uso de inteligencia artificial”. Anexo E, “Trabajo propio”. Cap. 14: aporte. | El cuerpo de la memoria declara la IA, pero lo que hizo el autor solo está en el anexo. El Anexo E dice que el autor no programa en Kotlin. |
-| Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 10: definición. Cap. 11, “Objeto”: medidas, cara que funciona como botón y tapa. Figuras 28, 29, 32 y 38. Lámina 19 y respaldo 46. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son estimadas. |
+| Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 32. Lámina 20. | No hay precio de venta. El costo del producto está por cotizar. La instalación es un archivo APK. |
+| Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 138 000 pesos, con cuatro Tags. Piloto: entre 10 100 y 12 150 pesos por hogar. Sección “Financiamiento”. | Falta una lista de materiales de Relevo Home y Go. |
+| Definir el rol y el valor del diseñador (E15-16). | En parte. | Cap. 12, “Fabricación, mantenimiento y costos” y Tabla 2: 255 horas de trabajo de diseño, unos 784 000 pesos valoradas como estudiante, y unos 1 466 000 recién titulado. Cap. 10, “Uso de inteligencia artificial”. Anexo E, “Trabajo propio”. Cap. 14: aporte. | El Anexo E dice que no había experiencia previa en Kotlin. |
+| Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 10: definición. Cap. 11, “Objeto”: medidas, cara que funciona como botón y tapa. Figuras 29, 30, 33 y 39. Lámina 19 y respaldo 46. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son estimadas. |
 | No usar “mediación” sin definirla (E15-01). | Resuelto. | La memoria ya no usa la palabra. *Phygital*, señal y Tag están en el glosario. Lámina 1. | En el Pase, las tres definiciones de la portada pasaron muy rápido. |
 | Justificar la modalidad: luz, señal visual o sonido (E15-10). | Resuelto como argumento. No se probó con personas. | Cap. 11, “Señal”. Cap. 4: el sonido frente a la *calm technology*. Tabla 1. Respaldo 38. | No se compararon modalidades con personas. El registro de decisiones dice que la luz se dejó también porque no era factible en el tiempo disponible (D-070). |
 | Mostrar la experiencia y no los lenguajes de programación (E15-14). | Resuelto en la presentación. | Láminas 15 a 17. Demostración en preparación (tarea 18, C). | En el Pase se pidió condensar la primera parte y dar más espacio a cómo funciona Relevo. |
@@ -93,7 +93,7 @@ Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y 
 | Mejorar la redacción, la ortografía y la factura visual (E15-20). | Avanzado. | v8: menos comas y figuras propias. Pauta escrita del Pase. | La pauta del Pase marca como escaso el registro visual del proceso. Quedan detalles de coherencia (vacío 8). |
 | Separar la función de la memoria y la de la presentación (E15-19). | Resuelto. | Documento 48: 26 láminas en cuatro partes. Guion aparte, documento 49. | En el Pase el formato se vio monótono y la presentación se pasó un minuto y medio. |
 | Empezar mostrando qué es Relevo y volver al objeto al final (E15-18). | En parte. | La memoria construye primero el problema, a propósito. En la presentación Relevo aparece en la lámina 15, cerca del minuto 7. | Es justo lo que pidió en el Seminario. El Pase pidió también condensar la primera parte. |
-| Corregir el cronograma para mostrar todo el semestre (E15-21). | Resuelto. | Figura 19: de marzo a noviembre. Respaldo 37. | Falta la línea de tiempo corta, del objeto del Seminario a Relevo, que pidió el Pase (tarea 18, B). |
+| Corregir el cronograma para mostrar todo el semestre (E15-21). | Resuelto. | Figura 20: de marzo a noviembre. Respaldo 37. | Falta la línea de tiempo corta, del objeto del Seminario a Relevo, que pidió el Pase (tarea 18, B). |
 
 ### Qué mirará (especulación)
 
@@ -110,13 +110,13 @@ Cada pregunta dice por qué es probable, dónde se responde y si el guion (docum
 
 **1. ¿Qué cambió desde el Seminario y qué hiciste con nuestras observaciones?** (Aarón Montoya y Sofía Suazo)
 - Por qué: fueron la comisión del Seminario.
-- Dónde: Figura 19 y respaldo 37. Las dos tablas de este documento.
+- Dónde: Figura 20 y respaldo 37. Las dos tablas de este documento.
 - En el guion: no.
 - Falta: una respuesta de un minuto y una lámina de respaldo con el antes y el después (vacío 2).
 
 **2. ¿Por qué la prueba usó un Tag comercial y no Relevo? ¿Qué falta para fabricarlo?**
 - Por qué: en el Seminario pidió explicar físicamente el objeto. Sus talleres terminan en un objeto funcional con PCB, carcasa y montaje.
-- Dónde: cap. 11, “Tag” y “Objeto propio”. D-178. Cap. 14, “Alcances y proyecciones”: validar la forma, el sonido y la ubicación. Figuras 29 y 38. Láminas 19 y 25, respaldo 46.
+- Dónde: cap. 11, “Tag” y “Objeto propio”. D-178. Cap. 14, “Alcances y proyecciones”: validar la forma, el sonido y la ubicación. Figuras 30 y 39. Láminas 19 y 25, respaldo 46.
 - En el guion: sí, “¿Por qué el objeto propio no está fabricado?”.
 - Falta: decir qué queda de verdad. Hay que medir la placa, imprimir la carcasa y probar que el botón calce.
 
@@ -140,13 +140,13 @@ Cada pregunta dice por qué es probable, dónde se responde y si el guion (docum
 
 **6. En el Seminario pregunté por el precio de venta y la instalación. ¿Cuánto costaría Relevo para una persona y cómo lo instala?**
 - Por qué: lo preguntó en el Seminario.
-- Dónde: cap. 12: Tabla 2, “Del prototipo al producto”, “Financiamiento” y Figura 31. Lámina 20.
+- Dónde: cap. 12: Tabla 2, “Del prototipo al producto”, “Financiamiento” y Figura 32. Lámina 20.
 - En el guion: en parte, “¿Cuánto costó y cómo se financia lo que sigue?”.
 - Falta: un rango de precio razonado, o decir por qué todavía no se puede fijar. Hoy la app se instala como archivo APK (vacío 7).
 
 **7. Advertí que una app funcional no basta si el objeto solo molesta. ¿Qué pasó con la molestia? ¿Por qué la señal dura unos 30 segundos si casi todos preferían 15 o menos?**
 - Por qué: lo advirtió en el Seminario y trabaja con sonido.
-- Dónde: cap. 7, Figura 11: 41 de 53 personas preferían 15 segundos o menos. Cap. 13: Tabla 3, “Segunda persona”, “Sonido” y “Objeto frente a notificación”. Tabla 4: el pitido molestó a otros en 2 de 21 respuestas. Cap. 14. Láminas 22 a 24.
+- Dónde: cap. 7, Figura 11: 41 de 53 personas preferían 15 segundos o menos. Cap. 13: Tabla 3, “La diferencia entre los soportes estuvo en notar la señal” y “El sonido que ayuda es también el que incomoda”. Anexo I, I.8: segunda persona. Tabla 4: el pitido molestó a otros en 2 de 21 respuestas. Cap. 14. Láminas 22 a 24.
 - En el guion: sí, “¿El sonido molestó?”, pero sin la duración.
 - Falta: unir los datos. La mayoría calló la señal antes de que terminara. Una señal más breve podría bastar y queda por probar (cap. 13).
 
@@ -174,16 +174,16 @@ Cada punto sale de las notas atribuidas a Sofía Suazo en `feedback-e15.md` y en
 | Justificar con evidencia la elección del hogar (E15-02). | Resuelto. | Encuesta: 44 de 47 personas estaban en casa (Figura 10). Entrevistas, cap. 7. Lámina 10. | Es lo que las personas recuerdan de la última vez. La encuesta no es representativa, y el guion ya lo reconoce. |
 | Mostrar quiénes fueron consultados, sus características y cómo incidieron (E15-05). | Casi resuelto. | Cap. 7: ocho entrevistas de 19 a 27 años, 53 respuestas de 19 a 30, método Framework y tipos ideales. Cap. 9: cada criterio cita su fuente. Anexos A, B y D. | Las tres personas de la prueba solo se describen como mayores de edad, voluntarias y sin pago. Las entrevistas comentaron una propuesta anterior. |
 | Evaluar si la higiene del sueño corresponde al contexto elegido. | Sin abordar como tema. | Aparece de forma indirecta. Cap. 7: una persona siguió en Instagram al acostarse. Cap. 13: la tercera persona oía la señal desde la cama. Tabla 4: “Excluir horas del día”. | Ninguna frase dice si el sueño queda dentro o fuera del alcance. |
-| Investigar el contexto de producto y el mercado, no solo el académico (E15-06). | Resuelto para el producto. Débil para el mercado. | Cap. 8: familias de herramientas, dos memorias chilenas, patentes y mapa de la Figura 14. Anexo C. | La memoria no usa la palabra mercado. No da precios de productos comparables ni una medida de éxito como producto. |
+| Investigar el contexto de producto y el mercado, no solo el académico (E15-06). | Resuelto para el producto. Débil para el mercado. | Cap. 8: familias de herramientas, dos memorias chilenas, patentes y mapas de las Figuras 14 y 17. Anexo C. | La memoria no usa la palabra mercado. No da precios de productos comparables ni una medida de éxito como producto. |
 | Responder qué, cómo, cuándo y por qué (E15-17). | Resuelto. | Cap. 10, “Definición y alcance”. Cap. 11, “Funcionamiento” y “Recorrido”. Lámina 15. | Nada relevante. |
-| Aclarar cómo funciona la aplicación (E15-09). | Resuelto. | Figuras 20 a 23 y 30. Anexos F y G. Láminas 15 a 17 y respaldo 39. | Verla funcionar convence más. La demostración depende del Bluetooth, la pila y el ruido de la sala. |
+| Aclarar cómo funciona la aplicación (E15-09). | Resuelto. | Figuras 21 a 24 y 31. Anexos F y G. Láminas 15 a 17 y respaldo 39. | Verla funcionar convence más. La demostración depende del Bluetooth, la pila y el ruido de la sala. |
 | Precisar que una aplicación detecta otra aplicación y que no es el teléfono el que detecta (E15-09). | Resuelto. | Cap. 12: un permiso que la persona concede en los ajustes. Anexo G, “Conteo del tiempo”. | Nada relevante. |
-| Separar el flujo técnico, el recorrido de usuario y el flujo de diseño (E15-08). | Resuelto. | Recorrido (Figura 20), flujo de la app (21), estados (22) y sistema (30). Método y proceso (18 y 19). Tabla 1. Láminas 15 y 16. | El flujo de las decisiones está repartido. El Pase pidió mostrar de dónde salen los criterios (tarea 18, B). |
-| Dibujar entradas, salidas y escenarios antes de implementar, incluso si la persona ignora o apaga el estímulo (E15-09). | Resuelto. | Figura 22: seis estados. Anexo F. Anexo G: si la salida no responde, el teléfono vibra y avisa; si se quita el permiso, el conteo se pausa. | Conviene contar el camino alternativo sin mirar el anexo. |
+| Separar el flujo técnico, el recorrido de usuario y el flujo de diseño (E15-08). | Resuelto. | Recorrido (Figura 21), flujo de la app (22), estados (23) y sistema (31). Método y proceso (19 y 20). Tabla 1. Láminas 15 y 16. | El flujo de las decisiones está repartido. El Pase pidió mostrar de dónde salen los criterios (tarea 18, B). |
+| Dibujar entradas, salidas y escenarios antes de implementar, incluso si la persona ignora o apaga el estímulo (E15-09). | Resuelto. | Figura 23: seis estados. Anexo F. Anexo G: si la salida no responde, el teléfono vibra y avisa; si se quita el permiso, el conteo se pausa. | Conviene contar el camino alternativo sin mirar el anexo. |
 | Profundizar por qué no gamificar. No todo lo lúdico es punitivo (E15-12). | En parte. | Criterio 4: las respuestas no se califican (Silverman y Barasch, 2023). Cap. 8: la función con rachas y recompensas de Betterfly subió un 6,4 % los usuarios activos semanales, frente a una meta del 20 %. Cap. 7: rechazo a rachas y comparaciones, y el sudoku como uso dirigido. Glosario. | La memoria define la gamificación como rachas, puntos y premios. No distingue el juego de la evaluación del cumplimiento, que fue lo que se pidió. |
 | Justificar cada modalidad sensorial sin usar “simple” como argumento (E15-10). | Resuelto como argumento. | Cap. 11, “Señal”: alcanzar a quien mira una pantalla, y la urgencia y la ubicación del sonido. Tabla 1. | No se probó con personas. La Tabla 1 descarta la vibración, pero el texto no explica por qué. |
 | Considerar la accesibilidad y comparar luz, sonido y vibración (E15-11). | En parte. | Cap. 11, “Accesibilidad”: letra grande, temas, contraste, color con palabra e ícono y prueba de daltonismo. Para quien no oye, la salida en el teléfono avisa en la pantalla. | No se probó. La placa del Tag solo ofrece su pitido como señal probada. Sumar luz o vibración a Relevo exige electrónica propia. |
-| Mostrar una maqueta o un video en la presentación (E15-22). | En parte. | Lámina 17: pantallas. Figuras 21 y 32. Demostración en vivo en preparación. | No hay un video de respaldo con un ciclo real. |
+| Mostrar una maqueta o un video en la presentación (E15-22). | En parte. | Lámina 17: pantallas. Figuras 22 y 33. Demostración en vivo en preparación. | No hay un video de respaldo con un ciclo real. |
 
 ### Qué mirará (especulación)
 
@@ -203,7 +203,7 @@ Cada punto sale de las notas atribuidas a Sofía Suazo en `feedback-e15.md` y en
 
 **9. En el Seminario pregunté por la higiene del sueño. ¿Qué pasa de noche?**
 - Por qué: lo preguntó en el Seminario, y la prueba mostró el caso de la cama.
-- Dónde: cap. 7, el relato de Instagram al acostarse. Cap. 13, “Tercera persona”. Tabla 4, “Excluir horas del día”. Cap. 12, “Seguridad y alcance”.
+- Dónde: cap. 7, “No siempre es un olvido”. Cap. 13, “Empezar dependió del momento más que de la señal”, y Anexo I, I.8: tercera persona. Tabla 4, “Excluir horas del día”. Cap. 12, “Seguridad y alcance”.
 - En el guion: no.
 - Falta: que el autor decida y diga en una frase si el sueño queda fuera del alcance y cómo lo cuida el diseño (vacío 6).
 
@@ -221,13 +221,13 @@ Cada punto sale de las notas atribuidas a Sofía Suazo en `feedback-e15.md` y en
 
 **12. Muéstrame por separado el flujo técnico y el del usuario. ¿Qué pasa si la persona ignora la señal, quita el permiso o apaga el Bluetooth?**
 - Por qué: lo pidió en el Seminario. Enseña lógica y estados en Pensamiento computacional.
-- Dónde: Figuras 20, 21, 22 y 30. Anexos F y G. Láminas 15 y 16, respaldo 39.
+- Dónde: Figuras 21, 22, 23 y 31. Anexos F y G. Láminas 15 y 16, respaldo 39.
 - En el guion: en parte. La lámina 16 explica el sistema, pero no los caminos alternativos.
 - Falta: contar dos caminos alternativos con el diagrama de estados a la vista, y tener la demostración con respaldo (vacío 9).
 
 **13. ¿Por qué un objeto y no la ubicación del teléfono, o una notificación que nombre el lugar?**
 - Por qué: *especulación*. Su portafolio incluye una experiencia de realidad aumentada geolocalizada.
-- Dónde: cap. 3 y 8: con Place-Its hubo que volver a colgar cerca de uno de cada cinco recordatorios. Cap. 11, “Justificación del objeto”. Cap. 13, “Objeto frente a notificación”. Cap. 14: no se puede afirmar que el lugar sea lo que ayuda, y el protocolo de 21 días lo compararía. Láminas 12, 23 y 24.
+- Dónde: cap. 3 y 8: con Place-Its hubo que volver a colgar cerca de uno de cada cinco recordatorios. Cap. 11, “Justificación del objeto”. Cap. 13, “La diferencia entre los soportes estuvo en notar la señal”. Cap. 14: no se puede afirmar que el lugar sea lo que ayuda, y el protocolo de 21 días lo compararía. Láminas 12, 23 y 24.
 - En el guion: en parte, “¿Por qué un objeto y no solo una notificación?”.
 - Falta: decir sin rodeos que el lugar no se probó por separado y cómo se probaría. Tener también una respuesta sobre Relevo Go (vacío 8).
 
@@ -247,7 +247,7 @@ Cada punto sale de las notas atribuidas a Sofía Suazo en `feedback-e15.md` y en
 
 **15. Si el fenómeno es una pérdida del sentido de agencia, ¿por qué la prueba mide el recuerdo? ¿Respondiste la pregunta o la hipótesis?** (cualquier integrante)
 - Por qué: la formulación pesa un 20 % de la rúbrica y el sentido de agencia entró a la memoria el 25 de noviembre (D-191). La pauta del Pase anota una tensión menor: la evaluación es formativa, y eso no equivale a corroborar.
-- Dónde: cap. 2 y 5: el fenómeno. Cap. 10: “La tensión en la decisión”, la pregunta, la hipótesis y sus supuestos. Relevo actúa cuando la intención debería volver, y la decisión queda en la persona. Cap. 13, “Cierre de la prueba”: ninguna se sintió obligada. Cap. 14. Glosario: sensación y juicio de agencia. Lámina 24.
+- Dónde: cap. 2 y 5: el fenómeno. Cap. 10: “La tensión en la decisión”, la pregunta, la hipótesis y sus supuestos. Relevo actúa cuando la intención debería volver, y la decisión queda en la persona. Cap. 13, “Empezar dependió del momento más que de la señal”: ninguna se sintió obligada. Cap. 14. Glosario: sensación y juicio de agencia. Lámina 24.
 - En el guion: sí para la pregunta, “¿El proyecto respondió la pregunta o la hipótesis?”. No para la agencia.
 - Falta: dos frases que unan la agencia, el recuerdo y la decisión.
 
@@ -328,6 +328,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/senal-luz-sonido-y-vibracion.md`, `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md` y `06_desarrollo_y_factibilidad/app-android/como-funciona-relevo-2026-11-06.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-01 — Referencias a la memoria final
+
+- **Qué cambió:** las remisiones usan los números de figura, los títulos del capítulo 13 y el presupuesto de la memoria final, y la pregunta sobre el rol y el valor del diseñador remite al costo del trabajo de diseño.
+- **Cómo estaba antes:** remitían a la versión del 25 de noviembre.
+- **Por qué:** la memoria final sumó una figura, reorganizó los hallazgos y amplió el presupuesto (D-196).
 
 ### 2026-11-25 — Vacíos resueltos en la memoria
 
