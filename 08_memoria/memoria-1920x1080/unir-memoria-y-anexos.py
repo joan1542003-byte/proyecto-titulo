@@ -14,6 +14,7 @@ Necesita pypdf y Pillow (están en el Python del sistema) y pdftotext (Poppler).
 import html, io, os, re, subprocess, sys, tempfile
 from pypdf import PdfReader, PdfWriter
 from pypdf.annotations import Link
+from pypdf.generic import ArrayObject, NameObject, NumberObject
 from PIL import Image
 
 CAPITULOS = [('Portada', 1), ('Agradecimientos', 2), ('Resumen', 3), ('Abstract', 4), ('Índice', 5),
@@ -101,8 +102,16 @@ def unir(memoria, anexos, salida):
         if i == 76:      # la página «Anexos» de la memoria: cada letra lleva a su anexo
             for (x0, y0, x1, y1, t) in ws:
                 if t in dest and (y1 - y0) > 20: enlace(i, x0, y0, x1, y1, H, t)
+    # pypdf escribe el destino de esos enlaces como un número de página; la norma PDF pide la referencia a la página,
+    # y Acrobat la necesita.
+    for page in w.pages:
+        for a in page.get('/Annots') or []:
+            o = a.get_object()
+            d = o.get('/Dest')
+            if o.get('/Subtype') == '/Link' and isinstance(d, ArrayObject) and d and isinstance(d[0], NumberObject):
+                o[NameObject('/Dest')] = ArrayObject([w.pages[int(d[0])].indirect_reference] + list(d[1:]))
     w.add_metadata({k: v for k, v in (PdfReader(memoria).metadata or {}).items()})
-    w.add_metadata({'/Title': 'Relevo · Memoria de título y anexos'})
+    w.add_metadata({'/Title': 'Relevo · Memoria de título y anexos', '/Author': 'Johan Maximiliano Yantén Acevedo'})
     w.page_mode = '/UseOutlines'
     w.compress_identical_objects(remove_identicals=True, remove_orphans=True)
     with open(salida, 'wb') as f: w.write(f)

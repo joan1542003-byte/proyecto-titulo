@@ -41,11 +41,17 @@ La prueba y la revisión con los profesores del 28 de octubre de 2026 dejaron un
 | La primera vez es larga: tiene once pantallas. | 6 | La primera vez se reduce a tres pantallas y un primer relevo guiado; el perfil se ofrece después. |
 | Un límite de 45 minutos resultó largo. | 3 | Un límite breve al empezar, de 15 minutos, y una pregunta en Inicio, después de tres señales, sobre si el tiempo quedó bien. |
 | De noche, la señal se oye desde la cama y no lleva a levantarse. | 5 | Horas sin sonar: en el horario que define la persona, Relevo no cuenta, no suena y no se activa solo. |
-| La respuesta fue “La dejé para después” en 9 de 21 señales. | 4 | Al responderla, la app pregunta si la deja lista; si sí, Inicio la ofrece con “Activar ahora”. |
+| En 9 de 21 respuestas con el Tag se eligió “La dejé para después”. | 4 | Al elegir esa respuesta, la app pregunta si la persona deja la actividad lista; si dice que sí, Inicio la ofrece con “Activar ahora”. |
 
 *Nota.* Elaboración propia a partir del capítulo 13 de la memoria. Los cambios llegaron con el rediseño de la app, entre el 5 y el 9 de noviembre de 2026, al cierre de la prueba en los hogares, que terminó el 8 de noviembre. Siguen en la versión más reciente de la app.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Base de “La dejé para después”
+
+- **Qué cambió:** la fila dice “en 9 de 21 respuestas con el Tag”, como la Tabla 4 de la memoria, y aclara qué deja lista la app.
+- **Cómo estaba antes:** decía “en 9 de 21 señales”, y “la deja lista” no dejaba claro si se refería a la respuesta o a la actividad.
+- **Por qué:** la base son las respuestas con el Tag, no las señales: el Tag sonó 23 veces.
 
 ### 2026-12-02 — Fechas y criterio de la Tabla D2
 

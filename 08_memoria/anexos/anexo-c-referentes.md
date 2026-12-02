@@ -137,6 +137,8 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Funcionamiento.** Restringe sin conectarse con el teléfono.
 
+**Evidencia.** No se encontró una evaluación independiente de kSafe.
+
 **Aporte a Relevo.** Es difícil de revertir. Alejar o silenciar el teléfono, como contaron las entrevistas, es más reversible y no cuesta nada.
 
 ### Focusaur
@@ -176,6 +178,8 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 **Descripción.** Un prototipo de investigación de recordatorios para el hogar.
 
 **Funcionamiento.** Explora recordatorios que no reclaman la atención y que, según sus autores, convienen a intenciones que no exigen actuar de inmediato (Zekveld et al., 2017).
+
+**Evidencia.** Tres personas lo tuvieron en su casa durante ocho días y lo usaron para cosas simples que no dependían de una hora exacta. Dos valoraron poder ignorarlo en el momento, porque volvía a avisar más tarde (Zekveld et al., 2017).
 
 **Aporte a Relevo.** Un recordatorio puede vivir en la casa sin exigir una respuesta inmediata. No trata el ocio digital.
 
@@ -220,6 +224,12 @@ Estas patentes impiden presentar como nuevo el concepto amplio de recordatorios,
 **Oportunidad.** El mercado responde de tres maneras: bloquear con una llave física, interrumpir dentro del teléfono o recordar mediante objetos, lugares o señales ambientales. Queda abierta una pregunta de diseño: si una intención de la persona puede quedar asociada al lugar donde empieza y volver con una señal breve mientras la sesión de ocio digital sigue, con la decisión en sus manos. Relevo no se presenta como inédito: la memoria evalúa si esa combinación aporta algo frente a una notificación en el teléfono.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Evidencia de kSafe y Wobble
+
+- **Qué cambió:** las fichas de kSafe y Wobble suman su campo de evidencia.
+- **Cómo estaba antes:** eran las dos únicas fichas sin ese campo.
+- **Por qué:** cada ficha tiene los mismos campos. De kSafe no se encontró una evaluación independiente; la de Wobble es el estudio de sus autores, el mismo que cita la memoria.
 
 ### 2026-12-02 — Título del registro de cambios
 

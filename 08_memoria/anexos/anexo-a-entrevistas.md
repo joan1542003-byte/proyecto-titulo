@@ -86,7 +86,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 
 **2.** Acostarse a ver videos, jugar en el computador o estar con su pareja. Al preguntarle qué videos la desconectan, mencionó los de humor.
 
-**3.** Durante la entrevista se puso a ver memes en Instagram al acostarse.
+**3.** Se puso a ver memes en Instagram al acostarse.
 
 **4.** Se sintió tranquila hasta que tuvo sueño. Al repreguntarle si siguió en el teléfono, reconoció que era momento de dormir y, aunque tenía mucho sueño, siguió frente a la pantalla.
 
@@ -170,7 +170,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 
 **2.** Ordenar su pieza, peinar sus muñecas y estar con el celular. Sobre sus muñecas, las asoció con la calma.
 
-**3.** Durante la entrevista veía TikTok, específicamente videos de God of War.
+**3.** Veía TikTok, específicamente videos de God of War.
 
 **4.** Entretenida.
 
@@ -254,7 +254,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 
 **2.** Estar en el computador, jugar, escuchar música, leer o dormir.
 
-**3.** Durante la entrevista estaba mirando Instagram y consumía lo primero que aparecía en el *feed*.
+**3.** Estaba mirando Instagram y consumía lo primero que aparecía en el *feed*.
 
 **4.** Tranquilidad, entendida como relajarse porque no tenía algo que hacer.
 
@@ -270,7 +270,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 
 **10.** Haber terminado sus deberes y poder avanzar en actividades deseadas, como completar un juego, una lectura o un dibujo.
 
-**11.** En lugar de responder, pregunta si las personas tienen hoy más o menos tiempo libre que antes. Se registra como respuesta no contestada.
+**11.** En lugar de responder, pregunta si las personas tienen hoy más o menos tiempo libre que antes. Se registra como pregunta no contestada.
 
 **12.** Cuando juega en el computador o lee, el celular puede permanecer cerca sin que siempre lo mire. Si tiene tareas, lo silencia o guarda para no abrir Instagram sin advertirlo.
 
@@ -401,7 +401,7 @@ Antes de comparar entre personas, cada entrevista se leyó como un caso completo
 | Persona 4 | Uso dirigido, uso de continuidad, intención clara, recuerdo débil, cierre positivo, ocio medido por su productividad, separación física, ajuste digital, aceptación con condiciones y señal breve | Alta |
 | Persona 5 | Uso de continuidad, alternativa valorada, recuerdo débil, cierre mixto o negativo, ocio medido por su productividad, teléfono cerca, separación física, estrategia frágil, aceptación con condiciones, señal breve y dificultad para separar el teléfono | Alta para la valoración mixta y la estrategia frágil; media para la intención desplazada, porque no nombra una meta concreta durante el episodio |
 | Persona 6 | Uso relacional, uso de continuidad, intención clara, recuerdo claro, cierre positivo, alternativa valorada, sin necesidad de intervenir y aceptación con condiciones | Alta |
-| Persona 7 | Uso dirigido, intención clara, recuerdo claro, sin obligaciones pendientes, autonomía del ocio, cierre positivo, separación física, ajuste digital, sin necesidad de intervenir y aceptación con condiciones | Alta para el episodio; media para otros contextos apenas mencionados |
+| Persona 7 | Uso dirigido, intención clara, recuerdo claro, sin obligaciones pendientes, autonomía del ocio, cierre positivo, separación física, ajuste digital, estrategia frágil, sin necesidad de intervenir y aceptación con condiciones | Alta para el episodio; media para otros contextos apenas mencionados |
 | Persona 8 | Uso de continuidad, recuerdo débil, cierre positivo, sin obligaciones pendientes, autonomía del ocio, alternativa valorada, ajuste digital, aceptación con condiciones, señal breve y dificultad para separar el teléfono | Alta para la ausencia de malestar; media para la necesidad futura del objeto |
 
 *Nota.* Elaboración propia.
@@ -409,7 +409,7 @@ Antes de comparar entre personas, cada entrevista se leyó como un caso completo
 Leídos juntos, los ocho casos dejan cuatro hallazgos:
 
 1. El *feed* continuo aparece con pérdida de la noción del tiempo, dificultad para narrar o un cierre mixto, pero no siempre con malestar.
-2. Las actividades digitales dirigidas o relacionales pueden recordarse, descansar y coincidir con la intención.
+2. Las actividades digitales dirigidas o relacionales pueden recordarse, servir de descanso y coincidir con la intención.
 3. El conflicto que importa ocurre cuando la persona reconoce una intención y aun así no la lleva a la acción.
 4. La aceptación del objeto depende de que sea selectivo, simple, tranquilo y sin castigo.
 
@@ -505,6 +505,12 @@ La Tabla A6 resume en qué se diferencian y qué debe hacer Relevo en cada caso.
 *Nota.* Elaboración propia.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Detalles de la revisión final
+
+- **Qué cambió:** la respuesta 3 de las Personas 2, 5 y 8 ya no empieza con “Durante la entrevista”; la Persona 7 suma el código “estrategia frágil” en la Tabla A4; “pregunta no contestada” y “servir de descanso”.
+- **Cómo estaba antes:** esas respuestas decían que el episodio ocurrió durante la entrevista, que fue presencial; la Tabla A3 asignaba la estrategia frágil a la Persona 7, pero su fila de la Tabla A4 no la tenía.
+- **Por qué:** la última revisión antes de la entrega. La Persona 7 dice que alejar el teléfono “no es una rutina fija” (pregunta 12).
 
 ### 2026-12-02 — Título del registro de cambios
 

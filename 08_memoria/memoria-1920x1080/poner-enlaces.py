@@ -454,7 +454,10 @@ def main(entrada):
         # 3. Índices: cada fila lleva a su página.
         arriba = ' '.join(w[4] for w in sorted([w for w in ws if w[3] < caja[3] * 0.06], key=lambda w: w[0]))
         if re.search(r'Índice(?: de tablas y figuras)?$', arriba):
-            nums = [w for w in ws if w[4].isdigit() and 0 < int(w[4]) <= len(pags) and w[1] > caja[3] * 0.07 and w[3] < caja[3] * 0.95]
+            etiquetas = [v for v in ws if v[4] in ('Tabla', 'Figura')]
+            # El número de «Figura 7» es parte de la etiqueta, no la página: no se enlaza.
+            nums = [w for w in ws if w[4].isdigit() and 0 < int(w[4]) <= len(pags) and w[1] > caja[3] * 0.07 and w[3] < caja[3] * 0.95
+                    and not any(0 <= w[0] - v[2] < 30 and abs(v[1] - w[1]) < 3 for v in etiquetas)]
             col = {}
             for w in nums:
                 col.setdefault(round(w[2] / 12), []).append(w)
@@ -462,6 +465,10 @@ def main(entrada):
                 fila = [v for v in ws if abs((v[1] + v[3]) / 2 - (w[1] + w[3]) / 2) < (w[3] - w[1]) * 0.75 and v[2] <= w[2]]
                 tope = max([v[2] for v in fila if v in nums and v[2] < w[0] - 60 and round(v[2] / 12) in {c for c, g in col.items() if len(g) >= 4}], default=0)
                 fila = [v for v in fila if v[0] >= tope] + [w]
+                # Si la fila empieza con «Tabla» o «Figura», el enlace parte ahí y no toma un título de la otra columna.
+                propias = [v[0] for v in fila if v in etiquetas]
+                if propias:
+                    fila = [v for v in fila if v[0] >= max(propias)]
                 enlaces.append(([[min(v[0] for v in fila), min(v[1] for v in fila), w[2], max(v[3] for v in fila)]], (int(w[4]) - 1, None)))
                 cuenta['índices'] += 1
         if not enlaces:

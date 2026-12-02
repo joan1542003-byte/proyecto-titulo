@@ -10,7 +10,7 @@ Se usaron tres herramientas, en este orden:
 - **Codex**, de OpenAI, desde marzo de 2026: también ayudó a programar los primeros prototipos de la app, además de las piezas web, y revisó la redacción de los textos.
 - **Claude Code**, de Anthropic, desde fines de septiembre de 2026: desarrolló la app a partir de prototipos, bocetos y *wireframes* propios, hechos a mano y en Figma, y ayudó a ordenar el proceso del proyecto.
 
-Claude ayudó, además, a modelar el objeto en 3D a partir de bocetos propios, y las herramientas apoyaron la revisión de la redacción y la verificación de citas.
+Claude Code ayudó, además, a modelar el objeto en 3D a partir de bocetos propios, y las herramientas apoyaron la revisión de la redacción y la verificación de citas.
 
 ## E.2 Tareas apoyadas
 
@@ -27,6 +27,12 @@ Ayudaron en cinco tareas:
 Son trabajo propio la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, la elección y la adaptación de los íconos, los prototipos y los *wireframes* en Figma, a partir de bocetos propios; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Claude Code
+
+- **Qué cambió:** el modelado 3D se atribuye a Claude Code.
+- **Cómo estaba antes:** decía “Claude”, aunque la herramienta declarada es Claude Code.
+- **Por qué:** el objeto se modeló con los scripts de `06_desarrollo_y_factibilidad/testigo-impresion-3d`, escritos con Claude Code; la memoria dice lo mismo.
 
 ### 2026-12-02 — Título del registro de cambios
 

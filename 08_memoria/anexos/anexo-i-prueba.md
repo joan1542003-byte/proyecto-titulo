@@ -71,7 +71,7 @@ La persona prepara relevos cuando tengan sentido para ella: se sugieren al menos
 **Reglas de decisión.** Con tres personas, la lectura es cualitativa: la propuesta se mantiene si la señal se relaciona con la intención y la persona entiende sus opciones, y se modifica si falla una parte específica. Para la etapa comparativa, con seis personas, el protocolo fija estos umbrales:
 
 - **Sesión inicial.** Continuar si al menos cinco de seis completan la asociación, sin fallos críticos; modificar y repetir si la completan tres o cuatro, o si se repite una confusión en la señal, la explicación, el lugar o el primer paso, y detener la configuración si la completan dos o menos después de una corrección.
-- **Tres semanas.** Mantener la configuración situada si A iguala o supera a C en señales con “Sí” a la primera pregunta, supera a B en más de la mitad de las personas y no aumenta la carga ni la molestia; modificar la relación física si los resultados son mixtos o si el lugar ayuda solo con algunas actividades, y detener la configuración física probada si C iguala o supera a A con menos esfuerzo, o si B da lo mismo que A. Eso obligaría a reformular la relación *phygital*, sin probar que todo soporte físico carece de valor.
+- **Tres semanas.** Mantener la configuración situada si A iguala o supera a C en señales en que la persona supo qué quería hacer antes de leerlo en la pantalla, supera a B en más de la mitad de las personas y no aumenta la carga ni la molestia; modificar la relación física si los resultados son mixtos o si el lugar ayuda solo con algunas actividades, y detener la configuración física probada si C iguala o supera a A con menos esfuerzo, o si B da lo mismo que A. Eso obligaría a reformular la relación *phygital*, sin probar que todo soporte físico carece de valor.
 
 Cualquier cambio de umbral se registra antes de ver los resultados.
 
@@ -116,9 +116,9 @@ Es el texto que la persona leyó en la app antes de empezar, vigente desde el 6 
 
 > **Hasta cuándo.** Puedes borrar tus datos desde Perfil, en Tus datos, o escribiendo al correo del investigador con tu código. Si no lo haces antes, los borramos a más tardar el 30 de diciembre de 2026.
 
-*Nota.* Texto de la pantalla de consentimiento de la app durante la prueba. Donde la app da el correo del investigador, aquí se omite. Después de la prueba, ya sin los 21 días, la app usa un consentimiento actualizado que registra los mismos datos.
+*Nota.* Texto de la pantalla de consentimiento de la app durante la prueba. Donde la app da el correo del investigador, aquí se omite. Durante la etapa con el teléfono, la app pasó a un consentimiento actualizado, ya sin los 21 días, que registra los mismos datos.
 
-Las tres personas aceptaron el consentimiento en la app antes de su primer relevo, y la app guardó cada aceptación con el código de la persona. Al pasar a la etapa con el teléfono, la app mostró el consentimiento actualizado y las tres lo aceptaron (Tabla I4).
+Las tres personas aceptaron el consentimiento en la app antes de su primer relevo, y la app guardó cada aceptación con el código de la persona. En la etapa con el teléfono, la app mostró el consentimiento actualizado y las tres lo aceptaron (Tabla I4).
 
 **Tabla I4**
 
@@ -305,9 +305,15 @@ En la entrevista, las tres contaron que sabían qué querían hacer al sonar, y 
 - **Segunda persona.** Usó Relevo para tocar guitarra, con un límite de 45 minutos, y después de 35, en Instagram, YouTube o Reddit. Dejó el Tag junto a ella a propósito: “si lo dejaba en otro lado iba a apagarlo y volver al celu”. Con el objeto miraba hacia la guitarra al sonar; con el teléfono, en cambio, “veia el aviso, decia ya voy y seguia viendo el video”. Por eso dice que le ayudó más el objeto, pero el pitido terminó molestándole: le preocupaba despertar a quien vivía con ella, que preguntó qué sonaba. Bajó su límite porque el aviso llegaba cuando ya estaba “muy pegado”, y después de que un relevo dejó de contar confió menos en dejarlo andando sin revisar. Preferiría que sonara el teléfono, y al objeto le cambiaría el sonido por uno más suave.
 - **Tercera persona.** Usó Relevo para dibujar en su croquera, con el Tag en el escritorio y un límite de 25 minutos en TikTok. Empezó dos de siete veces con el Tag y la mayoría de las veces la dejó para después; de noche oía la señal desde la cama y no se levantaba. Cuando ya estaba en el escritorio, la señal le sirvió y dibujó; cuando estaba en la cama, siguió en TikTok, con el Tag o con el teléfono: “si ya estaba en la cama le ponia despues y casi siempre quedaba ahi”. Con el teléfono le era más fácil seguir en la aplicación, pero no notó mucha diferencia, porque al final dependía de las ganas de dibujar. Con el tiempo lo usó menos —“a veces ni me acordaba de la app”—, y una vez le sonó en la micro, lejos del Tag, donde no le servía. Preferiría que sonara el teléfono.
 
-En las tres, empezar dependió de las ganas, la hora y el lugar donde estaban, y ninguna habló de obligación ni de culpa. De los seis fallos críticos del protocolo solo apareció uno, en grado leve: la incomodidad frente a otras personas por el sonido.
+En las tres, empezar dependió de las ganas, la hora y el lugar donde estaban, y ninguna habló de obligación ni de culpa. De los seis fallos críticos del protocolo solo apareció uno, en grado leve: que lo que quiere hacer quede a la vista de otras personas.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Consentimiento, umbral y fallos críticos
+
+- **Qué cambió:** el umbral de tres semanas nombra la pregunta que cuenta; el consentimiento actualizado llega durante la etapa con el teléfono; el fallo crítico que apareció se nombra como en la lista del protocolo.
+- **Cómo estaba antes:** el umbral decía “la primera pregunta”, que en la etapa con el teléfono era otra; la nota decía que el consentimiento actualizado era de después de la prueba, aunque la Tabla I4 muestra que se aceptó en la etapa con el teléfono, y el fallo se describía como “la incomodidad frente a otras personas por el sonido”, que no está en la lista.
+- **Por qué:** la última revisión antes de la entrega. El Anexo G fecha la actualización del consentimiento el 4 de noviembre, dentro de la etapa con el teléfono.
 
 ### 2026-12-02 — Cita del UMUX-Lite
 

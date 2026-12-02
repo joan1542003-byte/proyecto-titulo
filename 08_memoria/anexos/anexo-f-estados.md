@@ -66,7 +66,7 @@ Con esas reglas, los 35 estados se agrupan por fase, de la configuración al cie
 
 *Nota.* Elaboración propia, agosto de 2026.
 
-La ruta principal pasa por nueve estados: sin configurar, revisión, elegir y confirmar el objeto, probar el lugar, listo para armar, armado, armado en espera, señal activa y cierre. Los demás no son una segunda experiencia: muestran las bifurcaciones que hacen el sistema comprensible y recuperable. En total hay cinco tipos de ruta —la principal, la validación previa, la salida voluntaria, el fallo técnico y el estado límite—, y la Figura F3 los recorre en *wireframes*.
+La ruta principal pasa por nueve estados: sin configurar, revisión, elegir y confirmar el objeto, probar el lugar, listo para armar, armado, armado en espera, señal activa y cierre. Los demás no son una segunda experiencia: muestran las bifurcaciones que hacen el sistema comprensible y recuperable. En total hay cinco tipos de ruta —la principal, la validación previa, la salida voluntaria, el fallo técnico y el estado límite—, y los *wireframes* de agosto los recorren (F.3).
 
 ## F.2 Los primeros conceptos (marzo a julio de 2026)
 
@@ -91,6 +91,8 @@ En julio, al cerrar el semestre, el proyecto ya se llamaba Relevo y había cambi
 *Nota.* Elaboración propia, julio de 2026. Se eligió la propuesta C.
 
 ## F.3 *Wireframes* de agosto de 2026
+
+La Figura F3 recorre en *wireframes* los cinco tipos de ruta del ciclo (F.1).
 
 **Figura F3**
 
@@ -237,6 +239,12 @@ Al cierre de la prueba, la app siguió cambiando: el 5 de noviembre de 2026 lleg
 *Nota.* Capturas de la versión 4.7.2, con el mismo perfil de prueba. Ajustes muestra cuántas partes del cierre de la prueba faltan.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Orden de las figuras
+
+- **Qué cambió:** F.1 remite a F.3 en lugar de a la Figura F3, y F.3 presenta su figura.
+- **Cómo estaba antes:** F.1 nombraba la Figura F3 antes que las Figuras F1 y F2, y F.3 no la mencionaba.
+- **Por qué:** APA 7 numera las figuras en el orden en que se mencionan por primera vez.
 
 ### 2026-12-02 — Notas de las Figuras F6 a F9
 

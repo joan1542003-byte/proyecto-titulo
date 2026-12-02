@@ -257,7 +257,7 @@ Por eso es un problema. Lo que se pierde no son horas, sino una decisión: la pe
 
 Eso también explica cómo se formula. Plantearlo como tiempo de uso llevaría a medir y a bloquear, lo que no devuelve la intención y puede cortar un descanso valioso. Plantearlo como un recuerdo que no llega a tiempo, en cambio, lo vuelve abordable desde el diseño: una intención puede volver cuando aparece una señal asociada a ella (McDaniel y Einstein, 2000). Así, el problema queda formulado de este modo: **durante algunas sesiones de ocio digital, una actividad que la persona también quería realizar deja de estar presente y vuelve cuando la oportunidad ya pasó.**
 
-Hay datos de que una intención pierde fuerza mientras la sesión continúa. Lukoff et al. (2018) preguntaron a 45 personas en distintos momentos de cada uso del teléfono si usaban la aplicación para lograr algo concreto o para pasar el tiempo: la primera respuesta bajó del 65,6 % al abrirla al 51,4 % durante su uso (p. 22:16). Ese estudio mide el propósito del propio uso, no otra actividad fuera del teléfono. Para esta última, la encuesta del proyecto ofrece un primer indicio: casi la mitad de quienes tenían otra cosa que hacer la última vez que siguieron en una aplicación más de lo que querían no la empezó (Anexo B). Es una muestra pequeña, pero apunta en la misma dirección.
+Hay datos de que una intención pierde fuerza mientras la sesión continúa. Lukoff et al. (2018) preguntaron a 45 personas en distintos momentos de cada uso del teléfono si usaban la aplicación para lograr algo concreto o para pasar el tiempo: la primera respuesta bajó del 65,6 % al abrirla al 51,4 % durante su uso (p. 22:16). Ese estudio mide el propósito del propio uso, no otra actividad fuera del teléfono. Para esta última, la encuesta del proyecto ofrece un primer indicio: casi la mitad de quienes tenían otra cosa que hacer la última vez que siguieron en una aplicación más de lo que querían no la empezó (capítulo 7). Es una muestra pequeña, pero apunta en la misma dirección.
 
 ## Causas
 
@@ -355,7 +355,7 @@ La encuesta mostró que el caso estudiado es frecuente y ocurre mayoritariamente
 
 *Nota.* Elaboración propia a partir de la encuesta en línea del proyecto (53 respuestas). Cada total corresponde a quienes respondieron esa pregunta.
 
-Después de leer una propuesta de diseño prematura, casi todas las personas explicaron bien cómo funcionaba. La mayoría pondría un parlante junto a la actividad y preferiría un sonido de 15 segundos o menos. La disposición a probarla quedó repartida (Figura 11). Quienes no la probarían temían sobre todo que sonara en un mal momento, el esfuerzo de prepararla y el ruido que podía causar.
+Después de leer una propuesta de diseño prematura, casi todas las personas explicaron bien cómo funcionaba. La mayoría pondría un parlante junto a la actividad y preferiría un sonido de 15 segundos o menos. La disposición a probarla quedó repartida (Figura 11). Quienes no la probarían temían sobre todo que sonara en un mal momento, el esfuerzo de prepararla y el ruido que podía causar. La Figura 12 resume las dos situaciones de uso que se describen a continuación.
 
 **Figura 11**
 
@@ -560,7 +560,7 @@ El proyecto sigue un enfoque de investigación a través del diseño: diseñar e
 
 ![Método del proyecto, de la investigación a la iteración](figuras/v8/figura-v8-metodo.png)
 
-*Nota.* Elaboración propia. Los cambios están en los Anexos D y G.
+*Nota.* Elaboración propia. Los cambios están en el Anexo D.
 
 Para entender mejor una de las causas del problema —el sistema que decide qué contenido viene después— se consultó por escrito a Denis Parra, especialista en sistemas de recomendación de la Pontificia Universidad Católica de Chile. Su respuesta suma a los estudios la mirada de quien diseña esos sistemas. Se usa como opinión experta que aporta un valor importante al proyecto.
 
@@ -630,7 +630,7 @@ El recorrido tiene cuatro momentos: preparar, seguir en el teléfono, oír la se
 
 *Nota.* Elaboración propia a partir del funcionamiento de la aplicación (Anexo G).
 
-**Primer uso.** Antes del primer relevo, tres pantallas presentan Relevo, piden el consentimiento y el permiso para contar el tiempo en las aplicaciones. Después la aplicación acompaña a preparar el primer relevo. En la prueba eran once pantallas: las tres personas las completaron, pero el recorrido les resultó largo.
+**Primer uso.** Antes del primer relevo, tres pantallas presentan Relevo, piden el consentimiento y el permiso para contar el tiempo en las aplicaciones. Después la aplicación acompaña a preparar el primer relevo. En la prueba eran once pantallas: las tres personas las completaron, pero los profesores guía encontraron largo el recorrido.
 
 ## Arquitectura de información
 
@@ -725,7 +725,7 @@ El lila y el durazno completan la paleta; su uso y sus códigos están en el Ane
 
 **Tipografía.** La identidad usa dos tipografías sin serifa y cada una tiene su propio fin. El logotipo “relevo” va siempre en minúsculas y en Chillax Semibold (Indian Type Foundry, s. f.), convertida a trazos. Se eligió entre veinte tipografías sin serifa de Fontshare, el catálogo gratuito de esa fundición. Hubo tres razones: su “o” es casi un círculo y se relaciona con los círculos del símbolo; la “e” y la “r” terminan en curvas abiertas que hacen la palabra amable, y en tamaños pequeños no pierde la forma.
 
-La aplicación usa Instrument Sans, una grotesca de código abierto codiseñada por Rodrigo Fuenzalida, diseñador radicado en Santiago, y Jordan Egstad (Fuenzalida y Egstad, s. f.). Se eligió porque se lee bien en pantallas y en papel, porque sus pesos y anchos resuelven toda la jerarquía con una sola familia y su forma sobria deja el carácter al logotipo. En la aplicación la jerarquía sigue la de iOS: título grande, título, encabezado, texto y nota. Los títulos van en semibold y el texto en regular, siempre con una mayúscula inicial y sin interletrado abierto para que cada línea se lea como una frase.
+La aplicación usa Instrument Sans, una grotesca de código abierto codiseñada por Rodrigo Fuenzalida, diseñador radicado en Santiago, y Jordan Egstad (Fuenzalida y Egstad, s. f.). Se eligió porque se lee bien en pantallas y en papel, porque sus pesos y anchos resuelven toda la jerarquía con una sola familia y su forma sobria deja el carácter al logotipo. En la aplicación la jerarquía sigue la de iOS: título grande, título, encabezado, texto y nota. Los títulos van en seminegrita y el texto en regular, siempre con una mayúscula inicial y sin interletrado abierto para que cada línea se lea como una frase.
 
 **Iconografía.** Los íconos de la aplicación salen de Lucide, un conjunto de íconos de línea de código abierto cuya licencia permite usarlos, modificarlos y redistribuirlos siempre que se conserve su aviso (Lucide Contributors, s. f.-c). De los 118, 109 son de Lucide tal cual. Seis se adaptaron, como Suena, que lleva el Tag en lugar del parlante, y tres se dibujaron con sus reglas de construcción (Lucide Contributors, s. f.-b) porque Lucide no los tiene: el Tag, la colchoneta y la flor de loto.
 
@@ -854,7 +854,7 @@ El mayor costo del proyecto es el trabajo de diseño. Como lo hizo un estudiante
 
 ## Del prototipo al producto
 
-El proyecto puede crecer en tres etapas. Cada una empieza solo si la anterior entrega evidencia. Un piloto en seis hogares y con Relevo impreso mostraría si sonar desde el lugar de la actividad aporta, y corregiría los sesgos de la primera prueba con el protocolo de 21 días del Anexo I. Por último, el producto podría abrirse en las dos variantes ya modeladas. Relevo Home se deja en la casa junto al primer paso de una actividad. Relevo Go, más portátil, sirve a quienes cambian de lugar sus actividades. Ambas podrían funcionar con localizadores de otras marcas que respondan a la orden estándar de alerta que Relevo usa. Así la persona podría usar el que ya tiene. Aprovechar un dispositivo que ya existe evita desarrollar y fabricar electrónica, aunque puede no ofrecer justo las funciones que se necesitan (Gembali, 2023, p. 53).
+El proyecto puede crecer en tres etapas. Cada una empieza solo si la anterior entrega evidencia. Un piloto en seis hogares y con Relevo impreso mostraría si sonar desde el lugar de la actividad aporta, y corregiría el sesgo de orden de la primera prueba con el protocolo de 21 días del Anexo I. Por último, el producto podría abrirse en las dos variantes ya modeladas. Relevo Home se deja en la casa junto al primer paso de una actividad. Relevo Go, más portátil, sirve a quienes cambian de lugar sus actividades. Ambas podrían funcionar con localizadores de otras marcas que respondan a la orden estándar de alerta que Relevo usa. Así la persona podría usar el que ya tiene. Aprovechar un dispositivo que ya existe evita desarrollar y fabricar electrónica, aunque puede no ofrecer justo las funciones que se necesitan (Gembali, 2023, p. 53).
 
 El costo del piloto es la cifra que decide el paso siguiente. Cada hogar necesita un localizador, una pila de repuesto y una carcasa impresa: entre 10 100 y 12 150 pesos. Los seis hogares suman entre 60 600 y 72 900 en total. La carcasa casi no cuesta material: lo que se paga es el trabajo de impresión. Por eso conviene imprimir las seis de una vez y repartir el mínimo que cobra un servicio por trabajo. En cambio, un producto exigiría cotizar molde, ensamblaje y ensayos, que solo se justifican con volumen. La Figura 32 resume las tres etapas.
 
@@ -976,7 +976,7 @@ El tercer supuesto, que el objeto ayude al menos tanto como una notificación y 
 
 **La preparación se acepta si cuesta una sola vez.** La primera vez resultó larga. Después siguieron preparando relevos por su cuenta durante las dos etapas, así que el criterio 6 se cumplió a medias: lo que hay que aliviar es el comienzo.
 
-**Dos límites para el diseño.** El primero es que la señal depende del objeto: el único relevo que no sonó ocurrió fuera de casa y lejos del Tag.
+**Dos límites para el diseño.** El primero es que la señal depende del objeto: el único relevo que no sonó con el Tag ocurrió fuera de casa y lejos de él.
 
 El segundo es que recordar no obliga a empezar (Figura 37). La intención de hacer algo explica solo en parte lo que una persona hace después (Sheeran y Webb, 2016), y una señal lleva a actuar solo si coincide con la motivación y la capacidad del momento (Fogg, 2009, p. 1). Fogg lo representa en dos ejes, la motivación y la capacidad: cuanto más altas, más probable es que una señal lleve a la conducta. Relevo actúa sobre la facilidad porque deja la señal junto a un primer paso concreto. No actúa sobre la motivación: como pide el criterio 4, la señal devuelve la intención y la decisión sigue siendo de la persona.
 
@@ -1433,7 +1433,7 @@ Este glosario explica el sentido que tiene cada término en esta memoria. Cuando
 
 **Sentido de agencia.** Experiencia de ser quien inicia las propias acciones y controla lo que sigue de ellas (Lukoff et al., 2021; Moore, 2016). Se distingue la sensación de agencia, en el momento, del juicio de agencia, que se hace después, al recordar lo que se hizo.
 
-**Señal.** Término general para el estímulo con que el sistema devuelve la intención al presente. Se distingue de la notificación, que en esta memoria designa solo el aviso visual del teléfono.
+**Señal.** Término general para el estímulo con que el sistema devuelve la intención al presente. Se distingue de la notificación, que en esta memoria designa solo el aviso del teléfono.
 
 **Sesión de ocio digital.** Rato continuo en que una persona usa aplicaciones del teléfono en su tiempo libre, desde que abre una hasta que deja el teléfono.
 
@@ -1460,6 +1460,12 @@ Este glosario explica el sentido que tiene cada término en esta memoria. Cuando
 - **I** Prueba en los hogares: el protocolo, el consentimiento, los instrumentos y los resultados por persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Últimos detalles antes de la entrega
+
+- **Qué cambió:** la p. 17 remite al capítulo 7 en vez del Anexo B; la nota de la Figura 19 remite solo al Anexo D; la p. 23 nombra la Figura 12 antes de que aparezca; el primer uso dice que fueron los profesores guía quienes encontraron largo el recorrido; seminegrita en vez de semibold; el sesgo de orden de la primera prueba; el relevo que no sonó con el Tag; el glosario dice aviso del teléfono.
+- **Cómo estaba antes:** el Anexo B y el G se nombraban antes que el A, el E y el F; la Figura 12 se nombraba después de aparecer; la p. 40 atribuía el recorrido largo a las tres personas; la p. 54 hablaba de corregir los sesgos; la p. 64 omitía que el teléfono también tuvo un relevo sin sonar; el glosario decía aviso visual.
+- **Por qué:** APA 7 ordena las letras de los anexos y las figuras según su primera mención, y los datos debían calzar con las Tablas 3 y 4 y con la p. 69. Se editaron en el PDF directamente.
 
 ### 2026-12-02 — Correcciones finales de la memoria
 

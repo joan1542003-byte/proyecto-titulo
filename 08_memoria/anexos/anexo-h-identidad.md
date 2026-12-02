@@ -25,7 +25,7 @@ La identidad de Relevo quedó definida el 11 de octubre de 2026, después de má
 
 *Nota.* Elaboración propia.
 
-**Concepto.** El logo dibuja un relevo: cuatro círculos que se pasan el turno, en el sentido del reloj desde arriba. Cada uno es una de las cuatro partes de un relevo, en el orden del modelo del proyecto (capítulo 11): el tiempo, en amarillo; el primer paso, en celeste; el lugar donde empieza la actividad, en verde, y la decisión de la persona, en rosa. Cada círculo queda bajo el siguiente, como el traspaso en una carrera de relevos, y el centro queda abierto: es el paso de la pantalla a lo que la persona quería hacer.
+**Concepto.** El logo dibuja un relevo: cuatro círculos que se pasan el turno, en el sentido del reloj desde arriba. Cada uno es una parte de un relevo, en el orden del modelo del proyecto (capítulo 11): el tiempo, en amarillo; el primer paso, en celeste; el lugar donde empieza la actividad, en verde, y la decisión de la persona, en rosa. Cada círculo queda bajo el siguiente, como el traspaso en una carrera de relevos, y el centro queda abierto: es el paso de la pantalla a lo que la persona quería hacer.
 
 **Bocetos.** El logo se buscó primero a mano, en tres hojas. La primera prueba la R de Relevo, el gesto de una mano que le pasa algo a otra y el infinito del desplazamiento por la pantalla (Figura H2).
 
@@ -96,7 +96,7 @@ En la tercera aparece el concepto: los cuatro pasos de un relevo se vuelven cuat
 
 **Fundamentos.** Cada decisión del logo tiene una razón:
 
-- **Modelo del proyecto.** La marca representa con cuatro círculos las cuatro partes de un relevo. Ese modelo se apoya en que los recordatorios eficaces aluden a la vez a la ocasión y a la acción prevista (Guynn et al., 1998): el tiempo es la ocasión, y el primer paso, la acción. El tercer círculo es el lugar, la hipótesis del proyecto —que el sitio donde comienza la actividad aporte a la señal—, y no el localizador del prototipo, así que la marca sigue valiendo si el objeto cambia.
+- **Modelo del proyecto.** La marca representa con cuatro círculos cuatro partes de un relevo. Ese modelo se apoya en que los recordatorios eficaces aluden a la vez a la ocasión y a la acción prevista (Guynn et al., 1998): el tiempo es la ocasión, y el primer paso, la acción. El tercer círculo es el lugar, la hipótesis del proyecto —que el sitio donde comienza la actividad aporte a la señal—, y no el localizador del prototipo, así que la marca sigue valiendo si el objeto cambia.
 - **Nombre.** Un relevo es el paso de algo de una mano a otra. La forma lo muestra con círculos que se pasan el turno y un centro que no pertenece a ninguno.
 - **Círculos.** En cinco experimentos, las formas circulares activaron más atributos de suavidad y cuidado, y las angulosas, de dureza (Jiang et al., 2016). Un sistema que no quiere vigilar ni presionar necesita lo primero.
 - **Logo descriptivo.** Los logotipos que muestran lo que hace la marca se evalúan mejor, sobre todo en marcas nuevas (Luffarelli et al., 2019). Por eso la marca dibuja cómo funciona el sistema, y donde Relevo todavía no se conoce va con su descriptor.
@@ -161,7 +161,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 | Tamaños ópticos | El trazo se afina a medida que el ícono crece: 2,0 en los más chicos y 1,3 en los más grandes. | Un solo trazo. | El eje de tamaño óptico de Material Symbols ajusta el trazo al tamaño (Google, 2024): el ícono se ve igual de firme en una fila que en un anillo grande. |
 | Puntas y uniones | Redondas, con el trazo centrado en la línea. | Igual. | A tamaño chico no dejan picos, y conversan con los círculos del logo y los anillos de las actividades. |
 | Esquinas | 2 en las formas de 8 o más y 1 en las menores. | Igual. | Desde la 4.8, como en Lucide. |
-| Equilibrio | Centro óptico: la app corre cada dibujo un poco hacia donde pesa su tinta, también los que salen de Lucide. | Centrados a la vista; los asimétricos se corren un poco. | Un dibujo más pesado abajo no se ve caído, y uno simétrico no se mueve. |
+| Equilibrio | Centro óptico: la app corre cada dibujo un poco hacia el lado contrario a donde pesa su tinta, también los que salen de Lucide. | Centrados a la vista; los asimétricos se corren un poco. | Un dibujo más pesado abajo no se ve caído, y uno simétrico no se mueve. |
 | Detalle | Se quita lo que no se distingue en el tamaño más chico. | Poco detalle. | Las actividades se ven desde unos 17 px. |
 | Color y relleno | Contorno y un solo color. Solo se rellenan los puntos, como en Lucide, y la estrella llena. | Contorno, en el color del texto. | El color queda para las actividades, en su anillo. |
 | Palabra | Cada ícono va con su palabra; los botones que solo llevan ícono, como volver, tienen su nombre para los lectores de pantalla. | No lo define. | Casi ningún ícono tiene un significado único, y su palabra aclara qué significa en ese contexto (Harley, 2014). |
@@ -200,16 +200,17 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 **Adaptados y propios.** La comparación muestra qué se tomó de Lucide y qué es de Relevo (Figura H9):
 
-- **Lucide tal cual.** Son 109: toda la interfaz y 31 de las 34 actividades.
+- **Lucide tal cual.** Son 109: 31 de las 34 actividades y 78 de los 84 íconos de conceptos y de la interfaz.
 - **Adaptados.** Seis toman una pieza de Lucide y le cambian otra: Suena y Silenciar llevan el Tag en lugar del parlante; Actividades, cuatro círculos como los del logo; Leer manga, el libro con un globo de diálogo; Sistema phygital, el teléfono junto al Tag, y Cómo empieza, una sola huella.
 - **Propios.** Tres que Lucide no tiene: el Tag, la colchoneta de Estirar y la flor de loto de Meditar, dibujados con su retícula, su trazo y 2 de aire entre elementos distintos.
 - **El peso, a la vista.** Los nueve se ajustaron hasta pesar como sus vecinos de Lucide al desenfocarlos; Suena y Meditar quedan cerca de la mediana de los íconos de la app.
 
-**Metáforas.** Los íconos hablan en tres registros:
+**Metáforas.** Los íconos hablan en dos registros:
 
 - **Conceptos propios de Relevo,** dibujados con su objeto y sus ideas: el sonido como anillos que se abren desde el Tag; el tiempo como un cronómetro, porque se cuentan minutos de uso; la decisión como una bandera, y un relevo sin respuesta como un círculo punteado, sin juicio. El primer paso es una huella: dar el paso, literal.
 - **Acciones comunes a cualquier app,** con formas conocidas, como volver, borrar o buscar: lo que la gente reconoce de otras apps le ahorra aprender.
-- **Un significado, un dibujo.** El 6 de noviembre se rehicieron once íconos: tres significados compartían el mismo lápiz —Actividad, Editar y Dibujar—; Meditar y Estirar eran iguales; varios dibujos decían otra cosa, como los destellos de Apariencia, que se leían como inteligencia artificial, o el cubo de Armar una maqueta, que se leía como un paquete, y cuatro actividades no se leían en su tamaño más chico: Leer manga, Perro, Aprender un idioma y Tejer. Desde la 4.8 ningún ícono repite el dibujo de otro, y la app lo comprueba en sus pruebas.
+
+**Un significado, un dibujo.** El 6 de noviembre se rehicieron once íconos: tres significados compartían el mismo lápiz —Actividad, Editar y Dibujar—; Meditar y Estirar eran iguales; varios dibujos decían otra cosa, como los destellos de Apariencia, que se leían como inteligencia artificial, o el cubo de Armar una maqueta, que se leía como un paquete, y cuatro actividades no se leían en su tamaño más chico: Leer manga, Perro, Aprender un idioma y Tejer. Desde la 4.8 ningún ícono repite el dibujo de otro, y la app lo comprueba en sus pruebas.
 
 ## H.4 Paleta cromática
 
@@ -311,7 +312,7 @@ El sistema se completa con tres piezas verbales.
 
 ## H.6 Propuestas anteriores
 
-Entre septiembre y octubre de 2026 se exploraron más de veinte propuestas de identidad, y cada una dejó algo en la final (Tabla H5).
+Entre septiembre y octubre de 2026 se exploraron más de veinte propuestas de identidad. La Tabla H5 muestra qué pasó con cada una. Las dos últimas filas son ajustes de noviembre, ya con la identidad final.
 
 **Tabla H5**
 
@@ -347,7 +348,7 @@ Tres referentes visuales dejaron algo en la identidad, y también algo que se de
 
 | Referente | Aporte | Elementos incorporados | Elementos descartados |
 | --- | --- | --- | --- |
-| Dafi (Mambo Mambo) | Íconos de línea sobre cuadrados de color y fichas en escalera. | Las fichas con ícono de línea, ahora con un color por parte del relevo. | Sus dibujos: los íconos de Relevo se trazaron de nuevo. |
+| Dafi (Mambo Mambo) | Íconos de línea sobre cuadrados de color y fichas en escalera. | Las fichas con ícono de línea, ahora con un color por parte del relevo. | Sus dibujos: los íconos de Relevo salen de Lucide. |
 | DAYO | Personajes que nacen de cuatro estados emocionales, ordenados con el modelo de valencia y activación. | Fundamentar el color en estudios de emoción, con datos de 31 países y la saturación como activación. | El volumen peludo en 3D, que a 16 px se pierde; el volumen de Relevo está en sus degradados. |
 | Biceps Grotesk | Una tipografía modular de cuadrados y triángulos en una retícula de 30 px, en rojos y rosas. | La construcción modular: las mismas formas de base y una sola retícula; de sus rojos, el lado rosa. | La tipografía para la interfaz, que es para lucirse en grande. |
 
@@ -396,6 +397,12 @@ Relevo, el objeto propio, es una carcasa que lleva adentro la placa y la pila de
 *Nota.* Elaboración propia a partir del modelo 3D. Se imprime en 3D en PLA mate, con boquilla de 0,4 mm, capas de 0,12 mm, tres paredes, relleno de 15 % y sin soportes. Pesa unos 20 g de PLA en Home y 13 g en Go, calculados como si cada pieza fuera maciza. Adentro van la placa del Tag y su pila. No se imprimió para esta entrega (capítulo 11).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Datos de la identidad
+
+- **Qué cambió:** el logo muestra “cuatro partes” de un relevo; los 109 íconos de Lucide son 31 actividades y 78 de conceptos e interfaz; los íconos hablan en “dos registros”, y “Un significado, un dibujo” pasa a ser un párrafo; el centro óptico corre el dibujo al lado contrario de donde pesa su tinta; H.6 dice qué muestra la Tabla H5, y en la Tabla H6 los íconos “salen de Lucide”.
+- **Cómo estaba antes:** el logo decía “las cuatro partes”, aunque la Tabla H3 da color a seis; decía “toda la interfaz”, aunque Actividades, que es de la navegación, está adaptado; anunciaba tres registros y el tercero no lo era; decía que el dibujo se corre hacia donde pesa la tinta; decía que cada propuesta dejó algo en la final, aunque una se reemplazó el mismo día y dos filas son de noviembre, y que los íconos “se trazaron de nuevo”.
+- **Por qué:** la última revisión antes de la entrega. Los conteos salen de `10_recursos_visuales/iconos-lucide/mapeo.json`, y el sentido del centro óptico, de `Icons.kt`, que devuelve el desplazamiento con signo contrario.
 
 ### 2026-12-02 — Citas de Lucide y degradado “Otras”
 
