@@ -448,6 +448,7 @@
 | 2 dic. | Decisión | Dijo que no hace falta editar el IDML si se puede hacer sin él: solo falta que las referencias de la memoria incorporen las de los anexos, en APA 7. | La lista se cambió en Affinity, con la letra en 16 puntos para que quepa en las mismas páginas. El PDF de 205 páginas y 12,0 MB y el editable quedaron en la carpeta de entrega. El IDML conserva la lista anterior. | — |
 | 2 dic. | Consulta | Preguntó cuánto texto tiene la memoria sin la motivación personal ni la bibliografía, por qué subió, qué cambios específicos se hicieron, qué se alteró de la memoria y por qué se tardó tanto. | Capítulos 2 a 14: 18 134 palabras de texto corrido, 19 132 con títulos y notas de figuras y tablas y 19 850 con el contenido de las tablas. Subió desde el Pase (15 560) con la v8, entre el 21 de noviembre y el 1 de diciembre; los cambios del 1 y el 2 de diciembre no lo subieron. Se listaron todos los cambios frente a la versión del autor, comparadas palabra por palabra. | — |
 | 2 dic. | Pedido | Pidió la última revisión total de cada página del PDF, memoria y anexos, y de cada cita, antes de la entrega. | Se leyeron las 205 páginas en texto e imagen. Las 294 citas calzan con las 131 referencias. Se corrigieron erratas y remisiones de los anexos (128 páginas; PDF de 206). Siete detalles de la memoria quedaron anotados porque necesitan Affinity y no alcanzaban antes de las 18:00. | —
+| 2 dic. | Pedido y decisión | Pidió corregir lo que no alcanzó, por el método que sirviera mejor y sin dejar ningún error: dejar la Tabla D2 si tiene sentido, corregir las fechas del Anexo D, citar bien el Anexo I, verificar las referencias y revisar la Figura 22. | La memoria se corrigió en Affinity: los siete detalles, la nota de la Figura 22 (perfil de prueba sin Tag), la Tabla 4 y la referencia de Lewis et al. (2013), que cita el UMUX-Lite del Anexo I. En la Tabla D2, la fila del pitido pasa al criterio 8. Anexos de 129 páginas y PDF de 207, con 132 referencias. | —
 
 ## Lo que muestra el registro
 
@@ -458,6 +459,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Correcciones finales
+
+- **Qué cambió:** se suma el pedido de corregir lo pendiente antes de entregar.
+- **Cómo estaba antes:** el registro llegaba hasta la última revisión página por página.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-02 — Referencias de los anexos y revisión final
 

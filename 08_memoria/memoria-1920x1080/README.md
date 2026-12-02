@@ -122,6 +122,12 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — Referencia de Lewis et al. (2013)
+
+- **Qué cambió:** `enlaces.json` se rehízo desde el borrador v8 y tiene 132 referencias, con la de Lewis et al. (2013).
+- **Cómo estaba antes:** tenía 131.
+- **Por qué:** el autor pidió citar el UMUX-Lite del Anexo I, y su fuente se sumó a las Referencias de la memoria.
+
 ### 2026-12-02 — La contraportada cierra la memoria
 
 - **Qué cambió:** el unidor deja la contraportada al final de la memoria, antes de los anexos, y numera las páginas de los anexos como su propio índice. `enlaces.json` sale de la lista nueva, con 131 referencias.

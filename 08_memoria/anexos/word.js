@@ -207,7 +207,9 @@ class Documento {
     const props = [];
     if (enlace) props.push('<w:rStyle w:val="Hyperlink"/>');
     if (t.b || base.b) props.push('<w:b/><w:bCs/>');
-    if (t.i || base.i) props.push('<w:i/><w:iCs/>');
+    // En un título ya en cursiva, lo que iría en cursiva va en redonda (cursiva inversa, APA 7).
+    if (base.inversa && t.i) props.push('<w:i w:val="0"/><w:iCs w:val="0"/>');
+    else if (t.i || base.i) props.push('<w:i/><w:iCs/>');
     if (base.color) props.push(`<w:color w:val="${base.color}"/>`);
     if (base.espaciado) props.push(`<w:spacing w:val="${base.espaciado}"/>`);
     if (base.sz) props.push(`<w:sz w:val="${base.sz}"/><w:szCs w:val="${base.sz}"/>`);
@@ -237,17 +239,21 @@ class Documento {
     let i = 0;
     let anterior = '';
     const MARCA = /^(\s*)([-*+]|\d+[.)])\s+(.*)$/;
+    // Una imagen seguida de su nota va pegada a ella, para que la nota no quede sola arriba de la página siguiente.
+    const sigueNota = (j) => { while (j < lineas.length && !lineas[j].trim()) j++; return j < lineas.length && /^\*Nota\.\*/.test(lineas[j].trim()); };
+    const pImagen = (j) => `<w:pPr><w:pStyle w:val="Imagen"/>${sigueNota(j) ? '<w:keepNext/>' : ''}</w:pPr>`;
     while (i < lineas.length) {
       const l = lineas[i];
       if (!l.trim()) { i++; continue; }
       const h = l.match(/^(#{1,6})\s+(.+?)\s*$/);
       if (h) { out.push(this.encabezado(Math.min(4, h[1].length), h[2], { aIndice: false })); anterior = 'h'; i++; continue; }
+      if (l.trim() === '%%TABLA ENTERA%%') { this.entera = true; i++; continue; }
       const ficha = l.trim().match(/^\[\[(.+)\]\]$/);
       if (ficha) {
         const lam = this.laminas[ficha[1]];
         if (!lam) throw new Error(`Falta la imagen de ${ficha[1]} para el Word`);
         const ancho = Math.min(TEXTO, Math.round(lam.anchoMm * 56.6929));
-        out.push(`<w:p><w:pPr><w:pStyle w:val="Imagen"/></w:pPr>${this.dibujo(lam.archivo, ancho, 7400, ficha[1])}</w:p>`);
+        out.push(`<w:p>${pImagen(i + 1)}${this.dibujo(lam.archivo, ancho, 7400, ficha[1])}</w:p>`);
         anterior = 'img'; i++; continue;
       }
       if (/^\s*```/.test(l)) {
@@ -282,14 +288,14 @@ class Documento {
       const img = texto.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
       if (img) {
         const archivo = path.resolve(this.raiz, decodeURI(img[2]));
-        out.push(`<w:p><w:pPr><w:pStyle w:val="Imagen"/></w:pPr>${this.dibujo(archivo, TEXTO, 11500, img[1])}</w:p>`);
+        out.push(`<w:p>${pImagen(i)}${this.dibujo(archivo, TEXTO, 11500, img[1])}</w:p>`);
         anterior = 'img'; continue;
       }
       const rot = texto.match(/^\*\*((Tabla|Figura) [A-I]?\d+)\*\*$/);
       if (rot) { out.push(this.rotulo(rot[1], rot[2])); anterior = 'rotulo'; continue; }
       if (anterior === 'rotulo' && /^\*[^*].*\*$/.test(texto)) {
         this.piezas[this.piezas.length - 1].titulo = tramos(texto.slice(1, -1)).map((t) => t.t).join('');
-        out.push(this.parrafo(texto.slice(1, -1), 'TituloPieza')); anterior = 'titulo'; continue;
+        out.push(this.parrafo(texto.slice(1, -1), 'TituloPieza', '', { inversa: true })); anterior = 'titulo'; continue;
       }
       if (/^\*Nota\.\*/.test(texto)) { out.push(this.parrafo(texto, 'NotaPieza')); anterior = 'nota'; continue; }
       out.push(this.parrafo(texto, referencias ? 'Referencia' : null));
@@ -362,7 +368,10 @@ class Documento {
     const n = cab.length;
     const plano = (s) => tramos(s).map((t) => t.t).join('');
     const esGrupo = (f) => n > 1 && f[0] && f.slice(1).every((c) => !c);
-    const chica = n >= 5 || cuerpo.length > 30;
+    // Letra chica en tablas anchas o largas, y en las de cuatro columnas con celdas de párrafo (como la D1), que con la
+    // letra normal pasan de página y dejan su nota sola arriba de la siguiente.
+    const largoMedio = cuerpo.flat().reduce((a, c) => a + plano(c).length, 0) / Math.max(1, cuerpo.flat().length);
+    const chica = n >= 5 || cuerpo.length > 30 || (n >= 4 && largoMedio > 80);
     const anchoLetra = chica ? 104 : 116;         // dxa por carácter, aproximado, a 9 y 10 puntos
     // Anchos como los de una tabla web: cada columna va de lo que ocupa su palabra más larga (para no cortarla) a lo que
     // ocupa su texto más largo en una línea, y el espacio que sobra se reparte en proporción a esa diferencia. Así, una
@@ -385,7 +394,10 @@ class Documento {
 
     const estiloCelda = chica ? 'TablaTextoChico' : 'TablaTexto';
     // Una tabla corta no se corta entre páginas, y la última fila de cualquier tabla va con su nota
-    const corta = false; // probado el 2-12: no cortar tablas cortas dejaba 21 páginas a medio llenar
+    // Probado el 2-12: no cortar ninguna tabla corta dejaba 21 páginas a medio llenar. Solo no se cortan las que el
+    // anexo marca con <!-- tabla entera -->, porque se cortaban dejando una sola fila arriba o abajo.
+    const corta = this.entera === true;
+    this.entera = false;
     const celda = (texto, k, encabezado, pegar) => `<w:tc><w:tcPr><w:tcW w:w="${anchos[k]}" w:type="dxa"/></w:tcPr>` +
       `<w:p><w:pPr><w:pStyle w:val="${estiloCelda}"/>${pegar ? '<w:keepNext/>' : ''}</w:pPr>${this.runs(texto, encabezado ? { b: true } : {})}</w:p></w:tc>`;
     const grupo = (texto) => `<w:tc><w:tcPr><w:tcW w:w="${TEXTO}" w:type="dxa"/><w:gridSpan w:val="${n}"/></w:tcPr>` +

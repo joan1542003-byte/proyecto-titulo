@@ -219,15 +219,19 @@ Estas patentes impiden presentar como nuevo el concepto amplio de recordatorios,
 
 **Oportunidad.** El mercado responde de tres maneras: bloquear con una llave física, interrumpir dentro del teléfono o recordar mediante objetos, lugares o señales ambientales. Queda abierta una pregunta de diseño: si una intención de la persona puede quedar asociada al lugar donde empieza y volver con una señal breve mientras la sesión de ocio digital sigue, con la decisión en sus manos. Relevo no se presenta como inédito: la memoria evalúa si esa combinación aporta algo frente a una notificación en el teléfono.
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Título del registro de cambios
+
+- **Qué cambió:** el título del registro de cambios vuelve a una sola línea.
+- **Cómo estaba antes:** “(disclaimer)” había quedado suelto entre dos entradas.
+- **Por qué:** un error de la edición anterior; no cambia el texto del anexo.
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

@@ -25,7 +25,9 @@ La Tabla D1 se lee de izquierda a derecha: de dónde viene cada criterio, cómo 
 
 ## D.2 Cambios en la app
 
-La prueba y la revisión con los profesores del 28 de octubre de 2026 dejaron una lista de cambios, que el capítulo 13 de la memoria reúne con su estado. Los técnicos se corrigieron durante la prueba; los de uso llegaron después, con el rediseño de la app de noviembre, que incorporó nueve. La Tabla D2 muestra siete de ellos, cada uno con el criterio al que responde.
+La prueba y la revisión con los profesores del 28 de octubre de 2026 dejaron una lista de cambios, que el capítulo 13 de la memoria reúne con su estado. Los técnicos se corrigieron durante la prueba. Nueve de uso llegaron con el rediseño de la app, entre el 5 y el 9 de noviembre, al cierre de la prueba. La Tabla D2 muestra siete de ellos, cada uno con el criterio al que responde.
+
+<!-- tabla entera -->
 
 **Tabla D2**
 
@@ -35,23 +37,27 @@ La prueba y la revisión con los profesores del 28 de octubre de 2026 dejaron un
 | --- | --- | --- |
 | Fuera de casa, el Tag no sonó. | 8 | Busca el Tag un minuto y medio antes del final; si no responde, lo avisa y suena en el teléfono. |
 | Sin el objeto, no hay cómo empezar. | 8 | “¿No tienes un Tag?” ofrece dónde conseguirlo y, mientras tanto, la notificación del teléfono. |
-| El pitido sonó como una alarma. | 7 | Volumen suave, medio o fuerte para el teléfono y el dispositivo de audio. |
+| El pitido sonó como una alarma. | 8 | Volumen suave, medio o fuerte para el teléfono y el dispositivo de audio. |
 | La primera vez es larga: tiene once pantallas. | 6 | La primera vez se reduce a tres pantallas y un primer relevo guiado; el perfil se ofrece después. |
 | Un límite de 45 minutos resultó largo. | 3 | Un límite breve al empezar, de 15 minutos, y una pregunta en Inicio, después de tres señales, sobre si el tiempo quedó bien. |
 | De noche, la señal se oye desde la cama y no lleva a levantarse. | 5 | Horas sin sonar: en el horario que define la persona, Relevo no cuenta, no suena y no se activa solo. |
 | La respuesta fue “La dejé para después” en 9 de 21 señales. | 4 | Al responderla, la app pregunta si la deja lista; si sí, Inicio la ofrece con “Activar ahora”. |
 
-*Nota.* Elaboración propia a partir del capítulo 13 de la memoria. Los cambios son del 5 de noviembre de 2026, posteriores a la prueba en los hogares, y siguen en la versión más reciente de la app, del 9 de noviembre.
+*Nota.* Elaboración propia a partir del capítulo 13 de la memoria. Los cambios llegaron con el rediseño de la app, entre el 5 y el 9 de noviembre de 2026, al cierre de la prueba en los hogares, que terminó el 8 de noviembre. Siguen en la versión más reciente de la app.
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Fechas y criterio de la Tabla D2
+
+- **Qué cambió:** los cambios de uso llegaron con el rediseño, entre el 5 y el 9 de noviembre, al cierre de la prueba, que terminó el 8; “El pitido sonó como una alarma” responde al criterio 8; la Tabla D2 no se corta entre páginas.
+- **Cómo estaba antes:** decía que los cambios llegaron después de la prueba, con un rediseño del 9 de noviembre, y la fila del pitido apuntaba al criterio 7, que trata de la privacidad.
+- **Por qué:** el autor pidió corregir las fechas y revisar si el criterio tenía sentido; el pitido es del Tag, que es el criterio 8.
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

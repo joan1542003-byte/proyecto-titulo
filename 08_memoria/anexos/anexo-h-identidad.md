@@ -143,7 +143,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 ![Conjunto de 118 íconos de la app](imagenes/iconos-4.8.2-conjunto.png)
 
-*Nota.* Elaboración propia, con los íconos de la app 4.8.2, de noviembre de 2026, a 28 px y en orden alfabético por su palabra. Los de Lucide se reproducen sin cambios, con su licencia (Lucide Contributors, 2026).
+*Nota.* Elaboración propia, con los íconos de la app 4.8.2, de noviembre de 2026, a 28 px y en orden alfabético por su palabra. Los de Lucide se reproducen sin cambios, con su licencia (Lucide Contributors, s. f.-c).
 
 **Conjunto.** El conjunto creció con la app. Empezó con los íconos de la identidad del 11 de octubre; el rediseño del 5 de noviembre sumó los de la navegación, como la tuerca de los ajustes y los cuatro anillos de Actividades, y trece actividades, como nadar, tejer o tocar el piano, y el 6 de noviembre se rehicieron once, después de revisar qué pide la app de cada uno. Hasta la versión 4.7.2 los 118 eran dibujos propios, con las reglas de Lucide como referencia. Desde la 4.8, del 22 de noviembre, cada ícono sale de Lucide: primero se buscó el que dice lo mismo, por su nombre y sus etiquetas; si había varios, se compararon a los tamaños de la app; si tenía una pieza, se adaptó, y si no tenía el objeto, se dibujó con sus reglas. Hoy se reúnen en tres grupos: 19 de conceptos de Relevo —el objeto, la señal, el ciclo de un relevo y la decisión—; 34 actividades, en siete familias de color, que reúnen las ideas que salen de las entrevistas y las que la app reconoce en lo que escribe cada persona, y 65 de la interfaz y la prueba. La app usa 97; los otros 21 se conservan, aunque ninguna pantalla los muestra.
 
@@ -184,7 +184,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 *Nota.* Elaboración propia, con las reglas de Lucide (Lucide Contributors, s. f.-a) y las medidas de la app. Las cotas están en unidades de la retícula; en el paso 4, cada número es la mancha del ícono al desenfocarlo, y en el paso 5, cada par indica el tamaño del ícono y su trazo.
 
-**Referentes.** Antes de dibujar se revisaron los sistemas de íconos más usados. De Material Symbols se tomaron los tamaños ópticos (Google, 2024); de SF Symbols, un peso ligado a la tipografía (Apple, s. f.-c), y de Nielsen Norman Group, acompañar cada ícono con su palabra (Harley, 2014). Desde la 4.8 el dibujo sale de Lucide, un conjunto abierto de íconos de línea que continúa Feather. Su licencia es ISC, y MIT en los íconos que vienen de Feather; las dos permiten usarlos y modificarlos con su aviso de autoría (Lucide Contributors, 2026). Relevo sigue sus reglas publicadas (Lucide Contributors, s. f.-a, s. f.-b) también en los nueve íconos que adapta o dibuja (Figura H9). Usar un solo conjunto tiene tres razones:
+**Referentes.** Antes de dibujar se revisaron los sistemas de íconos más usados. De Material Symbols se tomaron los tamaños ópticos (Google, 2024); de SF Symbols, un peso ligado a la tipografía (Apple, s. f.-c), y de Nielsen Norman Group, acompañar cada ícono con su palabra (Harley, 2014). Desde la 4.8 el dibujo sale de Lucide, un conjunto abierto de íconos de línea que continúa Feather (Lucide Contributors, 2026). Su licencia es ISC, y MIT en los íconos que vienen de Feather; las dos permiten usarlos y modificarlos con su aviso de autoría (Lucide Contributors, s. f.-c). Relevo sigue sus reglas publicadas (Lucide Contributors, s. f.-a, s. f.-b) también en los nueve íconos que adapta o dibuja (Figura H9). Usar un solo conjunto tiene tres razones:
 
 - **Lo propio de Relevo se dibuja con sus reglas.** El Tag no está en ningún conjunto: se dibuja como el objeto que la persona tiene en la mano, porque un dibujo directo de un objeto conocido se entiende más rápido (Hou y Pan, 2025; Shen et al., 2018).
 - **Cerca de lo que la persona nombró.** Entre las opciones de Lucide, cada actividad se dibuja con el objeto con que empieza, como lo sugiere la app: el libro abierto para leer, la polera para ordenar, el carrete para tejer.
@@ -196,7 +196,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 ![Los nueve íconos adaptados o propios, junto a su referente de Lucide](imagenes/iconos-4.8.2-propios-junto-a-lucide.png)
 
-*Nota.* Elaboración propia, con la app 4.8.2. Cada ícono se muestra a 48, 24 y 17 px y dentro de un anillo de 40 px; a la derecha, los íconos de Lucide de los que salen sus piezas, sin cambios, con su licencia (Lucide Contributors, 2026).
+*Nota.* Elaboración propia, con la app 4.8.2. Cada ícono se muestra a 48, 24 y 17 px y dentro de un anillo de 40 px; a la derecha, los íconos de Lucide de los que salen sus piezas, sin cambios, con su licencia (Lucide Contributors, s. f.-c).
 
 **Adaptados y propios.** La comparación muestra qué se tomó de Lucide y qué es de Relevo (Figura H9):
 
@@ -250,7 +250,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 | Tiempo, la condición que activa la señal | Amarillo claro | El color más asociado con la alegría; en la señalética pide atención sin prohibir. Poco saturado, para no elevar la activación. |
 | Primer paso | Celeste | En la señalética indica una acción, y está entre los colores menos asociados con el miedo. |
 | Lugar donde empieza la actividad | Verde claro | En la señalética, el verde indica dónde está algo; en Medellín se asocia con la naturaleza y la esperanza. |
-| Decisión | Rosa | Conserva el amor y la alegría del rojo sin su asociación con la rabia, para que la decisión no se juzgue. |
+| Decisión | Rosa | Conserva el amor del rojo sin su asociación con la rabia, para que la decisión no se juzgue. |
 | Personalización | Lila | Sin una asociación emocional compartida; claro, para alejarse del morado del luto. |
 | Después de la señal | Durazno | El naranja se asocia con la alegría y la diversión. |
 
@@ -274,9 +274,10 @@ Siete familias, cada una con un color de base y cuatro o cinco manchas de color.
 | En casa | `#F28A4A` | `#E8501E` `#F9B36B` `#FFE0B8` `#C9370F` |
 | Descansar | `#2B3A66` | `#0F1A3D` `#5E7BD8` `#A9B8F5` `#1E2B5C` |
 | Con otras personas | `#F4C9D2` | `#C8325A` `#F7A9BE` `#FFFFFF` `#E0617F` |
+| Otras | `#E8DCCB` | `#C9B79C` `#F6EFE4` `#D8C7AE` |
 <!-- /lamina -->
 
-*Nota.* Elaboración propia. Cada degradado combina un color de base con cuatro o cinco manchas de color, tomados de la app.
+*Nota.* Elaboración propia. Cada degradado combina un color de base con cuatro o cinco manchas de color, tomados de la app. El octavo, Otras, es el de las actividades que no tienen familia.
 
 **Tabla H4**
 
@@ -330,13 +331,15 @@ Entre septiembre y octubre de 2026 se exploraron más de veinte propuestas de id
 | 4 oct. | Tipografías para el logotipo | Una búsqueda amplia de tipografías display. | Llevó a elegir Chillax para el logo del 11 de octubre. |
 | 10 y 11 oct. | Identidad final | Fichas por color, íconos propios, degradados y el logo de cuatro círculos. | **Cerrada el 11 de octubre:** es la identidad de la memoria, aplicada en la app desde el 12 de octubre. |
 | 5 nov. | Rediseño de la app | La interfaz en blanco cálido y negro, con las actividades en anillos. | Es la base de la app actual. |
-| 6 nov. | Íconos según lo que pide la app | Un inventario de los íconos que usa la app, con cinco reglas: un significado por dibujo, cada actividad con el objeto con que empieza, legible en su tamaño más chico, neutro donde la app no juzga y la construcción de siempre. | Se rehicieron once íconos, que usa la app actual. |
+| 6 nov. | Íconos según lo que pide la app | Un inventario de los íconos que usa la app, con cinco reglas: un significado por dibujo, cada actividad con el objeto con que empieza, legible en su tamaño más chico, neutro donde la app no juzga y la construcción de siempre. | Se rehicieron once íconos, que se usaron hasta la versión 4.7.2. |
 
 *Nota.* Elaboración propia. Fechas de 2026.
 
 ## H.7 Referentes visuales
 
 Tres referentes visuales dejaron algo en la identidad, y también algo que se descartó (Tabla H6).
+
+<!-- tabla entera -->
 
 **Tabla H6**
 
@@ -392,15 +395,19 @@ Relevo, el objeto propio, es una carcasa que lleva adentro la placa y la pila de
 
 *Nota.* Elaboración propia a partir del modelo 3D. Se imprime en 3D en PLA mate, con boquilla de 0,4 mm, capas de 0,12 mm, tres paredes, relleno de 15 % y sin soportes. Pesa unos 20 g de PLA en Home y 13 g en Go, calculados como si cada pieza fuera maciza. Adentro van la placa del Tag y su pila. No se imprimió para esta entrega (capítulo 11).
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Citas de Lucide y degradado “Otras”
+
+- **Qué cambió:** la licencia de Lucide se cita como “s. f.-c” y su repositorio como “2026”, como en la lista; la tabla de degradados suma “Otras”; los once íconos rehechos “se usaron hasta la versión 4.7.2”; el rosa “conserva el amor del rojo”, y la Tabla H6 no se corta entre páginas.
+- **Cómo estaba antes:** la licencia se citaba con el año del repositorio, faltaba el degradado de las actividades sin familia, la fila decía que la app actual usa esos íconos, aunque desde la 4.8 salen de Lucide, y el rosa conservaba “el amor y la alegría” del rojo.
+- **Por qué:** la última revisión antes de la entrega. En el estudio de 31 países que cita el anexo, el rojo se asocia con el amor y la rabia, y la alegría con el amarillo (Jonauskaite et al., 2024).
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

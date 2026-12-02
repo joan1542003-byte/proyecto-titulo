@@ -139,7 +139,7 @@ Para acordarnos de algo más tarde solemos dejar un recordatorio fuera de la men
 
 **Un recordatorio a la vista ayuda.** Ball et al. (2025) lo midieron en un laboratorio. Las personas veían palabras en una pantalla y decían si cada una tenía una o dos sílabas. Mientras tanto debían acordarse de algo más: apretar la barra espaciadora cada vez que apareciera una palabra de una lista. Cuando la lista tenía cuatro palabras, dejarla escrita arriba de la pantalla mejoró el resultado de las personas jóvenes y también el de las mayores. Cuando tenía una sola palabra, verla escrita no cambió nada: la memoria bastaba. Un recordatorio sirve sobre todo cuando hay muchas cosas en la cabeza.
 
-**Un lugar puede ser el recordatorio.** La idea se probó en 2005 con la aplicación Place-Its en donde se escribía una nota y se dejaba colgada de un lugar conocido para que apareciera al llegar ahí o al irse. Diez personas la usaron durante dos semanas. Cerca de una de cada cinco notas tuvo que volver a colgarse, porque apareció en otro lugar o en un momento en que no se podía atender (Sohn et al., 2005). El lugar no basta si el momento no es bueno.
+**Un lugar puede ser el recordatorio.** La idea se probó en 2005 con la aplicación Place-Its, en la que se escribía una nota y se dejaba colgada de un lugar conocido para que apareciera al llegar ahí o al irse. Diez personas la usaron durante dos semanas. Cerca de una de cada cinco notas tuvo que volver a colgarse, porque apareció en otro lugar o en un momento en que no se podía atender (Sohn et al., 2005). El lugar no basta si el momento no es bueno.
 
 Años después, O’Rear y Radvansky (2019) lo estudiaron en el laboratorio con un centro comercial virtual. Las personas lo recorrían en la pantalla llevando mensajes de una tienda a otra. Antes de empezar se les pedía, además, hacer ciertas cosas al pasar por ciertas tiendas, y nadie se lo recordaba en el camino. En el primer experimento, llegar a la tienda solía bastar para que se acordaran de lo que tenían que hacer ahí, aunque hubiera pasado más tiempo desde que se lo pidieron.
 
@@ -319,7 +319,7 @@ Después se analizaron con el método Framework, que ordena las entrevistas en u
 
 *Nota.* Elaboración propia a partir de Goldsmith (2021), Stapley et al. (2022) y los códigos de cada entrevista (Anexo A, Tabla A4). El color indica a qué tipo acerca cada código. El guion indica que el tema no apareció en esa entrevista.
 
-La encuesta tuvo 16 preguntas y 53 respuestas de personas de 19 a 30 años. Se preguntó por la última vez que alguien siguió en una aplicación más tiempo del que quería, qué otra cosa quería hacer en ese momento y cómo la habría empezado. También pidió su opinión sobre una propuesta de diseño. Las respuestas abiertas se agruparon en categorías. Las preguntas, las categorías y los recuentos están en el Anexo B.
+La encuesta tuvo 16 preguntas y 53 respuestas de personas de 19 a 30 años. Se preguntó por la última vez que alguien siguió en una aplicación más tiempo del que quería, qué otra cosa quería hacer en ese momento y cómo la habría empezado. También se pidió su opinión sobre una propuesta de diseño. Las respuestas abiertas se agruparon en categorías. Las preguntas, las categorías y los recuentos están en el Anexo B.
 
 Ambas fuentes recogen lo que las personas recuerdan y cuentan, una forma que se completa observando lo que hacen en el momento (E. B.-N. Sanders y Stappers, 2012, p. 69). Sus hallazgos orientan el diseño, y el uso lo pone después a prueba (Figura 9).
 
@@ -337,7 +337,7 @@ Leídas en conjunto, las ocho entrevistas muestran cinco patrones. La síntesis 
 
 **El problema está en el momento.** No pertenece a una persona, a una aplicación ni a una cantidad de tiempo. Dos personas distinguieron usos dirigidos —leer manga, resolver un sudoku— de otros que siguen por rutina. Una videollamada de varias horas, un pódcast al comer y una rutina difícil de describir tuvieron valor para quienes los vivieron. Por eso ni la duración ni el tipo de aplicación bastan para saber cuándo intervenir: una alerta que solo mire el tiempo de uso podría cortar justo una conversación o un descanso.
 
-**No siempre es un olvido.** En el caso más claro la persona reconoció que tenía sueño, recordaba bien lo que hizo y aun así siguió. En otro se perdió la noción del tiempo. Una ayuda tiene que servir en las dos situaciones: cuando la actividad se olvida y cuando se tiene presente, pero no se empieza. Además, una misma sesión puede permitir descansar y a la vez competir con otra intención, como el caso del sueño.
+**No siempre es un olvido.** En el caso más claro la persona reconoció que tenía sueño, recordaba bien lo que hizo y aun así siguió. En otro se perdió la noción del tiempo. Una ayuda tiene que servir en las dos situaciones: cuando la actividad se olvida y cuando se tiene presente, pero no se empieza. Además, una misma sesión puede permitir descansar y a la vez competir con otra intención, como en el caso del sueño.
 
 **No toda insatisfacción esconde una intención.** Hubo entretenimiento seguido de aburrimiento sin una meta concreta detrás. Si la persona no dijo antes qué quería hacer, no hay nada que devolverle.
 
@@ -612,9 +612,9 @@ El recorrido tiene cuatro momentos: preparar, seguir en el teléfono, oír la se
 
 ![Preparar | a. Elige la actividad](figuras/flujo-a-que-quieres-hacer.png) ![Preparar | b. Elige su primer paso](figuras/flujo-b-como-empiezas.png) ![Seguir en el teléfono | c. Usa el teléfono mientras Relevo cuenta el tiempo](figuras/flujo-c-inicio-contando.png) ![Oír la señal | d. Relevo suena desde el lugar de la actividad](figuras/flujo-d-volver-a-elegir.jpg) ![Decidir | e. Responde unas preguntas breves](figuras/flujo-e-cuatro-preguntas.png) ![Decidir | f. Responde qué decidió](figuras/flujo-f-que-decidiste.png)
 
-*Nota.* Capturas de la aplicación, con un perfil de prueba. Preparar un relevo toma seis pantallas; aquí se muestran las dos primeras. La señal suena en el Tag; d muestra la aplicación cuando ya dejó de sonar. Durante la prueba en los hogares, los pasos eran los mismos y la interfaz era una versión antigua (Anexo F).
+*Nota.* Capturas de la aplicación, con un perfil de prueba sin Tag: por eso suena en el teléfono (c y f). Preparar un relevo toma seis pantallas; aquí se muestran las dos primeras. Con el Tag, la señal suena en él; d muestra la aplicación cuando ya dejó de sonar. Durante la prueba en los hogares, los pasos eran los mismos y la interfaz era una versión antigua (Anexo F).
 
-**Preparar.** En la aplicación cada actividad preparada con su condición se llama un *relevo*. Prepararlo es responder unas pocas preguntas. Las respuestas requieren poco esfuerzo: se eligen entre opciones concretas, como “Abrir el libro” o “En el velador”, porque seleccionar cuesta menos que escribir. Cada esfuerzo de más hace menos probable que un recordatorio se prepare (Chiu y Gilbert, 2024). Escribir sigue disponible. El botón para seguir está siempre en el mismo lugar. Antes de activar, la persona hace sonar Relevo desde donde quedó y confirma que lo oye: sabe desde el primer día que la señal la va a escuchar. Cada dato de un relevo activo puede cambiarse en cualquier momento. Esta opción surgió de los comentarios de una persona durante la prueba.
+**Preparar.** En la aplicación cada actividad preparada con su condición se llama un *relevo*. Prepararlo es responder unas pocas preguntas. Las respuestas requieren poco esfuerzo: se eligen entre opciones concretas, como “Abrir el libro” o “En el velador”, porque seleccionar cuesta menos que escribir. Cada esfuerzo de más hace menos probable que un recordatorio se prepare (Chiu y Gilbert, 2024). Escribir sigue disponible. El botón para seguir está siempre en el mismo lugar. Antes de activar, la persona hace sonar Relevo desde donde quedó y confirma que lo oye: sabe desde el primer día que va a escuchar la señal. Cada dato de un relevo activo puede cambiarse en cualquier momento. Esta opción surgió de los comentarios de una persona durante la prueba.
 
 **Seguir en el teléfono.** Mientras cuenta el tiempo, Relevo queda en segundo plano: la persona usa el teléfono como siempre. El tiempo que se cuenta es el que suman las aplicaciones que ella eligió, de 1 minuto a 6 horas: una regla fácil de entender y de ajustar. Una persona de la prueba bajó su límite de 45 a 35 minutos porque al sonar ya estaba demasiado inmersa en un video.
 
@@ -654,7 +654,7 @@ La interfaz de Relevo toma como referencia las Human Interface Guidelines, las p
 
 Tres principios del sistema de diseño que Apple presentó en 2025 guiaron la interfaz (Apple, 2025a). La *jerarquía* se construye con el orden y la agrupación, no con adornos: los controles se apartan y el contenido —la actividad y su primer paso— queda adelante. El color destaca la acción principal. La *armonía* nace de las esquinas redondeadas de tarjetas, botones y ventanas: todo se siente parte de una misma forma. La *consistencia* hace que cada componente tenga siempre las mismas partes y aparezca donde la persona lo espera.
 
-Para Relevo eso significa una aplicación que se aprende sin instrucciones y que se mantiene en segundo plano. Se abre pocas veces al día. Su trabajo es devolver la atención a otra actividad, como propone la *calm technology* (Weiser y Brown, 1997). Navegarla se parece a usar las aplicaciones que la persona ya conoce: una barra de pestañas abajo y un botón principal ancho, siempre al pie y cerca del pulgar.
+Para Relevo eso significa una aplicación que se aprende sin instrucciones y que se mantiene en segundo plano. Se abre pocas veces al día. Su trabajo es devolver la atención a otra actividad. Navegarla se parece a usar las aplicaciones que la persona ya conoce: una barra de pestañas abajo y un botón principal ancho, siempre al pie y cerca del pulgar.
 
 Cada uno de esos gestos se apoya en principios conocidos de la interacción: las personas prefieren que una interfaz funcione como las que ya usan, un objetivo grande y cercano se alcanza antes, elegir entre pocas opciones toma menos tiempo y una interfaz que responde sin hacer esperar se siente fluida (Yablonski, s. f.). Incluso la belleza del diseño de Relevo cumple una función, porque lo que se percibe bello tiende a percibirse más fácil de usar (Yablonski, s. f.).
 
@@ -692,7 +692,7 @@ Las palabras también son parte de la interfaz. Los textos de Relevo partieron d
 
 *Nota.* Elaboración propia a partir de Apple (2024, 2025c), Hays (2026) y Microsoft (2021). Los ejemplos son textos de la aplicación.
 
-El tono es el mismo en toda la aplicación, pero se ajusta al momento: acogedor la primera vez, práctico al preparar, sereno mientras cuenta, neutro cuando suena y sobrio al hablar de datos. Relevo habla de tú en frases cortas y con palabras cotidianas —“querer” antes que “desear”, “usar” antes que “utilizar”—, como recomienda la guía de estilo en español de Microsoft (2021). Sigue además la regla del equipo de escritura de Apple que dice tan largo como haga falta y tan corto como se pueda (Apple, 2024). También pregunta en vez de rotular (“¿Cómo empiezas la actividad?”). Sus botones empiezan con un verbo que dice qué va a pasar, como “Activar el relevo” (Apple, 2025c).
+El tono es el mismo en toda la aplicación, pero se ajusta al momento: acogedor la primera vez, práctico al preparar, sereno mientras cuenta, neutro cuando suena y sobrio al hablar de datos. Relevo habla de tú en frases cortas y con palabras cotidianas —“querer” antes que “desear”, “usar” antes que “utilizar”—, como recomienda la guía de estilo en español de Microsoft (2021). Sigue además la regla del equipo de escritura de Apple de escribir tan largo como haga falta y tan corto como se pueda (Apple, 2024). También pregunta en vez de rotular (“¿Cómo empiezas la actividad?”). Sus botones empiezan con un verbo que dice qué va a pasar, como “Activar el relevo” (Apple, 2025c).
 
 El vocabulario también es una decisión. La aplicación habla de “actividad” y de “sonar”, palabras que dejan la intención en manos de la persona; *meta*, *tarea* o *alarma* la convertirían en un deber y por eso se evitan a toda costa. Por la misma razón evita el lenguaje de la obligación, como “debes” o “tienes que”, que despierta rechazo (Miller et al., 2007). Cuando hay opciones las nombra con el mismo peso porque un texto amable no reemplaza la posibilidad real de que la persona decida (Smit et al., 2019).
 
@@ -721,7 +721,7 @@ Cada color significa siempre lo mismo. Por eso la selección va en negro: si fue
 - **Verde para el lugar** donde empieza la actividad. En la señalética, el verde indica dónde está algo, como una salida o un botiquín.
 - **Rosa para la decisión.** Conserva el amor que se asocia al rojo sin su asociación con la rabia, para que ninguna respuesta se sienta juzgada (Jonauskaite et al., 2024).
 
-El lila y el durazno completan la paleta; su uso y sus códigos están en el Anexo H. Los círculos del logo son la versión más intensa de los cuatro colores de la lista (Figura 27). El rojo, el tono que más activa y muy ligado a la rabia (Wilms y Oberfeld, 2018), queda solo para los errores, como en la señalética. El negro y el gris no se usan para los estados de la persona.
+El lila y el durazno completan la paleta; su uso y sus códigos están en el Anexo H. Los círculos del logo son la versión más intensa de los cuatro colores de la lista (Figura 27). El rojo, el tono que más activa, muy ligado a la rabia (Wilms y Oberfeld, 2018), queda solo para los errores, como en la señalética. El negro y el gris no se usan para los estados de la persona.
 
 **Tipografía.** La identidad usa dos tipografías sin serifa y cada una tiene su propio fin. El logotipo “relevo” va siempre en minúsculas y en Chillax Semibold (Indian Type Foundry, s. f.), convertida a trazos. Se eligió entre veinte tipografías sin serifa de Fontshare, el catálogo gratuito de esa fundición. Hubo tres razones: su “o” es casi un círculo y se relaciona con los círculos del símbolo; la “e” y la “r” terminan en curvas abiertas que hacen la palabra amable, y en tamaños pequeños no pierde la forma.
 
@@ -856,7 +856,7 @@ El mayor costo del proyecto es el trabajo de diseño. Como lo hizo un estudiante
 
 El proyecto puede crecer en tres etapas. Cada una empieza solo si la anterior entrega evidencia. Un piloto en seis hogares y con Relevo impreso mostraría si sonar desde el lugar de la actividad aporta, y corregiría los sesgos de la primera prueba con el protocolo de 21 días del Anexo I. Por último, el producto podría abrirse en las dos variantes ya modeladas. Relevo Home se deja en la casa junto al primer paso de una actividad. Relevo Go, más portátil, sirve a quienes cambian de lugar sus actividades. Ambas podrían funcionar con localizadores de otras marcas que respondan a la orden estándar de alerta que Relevo usa. Así la persona podría usar el que ya tiene. Aprovechar un dispositivo que ya existe evita desarrollar y fabricar electrónica, aunque puede no ofrecer justo las funciones que se necesitan (Gembali, 2023, p. 53).
 
-El costo del piloto es la cifra que decide el paso siguiente. Cada hogar necesita un localizador, una pila de repuesto y una carcasa impresa: entre 10 100 y 12 150 pesos. Los seis hogares suman entre 60 500 y 72 900 en total. La carcasa casi no cuesta material: lo que se paga es el trabajo de impresión. Por eso conviene imprimir las seis de una vez y repartir el mínimo que cobra un servicio por trabajo. En cambio, un producto exigiría cotizar molde, ensamblaje y ensayos, que solo se justifican con volumen. La Figura 32 resume las tres etapas.
+El costo del piloto es la cifra que decide el paso siguiente. Cada hogar necesita un localizador, una pila de repuesto y una carcasa impresa: entre 10 100 y 12 150 pesos. Los seis hogares suman entre 60 600 y 72 900 en total. La carcasa casi no cuesta material: lo que se paga es el trabajo de impresión. Por eso conviene imprimir las seis de una vez y repartir el mínimo que cobra un servicio por trabajo. En cambio, un producto exigiría cotizar molde, ensamblaje y ensayos, que solo se justifican con volumen. La Figura 32 resume las tres etapas.
 
 **Figura 32**
 
@@ -871,7 +871,7 @@ El costo del piloto es la cifra que decide el paso siguiente. Cada hogar necesit
 Hasta ahora el proyecto se financió con recursos propios: unos 138 000 pesos entre los Tags y las herramientas de inteligencia artificial para el desarrollo de la aplicación, además del trabajo de diseño. Las etapas siguientes pueden postular a fondos públicos concursables, que abren una convocatoria al año:
 
 - **Fondart:** la línea de Investigación de Fondart Nacional, del Ministerio de las Culturas, las Artes y el Patrimonio, financia proyectos que aporten al conocimiento en diseño, entre otras disciplinas. Entrega hasta 15 millones de pesos por proyecto. Su convocatoria 2027 cerró en septiembre de 2026, así que el piloto de Relevo podría postular a la siguiente (Ministerio de las Culturas, las Artes y el Patrimonio, s. f.). Probar Relevo impreso con más personas y en más hogares es una investigación en diseño.
-- **Semilla Inicia:** Semilla Inicia de Corfo cofinancia hasta el 75 % de proyectos de negocio innovadores para validarlos técnica y comercialmente, con un tope de 15 millones de pesos. Su convocatoria de 2024 fue para personas mayores de 18 años de cuatro regiones y ya cerró (Corporación de Fomento de la Producción, s. f.). Para formalizar un primer negocio el Capital Semilla Emprende de Sercotec entrega 3,5 millones de pesos a personas sin inicio de actividades, con un aporte propio del 3 % (Servicio de Cooperación Técnica, s. f.).
+- **Semilla Inicia y Capital Semilla:** Semilla Inicia de Corfo cofinancia hasta el 75 % de proyectos de negocio innovadores para validarlos técnica y comercialmente, con un tope de 15 millones de pesos. Su convocatoria de 2024 fue para personas mayores de 18 años de cuatro regiones y ya cerró (Corporación de Fomento de la Producción, s. f.). Para formalizar un primer negocio el Capital Semilla Emprende de Sercotec entrega 3,5 millones de pesos a personas sin inicio de actividades, con un aporte propio del 3 % (Servicio de Cooperación Técnica, s. f.).
 
 ## Actores del proyecto
 
@@ -1004,12 +1004,12 @@ Lo que mostró la prueba se convierte en cambios. Conviene separar los problemas
 | --- | --- | --- | --- |
 | El Tag siguió sonando o respondía lento tras horas sin uso. | No frecuente (2 casos, Anexo G) | Callar con confirmación y esperar a un Tag lento. | Hecho durante la prueba |
 | Corregir un relevo exigía borrarlo y crearlo de nuevo. | No frecuente (1 de 3 personas) | Editar un relevo activo. | Hecho durante la prueba |
-| Fuera de casa, el Tag no sonó. | No frecuente (1 de 24 relevos) | Si el Tag no responde, sonar en el teléfono. | Hecho después de la prueba |
-| La primera vez tenía once pantallas y resultó larga. | Comentarios de profesores guía | Tres pantallas y un primer relevo guiado. | Hecho después de la prueba |
-| La pantalla del relevo activo mostraba demasiado. | Comentarios de profesores guía | Solo la actividad, el tiempo y una acción. | Hecho después de la prueba |
-| Un límite de 45 minutos resultó largo frente a un video. | No frecuente (1 de 3 personas) | Proponer un límite breve y sugerir revisarlo. | Hecho después de la prueba |
-| De noche, la señal se oye desde la cama y no lleva a levantarse. | No frecuente (1 de 3 personas) | Excluir horas del día. | Hecho después de la prueba |
-| “La dejé para después” fue una respuesta frecuente. | Frecuente (9 de 21 respuestas con el Tag) | Dejar la actividad lista para otro momento. | Hecho después de la prueba |
+| Fuera de casa, el Tag no sonó. | No frecuente (1 de 24 relevos) | Si el Tag no responde, sonar en el teléfono. | Hecho al cerrar la prueba |
+| La primera vez tenía once pantallas y resultó larga. | Comentarios de profesores guía | Tres pantallas y un primer relevo guiado. | Hecho al cerrar la prueba |
+| La pantalla del relevo activo mostraba demasiado. | Comentarios de profesores guía | Solo la actividad, el tiempo y una acción. | Hecho al cerrar la prueba |
+| Un límite de 45 minutos resultó largo frente a un video. | No frecuente (1 de 3 personas) | Proponer un límite breve y sugerir revisarlo. | Hecho al cerrar la prueba |
+| De noche, la señal se oye desde la cama y no lleva a levantarse. | No frecuente (1 de 3 personas) | Excluir horas del día. | Hecho al cerrar la prueba |
+| “La dejé para después” fue una respuesta frecuente. | Frecuente (9 de 21 respuestas con el Tag) | Dejar la actividad lista para otro momento. | Hecho al cerrar la prueba |
 | El pitido del Tag sonó como una alarma y molestó a otros. | No frecuente (2 de 21 respuestas con el Tag) | Volumen regulable y un sonido más suave. | En el teléfono; en Relevo, por probar |
 | El botón del Tag no se encontraba ni se sentía. | No frecuente (1 de 3 personas) | La cara de Relevo como botón. | Diseñado en Relevo |
 | Con el teléfono, el aviso se notó tarde o no se notó. | Frecuente (10 de 21 respuestas con el teléfono) | Mantener el objeto como señal principal. | Propuesta |
@@ -1182,6 +1182,7 @@ Kleinberg, J., Mullainathan, S. y Raghavan, M. (2024). The challenge of understa
 Kolko, J. (2011). *Exposing the magic of design: A practitioner’s guide to the methods and theory of synthesis*. Oxford University Press.
 
 Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009. https://doi.org/10.1002/ejsp.674
+Lewis, J. R., Utesch, B. S. y Maher, D. E. (2013). UMUX-LITE: When there’s no time for the SUS. En *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems* (pp. 2099–2102). Association for Computing Machinery. https://doi.org/10.1145/2470654.2481287
 Ley 19628. (1999, 28 de agosto). Sobre protección de la vida privada. Biblioteca del Congreso Nacional de Chile. https://www.bcn.cl/leychile/navegar?idNorma=141599
 
 Ley 21561. (2023, 26 de abril). Modifica el Código del Trabajo con el objeto de reducir la jornada laboral. Biblioteca del Congreso Nacional de Chile. https://www.bcn.cl/leychile/navegar?idNorma=1191554
@@ -1459,6 +1460,12 @@ Este glosario explica el sentido que tiene cada término en esta memoria. Cuando
 - **I** Prueba en los hogares: el protocolo, el consentimiento, los instrumentos y los resultados por persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Correcciones finales de la memoria
+
+- **Qué cambió:** se aplicaron las correcciones hechas en Affinity la tarde del 2 de diciembre: “Place-Its, en la que”, “También se pidió”, “como en el caso del sueño”, “que va a escuchar la señal”, la nota de la Figura 22 (perfil de prueba sin Tag), la cita repetida de Weiser y Brown, “de escribir tan largo”, “el tono que más activa, muy ligado”, “60 600”, “Semilla Inicia y Capital Semilla”, “Hecho al cerrar la prueba” en la Tabla 4 y la referencia de Lewis et al. (2013).
+- **Cómo estaba antes:** el borrador tenía el texto entregado a las 17.46, con esos detalles sin corregir y 131 referencias.
+- **Por qué:** el autor pidió corregir lo pendiente antes de entregar, y el borrador debe tener el mismo texto que el PDF.
 
 ### 2026-12-02 — Una sola lista de referencias, con las obras de los anexos
 

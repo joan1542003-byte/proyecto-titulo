@@ -160,11 +160,15 @@ En los *wireframes*, los términos pasaron a ser el consentimiento de la prueba,
 
 ![La primera vez](../../06_desarrollo_y_factibilidad/relevo-como-sistema-2026-10-18/wireframes-png/hojas/1-primera-vez.png)
 
+*Nota.* Elaboración propia, a partir de las pantallas de la app que se usó en la prueba, en octubre de 2026.
+
 **Figura F7**
 
 *Preparación de un relevo*
 
 ![Preparar un relevo](../../06_desarrollo_y_factibilidad/relevo-como-sistema-2026-10-18/wireframes-png/hojas/2-preparar-un-relevo.png)
+
+*Nota.* Elaboración propia, a partir de las pantallas de la app que se usó en la prueba, en octubre de 2026.
 
 **Figura F8**
 
@@ -172,11 +176,15 @@ En los *wireframes*, los términos pasaron a ser el consentimiento de la prueba,
 
 ![Contar, sonar y decidir](../../06_desarrollo_y_factibilidad/relevo-como-sistema-2026-10-18/wireframes-png/hojas/3-contar-sonar-y-decidir.png)
 
+*Nota.* Elaboración propia, a partir de las pantallas de la app que se usó en la prueba, en octubre de 2026.
+
 **Figura F9**
 
 *Inicio, ruta y perfil*
 
 ![Inicio, ruta y perfil](../../06_desarrollo_y_factibilidad/relevo-como-sistema-2026-10-18/wireframes-png/hojas/4-inicio-ruta-y-perfil.png)
+
+*Nota.* Elaboración propia, a partir de las pantallas de la app que se usó en la prueba, en octubre de 2026.
 
 **Figura F10**
 
@@ -188,7 +196,7 @@ En los *wireframes*, los términos pasaron a ser el consentimiento de la prueba,
 
 ## F.6 Pantallas de la aplicación 4.7.2
 
-Después de la prueba, la app siguió cambiando: el 5 de noviembre de 2026 llegó el rediseño, y el 9, la versión 4.7.2 (Anexo G). Desde la 4.8, del 22 de noviembre, los íconos salen de Lucide (Anexo H); las pantallas no cambiaron. Dieciocho capturas la recorren en el orden de su uso: el primer uso y los seis pasos con que se prepara un relevo (Figura F11); el conteo del tiempo, la señal, las preguntas, la decisión y el cierre de la prueba, hasta volver a Inicio (Figura F12), y el perfil y los ajustes (Figura F13).
+Al cierre de la prueba, la app siguió cambiando: el 5 de noviembre de 2026 llegó el rediseño, y el 9, la versión 4.7.2 (Anexo G). Desde la 4.8, del 22 de noviembre, los íconos salen de Lucide (Anexo H); las pantallas no cambiaron. Dieciocho capturas la recorren en el orden de su uso: el primer uso y los seis pasos con que se prepara un relevo (Figura F11); el conteo del tiempo, la señal, las preguntas, la decisión y el cierre de la prueba, hasta volver a Inicio (Figura F12), y el perfil y los ajustes (Figura F13).
 
 **Figura F11**
 
@@ -228,15 +236,19 @@ Después de la prueba, la app siguió cambiando: el 5 de noviembre de 2026 lleg�
 
 *Nota.* Capturas de la versión 4.7.2, con el mismo perfil de prueba. Ajustes muestra cuántas partes del cierre de la prueba faltan.
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Notas de las Figuras F6 a F9
+
+- **Qué cambió:** las Figuras F6 a F9 tienen nota, el rediseño llega “al cierre de la prueba” y el título de la Figura F3 lleva *wireframes* en redonda dentro de la cursiva.
+- **Cómo estaba antes:** esas figuras no tenían nota, el texto decía “después de la prueba” y el título marcaba *wireframes* en cursiva dentro de un título en cursiva.
+- **Por qué:** APA 7 pide nota en cada figura y redonda para lo que iría en cursiva dentro de un título en cursiva; la prueba terminó el 8 de noviembre, durante el rediseño.
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-11-25 — Comillas
 

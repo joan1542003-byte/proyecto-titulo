@@ -504,15 +504,19 @@ La Tabla A6 resume en qué se diferencian y qué debe hacer Relevo en cada caso.
 
 *Nota.* Elaboración propia.
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Título del registro de cambios
+
+- **Qué cambió:** el título del registro de cambios vuelve a una sola línea.
+- **Cómo estaba antes:** “(disclaimer)” había quedado suelto entre dos entradas.
+- **Por qué:** un error de la edición anterior; no cambia el texto del anexo.
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

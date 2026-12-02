@@ -85,6 +85,8 @@ function leerAnexo(a) {
       mermaid = null;
       continue;
     }
+    // <!-- tabla entera --> antes de una tabla corta: no se corta entre páginas
+    if (/^\s*<!--\s*tabla entera\s*-->\s*$/.test(l)) { limpias.push('%%TABLA ENTERA%%'); continue; }
     if (/^\s*<!--[\s\S]*-->\s*$/.test(l)) continue;
     limpias.push(l);
   }

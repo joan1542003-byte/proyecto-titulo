@@ -164,7 +164,8 @@ Después: “¿Qué decidiste?” — Comencé la actividad · La dejé para des
 
 - Antes de empezar, “¿Cómo te fue hasta ahora?”: las tres escalas semanales sobre las semanas anteriores, con el objeto que ya usaba.
 - El día 7, la tarjeta semanal suma “Comparado con las semanas anteriores, ¿esta semana te ayudó a recordar lo que querías hacer…?” — Más · Igual · Menos, y “¿Por qué?”.
-- El cierre (“¡Terminaste la prueba!”) tiene siete preguntas:
+
+El cierre (“¡Terminaste la prueba!”) tiene siete preguntas:
 
 1. ¿Seguirías usando Relevo? — Sí · Tal vez · No.
 
@@ -280,7 +281,7 @@ Con tres personas, cada caso dice más que una cifra en conjunto. La Tabla I7 re
 
 *Nota.* Elaboración propia a partir de los registros de la aplicación. Las personas se numeran como en el capítulo 13 de la memoria; no son las de las entrevistas del Anexo A. No se cuentan los relevos eliminados antes de sonar: siete con el Tag y dos con el teléfono. La pregunta sobre el aviso se hizo solo con el teléfono. Una respuesta es la que la persona dio después de una señal; las que quedaron sin responder no se cuentan.
 
-Al final de la etapa con el teléfono, el 8 de noviembre, las tres personas respondieron una encuesta sobre el rediseño de la app. Las tres dijeron que la app nueva era mejor que la anterior, y en las dos preguntas del UMUX-Lite, de 1 a 7, sobre si la app tiene las funciones que necesitan y si es fácil de usar, respondieron 7 y 7, 5 y 6, y 4 y 5. El 10 de noviembre respondieron el cuestionario y la entrevista de cierre; la Tabla I8 reúne sus escalas y sus respuestas cerradas.
+Al final de la etapa con el teléfono, el 8 de noviembre, las tres personas respondieron una encuesta sobre el rediseño de la app. Las tres dijeron que la app nueva era mejor que la anterior, y en las dos preguntas del UMUX-Lite (Lewis et al., 2013), de 1 a 7, sobre si la app tiene las funciones que necesitan y si es fácil de usar, respondieron 7 y 7, 5 y 6, y 4 y 5. El 10 de noviembre respondieron el cuestionario y la entrevista de cierre; la Tabla I8 reúne sus escalas y sus respuestas cerradas.
 
 **Tabla I8**
 
@@ -306,15 +307,19 @@ En la entrevista, las tres contaron que sabían qué querían hacer al sonar, y 
 
 En las tres, empezar dependió de las ganas, la hora y el lugar donde estaban, y ninguna habló de obligación ni de culpa. De los seis fallos críticos del protocolo solo apareció uno, en grado leve: la incomodidad frente a otras personas por el sonido.
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Cita del UMUX-Lite
+
+- **Qué cambió:** el UMUX-Lite cita a Lewis et al. (2013), que se sumó a las Referencias de la memoria.
+- **Cómo estaba antes:** el cuestionario se nombraba sin cita.
+- **Por qué:** el autor pidió citarlo correctamente.
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

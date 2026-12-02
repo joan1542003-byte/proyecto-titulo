@@ -163,6 +163,8 @@ La Tabla G3 resume qué sale del teléfono y qué no.
 
 El prototipo cambió casi a diario entre el 21 de septiembre y el 9 de noviembre de 2026, y cada cambio respondió a algo aprendido al desarrollarlo o al usarlo. Las primeras vueltas resolvieron el recorrido antes de tener un objeto, y las de octubre respondieron a lo que contaron las personas de la prueba. La Tabla G4 reúne esas iteraciones, con su motivo; los párrafos siguientes cuentan cada etapa completa, también la de noviembre.
 
+<!-- tabla entera -->
+
 **Tabla G4**
 
 *Iteraciones del prototipo*
@@ -208,7 +210,7 @@ El prototipo cambió casi a diario entre el 21 de septiembre y el 9 de noviembre
 
 Desde el rediseño del 5 de noviembre, cuando la persona escribe su propia actividad, la app reconoce de qué se trata por sus palabras. Con eso elige el ícono de la actividad y sugiere, para elegir con un toque, con qué empezar y dónde dejar el Tag: “tocar guitarra” sugiere sacarla del estuche, y nunca un libro. Antes, las sugerencias se mezclaban por el ícono y por partes de palabras, y “Leer un capítulo de manga” podía contar como una película. El 6 de noviembre se sumaron palabras y frases del español de Chile, como “pichanga”, “carioca”, “once” o “carrete”. Hoy la app reconoce 34 actividades en siete familias, con 634 palabras y 121 frases, y sugiere 91 primeros pasos y 61 lugares.
 
-**Reconocimiento de una actividad.**
+**Reconocimiento de una actividad.** Son cuatro pasos:
 
 1. Pasa el texto a minúsculas y sin tildes: “Película” y “pelicula” son lo mismo.
 2. Compara cada palabra entera. Algunas valen también con lo que sigue, como “dibuj…”, que reconoce dibujar, dibujo y dibujando.
@@ -267,15 +269,19 @@ Las frases resuelven los casos dudosos: “maratón de series” es de película
 
 *Nota.* Elaboración propia a partir del código de la app de noviembre de 2026. Las sugerencias se transcriben tal como las muestra la app. En “Otro instrumento”, la app nombra el que escribió la persona: con “guitarra”, sugiere “Sacar la guitarra del estuche” y “Junto a la guitarra”.
 
-## Registro de cambios
+## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Tabla G4 entera
+
+- **Qué cambió:** “Son cuatro pasos:” presenta la lista del reconocimiento de una actividad, y la Tabla G4 no se corta entre páginas.
+- **Cómo estaba antes:** la lista empezaba sin frase que la presentara y la tabla dejaba una fila sola en la página siguiente.
+- **Por qué:** la última revisión antes de la entrega.
 
 ### 2026-12-02 — Revisión final antes de la entrega
 
 - **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
 - **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
 - **Por qué:** la última revisión de cada página del PDF de entrega.
-
- (disclaimer)
 
 ### 2026-12-02 — La pila duró cerca de mes y medio
 
