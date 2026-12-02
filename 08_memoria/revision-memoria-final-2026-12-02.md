@@ -66,9 +66,9 @@ También se revisó que cada tabla y figura esté en la página que dice el índ
 
 La Escuela pide la memoria y los anexos en un mismo PDF de 15 MB como máximo. Juntos pesaban 21 MB. El [unidor](memoria-1920x1080/unir-memoria-y-anexos.py) arma el PDF así:
 
-- **Orden:** la memoria completa, con su contraportada (páginas 1 a 78), y después los anexos (79 a 205). El lector de PDF numera esas páginas “Anexos 1” a “Anexos 127”, como el índice de los anexos. Son 205 páginas.
+- **Orden:** la memoria completa, con su contraportada (páginas 1 a 78), y después los anexos (79 a 206). El lector de PDF numera esas páginas “Anexos 1” a “Anexos 128”, como el índice de los anexos. Son 206 páginas.
 - **Peso:** 12,0 MB. Las fotos y capturas opacas se recomprimen en JPEG, con el lado mayor hasta 1600 píxeles en la memoria y 1300 en los anexos. Las imágenes con transparencia y los fondos de la portada no se tocan. A tamaño de pantalla no se nota la diferencia.
-- **Lo que no cambia:** el texto de las 205 páginas es idéntico al de los dos PDF de origen, todas las fuentes van incrustadas y los enlaces siguen llevando a su destino: los índices de la memoria y de los anexos, las citas y las direcciones.
+- **Lo que no cambia:** el texto de las 206 páginas es idéntico al de los dos PDF de origen, todas las fuentes van incrustadas y los enlaces siguen llevando a su destino: los índices de la memoria y de los anexos, las citas y las direcciones.
 - **Lo que suma:** marcadores por capítulo y por anexo, y 42 enlaces nuevos: cada mención “Anexo X” de la memoria y cada letra de su página “Anexos” llevan al comienzo de ese anexo.
 
 ## Las referencias de los anexos
@@ -87,6 +87,16 @@ El autor preguntó si los anexos llevan su propia lista. APA 7 pide una sola lis
 - **Fuentes.** Las 126 direcciones de las referencias se probaron una por una. Los DOI llevan a su artículo; varias editoriales (ACM, SAGE, Wiley, Oxford) rechazan a los programas, pero el DOI llega a su página. W3C, ISO y las dos campañas de Kickstarter se abrieron en un navegador; la de Jaye Band aparece cancelada, como dice el Anexo C. Solo mindicador.cl no respondió: el sitio entero estaba caído el 2 de diciembre en la tarde (errores 500 y 502 de su servidor). Su referencia lleva fecha de consulta, como pide APA 7 para datos que cambian.
 - **Palabras.** Los capítulos 1 a 14 tienen unas 19 300 palabras de texto corrido y 20 012 con las tablas. El instructivo sugiere de 15 000 a 20 000.
 
+## Última revisión, página por página
+
+El autor pidió revisar cada página del PDF y cada cita antes de entregar. Se leyeron las 205 páginas, en texto y en imagen, por tramos.
+
+- **Citas.** Las 294 citas de la memoria y los anexos calzan con las 131 referencias en autor, año y letra, y las 131 obras se citan. Usan “y”, “et al.” y “s. f.-a/-b/-c” como pide APA 7.
+- **Corregido en los anexos.** Remisiones incompletas (Figuras F6 a F10; Figuras H12 a H14 y Tabla H7; Figura H10), la frase del Anexo G sobre el Tag que acepta una orden, un signo de pregunta sin cerrar en el Anexo I, tres puntos dentro de comillas, “cerca de la mediana”, “Casi todas se responden con un toque”, y espacios de no separación en “s. f.”, “et al.” y cifras con unidad. La última fila de cada tabla va con su nota. Quedaron 128 páginas.
+- **Probado y descartado.** No cortar las tablas cortas dejaba 21 páginas a medio llenar y 133 en total, así que solo se juntó la última fila con su nota.
+- **Sin cambiar en la memoria.** Siete detalles necesitan el archivo de Affinity y no alcanzaron antes de la entrega: “¿Notaste el aviso o apenas sonó?” (p. 60, sobra la “o”), “entre 60 500 y 72 900” (p. 54; seis veces 10 100 son 60 600), “como el caso del sueño” y “También pidió su opinión” (p. 22), “que la señal la va a escuchar” (p. 38), “el tono que más activa y muy ligado a la rabia” (p. 47) y la cita de Weiser y Brown repetida en la p. 42.
+- **Para el autor.** Preguntas de contenido que solo él puede responder: el criterio 7 de la fila “El pitido sonó como una alarma” en la Tabla D2, las fechas de la etapa con el teléfono en el Anexo D, el UMUX-Lite del Anexo I, que no tiene cita, y los textos de las pantallas de la Figura 22.
+
 ## El IDML
 
 Affinity no exporta IDML. Por eso el [borrador v8](borrador-memoria-v8-2026-11-21.md) recibió todo el texto de la versión final y el generador hizo un IDML nuevo. Tiene el mismo texto que el PDF entregado, pero el reparto de algunas páginas cambia: por ejemplo, la Figura 7 queda en la página 17 y la Tabla 2 en la 54, y su índice lo dice así. El editable exacto del PDF entregado es el archivo de Affinity.
@@ -98,6 +108,12 @@ Affinity no exporta IDML. Por eso el [borrador v8](borrador-memoria-v8-2026-11-2
 - [Ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md): sale de la memoria revisada y suma los casos centrales y el quinto paso.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Última revisión página por página
+
+- **Qué cambió:** se añadió la sección “Última revisión, página por página” y el PDF pasa a 206 páginas.
+- **Cómo estaba antes:** el documento llegaba hasta la comprobación de índices, enlaces y fuentes, con un PDF de 205 páginas.
+- **Por qué:** el autor pidió una última revisión de cada página y cada cita antes de entregar.
 
 ### 2026-12-02 — Referencias de los anexos en la memoria y comprobación final
 

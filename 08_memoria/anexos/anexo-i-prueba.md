@@ -39,7 +39,7 @@ La prueba aplicada nace de un protocolo más amplio, preparado el 25 de septiemb
 
 *Nota.* Elaboración propia.
 
-El protocolo no responde si la actividad se realizó —solo se conoce lo que la persona declara—, si se formó un hábito, porque 21 días no bastan (Lally et al., 2010), ni cuán eficaz es Relevo en la población.
+El protocolo no responde si la actividad se realizó —solo se conoce lo que la persona declara—, si se formó un hábito, porque 21 días no bastan (Lally et al., 2010), ni cuán eficaz es Relevo en la población.
 
 **Preparación.** Antes de empezar, una prueba técnica en el teléfono y el objeto que se usarán —el conteo con varias apps, la señal de 30 segundos, el silencio, la desconexión, el permiso, el envío de registros y el borrado local y remoto—, una comprobación de que la señal se oye desde otra pieza y con ruido de fondo, y la revisión del consentimiento y del protocolo con el profesor.
 
@@ -134,7 +134,7 @@ Las tres personas aceptaron el consentimiento en la app antes de su primer relev
 
 ## I.5 Preguntas de la app
 
-Todas se responden con un toque y se pueden saltar. Se transcriben como las mostraba la app durante la prueba.
+Casi todas se responden con un toque, y todas se pueden saltar. Se transcriben como las mostraba la app durante la prueba.
 
 **Después de cada señal** (“Cuatro preguntas de un toque”):
 
@@ -163,7 +163,7 @@ Después: “¿Qué decidiste?” — Comencé la actividad · La dejé para des
 **En la semana para comparar** (desde el 20 de octubre):
 
 - Antes de empezar, “¿Cómo te fue hasta ahora?”: las tres escalas semanales sobre las semanas anteriores, con el objeto que ya usaba.
-- El día 7, la tarjeta semanal suma “Comparado con las semanas anteriores, ¿esta semana te ayudó a recordar lo que querías hacer…” — Más · Igual · Menos, y “¿Por qué?”.
+- El día 7, la tarjeta semanal suma “Comparado con las semanas anteriores, ¿esta semana te ayudó a recordar lo que querías hacer…?” — Más · Igual · Menos, y “¿Por qué?”.
 - El cierre (“¡Terminaste la prueba!”) tiene siete preguntas:
 
 1. ¿Seguirías usando Relevo? — Sí · Tal vez · No.
@@ -306,7 +306,15 @@ En la entrevista, las tres contaron que sabían qué querían hacer al sonar, y 
 
 En las tres, empezar dependió de las ganas, la hora y el lugar donde estaban, y ninguna habló de obligación ni de culpa. De los seis fallos críticos del protocolo solo apareció uno, en grado leve: la incomodidad frente a otras personas por el sonido.
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

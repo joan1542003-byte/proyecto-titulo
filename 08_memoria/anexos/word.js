@@ -384,17 +384,20 @@ class Documento {
     anchos[anchos.length - 1] += TEXTO - anchos.reduce((a, b) => a + b, 0);
 
     const estiloCelda = chica ? 'TablaTextoChico' : 'TablaTexto';
-    const celda = (texto, k, encabezado) => `<w:tc><w:tcPr><w:tcW w:w="${anchos[k]}" w:type="dxa"/></w:tcPr>` +
-      `<w:p><w:pPr><w:pStyle w:val="${estiloCelda}"/></w:pPr>${this.runs(texto, encabezado ? { b: true } : {})}</w:p></w:tc>`;
+    // Una tabla corta no se corta entre páginas, y la última fila de cualquier tabla va con su nota
+    const corta = false; // probado el 2-12: no cortar tablas cortas dejaba 21 páginas a medio llenar
+    const celda = (texto, k, encabezado, pegar) => `<w:tc><w:tcPr><w:tcW w:w="${anchos[k]}" w:type="dxa"/></w:tcPr>` +
+      `<w:p><w:pPr><w:pStyle w:val="${estiloCelda}"/>${pegar ? '<w:keepNext/>' : ''}</w:pPr>${this.runs(texto, encabezado ? { b: true } : {})}</w:p></w:tc>`;
     const grupo = (texto) => `<w:tc><w:tcPr><w:tcW w:w="${TEXTO}" w:type="dxa"/><w:gridSpan w:val="${n}"/></w:tcPr>` +
       `<w:p><w:pPr><w:pStyle w:val="${estiloCelda}"/><w:keepNext/></w:pPr>${this.runs(texto.replace(/^\*\*(.*)\*\*$/, '$1'), { b: true })}</w:p></w:tc>`;
 
     const filasXml = [
-      `<w:tr><w:trPr><w:tblHeader/><w:cantSplit/></w:trPr>${cab.map((c, k) => celda(c, k, true)).join('')}</w:tr>`,
-      ...cuerpo.map((f) => {
+      `<w:tr><w:trPr><w:tblHeader/><w:cantSplit/></w:trPr>${cab.map((c, k) => celda(c, k, true, true)).join('')}</w:tr>`,
+      ...cuerpo.map((f, i) => {
         const vacias = f.slice(1).every((c) => !c);
         if (n > 1 && f[0] && vacias) return `<w:tr><w:trPr><w:cantSplit/></w:trPr>${grupo(f[0])}</w:tr>`;
-        return `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cab.map((_, k) => celda(f[k] || '', k, false)).join('')}</w:tr>`;
+        const pegar = corta || i === cuerpo.length - 1;
+        return `<w:tr><w:trPr><w:cantSplit/></w:trPr>${cab.map((_, k) => celda(f[k] || '', k, false, pegar)).join('')}</w:tr>`;
       }),
     ];
     return `<w:tbl><w:tblPr><w:tblStyle w:val="TableGrid"/><w:tblW w:w="${TEXTO}" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="1" w:noVBand="1"/></w:tblPr>` +
@@ -501,7 +504,7 @@ ${parrafo('TituloPieza', 'Título de tabla o figura', { siguiente: 'Normal', ppr
 ${parrafo('NotaPieza', 'Nota de tabla o figura', { ppr: '<w:spacing w:before="60" w:after="240" w:line="240" w:lineRule="auto"/>', rpr: tam(20) })}
 ${parrafo('TablaTexto', 'Texto de tabla', { ppr: '<w:spacing w:before="20" w:after="20" w:line="240" w:lineRule="auto"/>', rpr: tam(20) })}
 ${parrafo('TablaTextoChico', 'Texto de tabla, chico', { basado: 'TablaTexto', rpr: tam(18) })}
-${parrafo('TrasTabla', 'Espacio tras tabla', { ppr: '<w:spacing w:after="0" w:line="120" w:lineRule="exact"/>', rpr: tam(8), oculto: true })}
+${parrafo('TrasTabla', 'Espacio tras tabla', { ppr: '<w:keepNext/><w:spacing w:after="0" w:line="120" w:lineRule="exact"/>', rpr: tam(8), oculto: true })}
 ${parrafo('Imagen', 'Imagen', { ppr: '<w:spacing w:before="60" w:after="60" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/>' })}
 ${parrafo('ImagenGaleria', 'Imagen de galería', { ppr: '<w:keepNext/><w:spacing w:before="80" w:after="40" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/>' })}
 ${parrafo('PieGaleria', 'Pie de imagen de galería', { ppr: '<w:spacing w:after="120" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/>', rpr: tam(20) })}

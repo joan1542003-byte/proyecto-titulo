@@ -1,6 +1,6 @@
 # Anexo F. Estados del ciclo y *wireframes*
 
-Antes de llamarse Relevo, el proyecto pasó por otros conceptos, desde In(Visible), y este anexo los muestra primero. Después, el recorrido de Relevo se diseñó dos veces. En agosto de 2026 fue un ciclo de estados que debía funcionar de principio a fin, también cuando algo falla; en octubre, las pantallas de la app que se usó en la prueba. Este anexo muestra los dos momentos: los 35 estados del ciclo con sus *wireframes*, y los bocetos del primer uso con los *wireframes* de las 39 pantallas de la app, ordenados por recorrido. Al final muestra cómo quedó la app después de la prueba, con 18 capturas de la versión 4.7.2; la 4.8 cambió solo los íconos (Anexo H).
+Antes de llamarse Relevo, el proyecto pasó por otros conceptos, desde In(Visible), y este anexo los muestra en F.2. Después, el recorrido de Relevo se diseñó dos veces. En agosto de 2026 fue un ciclo de estados que debía funcionar de principio a fin, también cuando algo falla; en octubre, las pantallas de la app que se usó en la prueba. Este anexo muestra los dos momentos: los 35 estados del ciclo con sus *wireframes*, y los bocetos del primer uso con los *wireframes* de las 39 pantallas de la app, ordenados por recorrido. Al final muestra cómo quedó la app después de la prueba, con 18 capturas de la versión 4.7.2; la 4.8 cambió solo los íconos (Anexo H).
 
 ## F.1 Estados del ciclo
 
@@ -152,7 +152,7 @@ En octubre, el recorrido ya era una app. Antes de dibujar sus *wireframes*, el p
 
 *Nota.* Elaboración propia.
 
-En los *wireframes*, los términos pasaron a ser el consentimiento de la prueba, y la foto, un emoji (Figura F6). Son las 39 pantallas de la app que se usó en la prueba, en muy baja fidelidad y con sus textos reales, en cinco recorridos: el primer uso, la preparación de un relevo, el conteo con la señal y la decisión, las tres pestañas de la app y el perfil (Figuras F6 a F7). Se dibujaron sobre una retícula común, con cada elemento en la posición que tenía en la app.
+En los *wireframes*, los términos pasaron a ser el consentimiento de la prueba, y la foto, un emoji (Figura F6). Son las 39 pantallas de la app que se usó en la prueba, en muy baja fidelidad y con sus textos reales, en cinco recorridos: el primer uso, la preparación de un relevo, el conteo con la señal y la decisión, las tres pestañas de la app y el perfil (Figuras F6 a F10). Se dibujaron sobre una retícula común, con cada elemento en la posición que tenía en la app.
 
 **Figura F6**
 
@@ -228,7 +228,15 @@ Después de la prueba, la app siguió cambiando: el 5 de noviembre de 2026 lleg�
 
 *Nota.* Capturas de la versión 4.7.2, con el mismo perfil de prueba. Ajustes muestra cuántas partes del cierre de la prueba faltan.
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-11-25 — Comillas
 

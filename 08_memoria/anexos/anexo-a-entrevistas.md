@@ -106,7 +106,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 
 **12.** Cuando quiere pintar, dibujar o hacer manualidades intenta dejar el teléfono lejos de la cama. También lo pone en silencio para no revisarlo.
 
-**13.** Lo usaría si se percibe como una ayuda que le recuerde que hizo otra actividad y no quedó atrapada en el celular.
+**13.** Lo usaría si se percibiera como una ayuda que le recuerde que hizo otra actividad y no quedó atrapada en el celular.
 
 ### Persona 3 · 19 años · 11 de junio
 
@@ -226,7 +226,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 
 **2.** Jugar fútbol, por el ambiente competitivo y la simplicidad material del juego.
 
-**3.** Media hora antes de la entrevista veía en YouTube un podcast de fútbol mientras comía.
+**3.** Media hora antes de la entrevista veía en YouTube un pódcast de fútbol mientras comía.
 
 **4.** Se sintió normal y a veces complacido por comentarios humorísticos espontáneos.
 
@@ -281,7 +281,7 @@ Lo que respondió cada persona va resumido en tercera persona, con el número de
 Con las ocho síntesis, el análisis buscó dos cosas: entender a cada persona como un caso completo y encontrar patrones entre casos, sin reducirlos a mucho o poco uso del teléfono. Avanzó en cuatro capas, y cada una se cerró antes de abrir la siguiente:
 
 1. **Análisis Framework** (Goldsmith, 2021). Una matriz con las ocho personas en las filas y los temas en las columnas, armada en cinco momentos: familiarización, marco analítico, indexación, matriz e interpretación. Los temas combinaron dimensiones fijadas de antemano —si la sesión fue decidida o automática, la percepción del tiempo, el recuerdo, la existencia de una alternativa valorada, el conflicto posterior, el contexto, las estrategias previas, la reacción ante una intervención física y la autonomía— con códigos que surgieron de la lectura.
-2. **Tipos ideales** (Stapley et al., 2022). Un tipo ideal reúne un patrón coherente observado en varios casos; no describe a una persona promedio. Se reconstruyó cada caso, se armaron tipos provisionales, se identificaron los casos que mejor los expresan, se describieron, se comprobó su credibilidad y se compararon. Cada tipo exige más de una evidencia y registra los casos mixtos y la evidencia contraria.
+2. **Tipos ideales** (Stapley et al., 2022). Un tipo ideal reúne un patrón coherente observado en varios casos; no describe a una persona promedio. Se reconstruyó cada caso, se armaron tipos provisionales, se identificaron los casos que mejor los expresan, se describieron, se comprobó su credibilidad y se compararon. Cada tipo exige más de una evidencia y registra los casos mixtos y la evidencia contraria.
 3. **Perfiles situacionales.** Cada tipo se tradujo en condiciones, necesidades y límites que pueden aparecer en momentos distintos de una misma persona, sin nombre, fotografía ni biografía.
 4. **Recorridos.** La experiencia actual, sin Relevo, y un escenario con Relevo, planteado como hipótesis de diseño.
 
@@ -486,7 +486,7 @@ stateDiagram-v2
 
 *Nota.* Elaboración propia. El cambio depende de la intención de la persona, no de una clasificación automática de la app.
 
-La Tabla A6 resume en qué se diferencian, y qué debe hacer Relevo en cada caso.
+La Tabla A6 resume en qué se diferencian y qué debe hacer Relevo en cada caso.
 
 **Tabla A6**
 
@@ -504,7 +504,15 @@ La Tabla A6 resume en qué se diferencian, y qué debe hacer Relevo en cada caso
 
 *Nota.* Elaboración propia.
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

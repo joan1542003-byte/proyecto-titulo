@@ -11,9 +11,9 @@ La identidad de Relevo quedó definida el 11 de octubre de 2026, después de má
 <!-- lamina: LOGO -->
 ![Logo de Relevo](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-logo-horizontal.svg)
 
-| Vertical | Marca, desde 24 px | Marca chica, de 16 a 23 px | Degradado, desde 48 px | Una tinta | Sobre fondo oscuro | Ícono de la app |
+| Vertical | Marca, desde 24 px | Marca chica, de 16 a 23 px | Degradado, desde 48 px | Una tinta | Sobre fondo oscuro | Ícono de la app |
 | --- | --- | --- | --- | --- | --- | --- |
-| ![Vertical](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-logo-vertical.svg) | ![Marca, desde 24 px](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca.svg) | ![Marca chica, de 16 a 23 px](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-chica.svg) | ![Degradado, desde 48 px](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-degradado.svg) | ![Una tinta](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-tinta.svg) | ![Sobre fondo oscuro](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-blanca.svg) | ![Ícono de la app](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-icono-app.svg) |
+| ![Vertical](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-logo-vertical.svg) | ![Marca, desde 24 px](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca.svg) | ![Marca chica, de 16 a 23 px](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-chica.svg) | ![Degradado, desde 48 px](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-degradado.svg) | ![Una tinta](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-tinta.svg) | ![Sobre fondo oscuro](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-marca-blanca.svg) | ![Ícono de la app](../../10_recursos_visuales/logo-relevo-2026-10-11/relevo-icono-app.svg) |
 
 | Círculo | Color | Significado |
 | --- | --- | --- |
@@ -81,8 +81,8 @@ En la tercera aparece el concepto: los cuatro pasos de un relevo se vuelven cuat
 
 - **Horizontal:** la principal.
 - **Vertical:** espacios cuadrados y portadas.
-- **Marca sola:** desde 24 px; entre 16 y 23 px, la versión chica, con el corte más ancho.
-- **Con degradado:** desde 48 px; cada círculo es más claro afuera y más intenso hacia el centro.
+- **Marca sola:** desde 24 px; entre 16 y 23 px, la versión chica, con el corte más ancho.
+- **Con degradado:** desde 48 px; cada círculo es más claro afuera y más intenso hacia el centro.
 - **Una tinta y blanca:** impresión, sellos y fondos oscuros.
 - **Ícono de la app:** la marca sobre una superelipse blanca.
 - **Notificación:** la silueta blanca de la marca.
@@ -90,16 +90,16 @@ En la tercera aparece el concepto: los cuatro pasos de un relevo se vuelven cuat
 **Reglas de uso.**
 
 - Alrededor del logo queda libre al menos la mitad del ancho de la marca.
-- Tamaños mínimos: la marca, 16 px con su versión chica; el logo horizontal, 96 px de ancho.
+- Tamaños mínimos: la marca, 16 px con su versión chica; el logo horizontal, 96 px de ancho.
 - El logotipo va siempre en minúsculas, en negro o en blanco, nunca de colores; el blanco, solo sobre fondos oscuros.
 - No se gira, no se rellena el centro, no se cambia el orden de los círculos y no se le agregan sombras ni brillos.
 
 **Fundamentos.** Cada decisión del logo tiene una razón:
 
-- **Modelo del proyecto.** La marca representa con cuatro círculos las cuatro partes de un relevo. Ese modelo se apoya en que los recordatorios eficaces aluden a la vez a la ocasión y a la acción prevista (Guynn et al., 1998): el tiempo es la ocasión, y el primer paso, la acción. El tercer círculo es el lugar, la hipótesis del proyecto —que el sitio donde comienza la actividad aporte a la señal—, y no el localizador del prototipo, así que la marca sigue valiendo si el objeto cambia.
+- **Modelo del proyecto.** La marca representa con cuatro círculos las cuatro partes de un relevo. Ese modelo se apoya en que los recordatorios eficaces aluden a la vez a la ocasión y a la acción prevista (Guynn et al., 1998): el tiempo es la ocasión, y el primer paso, la acción. El tercer círculo es el lugar, la hipótesis del proyecto —que el sitio donde comienza la actividad aporte a la señal—, y no el localizador del prototipo, así que la marca sigue valiendo si el objeto cambia.
 - **Nombre.** Un relevo es el paso de algo de una mano a otra. La forma lo muestra con círculos que se pasan el turno y un centro que no pertenece a ninguno.
-- **Círculos.** En cinco experimentos, las formas circulares activaron más atributos de suavidad y cuidado, y las angulosas, de dureza (Jiang et al., 2016). Un sistema que no quiere vigilar ni presionar necesita lo primero.
-- **Logo descriptivo.** Los logotipos que muestran lo que hace la marca se evalúan mejor, sobre todo en marcas nuevas (Luffarelli et al., 2019). Por eso la marca dibuja cómo funciona el sistema, y donde Relevo todavía no se conoce va con su descriptor.
+- **Círculos.** En cinco experimentos, las formas circulares activaron más atributos de suavidad y cuidado, y las angulosas, de dureza (Jiang et al., 2016). Un sistema que no quiere vigilar ni presionar necesita lo primero.
+- **Logo descriptivo.** Los logotipos que muestran lo que hace la marca se evalúan mejor, sobre todo en marcas nuevas (Luffarelli et al., 2019). Por eso la marca dibuja cómo funciona el sistema, y donde Relevo todavía no se conoce va con su descriptor.
 - **Formas planas.** Slack rehízo su logo en 2019 con su equipo de diseño y con Michael Bierut, de Pentagram: el anterior tenía once colores, solo podía ir sobre blanco y con una inclinación exacta de 18°, y era muy fácil de hacer mal; el nuevo usa una paleta más simple y escala con facilidad (Slack, 2019). Relevo toma esa lección: cortes y colores planos, sin transparencias, para que la marca se reproduzca igual en pantalla, en papel y en una sola tinta. Por eso reemplazó a una marca anterior cuyos círculos se mezclaban y daban un centro turbio.
 
 **Variantes.** El 23 de noviembre de 2026, el logo se revisó para probar degradados sutiles en los colores de la marca y color en el logotipo, que hasta entonces iba en negro o en blanco. Los trazados son los mismos; cambian los rellenos y el fondo, y cada degradado va del tono claro de un color de la marca a su color original, sin oscurecerlo. Son 18 variantes: el logo vigente, para comparar; cuatro con otros degradados en la marca; cinco con el logotipo de color sobre fondo claro; seis sobre fondo negro, con el logotipo en blanco o de color, y dos con la marca en blanco sobre un fondo de color (Figura H6). Sobre fondo claro, el logotipo de color se lee menos que en negro, con un contraste de 1,3:1 a 1,7:1: sirve en tamaño grande, como en una portada, y en tamaño chico conviene el negro o un fondo oscuro, sobre el que los cuatro colores se leen muy bien. Son variantes para elegir: el logo vigente, el de la Figura H1, no cambia mientras no se elija una.
@@ -114,7 +114,7 @@ En la tercera aparece el concepto: los cuatro pasos de un relevo se vuelven cuat
 
 ![Variantes del logo, de la 9 a la 18](imagenes/logo-variantes-2026-11-23-parte-2.png)
 
-*Nota.* Elaboración propia, 23 de noviembre de 2026. En la lámina, “papel” es el fondo claro; “tinta”, el negro, y cielo, lima y rubor, el celeste, el verde y el rosa.
+*Nota.* Elaboración propia, 23 de noviembre de 2026. En la lámina, “papel” es el fondo claro; “tinta”, el negro, y “cielo”, “lima” y “rubor”, el celeste, el verde y el rosa.
 
 ## H.2 Tipografía
 
@@ -143,11 +143,11 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 ![Conjunto de 118 íconos de la app](imagenes/iconos-4.8.2-conjunto.png)
 
-*Nota.* Elaboración propia, con los íconos de la app 4.8.2, de noviembre de 2026, a 28 px y en orden alfabético por su palabra. Los de Lucide se reproducen sin cambios, con su licencia (Lucide Contributors, 2026).
+*Nota.* Elaboración propia, con los íconos de la app 4.8.2, de noviembre de 2026, a 28 px y en orden alfabético por su palabra. Los de Lucide se reproducen sin cambios, con su licencia (Lucide Contributors, 2026).
 
 **Conjunto.** El conjunto creció con la app. Empezó con los íconos de la identidad del 11 de octubre; el rediseño del 5 de noviembre sumó los de la navegación, como la tuerca de los ajustes y los cuatro anillos de Actividades, y trece actividades, como nadar, tejer o tocar el piano, y el 6 de noviembre se rehicieron once, después de revisar qué pide la app de cada uno. Hasta la versión 4.7.2 los 118 eran dibujos propios, con las reglas de Lucide como referencia. Desde la 4.8, del 22 de noviembre, cada ícono sale de Lucide: primero se buscó el que dice lo mismo, por su nombre y sus etiquetas; si había varios, se compararon a los tamaños de la app; si tenía una pieza, se adaptó, y si no tenía el objeto, se dibujó con sus reglas. Hoy se reúnen en tres grupos: 19 de conceptos de Relevo —el objeto, la señal, el ciclo de un relevo y la decisión—; 34 actividades, en siete familias de color, que reúnen las ideas que salen de las entrevistas y las que la app reconoce en lo que escribe cada persona, y 65 de la interfaz y la prueba. La app usa 97; los otros 21 se conservan, aunque ninguna pantalla los muestra.
 
-**Tamaños en la app.** Un mismo ícono aparece chico en las filas, los botones y la barra de pestañas, y grande dentro del anillo de una actividad: va de unos 16 px a casi 48. Como una actividad puede verse a unos 17 px, cada dibujo tiene que leerse en ese tamaño. La Tabla H2 resume cómo se construyen, junto a las reglas de Lucide.
+**Tamaños en la app.** Un mismo ícono aparece chico en las filas, los botones y la barra de pestañas, y grande dentro del anillo de una actividad: va de unos 16 px a casi 48. Como una actividad puede verse a unos 17 px, cada dibujo tiene que leerse en ese tamaño. La Tabla H2 resume cómo se construyen, junto a las reglas de Lucide.
 
 **Tabla H2**
 
@@ -155,26 +155,26 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 | Regla | Relevo | Lucide | Origen y fundamento |
 | --- | --- | --- | --- |
-| Retícula y margen | La de Lucide: lienzo de 24, con el trazo a 1 o más del borde. | Igual. | Hasta la 4.7.2, la retícula tenía un área viva de 20, como en Material Design (Google, s. f.-b). |
+| Retícula y margen | La de Lucide: lienzo de 24, con el trazo a 1 o más del borde. | Igual. | Hasta la 4.7.2, la retícula tenía un área viva de 20, como en Material Design (Google, s. f.-b). |
 | Formas base | El círculo de radio 10 y el cuadrado de 18 de Lucide, con los que se compara el peso de cada ícono al desenfocarlo. | Un peso visual parecido al de su círculo y su cuadrado, que se compara desenfocándolos. | La prueba del desenfoque: cada ícono adaptado o propio debe pesar como sus vecinos de Lucide. |
-| Trazo | 1,6 en el tamaño base de 24. | 2, en todos los tamaños. | En Instrument Sans Medium, el asta mide una décima del cuerpo, según una medición propia: 1,56 en un cuerpo de 15, casi el trazo de un ícono de 24. Así, el ícono pesa lo mismo que su palabra. SF Symbols también alinea sus símbolos con la tipografía (Apple, s. f.-c). |
+| Trazo | 1,6 en el tamaño base de 24. | 2, en todos los tamaños. | En Instrument Sans Medium, el asta mide una décima del cuerpo, según una medición propia: 1,56 en un cuerpo de 15, casi el trazo de un ícono de 24. Así, el ícono pesa lo mismo que su palabra. SF Symbols también alinea sus símbolos con la tipografía (Apple, s. f.-c). |
 | Tamaños ópticos | El trazo se afina a medida que el ícono crece: 2,0 en los más chicos y 1,3 en los más grandes. | Un solo trazo. | El eje de tamaño óptico de Material Symbols ajusta el trazo al tamaño (Google, 2024): el ícono se ve igual de firme en una fila que en un anillo grande. |
 | Puntas y uniones | Redondas, con el trazo centrado en la línea. | Igual. | A tamaño chico no dejan picos, y conversan con los círculos del logo y los anillos de las actividades. |
 | Esquinas | 2 en las formas de 8 o más y 1 en las menores. | Igual. | Desde la 4.8, como en Lucide. |
 | Equilibrio | Centro óptico: la app corre cada dibujo un poco hacia donde pesa su tinta, también los que salen de Lucide. | Centrados a la vista; los asimétricos se corren un poco. | Un dibujo más pesado abajo no se ve caído, y uno simétrico no se mueve. |
-| Detalle | Se quita lo que no se distingue en el tamaño más chico. | Poco detalle. | Las actividades se ven desde unos 17 px. |
+| Detalle | Se quita lo que no se distingue en el tamaño más chico. | Poco detalle. | Las actividades se ven desde unos 17 px. |
 | Color y relleno | Contorno y un solo color. Solo se rellenan los puntos, como en Lucide, y la estrella llena. | Contorno, en el color del texto. | El color queda para las actividades, en su anillo. |
 | Palabra | Cada ícono va con su palabra; los botones que solo llevan ícono, como volver, tienen su nombre para los lectores de pantalla. | No lo define. | Casi ningún ícono tiene un significado único, y su palabra aclara qué significa en ese contexto (Harley, 2014). |
 
-*Nota.* Elaboración propia. Las medidas de Relevo son las de la app 4.8.2; las de Lucide, las de su especificación (Lucide Contributors, s. f.-a, s. f.-b).
+*Nota.* Elaboración propia. Las medidas de Relevo son las de la app 4.8.2; las de Lucide, las de su especificación (Lucide Contributors, s. f.-a, s. f.-b).
 
 **Construcción.** Los íconos que salen de Lucide conservan su construcción. Los que Relevo adapta o dibuja se arman con las piezas y las reglas de Lucide, y terminan en una prueba a la vista. La Figura H8 sigue cinco pasos con Suena, un concepto propio de Relevo, arriba, y Meditar, una actividad que Lucide no tiene, abajo:
 
 1. **Retícula.** La de Lucide: 24 × 24, con el trazo a 1 o más del borde, y su círculo y su cuadrado, con los que se compara el peso de cada ícono.
 2. **Geometría.** Lo que ya existe en Lucide se toma igual. Suena dibuja el Tag como un círculo con un punto al centro y le suma los dos anillos del ícono de radio de Lucide, abiertos 45° a cada lado y separados por 4. Meditar arma tres pétalos con pares de arcos, cerrados como las hojas del ícono de flor de Lucide, sobre el suelo de su ícono de brote.
 3. **Trazo y aire.** Trazo de 2, centrado en la línea, con puntas y uniones redondas. Entre elementos distintos queda al menos 2 de aire: 2 entre el Tag y su primer anillo, y 3 entre los pétalos y el suelo.
-4. **Peso y centro.** Desenfocado dos unidades, el ícono deja una mancha —las unidades cuadradas con al menos un 12 % de tinta— que debe parecerse a la del círculo y el cuadrado de Lucide, 366 y 418. Suena deja 407 y Meditar, 399, cerca de la mediana de los íconos de Lucide de la app, 411. Después, la app corre cada ícono hacia su centro óptico: Suena, 0,12 a la derecha, y Meditar, 0,17 hacia abajo.
-5. **Tamaños ópticos.** El trazo se afina a medida que el ícono crece —de 2,0 en 16 px a 1,3 en 48 px— para que pese lo mismo en una fila que en un anillo grande.
+4. **Peso y centro.** Desenfocado dos unidades, el ícono deja una mancha —las unidades cuadradas con al menos un 12 % de tinta— que debe parecerse a la del círculo y el cuadrado de Lucide, 366 y 418. Suena deja 407 y Meditar, 399, cerca de la mediana de los íconos de Lucide de la app, 411. Después, la app corre cada ícono hacia su centro óptico: Suena, 0,12 a la derecha, y Meditar, 0,17 hacia abajo.
+5. **Tamaños ópticos.** El trazo se afina a medida que el ícono crece —de 2,0 en 16 px a 1,3 en 48 px— para que pese lo mismo en una fila que en un anillo grande.
 
 **Figura H8**
 
@@ -182,11 +182,11 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 ![Construcción de dos íconos: Suena y Meditar](imagenes/iconos-4.8.2-construccion-suena-y-meditar.png)
 
-*Nota.* Elaboración propia, con las reglas de Lucide (Lucide Contributors, s. f.-a) y las medidas de la app. Las cotas están en unidades de la retícula; en el paso 4, cada número es la mancha del ícono al desenfocarlo, y en el paso 5, cada par indica el tamaño del ícono y su trazo.
+*Nota.* Elaboración propia, con las reglas de Lucide (Lucide Contributors, s. f.-a) y las medidas de la app. Las cotas están en unidades de la retícula; en el paso 4, cada número es la mancha del ícono al desenfocarlo, y en el paso 5, cada par indica el tamaño del ícono y su trazo.
 
-**Referentes.** Antes de dibujar se revisaron los sistemas de íconos más usados. De Material Symbols se tomaron los tamaños ópticos (Google, 2024); de SF Symbols, un peso ligado a la tipografía (Apple, s. f.-c), y de Nielsen Norman Group, acompañar cada ícono con su palabra (Harley, 2014). Desde la 4.8 el dibujo sale de Lucide, un conjunto abierto de íconos de línea que continúa Feather. Su licencia es ISC, y MIT en los íconos que vienen de Feather; las dos permiten usarlos y modificarlos con su aviso de autoría (Lucide Contributors, 2026). Relevo sigue sus reglas publicadas (Lucide Contributors, s. f.-a, s. f.-b) también en los nueve íconos que adapta o dibuja (Figura H9). Usar un solo conjunto tiene tres razones:
+**Referentes.** Antes de dibujar se revisaron los sistemas de íconos más usados. De Material Symbols se tomaron los tamaños ópticos (Google, 2024); de SF Symbols, un peso ligado a la tipografía (Apple, s. f.-c), y de Nielsen Norman Group, acompañar cada ícono con su palabra (Harley, 2014). Desde la 4.8 el dibujo sale de Lucide, un conjunto abierto de íconos de línea que continúa Feather. Su licencia es ISC, y MIT en los íconos que vienen de Feather; las dos permiten usarlos y modificarlos con su aviso de autoría (Lucide Contributors, 2026). Relevo sigue sus reglas publicadas (Lucide Contributors, s. f.-a, s. f.-b) también en los nueve íconos que adapta o dibuja (Figura H9). Usar un solo conjunto tiene tres razones:
 
-- **Lo propio de Relevo se dibuja con sus reglas.** El Tag no está en ningún conjunto: se dibuja como el objeto que la persona tiene en la mano, porque un dibujo directo de un objeto conocido se entiende más rápido (Hou y Pan, 2025; Shen et al., 2018).
+- **Lo propio de Relevo se dibuja con sus reglas.** El Tag no está en ningún conjunto: se dibuja como el objeto que la persona tiene en la mano, porque un dibujo directo de un objeto conocido se entiende más rápido (Hou y Pan, 2025; Shen et al., 2018).
 - **Cerca de lo que la persona nombró.** Entre las opciones de Lucide, cada actividad se dibuja con el objeto con que empieza, como lo sugiere la app: el libro abierto para leer, la polera para ordenar, el carrete para tejer.
 - **Un solo estilo.** Mezclar conjuntos daría dos trazos y dos geometrías en la misma pantalla.
 
@@ -196,14 +196,14 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 ![Los nueve íconos adaptados o propios, junto a su referente de Lucide](imagenes/iconos-4.8.2-propios-junto-a-lucide.png)
 
-*Nota.* Elaboración propia, con la app 4.8.2. Cada ícono se muestra a 48, 24 y 17 px y dentro de un anillo de 40 px; a la derecha, los íconos de Lucide de los que salen sus piezas, sin cambios, con su licencia (Lucide Contributors, 2026).
+*Nota.* Elaboración propia, con la app 4.8.2. Cada ícono se muestra a 48, 24 y 17 px y dentro de un anillo de 40 px; a la derecha, los íconos de Lucide de los que salen sus piezas, sin cambios, con su licencia (Lucide Contributors, 2026).
 
 **Adaptados y propios.** La comparación muestra qué se tomó de Lucide y qué es de Relevo (Figura H9):
 
 - **Lucide tal cual.** Son 109: toda la interfaz y 31 de las 34 actividades.
 - **Adaptados.** Seis toman una pieza de Lucide y le cambian otra: Suena y Silenciar llevan el Tag en lugar del parlante; Actividades, cuatro círculos como los del logo; Leer manga, el libro con un globo de diálogo; Sistema phygital, el teléfono junto al Tag, y Cómo empieza, una sola huella.
 - **Propios.** Tres que Lucide no tiene: el Tag, la colchoneta de Estirar y la flor de loto de Meditar, dibujados con su retícula, su trazo y 2 de aire entre elementos distintos.
-- **El peso, a la vista.** Los nueve se ajustaron hasta pesar como sus vecinos de Lucide al desenfocarlos; Suena y Meditar quedan en la mediana de los íconos de la app.
+- **El peso, a la vista.** Los nueve se ajustaron hasta pesar como sus vecinos de Lucide al desenfocarlos; Suena y Meditar quedan cerca de la mediana de los íconos de la app.
 
 **Metáforas.** Los íconos hablan en tres registros:
 
@@ -221,23 +221,23 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 *Nota.* Elaboración propia.
 
-**Paleta por función.** La paleta cromática se decidió por la función que cumple cada color en la interfaz, no por un efecto emocional esperado: la investigación sobre psicología del color está en una etapa inicial y sus efectos dependen del contexto (Elliot y Maier, 2014), y el significado de un color cambia según el producto en que aparece (Kauppinen-Räisänen y Luomala, 2010). El color distingue de forma estable tres cosas: las partes de un relevo, las actividades de cada persona y los momentos del ciclo. Los seis colores de las partes tienen casi la misma luminosidad percibida, así que pesan lo mismo: distinguen sin jerarquizar.
+**Paleta por función.** La paleta cromática se decidió por la función que cumple cada color en la interfaz (Figura H10), no por un efecto emocional esperado: la investigación sobre psicología del color está en una etapa inicial y sus efectos dependen del contexto (Elliot y Maier, 2014), y el significado de un color cambia según el producto en que aparece (Kauppinen-Räisänen y Luomala, 2010). El color distingue de forma estable tres cosas: las partes de un relevo, las actividades de cada persona y los momentos del ciclo. Los seis colores de las partes tienen casi la misma luminosidad percibida, así que pesan lo mismo: distinguen sin jerarquizar.
 
 **Evidencia.** Las asociaciones entre color y emoción son tendencias compartidas, no efectos sobre la conducta, y en Relevo sirvieron sobre todo para descartar:
 
-- En 30 países, las asociaciones resultaron muy parecidas, y más aún entre países que comparten lengua o cercanía geográfica (Jonauskaite et al., 2020).
-- En 31 países, las asociaciones que comparten al menos cuatro de cada diez personas unen el rojo con el amor y la rabia; el amarillo, con la alegría; el rosa, con el amor; el negro, con la tristeza y el miedo; el gris, con la tristeza, y el naranja, con la alegría y la diversión. El verde, el azul y el morado no llegan a ese umbral con ninguna emoción, y los colores más claros se asocian con emociones más positivas (Jonauskaite et al., 2024).
+- En 30 países, las asociaciones resultaron muy parecidas, y más aún entre países que comparten lengua o cercanía geográfica (Jonauskaite et al., 2020).
+- En 31 países, las asociaciones que comparten al menos cuatro de cada diez personas unen el rojo con el amor y la rabia; el amarillo, con la alegría; el rosa, con el amor; el negro, con la tristeza y el miedo; el gris, con la tristeza, y el naranja, con la alegría y la diversión. El verde, el azul y el morado no llegan a ese umbral con ninguna emoción, y los colores más claros se asocian con emociones más positivas (Jonauskaite et al., 2024).
 - La saturación y el brillo elevan la activación, que crece del azul y el verde hacia el rojo (Wilms y Oberfeld, 2018).
-- No se encontró un estudio solo con población chilena. En una encuesta a 1066 personas de México, Argentina y Chile, el miedo se asoció sobre todo con el negro, en más de la mitad de las respuestas, y muy por detrás con el rojo y el gris, mientras el celeste claro y el magenta fueron los colores menos asociados con el miedo; es un boletín de prensa sobre una ponencia, sin revisión por pares (Universidad Nacional Autónoma de México [UNAM], 2023). En Medellín, con 2400 universitarios, el verde se asoció con la naturaleza y la esperanza; el azul, con el mar y el cielo; el rosa, con la ternura; el morado, con el luto, y el gris, con el mal tiempo y la tristeza (Restrepo Betancur, 2022). En Ecuador, con 260 universitarios, los conceptos con raíz sensorial o cultural recibieron colores consistentes, y los abstractos, como “creativo”, se dispersaron (Sánchez-Borrero et al., 2026).
+- No se encontró un estudio solo con población chilena. En una encuesta a 1066 personas de México, Argentina y Chile, el miedo se asoció sobre todo con el negro, en más de la mitad de las respuestas, y muy por detrás con el rojo y el gris, mientras el celeste claro y el magenta fueron los colores menos asociados con el miedo; es un boletín de prensa sobre una ponencia, sin revisión por pares (Universidad Nacional Autónoma de México [UNAM], 2023). En Medellín, con 2400 universitarios, el verde se asoció con la naturaleza y la esperanza; el azul, con el mar y el cielo; el rosa, con la ternura; el morado, con el luto, y el gris, con el mal tiempo y la tristeza (Restrepo Betancur, 2022). En Ecuador, con 260 universitarios, los conceptos con raíz sensorial o cultural recibieron colores consistentes, y los abstractos, como “creativo”, se dispersaron (Sánchez-Borrero et al., 2026).
 
 **Seis criterios para la paleta.** De esa evidencia salen seis criterios:
 
 1. **Familias, no tonos exactos.** Ningún tono preciso produce por sí mismo una emoción.
 2. **Colores claros y poco saturados,** para no elevar la activación, como propone la *calm technology* (Weiser y Brown, 1997): informar desde la periferia de la atención.
 3. **Sin negro, gris ni rojo en los estados de la persona.** El rojo queda para los errores.
-4. **Redundancia.** Ningún dato se comunica solo con color, siempre también con ícono y palabra (World Wide Web Consortium, 2024, criterio 1.4.1). La simulación de las deficiencias de visión del color (Machado et al., 2009) mostró dos pares que se confunden: el celeste y el lila con deuteranopia, y el rosa y el durazno con tritanopia.
+4. **Redundancia.** Ningún dato se comunica solo con color, siempre también con ícono y palabra (World Wide Web Consortium, 2024, criterio 1.4.1). La simulación de las deficiencias de visión del color (Machado et al., 2009) mostró dos pares que se confunden: el celeste y el lila con deuteranopia, y el rosa y el durazno con tritanopia.
 5. **Contraste medido:** 4,5:1 para la tipografía y 3:1 para los gráficos que informan (World Wide Web Consortium, 2024, criterios 1.4.3 y 1.4.11).
-6. **Un color, un significado.** Cada color significa siempre lo mismo. El color es difícil de apropiar como rasgo de una marca (Ward et al., 2020), así que su aporte está en la coherencia del sistema.
+6. **Un color, un significado.** Cada color significa siempre lo mismo. El color es difícil de apropiar como rasgo de una marca (Ward et al., 2020), así que su aporte está en la coherencia del sistema.
 
 **Colores de las partes.** Seis colores claros, de luminosidad percibida equivalente, medida en el espacio de color OKLCH (Ottosson, 2020), distinguen las partes de un relevo (Tabla H3). Donde existe, la asignación sigue la convención de la señalética de seguridad: la norma ISO 3864-1 asigna el rojo a la prohibición, el amarillo a la precaución, el azul a la acción obligatoria y el verde a la condición segura, como una salida o un botiquín (International Organization for Standardization [ISO], 2011).
 
@@ -256,7 +256,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 *Nota.* Elaboración propia. Los códigos de cada color están en la Figura H10. La tipografía negra sobre cualquiera de los seis colores alcanza un contraste de al menos 12,7:1, muy por sobre el 4,5:1 que piden las WCAG.
 
-**Degradados de las actividades.** Cada actividad se representa con un degradado con grano y volumen, en siete familias. Son un material distinto de los colores planos de las partes, para que el color de una actividad no se confunda con el de una función. La asignación privilegia la raíz sensorial de cada actividad, que produce asociaciones más consistentes (Sánchez-Borrero et al., 2026); crear, un concepto abstracto, recibe un degradado de varios tonos (Figura H11 y Tabla H4).
+**Degradados de las actividades.** Cada actividad se representa con un degradado con grano y volumen, en siete familias. Son un material distinto de los colores planos de las partes, para que el color de una actividad no se confunda con el de una función. La asignación privilegia la raíz sensorial de cada actividad, que produce asociaciones más consistentes (Sánchez-Borrero et al., 2026); crear, un concepto abstracto, recibe un degradado de varios tonos (Figura H11 y Tabla H4).
 
 **Figura H11**
 
@@ -286,8 +286,8 @@ Siete familias, cada una con un color de base y cuatro o cinco manchas de color.
 | --- | --- | --- |
 | Moverse | Menta | El verde se asocia con la naturaleza y la esperanza (Restrepo Betancur, 2022) y activa menos que el rojo. |
 | Leer y aprender | Azul | El azul, con el mar y el cielo; activa menos que el rojo (Wilms y Oberfeld, 2018). |
-| Crear | Atardecer | Un concepto abstracto, sin color propio (Sánchez-Borrero et al., 2026): un degradado de varios tonos. |
-| Jugar y disfrutar | Ámbar | El amarillo y el naranja, con la alegría y la diversión (Jonauskaite et al., 2024). |
+| Crear | Atardecer | Un concepto abstracto, sin color propio (Sánchez-Borrero et al., 2026): un degradado de varios tonos. |
+| Jugar y disfrutar | Ámbar | El amarillo y el naranja, con la alegría y la diversión (Jonauskaite et al., 2024). |
 | En casa | Brasa | El naranja del fuego y la cocina, sin llegar al rojo. |
 | Descansar | Noche | Un azul profundo, con raíz sensorial y sin el negro, el color más asociado con el miedo (UNAM, 2023). |
 | Con otras personas | Rosa | El rosa, con el amor y la ternura. Como una parte de las personas lo rechaza, se puede cambiar. |
@@ -296,7 +296,7 @@ Siete familias, cada una con un color de base y cuatro o cinco manchas de color.
 
 Sobre los degradados claros, la tipografía blanca no alcanzaba el contraste mínimo de 4,5:1, así que el nombre de la actividad va en una cápsula blanca con tipografía negra, que lo supera con holgura sobre cualquier degradado. El degradado aparece solo donde está la actividad y cubre la pantalla completa en el momento de la señal, cuando la interfaz debe hacer visible la actividad.
 
-**Verificación.** La luminosidad y la saturación se midieron en OKLCH, y el contraste, según las WCAG 2.2; el de la tipografía sobre los degradados, en capturas, sobre el píxel más desfavorable del fondo. Las deficiencias de visión del color se simularon con el modelo de Machado et al. (2009).
+**Verificación.** La luminosidad y la saturación se midieron en OKLCH, y el contraste, según las WCAG 2.2; el de la tipografía sobre los degradados, en capturas, sobre el píxel más desfavorable del fondo. Las deficiencias de visión del color se simularon con el modelo de Machado et al. (2009).
 
 ## H.5 Nombre, frase y descriptor
 
@@ -304,9 +304,9 @@ El sistema se completa con tres piezas verbales.
 
 **Nombre.** Un relevo es el momento en que algo pasa de una mano a otra, como en una carrera de relevos. El nombre cuenta lo que busca el sistema: que la atención pase de la pantalla a lo que la persona quería hacer, sin que nadie se la quite. Es breve, se pronuncia sin trabas en español y viene del mundo de los traspasos y los turnos, no de las prohibiciones. Una comercialización exigiría revisar antes la disponibilidad jurídica del nombre, los dominios y las coincidencias comerciales.
 
-**Frase de marca.** “Hazle lugar a lo que quieres hacer.” Hacer lugar es reservar un espacio físico para la señal y volver a considerar una actividad dentro de la decisión, sin obligar a hacerla ni presentar el teléfono como enemigo. Va en portadas, presentaciones y piezas de introducción, no en las pantallas de uso ni en los mensajes de error. Quedó confirmada como definitiva el 10 de noviembre de 2026.
+**Frase de marca.** “Hazle lugar a lo que quieres hacer”. Hacer lugar es reservar un espacio físico para la señal y volver a considerar una actividad dentro de la decisión, sin obligar a hacerla ni presentar el teléfono como enemigo. Va en portadas, presentaciones y piezas de introducción, no en las pantallas de uso ni en los mensajes de error. Quedó confirmada como definitiva el 10 de noviembre de 2026.
 
-**Descriptor.** “Un recordatorio físico preparado desde el teléfono.” Acompaña al nombre cuando quien lo lee todavía no conoce el producto: su función es aclarar, no emocionar.
+**Descriptor.** “Un recordatorio físico preparado desde el teléfono”. Acompaña al nombre cuando quien lo lee todavía no conoce el producto: su función es aclarar, no emocionar.
 
 ## H.6 Propuestas anteriores
 
@@ -345,14 +345,14 @@ Tres referentes visuales dejaron algo en la identidad, y también algo que se de
 | Referente | Aporte | Elementos incorporados | Elementos descartados |
 | --- | --- | --- | --- |
 | Dafi (Mambo Mambo) | Íconos de línea sobre cuadrados de color y fichas en escalera. | Las fichas con ícono de línea, ahora con un color por parte del relevo. | Sus dibujos: los íconos de Relevo se trazaron de nuevo. |
-| DAYO | Personajes que nacen de cuatro estados emocionales, ordenados con el modelo de valencia y activación. | Fundamentar el color en estudios de emoción, con datos de 31 países y la saturación como activación. | El volumen peludo en 3D, que a 16 px se pierde; el volumen de Relevo está en sus degradados. |
-| Biceps Grotesk | Una tipografía modular de cuadrados y triángulos en una retícula de 30 px, en rojos y rosas. | La construcción modular: las mismas formas de base y una sola retícula; de sus rojos, el lado rosa. | La tipografía para la interfaz, que es para lucirse en grande. |
+| DAYO | Personajes que nacen de cuatro estados emocionales, ordenados con el modelo de valencia y activación. | Fundamentar el color en estudios de emoción, con datos de 31 países y la saturación como activación. | El volumen peludo en 3D, que a 16 px se pierde; el volumen de Relevo está en sus degradados. |
+| Biceps Grotesk | Una tipografía modular de cuadrados y triángulos en una retícula de 30 px, en rojos y rosas. | La construcción modular: las mismas formas de base y una sola retícula; de sus rojos, el lado rosa. | La tipografía para la interfaz, que es para lucirse en grande. |
 
 *Nota.* Elaboración propia.
 
 ## H.8 El objeto: planos, corte y piezas
 
-Relevo, el objeto propio, es una carcasa que lleva adentro la placa y la pila del Tag. Tiene dos variantes con las mismas piezas interiores: Relevo Home, para dejarlo junto al primer paso, y Relevo Go, más portátil, con un agujero para la argolla (capítulo 11). Los planos, el corte y las piezas salen del modelo 3D paramétrico del proyecto. Las medidas de la placa del Tag son supuestas, porque no se midieron. Si cambian, el modelo recalcula todas las piezas, y con ellas estas medidas.
+Relevo, el objeto propio, es una carcasa que lleva adentro la placa y la pila del Tag. Tiene dos variantes con las mismas piezas interiores: Relevo Home, para dejarlo junto al primer paso, y Relevo Go, más portátil, con un agujero para la argolla (capítulo 11). Los planos, el corte y las piezas salen del modelo 3D paramétrico del proyecto (Figuras H12 a H14 y Tabla H7). Las medidas de la placa del Tag son supuestas, porque no se midieron. Si cambian, el modelo recalcula todas las piezas, y con ellas estas medidas.
 
 **Figura H12**
 
@@ -384,15 +384,23 @@ Relevo, el objeto propio, es una carcasa que lleva adentro la placa y la pila de
 
 | Pieza | Variante | Qué hace | PLA estimado |
 | --- | --- | --- | --- |
-| Cúpula | Home y Go | Toda la cara es el botón para silenciar. Lleva el logo, incrustado en cuatro colores o en relieve en uno. | 9,0 g en Home y 4,4 g en Go |
-| Pulsador | Las dos | Estrella de tres rayos pegada bajo la cúpula. Su émbolo aprieta el botón del Tag. | 0,2 g |
-| Base | Home y Go | Da la forma exterior. En Home, un rebaje recibe una goma antideslizante de 1 mm; en Go, la punta lleva el agujero de la argolla. | 7,8 g en Home y 5,1 g en Go |
-| Chasis | Las dos | Sujeta la placa del Tag. Es la única pieza que depende de la placa. | 0,6 g |
-| Tapa | Las dos | Se enrosca desde abajo, se abre con una moneda y sostiene la pila CR2032. | 2,6 g |
+| Cúpula | Home y Go | Toda la cara es el botón para silenciar. Lleva el logo, incrustado en cuatro colores o en relieve en uno. | 9,0 g en Home y 4,4 g en Go |
+| Pulsador | Las dos | Estrella de tres rayos pegada bajo la cúpula. Su émbolo aprieta el botón del Tag. | 0,2 g |
+| Base | Home y Go | Da la forma exterior. En Home, un rebaje recibe una goma antideslizante de 1 mm; en Go, la punta lleva el agujero de la argolla. | 7,8 g en Home y 5,1 g en Go |
+| Chasis | Las dos | Sujeta la placa del Tag. Es la única pieza que depende de la placa. | 0,6 g |
+| Tapa | Las dos | Se enrosca desde abajo, se abre con una moneda y sostiene la pila CR2032. | 2,6 g |
 
-*Nota.* Elaboración propia a partir del modelo 3D. Se imprime en 3D en PLA mate, con boquilla de 0,4 mm, capas de 0,12 mm, tres paredes, relleno de 15 % y sin soportes. Pesa unos 20 g de PLA en Home y 13 g en Go, calculados como si cada pieza fuera maciza. Adentro van la placa del Tag y su pila. No se imprimió para esta entrega (capítulo 11).
+*Nota.* Elaboración propia a partir del modelo 3D. Se imprime en 3D en PLA mate, con boquilla de 0,4 mm, capas de 0,12 mm, tres paredes, relleno de 15 % y sin soportes. Pesa unos 20 g de PLA en Home y 13 g en Go, calculados como si cada pieza fuera maciza. Adentro van la placa del Tag y su pila. No se imprimió para esta entrega (capítulo 11).
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

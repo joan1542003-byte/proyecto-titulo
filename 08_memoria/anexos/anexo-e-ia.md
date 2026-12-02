@@ -18,7 +18,7 @@ Ayudaron en cinco tareas:
 
 1. **Programar la app y su base de datos.** Es la intervención de mayor alcance. No había experiencia previa en Kotlin, el lenguaje de Android: la app existe porque estas herramientas escribieron su código a partir de prototipos y especificaciones propias, que decían qué debía ocurrir, en qué pantalla y con qué palabras. Cada versión se instaló y se probó, sus fallas se informaron y se decidió qué se incorporaba (Anexo G).
 2. **Modelar el objeto en 3D**, a partir de los bocetos y las especificaciones del proyecto.
-3. **Revisar la redacción.** Los textos son propios; la herramienta señaló errores, repeticiones y palabras que podían confundir, y en cada caso se decidió qué cambiar. Es el uso que acepta la editorial académica Springer Nature: un modelo de lenguaje puede pulir o afinar la redacción, porque la inteligencia artificial apoya y no reemplaza el criterio de las personas, y una persona responde siempre por el trabajo (Springer Nature, s. f.).
+3. **Revisar la redacción.** Los textos son propios; la herramienta señaló errores, repeticiones y palabras que podían confundir, y en cada caso se decidió qué cambiar. Es el uso que acepta la editorial académica Springer Nature: un modelo de lenguaje puede pulir o afinar la redacción, porque la inteligencia artificial apoya y no reemplaza el criterio de las personas, y una persona responde siempre por el trabajo (Springer Nature, s. f.).
 4. **Buscar fuentes y verificar citas.** La herramienta propuso fuentes sin muro de pago, cada una con su ficha; se revisaron una por una, y las que servían se leyeron antes de incorporarlas. También se revisó que cada cita tuviera su referencia, y cada referencia su cita, y el formato APA 7 de la lista.
 5. **Ordenar el proceso:** las decisiones, los cambios de la app y los documentos de distintas fechas.
 
@@ -26,7 +26,15 @@ Ayudaron en cinco tareas:
 
 Son trabajo propio la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, la elección y la adaptación de los íconos, los prototipos y los *wireframes* en Figma, a partir de bocetos propios; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

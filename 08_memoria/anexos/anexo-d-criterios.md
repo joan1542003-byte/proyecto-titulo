@@ -12,11 +12,11 @@ La Tabla D1 se lee de izquierda a derecha: de dónde viene cada criterio, cómo 
 
 | Criterio | Evidencia | Aplicación en Relevo | Resultado de la prueba |
 | --- | --- | --- | --- |
-| **1. La persona elige qué quiere hacer** | Lukoff et al. (2018); Meier y Reinecke (2021). En las entrevistas, las personas 2 y 3 reconocieron otra cosa que querían hacer y siguieron en el teléfono, mientras las personas 6, 7 y 8 vivieron su sesión como el descanso que buscaban. | La persona elige o escribe su actividad; la app no la deduce del uso. | Cada persona eligió las suyas: estudiar, ordenar su pieza, dibujar y tocar guitarra. |
+| **1. La persona elige qué quiere hacer** | Lukoff et al. (2018); Meier y Reinecke (2021). En las entrevistas, las personas 2 y 3 reconocieron otra cosa que querían hacer y siguieron en el teléfono, mientras las personas 6, 7 y 8 vivieron su sesión como el descanso que buscaban. | La persona elige o escribe su actividad; la app no la deduce del uso. | Cada persona eligió las suyas: estudiar, ordenar su pieza, dibujar y tocar guitarra. |
 | **2. Cada actividad empieza con un paso concreto** | Gollwitzer y Sheeran (2006). La Persona 2 asoció una tarde bien aprovechada con tener sus materiales a mano (pregunta 10), y en la encuesta 42 de 43 personas nombraron un primer paso. | Dos preguntas al preparar: “¿Cómo empiezas la actividad?” y “¿En qué lugar empieza?”. | En las 21 respuestas, la persona recordó cómo empezar. |
 | **3. La persona decide cuándo suena** | Google (2026b): Android permite consultar el uso de cada app, con permiso. En la encuesta, 18 de 53 valoraron el teléfono para aprender o resolver algo. | Suena cuando las apps que la persona eligió suman el tiempo que ella fijó, y lo cambia en un toque. | Cada persona fijó su límite, de 15 a 45 minutos, y una bajó el suyo de 45 a 35. |
-| **4. La persona decide qué hacer cuando suena** | Grüning et al. (2023); Silverman y Barasch (2023). | La señal no bloquea nada. Empezar, dejarlo para después o cambiar de idea pesan lo mismo, sin rachas ni premios. | Se usaron las tres respuestas: empezaron en 10 de 21, lo dejaron para después en 9 y cambiaron de idea en 2. |
-| **5. El sistema interviene solo cuando hace falta** | Tonietto et al. (2021). En las entrevistas, las personas 6 y 7 valoraron una videollamada y un pódcast. | Sin un relevo preparado, Relevo no suena; la activación automática es opcional y viene apagada. | Las personas usaron Relevo a su gusto, cuando quisieron, y activaron 31 relevos en dos semanas. |
+| **4. La persona decide qué hacer cuando suena** | Grüning et al. (2023); Silverman y Barasch (2023). | La señal no bloquea nada. Empezar, dejarlo para después o cambiar de idea pesan lo mismo, sin rachas ni premios. | Se usaron las tres respuestas: empezaron en 10 de 21, lo dejaron para después en 9 y cambiaron de idea en 2. |
+| **5. El sistema interviene solo cuando hace falta** | Tonietto et al. (2021). En las entrevistas, las personas 6 y 7 valoraron una videollamada y un pódcast. | Sin un relevo preparado, Relevo no suena; la activación automática es opcional y viene apagada. | Las personas usaron Relevo a su gusto, cuando quisieron, y activaron 31 relevos en dos semanas. |
 | **6. Prepararlo toma poco esfuerzo** | Chiu y Gilbert (2024). En la encuesta, prepararlo fue uno de los motivos más citados para descartarlo: 7 de 53. | Pocas preguntas de un toque, y “Preparar de nuevo” repite el último relevo. | Siete de los 31 relevos se editaron o eliminaron antes de sonar, con la edición que se sumó el 9 de octubre a pedido de una persona. |
 | **7. Lo que la persona escribe es privado** | En la encuesta, 12 de 53 aceptarían solo un registro en su teléfono, o ninguno. | Los datos van con un código y se borran desde la app; la notificación de la pantalla bloqueada no muestra la actividad. | Los datos de las tres personas se guardaron con su código. |
 | **8. El objeto suma algo que el teléfono no da** | O’Rear y Radvansky (2019). | El Tag suena junto al primer paso; del 21 de octubre al 8 de noviembre, la señal llegó solo al teléfono, para comparar. | El Tag sonó en 23 de 24 ciclos, y el único que no sonó ocurrió fuera de casa, lejos del Tag. En 19 de 21 respuestas, la persona supo qué quería hacer antes de mirar la pantalla. Con el teléfono recordaron igual, pero notaron el aviso tarde o no lo notaron en 10 de 21 respuestas. |
@@ -43,7 +43,15 @@ La prueba y la revisión con los profesores del 28 de octubre de 2026 dejaron un
 
 *Nota.* Elaboración propia a partir del capítulo 13 de la memoria. Los cambios son del 5 de noviembre de 2026, posteriores a la prueba en los hogares, y siguen en la versión más reciente de la app, del 9 de noviembre.
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 

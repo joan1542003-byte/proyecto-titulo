@@ -29,7 +29,7 @@ Entraron publicaciones desde 2019 sobre autocontrol digital, fricción, intenci�
 
 Cuando dos fuentes se contradecían, se mantuvo la afirmación más limitada, según este orden de peso: revisiones sistemáticas y metaanálisis; experimentos y estudios de campo; documentación de las plataformas, para lo que una función hace; documentación del fabricante, para su mecanismo, precio y promesa; tiendas, reseñas y cifras de usuarios, y prensa o blogs, solo para llegar a la fuente primaria.
 
-**Memorias de título chilenas.** El Pase de junio pidió incorporar al menos una tesis local. El 25 de octubre de 2026 se buscó en el Repositorio Académico de la Universidad de Chile con “celular”, “smartphone”, “redes sociales”, “tiempo libre”, “desconexión digital”, “bienestar digital” y “uso del celular”, junto a “diseño” o “diseñadora”. Entraron dos memorias de Diseño, Venegas Álvarez (2026) y Riveros Oltra (2023), leídas completas, y una de Sociología, Cortés Concha (2016), de la que se usa su ficha bibliográfica. Se descartó una de Diseño Gráfico sobre el acoso en redes sociales. La base de memorias de Diseño UC no respondió, y no se encontraron en línea memorias de diseño de la UDP ni de la UDD sobre el tema.
+**Memorias de título chilenas.** El Pase de junio pidió incorporar al menos una tesis local. El 25 de octubre de 2026 se buscó en el Repositorio Académico de la Universidad de Chile con “celular”, “smartphone”, “redes sociales”, “tiempo libre”, “desconexión digital”, “bienestar digital” y “uso del celular”, junto a “diseño” o “diseñadora”. Entraron dos memorias de Diseño, Venegas Álvarez (2026) y Riveros Oltra (2023), leídas completas, y una de Sociología, Cortés Concha (2016), de la que se usa la ficha bibliográfica. Se descartó una de Diseño Gráfico sobre el acoso en redes sociales. La base de memorias de Diseño UC no respondió, y no se encontraron en línea memorias de diseño de la UDP ni de la UDD sobre el tema.
 
 **Alcance.** Precios, compatibilidades y disponibilidad son los del cierre de la búsqueda, en su moneda original. No hay cifras de ventas, retención ni tamaño del mercado; el corpus se inclina a fuentes en inglés, y la mayor parte de la evidencia independiente estudia intervenciones en la pantalla, no objetos. Por eso la oportunidad se formula sobre lo revisado y no como una novedad absoluta.
 
@@ -41,11 +41,11 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Herramientas de Android para medir el uso, fijar límites y agregar una pausa antes de abrir una app.
 
-**Funcionamiento.** Digital Wellbeing ofrece informes de uso, temporizadores por app, modos de desconexión y Focus Mode (Google, s. f.-a). Pause Point agrega una pausa de diez segundos al abrir las apps que la persona escoge, con respiración, temporizador, fotografías o alternativas, y desactivarlo exige reiniciar el teléfono (Sanders, 2026).
+**Funcionamiento.** Digital Wellbeing ofrece informes de uso, temporizadores por app, modos de desconexión y Focus Mode (Google, s. f.-a). Pause Point agrega una pausa de diez segundos al abrir las apps que la persona escoge, con respiración, temporizador, fotografías o alternativas, y desactivarlo exige reiniciar el teléfono (Sanders, 2026).
 
 **Disponibilidad.** Integradas en el sistema, sin costo aparte. Digital Wellbeing varía según el teléfono, y Pause Point está documentado para los Pixel 11 con Android 17 o posterior.
 
-**Evidencia.** No se encontró una evaluación independiente de Pause Point. Las revisiones sobre herramientas de autocontrol digital muestran efectos variables (Biedermann et al., 2021; Monge Roffarello y De Russis, 2023).
+**Evidencia.** No se encontró una evaluación independiente de Pause Point. Las revisiones sobre herramientas de autocontrol digital muestran efectos variables (Biedermann et al., 2021; Monge Roffarello y De Russis, 2023).
 
 **Aporte a Relevo.** Una plataforma puede interrumpir sin bloquear del todo, pero la señal, el significado y la decisión quedan en la pantalla. Es el competidor más directo: un objeto solo se justifica si aporta algo que esa pausa no da.
 
@@ -53,7 +53,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** La herramienta de iPhone para medir el uso, programar descansos y restringir apps.
 
-**Funcionamiento.** Genera informes de actividad, fija límites por app o por categoría, programa periodos sin uso y bloquea apps, sitios y funciones; la persona puede cambiar o quitar los límites (Apple, s. f.-b).
+**Funcionamiento.** Genera informes de actividad, fija límites por app o por categoría, programa periodos sin uso y bloquea apps, sitios y funciones; la persona puede cambiar o quitar los límites (Apple, s. f.-b).
 
 **Disponibilidad.** Integrada en iPhone, sin costo aparte. Los informes y límites se pueden sincronizar entre iPhone, iPad y Mac.
 
@@ -65,11 +65,11 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Una app de pausa que intercepta la apertura de las apps que la persona escoge.
 
-**Funcionamiento.** Antes de abrir una app configurada muestra una pausa o un ejercicio breve, con horarios, tipos de intervención, seguimiento de intenciones y, según su sitio, bloqueos completos (one sec, s. f.).
+**Funcionamiento.** Antes de abrir una app configurada muestra una pausa o un ejercicio breve, con horarios, tipos de intervención, seguimiento de intenciones y, según su sitio, bloqueos completos (one sec, s. f.).
 
 **Disponibilidad.** iOS y Android; su sitio declara también una extensión para Windows, macOS y Linux. Lo esencial es gratis, con funciones pagadas.
 
-**Evidencia.** En un experimento de campo de seis semanas, 280 personas desistieron en el 36 % de los intentos de abrir una app, y la opción explícita de no seguir tuvo más efecto que el mensaje de reflexión (Grüning et al., 2023). Los registros de 1039 personas que ya la usaban muestran que el uso sube en las pausas de la intervención y baja al retomarla (Haliburton et al., 2024). Uno de los autores de ambos estudios desarrolló la app.
+**Evidencia.** En un experimento de campo de seis semanas, 280 personas desistieron en el 36 % de los intentos de abrir una app, y la opción explícita de no seguir tuvo más efecto que el mensaje de reflexión (Grüning et al., 2023). Los registros de 1039 personas que ya la usaban muestran que el uso sube en las pausas de la intervención y baja al retomarla (Haliburton et al., 2024). Uno de los autores de ambos estudios desarrolló la app.
 
 **Aporte a Relevo.** Es el referente digital más cercano a la idea de intención y reconsideración, y obliga a comparar una señal en el lugar con una pausa repetida en la pantalla.
 
@@ -79,7 +79,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Funcionamiento.** Pregunta para qué se va a usar el teléfono, o qué se hará después fuera de él.
 
-**Evidencia.** En un estudio de campo de dos semanas con 28 personas, la segunda pregunta redujo el uso distraído y favoreció volver antes al entorno, y la primera aumentó la conciencia de los motivos de uso (Terzimehić et al., 2022).
+**Evidencia.** En un estudio de campo de dos semanas con 28 personas, la segunda pregunta redujo el uso distraído y favoreció volver antes al entorno, y la primera aumentó la conciencia de los motivos de uso (Terzimehić et al., 2022).
 
 **Aporte a Relevo.** Preguntar por lo que viene después ayuda, pero la pregunta sigue en la pantalla.
 
@@ -87,7 +87,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Un bloqueo físico y digital: un dispositivo que funciona como llave.
 
-**Funcionamiento.** La persona elige apps y modos, y toca el teléfono con el Brick para bloquearlas; para revertirlo, vuelve a tocarlo o usa una salida de emergencia (Brick LLC, s. f.-a). En Android pide acceso de uso, superposición, notificaciones y el servicio de accesibilidad (Brick LLC, s. f.-c).
+**Funcionamiento.** La persona elige apps y modos, y toca el teléfono con el Brick para bloquearlas; para revertirlo, vuelve a tocarlo o usa una salida de emergencia (Brick LLC, s. f.-a). En Android pide acceso de uso, superposición, notificaciones y el servicio de accesibilidad (Brick LLC, s. f.-c).
 
 **Disponibilidad.** Android 12 e iOS 17 o posteriores. USD 59, en una compra única y sin suscripción.
 
@@ -99,7 +99,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Un dispositivo Bluetooth que bloquea apps donde se deja.
 
-**Funcionamiento.** Se empareja con el teléfono y bloquea por sí mismo las apps que distraen. El fabricante lo presenta como transportable entre el escritorio, la mesa u otros lugares (Brick LLC, s. f.-b), sin documentar su alcance ni su precisión.
+**Funcionamiento.** Se empareja con el teléfono y bloquea por sí mismo las apps que distraen. El fabricante lo presenta como transportable entre el escritorio, la mesa u otros lugares (Brick LLC, s. f.-b), sin documentar su alcance ni su precisión.
 
 **Disponibilidad.** USD 99.
 
@@ -111,7 +111,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Una etiqueta NFC que funciona como llave de las apps bloqueadas.
 
-**Funcionamiento.** La persona elige apps, horarios y hasta siete barreras digitales; para abrir una app bloqueada usa el Tag o una barrera alternativa (Unpluq, s. f.).
+**Funcionamiento.** La persona elige apps, horarios y hasta siete barreras digitales; para abrir una app bloqueada usa el Tag o una barrera alternativa (Unpluq, s. f.).
 
 **Disponibilidad.** iPhone con iOS 16 o posterior y Android con NFC. Suscripción de 3, 6 o 12 meses, con o sin Tag.
 
@@ -123,17 +123,17 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Una llave NFC pasiva, magnética y sin batería, para bloquear apps.
 
-**Funcionamiento.** En la app, la persona elige qué apps se bloquean y cuándo están disponibles; quedan cerradas hasta que acerca el teléfono al Breaker, que se deja en casa al salir. No admite contraseña ni otra forma de saltarse el bloqueo; todo funciona en el teléfono, sin nube, y tiene un modo para padres (Screenless, s. f.).
+**Funcionamiento.** En la app, la persona elige qué apps se bloquean y cuándo están disponibles; quedan cerradas hasta que acerca el teléfono al Breaker, que se deja en casa al salir. No admite contraseña ni otra forma de saltarse el bloqueo; todo funciona en el teléfono, sin nube, y tiene un modo para padres (Screenless, s. f.).
 
 **Disponibilidad.** 45 euros en un solo pago, sin suscripción, con envío a más de 30 países. La guía de uso muestra el ajuste en iPhone, y la portada anuncia una versión para Android.
 
-**Evidencia.** No se encontró evidencia independiente; la reducción de hasta un 90 % del tiempo de pantalla y sus reseñas son cifras comerciales.
+**Evidencia.** No se encontró evidencia independiente; la reducción de hasta un 90 % del tiempo de pantalla y sus reseñas son cifras comerciales.
 
 **Aporte a Relevo.** Estar presente en un lugar no es lo mismo que controlar el acceso.
 
 ### kSafe
 
-**Descripción.** Un contenedor que se cierra con un temporizador (Kitchen Safe, s. f.).
+**Descripción.** Un contenedor que se cierra con un temporizador (Kitchen Safe, s. f.).
 
 **Funcionamiento.** Restringe sin conectarse con el teléfono.
 
@@ -143,7 +143,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Un dispositivo de foco y hábitos, con su app.
 
-**Funcionamiento.** Se inicia con un dial y un botón; un modo de barrera detecta si se mueve el teléfono, y suma etiquetas NFC para hábitos y lugares, sonidos, recompensas con dinosaurios y un asistente de foco con inteligencia artificial (Focusaur, s. f.).
+**Funcionamiento.** Se inicia con un dial y un botón; un modo de barrera detecta si se mueve el teléfono, y suma etiquetas NFC para hábitos y lugares, sonidos, recompensas con dinosaurios y un asistente de foco con inteligencia artificial (Focusaur, s. f.).
 
 **Disponibilidad.** USD 129 en oferta, frente a USD 169, con planes gratis y Pro de la app. Se despacha a Estados Unidos y Europa.
 
@@ -155,7 +155,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Un prototipo académico de 2007 que vincula objetos cotidianos con citas.
 
-**Funcionamiento.** Cada objeto, con una etiqueta RFID, se asocia a una cita; al dejarlo en una bandeja, una pantalla ambiental cambia de color a medida que se acerca la hora y parpadea cuando es urgente (Hermann et al., 2007).
+**Funcionamiento.** Cada objeto, con una etiqueta RFID, se asocia a una cita; al dejarlo en una bandeja, una pantalla ambiental cambia de color a medida que se acerca la hora y parpadea cuando es urgente (Hermann et al., 2007).
 
 **Evidencia.** El artículo presenta el prototipo y una evaluación heurística con 11 participantes.
 
@@ -165,7 +165,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Una app de investigación con recordatorios asociados a lugares.
 
-**Funcionamiento.** La persona escribe una nota y la deja colgada de un lugar conocido, para que aparezca al llegar ahí o al irse (Sohn et al., 2005).
+**Funcionamiento.** La persona escribe una nota y la deja colgada de un lugar conocido, para que aparezca al llegar ahí o al irse (Sohn et al., 2005).
 
 **Evidencia.** Diez personas la usaron durante dos semanas y crearon 89 recordatorios; hubo que volver a colgar 19, porque aparecieron en el lugar equivocado o en un momento en que no podían atenderse.
 
@@ -175,7 +175,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Un prototipo de investigación de recordatorios para el hogar.
 
-**Funcionamiento.** Explora recordatorios que no reclaman la atención y que, según sus autores, convienen a intenciones que no exigen actuar de inmediato (Zekveld et al., 2017).
+**Funcionamiento.** Explora recordatorios que no reclaman la atención y que, según sus autores, convienen a intenciones que no exigen actuar de inmediato (Zekveld et al., 2017).
 
 **Aporte a Relevo.** Un recordatorio puede vivir en la casa sin exigir una respuesta inmediata. No trata el ocio digital.
 
@@ -183,10 +183,10 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 Cuatro estudios, sin un producto detrás, ayudan a leer las fichas anteriores:
 
-- Biedermann et al. (2021) revisaron 28 intervenciones de autocontrol digital: resultados variables, baja confianza general y poca eficacia de las que solo buscan conciencia.
+- Biedermann et al. (2021) revisaron 28 intervenciones de autocontrol digital: resultados variables, baja confianza general y poca eficacia de las que solo buscan conciencia.
 - Monge Roffarello y De Russis (2023) sintetizaron la literatura sobre herramientas de autocontrol digital: estudios breves y medidas heterogéneas. Su metaanálisis da un efecto promedio, no una garantía para un producto.
 - Chiu y Gilbert (2024) mostraron que aumentar el esfuerzo de dejar un recordatorio reduce su uso: el objeto debe justificar lo que cuesta configurarlo y llevarlo.
-- Peña-Albert et al. (2026) encontraron que 63 de 138 personas que habían desactivado los avisos de una herramienta de autocontrol digital aceptaron darle otra oportunidad: una regla puede dejar de servir, y conviene que se pueda reconfigurar.
+- Peña-Albert et al. (2026) encontraron que 63 de 138 personas que habían desactivado los avisos de una herramienta de autocontrol digital aceptaron darle otra oportunidad: una regla puede dejar de servir, y conviene que se pueda reconfigurar.
 
 ## C.3 Prototipos y patentes similares
 
@@ -198,12 +198,12 @@ Ningún producto, patente ni prototipo encontrado reúne los cinco elementos de 
 
 | Referente | Coincidencias con Relevo | Diferencias |
 | --- | --- | --- |
-| FocuShift (Dong et al., 2026) | Un objeto adherido al teléfono que cambia de forma durante una app que distrae; probado 48 horas, con entrevistas. | No trabaja con una intención propia, un lugar de inicio ni una señal ambiental. |
+| FocuShift (Dong et al., 2026) | Un objeto adherido al teléfono que cambia de forma durante una app que distrae; probado 48 horas, con entrevistas. | No trabaja con una intención propia, un lugar de inicio ni una señal ambiental. |
 | Focusaur (Focusaur, 2026) | App, teléfono, dispositivo y etiquetas NFC para espacios. | Mezcla foco, bloqueo, recompensas y hábitos; no deja una intención abierta y sin evaluación. |
 | Jaye Band (Jaye, 2026) | Una pulsera con app, prioridades personales, bloques de foco y vibración. | Tiene pantalla y no se ancla al lugar de la actividad; su campaña aparece cancelada. |
 | Remind Holder (Kim y Xu, 2019) | Una app y un portalápices de escritorio con luz y conexión inalámbrica. | Es un recordatorio temporal general, sin ocio digital ni primer paso. |
-| Pavclock (s. f.) | Un objeto visible donde ocurre la tarea y una acción física para empezar. | No depende del teléfono ni registra una intención digital. |
-| Raya (Menheere et al., 2021) | Un objeto que recuerda una meta y un compromiso propio; estudio exploratorio de dos semanas. | Se orienta al ejercicio; no integra el teléfono ni el ocio digital. |
+| Pavclock (s. f.) | Un objeto visible donde ocurre la tarea y una acción física para empezar. | No depende del teléfono ni registra una intención digital. |
+| Raya (Menheere et al., 2021) | Un objeto que recuerda una meta y un compromiso propio; estudio exploratorio de dos semanas. | Se orienta al ejercicio; no integra el teléfono ni el ocio digital. |
 | Smits (2022) | Una tesis sobre fricción intencional y barreras para un uso consciente del teléfono. | Trabaja dentro de la app o con una llave de acceso. |
 
 *Nota.* Elaboración propia a partir de las fuentes de cada referente, consultadas el 24 de agosto de 2026. Wobble y The Tangible Reminder están en C.2.
@@ -219,7 +219,15 @@ Estas patentes impiden presentar como nuevo el concepto amplio de recordatorios,
 
 **Oportunidad.** El mercado responde de tres maneras: bloquear con una llave física, interrumpir dentro del teléfono o recordar mediante objetos, lugares o señales ambientales. Queda abierta una pregunta de diseño: si una intención de la persona puede quedar asociada al lugar donde empieza y volver con una señal breve mientras la sesión de ocio digital sigue, con la decisión en sus manos. Relevo no se presenta como inédito: la memoria evalúa si esa combinación aporta algo frente a una notificación en el teléfono.
 
-## Registro de cambios (disclaimer)
+## Registro de cambios
+
+### 2026-12-02 — Revisión final antes de la entrega
+
+- **Qué cambió:** se corrigieron erratas, remisiones y comillas; "s. f.", "et al." y las cifras con unidad llevan espacio de no separación.
+- **Cómo estaba antes:** había remisiones incompletas o sin la figura citada, un signo de pregunta sin cerrar y cortes de línea dentro de "s. f." o "96 px".
+- **Por qué:** la última revisión de cada página del PDF de entrega.
+
+ (disclaimer)
 
 ### 2026-12-02 — Las referencias pasan a la memoria
 
