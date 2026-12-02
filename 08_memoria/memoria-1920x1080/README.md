@@ -112,6 +112,12 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — IDML de la versión final
+
+- **Qué cambió:** el IDML, el HTML y el PDF se generaron con el borrador que ya tiene la versión final del autor. Tienen el mismo texto que el PDF que el autor exportó desde Affinity. El reparto de algunas páginas cambia: por ejemplo, la Figura 7 queda en la página 17 y la Tabla 2 en la 54. Se empaquetó con sus 82 vínculos en la carpeta de entrega del autor.
+- **Cómo estaba antes:** eran los del 1 de diciembre a las 15.52, sin la revisión del autor.
+- **Por qué:** el autor pidió el IDML de su versión final, y Affinity no exporta IDML.
+
 ### 2026-12-01 — Affinity comprobado y enlaces completos
 
 - **Qué cambió:** los fondos de la portada y la contraportada van en el IDML dentro de un PDF. `poner-enlaces.py` lee cada página columna por columna y tiene un modo nuevo, `--limpiar`, que el generador usa al final para quitar del PDF los enlaces sin texto debajo. La nota de una figura a todo el ancho va en un solo bloque.

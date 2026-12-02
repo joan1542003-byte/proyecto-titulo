@@ -44,15 +44,27 @@ Un corrector ortográfico en español revisó las 4158 palabras distintas del te
 - **Comunicación personal.** Parra se cita tres veces con el formato correcto y no está en la lista, como pide APA 7.
 - **Páginas.** Hay 24 citas con página, en 20 páginas distintas. Los cambios del autor no tocaron ninguna cita ni ninguna referencia. Por eso sigue valiendo la [verificación del 25 de noviembre](verificacion-de-referencias-2026-11-25.md), que contrastó 42 obras con su fuente. Solo Kirsh (1995, p. 38) sigue sin verificarse contra la paginación de la revista: la copia pública del autor ya no está en su sitio.
 
-## Para que el autor decida
+## Lo que decidió el autor
 
-No se cambiaron, porque no son de ortografía.
+El autor respondió los cinco puntos el 2 de diciembre.
 
-1. **Página 11.** “Servía para cumplir un plazo, no para algo que la persona puede decidir no hacer algo o continuarlo”. El segundo “algo” sobra. Una opción: “no para algo que la persona puede decidir hacer o no”.
-2. **La pila.** La memoria dice “cerca de mes y medio”, pero el Anexo G y el presupuesto dicen “cerca de un mes”. Los Tags se usaron desde el 5 de octubre y la pila se agotó unas tres semanas después del 19: son unas cinco semanas.
-3. **El objetivo 4.** En la página 34 es “Probar en hogares si las personas reconocen la señal y si les resulta cómoda”. La Figura 18 y las conclusiones lo resumen como “medir en hogares el recuerdo oportuno”. Ya estaba así antes de la revisión.
-4. **El rediseño.** La Figura 20 lo fecha del 29 de octubre al 9 de noviembre y la nota de la Tabla 4, del 5 al 9 de noviembre. Ya estaba así antes de la revisión.
-5. **“Feedback”.** Es una palabra en inglés en un texto en español. Podría decir “Comentarios de los profesores guía”.
+| Punto | Decisión | Qué se hizo |
+| --- | --- | --- |
+| 1. Página 11: “puede decidir no hacer algo o continuarlo” | Va si es necesario. | No lo es: el “que” ya nombra ese “algo”, y el “lo” de “continuarlo” lo repite otra vez. Ahora dice “puede decidir no hacer o continuar”. |
+| 2. La pila | Mes y medio también en el anexo. | El Anexo G y el presupuesto dicen “cerca de mes y medio”. El Word y el PDF de los anexos se regeneraron. |
+| 3. El objetivo 4 | Conservar su cambio y darle sentido. | El autor separó el objetivo de su indicador. Se conserva, y el indicador empieza con “En esa prueba”, para que se entienda que se mide en la prueba del objetivo 4. La Figura 18 y las conclusiones repiten ahora ese objetivo y dan sus resultados: con el Tag reconocieron la señal en 19 de 21 respuestas, el sonido les pareció bueno o neutro en 19 y empezaron la actividad en 10. |
+| 4. Las fechas del rediseño | No lo entendió. | Se le explicó de nuevo. Queda sin cambios hasta que decida. |
+| 5. “Feedback” | Cambiarlo por “Comentarios”. | La Tabla 4 dice “Comentarios de profesores guía”. |
+
+## Dos errores de diagramación que se corrigieron
+
+Al alargarse el capítulo 2, su última frase quedó oculta al final de la página 8: “…ni decidir por ella qué forma de descanso vale más.” El marco de esa columna se alargó una línea en Affinity, sin tocar el texto, y la frase volvió. Se comparó el texto de todas las páginas con la versión anterior y no hay otro texto oculto.
+
+También se revisó que cada tabla y figura esté en la página que dice el índice. Solo fallaba la Figura 7: el autor la movió a la página 18 y el índice seguía diciendo 17. Ahora dice 18.
+
+## El IDML
+
+Affinity no exporta IDML. Por eso el [borrador v8](borrador-memoria-v8-2026-11-21.md) recibió todo el texto de la versión final y el generador hizo un IDML nuevo. Tiene el mismo texto que el PDF entregado, pero el reparto de algunas páginas cambia: por ejemplo, la Figura 7 queda en la página 17 y la Tabla 2 en la 54, y su índice lo dice así. El editable exacto del PDF entregado es el archivo de Affinity.
 
 ## Lo que se actualizó con la memoria
 
@@ -61,6 +73,12 @@ No se cambiaron, porque no son de ortografía.
 - [Ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md): sale de la memoria revisada y suma los casos centrales y el quinto paso.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Decisiones del autor, la página 8 y el IDML
+
+- **Qué cambió:** se suman las decisiones del autor sobre los cinco puntos, el error de la página 8 y cómo se hizo el IDML.
+- **Cómo estaba antes:** los cinco puntos esperaban su decisión.
+- **Por qué:** el autor respondió y pidió ver el PDF, el IDML y los anexos finales.
 
 ### 2026-12-02 — Creación
 

@@ -238,6 +238,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — Resultado del objetivo 4
+
+- **Qué cambió:** el respaldo de la formulación suma que el sonido les pareció bueno o neutro en 19 de 21 respuestas, como dicen ahora las conclusiones de la memoria.
+- **Cómo estaba antes:** solo daba el recuerdo oportuno y la actividad empezada.
+- **Por qué:** el autor pidió que el objetivo 4 tuviera sentido en toda la memoria.
+
 ### 2026-12-02 — La memoria revisada por el autor
 
 - **Qué cambió:** el guion de “Lo que sigue” suma abrir el proyecto a otras edades y a personas con problemas de audición o de visión, como el quinto paso de la memoria. La página cambió también la lámina 18 y el respaldo de la señal.

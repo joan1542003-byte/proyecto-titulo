@@ -1,6 +1,6 @@
 /* Repaso Relevo: guarda la página en el teléfono para usarla sin internet. Con internet trae siempre la versión más
    nueva. No guarda el avance: el avance vive en el navegador (localStorage) y no pasa por aquí. */
-const CACHE = "repaso-relevo-2026-12-02";
+const CACHE = "repaso-relevo-2026-12-02b";
 const ARCHIVOS = ["./", "./index.html", "./manifest.webmanifest", "./icono-180.png", "./icono-192.png", "./icono-512.png", "./icono-maskable-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));

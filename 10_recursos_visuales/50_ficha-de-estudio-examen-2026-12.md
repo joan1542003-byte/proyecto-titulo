@@ -49,9 +49,11 @@ Con la fórmula de la pauta: **Si X** (el sistema que vincula la actividad con s
 1. Entender cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes.
 2. Diseñar una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza.
 3. Comparar el sonido del objeto junto al primer paso con una notificación en el teléfono.
-4. Probar en hogares si las personas reconocen la señal y si les resulta cómoda. El recuerdo oportuno se mide con la proporción de respuestas a la señal en que supieron qué querían hacer antes de mirar la pantalla y recordaron cómo empezar. También se registra en qué proporción de esas respuestas empezaron la actividad.
+4. Probar en hogares si las personas reconocen la señal y si les resulta cómoda.
 
-**Cómo se cumplieron:** el 1 y el 2, sí. El 4, sí, con tres personas durante cinco semanas. El 3, en parte: con la notificación recordaron igual, pero esa comparación no permite decir cuál ayuda más.
+En esa prueba, el recuerdo oportuno se mide con la proporción de respuestas a la señal en que supieron qué querían hacer antes de mirar la pantalla y recordaron cómo empezar. También se registra en qué proporción de esas respuestas empezaron la actividad.
+
+**Cómo se cumplieron:** el 1 y el 2, sí. El 4, sí: con el Tag reconocieron la señal en 19 de 21 respuestas, el sonido les pareció bueno o neutro en 19 y empezaron la actividad en 10. El 3, en parte: con la notificación recordaron igual, por eso esa comparación no permite decir cuál ayuda más.
 
 ## 5. Lo que se investigó
 
@@ -101,7 +103,7 @@ Una comparación con seis personas y tres semanas en distinto orden: el objeto j
 
 ### 2026-12-02 — La memoria revisada por el autor
 
-- **Qué cambió:** la ficha sale de la memoria final que el autor revisó el 1 de diciembre. Suma los casos centrales de cada tipo de usuario, de la nueva Figura 8, y el quinto paso de lo que sigue: abrir el proyecto a otras edades y a personas con problemas de audición o de visión.
+- **Qué cambió:** la ficha sale de la memoria final que el autor revisó el 1 de diciembre. Suma los casos centrales de cada tipo de usuario, de la nueva Figura 8, y el quinto paso de lo que sigue: abrir el proyecto a otras edades y a personas con problemas de audición o de visión. El objetivo 4 queda separado de su indicador, como lo dejó el autor, y se dice cómo se cumplió.
 - **Cómo estaba antes:** salía de la memoria vigente al 25 de noviembre, sin esos dos datos.
 - **Por qué:** el autor revisó la memoria y pidió actualizar el material de estudio.
 

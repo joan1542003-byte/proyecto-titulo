@@ -105,7 +105,7 @@ La señal suena donde la persona decidió, y nunca cambia de salida sin avisar. 
 
 ### Tag
 
-El Tag es un localizador iTag comercial, con una pila de botón y un botón. Se compraron cuatro: uno para cada persona de la prueba y uno para el examen, que sirve de repuesto. En la prueba quedaron siempre encendidos y la pila, que se puede reemplazar, duró cerca de un mes. La app le habla por Bluetooth de baja energía con funciones que el Tag ya trae: una alerta que lo hace pitar, el aviso de su botón, que calla la señal, y la lectura de su pila. Su alarma por desconexión, que suena cuando pierde la conexión con el teléfono, se deja siempre apagada, y un interruptor propio del fabricante —que, según el modelo, lo hace pitar o enciende esa alarma— se activa solo mientras suena. Mientras un relevo espera, la app mantiene la conexión con el Tag y la retoma si se corta, como hace la app del fabricante, para que el Tag no se apague.
+El Tag es un localizador iTag comercial, con una pila de botón y un botón. Se compraron cuatro: uno para cada persona de la prueba y uno para el examen, que sirve de repuesto. En la prueba quedaron siempre encendidos y la pila, que se puede reemplazar, duró cerca de mes y medio. La app le habla por Bluetooth de baja energía con funciones que el Tag ya trae: una alerta que lo hace pitar, el aviso de su botón, que calla la señal, y la lectura de su pila. Su alarma por desconexión, que suena cuando pierde la conexión con el teléfono, se deja siempre apagada, y un interruptor propio del fabricante —que, según el modelo, lo hace pitar o enciende esa alarma— se activa solo mientras suena. Mientras un relevo espera, la app mantiene la conexión con el Tag y la retoma si se corta, como hace la app del fabricante, para que el Tag no se apague.
 
 Ese funcionamiento se aprendió usando el Tag. El 7 de octubre, con el Tag real, se vio que aceptaba la orden pero no pitaba, que pitaba en la prueba de sonido y no en la señal, y que su nivel de alerta alto no sonaba, pero el medio sí: desde entonces, la prueba de sonido pregunta si se escuchó y empieza por el nivel medio, y la señal enciende el interruptor del fabricante junto con la alerta y repite la orden, para que el pitido sea continuo. Durante la prueba aparecieron dos fallas más. El 14 de octubre, el Tag siguió pitando después de una prueba de sonido y, más tarde, sonó sin parar, así que la app pasó a callarlo con confirmación, a esperar a Android antes de desconectarse y a leer su pila; el 17 de octubre, tras mucho tiempo sin uso, sonaba lento y sin parar hasta reiniciarlo, y la app dejó de cortar la conexión con la alarma por desconexión encendida y empezó a esperar más a un Tag lento. La lección general es que el objeto acepte una orden no prueba que haya sonado: por eso la prueba de sonido le pregunta a la persona, y el registro guarda cuánto tardó el Tag en responder y cómo quedó al callarlo.
 
@@ -268,6 +268,12 @@ Las frases resuelven los casos dudosos: “maratón de series” es de película
 *Nota.* Elaboración propia a partir del código de la app de noviembre de 2026. Las sugerencias se transcriben tal como las muestra la app. En “Otro instrumento”, la app nombra el que escribió la persona: con “guitarra”, sugiere “Sacar la guitarra del estuche” y “Junto a la guitarra”.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — La pila duró cerca de mes y medio
+
+- **Qué cambió:** la pila duró cerca de mes y medio, como dice la memoria final.
+- **Cómo estaba antes:** decía cerca de un mes.
+- **Por qué:** el autor lo corrigió en la memoria y pidió lo mismo aquí.
 
 ### 2026-12-01 — Cuatro Tags y la duración de la pila
 

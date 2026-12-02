@@ -1064,7 +1064,7 @@ function identidad(T) {
   const iconos = ['objeto', 'suena', 'primer-paso', 'meditar', 'estirar', 'tiempo', 'lugar', 'leer', 'dibujar', 'guitarra', 'musica', 'caminar', 'cocinar', 'plantas'];
   // Variantes del 23 de noviembre (../../10_recursos_visuales/logo-relevo-variantes-2026-11-23): las 18 están en el Anexo H.
   const V = '../../10_recursos_visuales/logo-relevo-variantes-2026-11-23/svg/relevo-logo-';
-  const variantes = [['01-actual', 'Vigente'], ['02-marca-tres-tonos', 'Tres tonos'], ['03-marca-pasa-el-turno', 'Pasa el turno'], ['09-fondo-tinta-logotipo-blanco', 'Sobre tinta', 1], ['10-fondo-tinta-logotipo-cuatro-colores', 'Sobre tinta, en color', 1], ['15-fondo-cuatro-colores', 'Sobre los cuatro colores', 1]];
+  const variantes = [['01-actual', 'Uso normal'], ['02-marca-tres-tonos', 'Tres tonos'], ['03-marca-pasa-el-turno', 'Pasa el turno (degradado)'], ['09-fondo-tinta-logotipo-blanco', 'Sobre oscuro', 1], ['10-fondo-tinta-logotipo-cuatro-colores', 'Sobre oscuro, en color', 1], ['15-fondo-cuatro-colores', 'Mal uso', 1]];
   return `<div class="idn"><div class="blanco idn-logo">${lockup()}</div>` +
     `<div class="idn-luces">${luces.map(([c, ic, tx]) => `<div class="idn-luz"><span class="cuad" style="background:${c}">${svgIcono(ic)}</span><div class="tx">${T('Celda primera', tx)}${T('Celda cabecera', c)}</div></div>`).join('')}</div>` +
     `<div class="blanco idn-letra">${T('Dato', 'Aa')}<div class="tx">${T('Celda primera', 'Instrument Sans')}${T('Celda suave', 'Regular, Medium y SemiBold')}</div></div>` +

@@ -31,7 +31,7 @@ La memoria final usa estas cifras, que reemplazan a las de las secciones 1 y 4 d
 - **Horas:** 72 del primer semestre (estimación del autor), 114 medidas del 23 de agosto al 27 de octubre y 69 medidas del 28 de octubre al 26 de noviembre, con el mismo método de la sección 4 (sesiones de confirmaciones en todas las ramas, con 90 minutos de corte y 20 minutos por sesión). Suman 255.
 - **Valor de la hora de un estudiante:** el ingreso mínimo mensual, 553 553 pesos desde el 1 de mayo de 2026 (Ley 21830, 22 de junio de 2026), dividido en las 180 horas al mes de una jornada de 42 horas semanales, vigente desde el 26 de abril de 2026 (Ley 21561, 26 de abril de 2023). Son 3075 pesos por hora. Las dos leyes se comprobaron el 1 de diciembre en Ley Chile, de la Biblioteca del Congreso.
 - **Por qué el ingreso mínimo:** el autor es estudiante de último año y no hay una cifra oficial de lo que gana un practicante de Diseño. El ingreso mínimo es el piso legal de una jornada completa. Para comparar, las mismas horas al ingreso del primer año tras titularse (5750 pesos la hora, Mi Futuro) valen unos 1 466 000.
-- **Pila:** con el Tag siempre encendido duró cerca de un mes. Se agotó unas tres semanas después de la etapa con el Tag y es reemplazable.
+- **Pila:** con el Tag siempre encendido duró cerca de mes y medio. Se agotó unas tres semanas después de la etapa con el Tag y es reemplazable.
 
 ## 1. Prototipo académico
 
@@ -147,6 +147,12 @@ Todas se consultaron el 27 de octubre de 2026, salvo las fechadas antes.
 **Límites.** El monto de las suscripciones usa precios de lista y un tipo de cambio de un solo día, así que es aproximado; los precios de comercio varían y no se pactó ninguno; el mínimo de impresión es de un solo servicio y no reemplaza una cotización; el ingreso de referencia es un promedio nacional por carrera, no una tarifa del autor.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — La pila duró cerca de mes y medio
+
+- **Qué cambió:** la pila duró cerca de mes y medio, como dice la memoria final.
+- **Cómo estaba antes:** decía cerca de un mes.
+- **Por qué:** el autor lo corrigió en la memoria y pidió lo mismo aquí.
 
 ### 2026-12-01 — Cuatro Tags y el trabajo de un estudiante
 

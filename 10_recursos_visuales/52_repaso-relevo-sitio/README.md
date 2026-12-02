@@ -39,6 +39,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — Cómo se cumplió el objetivo 4
+
+- **Qué cambió:** una tarjeta nueva dice cómo se cumplió el objetivo 4: reconocieron la señal en 19 de 21 respuestas, el sonido les pareció bueno o neutro en 19 y empezaron la actividad en 10. La copia sin internet cambia de versión.
+- **Cómo estaba antes:** el Repaso daba el objetivo y su indicador, pero no su resultado.
+- **Por qué:** el autor ajustó el objetivo 4 en la memoria final.
+
 ### 2026-12-02 — La memoria revisada por el autor
 
 - **Qué cambió:** la pila dura cerca de mes y medio, y hay tarjetas nuevas sobre la matriz de la Figura 8, los cinco pasos con que puede seguir el trabajo y los dos cambios de la Tabla 4 que vinieron de los profesores guía. La copia sin internet cambia de versión.

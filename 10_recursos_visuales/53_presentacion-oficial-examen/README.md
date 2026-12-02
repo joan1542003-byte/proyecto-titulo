@@ -81,6 +81,12 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — Resultado del objetivo 4
+
+- **Qué cambió:** el respaldo de la formulación suma que el sonido les pareció bueno o neutro en 19 de 21 respuestas, como dicen ahora las conclusiones de la memoria.
+- **Cómo estaba antes:** solo daba el recuerdo oportuno y la actividad empezada.
+- **Por qué:** el autor pidió que el objetivo 4 tuviera sentido en toda la memoria.
+
 ### 2026-12-02 — La memoria revisada por el autor
 
 - **Qué cambió:** la lámina 18 descarta “Demasiadas opciones en un solo lugar”, la lámina 26 y su guion suman abrir el proyecto a otras edades y a personas con problemas de audición o de visión, y el respaldo de la señal ya no dice “más amable que una alarma”. Los dos PDF se rehicieron.

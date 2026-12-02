@@ -24,9 +24,9 @@ Santiago, Chile, diciembre de 2026
 
 # Agradecimientos
 
-A todos quienes hicieron posible este proyecto.
+En memoria de mi perrito Máximo, gracias por formar parte de nuestra familia, te amamos.
 
-A mi mamá, por estar siempre presente, por apoyarme y darme todo lo necesario para seguir mis sueños.
+Especial agradecimiento a mi mamá, por estar siempre presente, por apoyarme y darme todo lo necesario para seguir mis sueños.
 
 A mi abuela, por su compañía eterna, enseñanza y ser un impulso para seguir adelante.
 
@@ -34,7 +34,7 @@ A ambas, por permitir que la creatividad, el arte y la entretención formen part
 
 A mis profesores guía, por acompañar cada etapa del proyecto y compartir sus valiosos conocimientos.
 
-A las personas que me dieron su tiempo en las entrevistas, en las encuestas y en las pruebas.
+Y a todas las personas que me dieron su tiempo en las entrevistas, en las encuestas y en las pruebas y permitieron sacar adelante este proyecto.
 
 # Resumen
 
@@ -95,7 +95,7 @@ Aquí se entiende por *ocio digital* el conjunto de actividades que una persona 
 
 El problema aparece en un momento preciso. Al comenzar una sesión de ocio digital la persona puede tener presente otra actividad que también quiere hacer: leer, dibujar, salir a caminar, ordenar su pieza o llamar a alguien. La sesión continúa y esa intención deja de estar presente; cuando la persona vuelve a pensar en ella, la ocasión puede haber cambiado o queda menos tiempo. La situación tiene dos formas: en una, la otra actividad deja de estar presente y se recuerda tarde; en la otra, sigue presente y aun así no se inicia. Este proyecto llama a ese fenómeno una pérdida del *sentido de agencia* (Lukoff et al., 2021). La sesión sigue sin que la persona vuelva a decidirla y lo que quería hacer queda fuera de esa decisión.
 
-Ese momento no ocurre en el vacío. Muchas aplicaciones están diseñadas para que la actividad continúe: el *desplazamiento infinito* carga contenido nuevo sin un final, y la reproducción automática inicia un contenido apenas termina otro. Estos patrones no determinan la conducta, pero reducen los momentos en que algo termina y aparece la oportunidad de elegir si seguir (Montag et al., 2019).
+Ese momento no ocurre en el vacío. Muchas aplicaciones están diseñadas para que la actividad continúe: el *desplazamiento infinito* carga contenido nuevo sin un final, y la reproducción automática inicia un contenido apenas termina otro. Estos patrones no determinan la conducta habitual de las personas, pero sí reducen los momentos en que algo termina y aparece la oportunidad de elegir si seguir (Montag et al., 2019).
 
 Las respuestas más difundidas actúan de forma directa y a veces drástica: las herramientas de bienestar digital miden el tiempo, fijan límites, bloquean aplicaciones o ponen una pausa antes de abrirlas (Lyngs et al., 2019; Figura 1). Sirven cuando alguien quiere reducir una conducta concreta. Pero detener lo que se está haciendo no devuelve lo que se quería hacer: un bloqueo puede cerrar una aplicación y dejar igualmente ausente la otra intención, o cortar un descanso que la persona sí quería.
 
@@ -107,7 +107,7 @@ Este proyecto aborda ese desafío desde el diseño. Busca que una persona vuelva
 
 *Funciones de 367 herramientas de autocontrol digital*
 
-[FIGURA POR INSERTAR: (doble) esquema de funciones: Bloquear o quitar distracciones | 74 % de las herramientas | Bloquear aplicaciones o sitios, Poner límites de tiempo, Quitar elementos que distraen; Registrar el uso | 38 % de las herramientas | Historial de uso, Gráficos del uso, Temporizador o cuenta regresiva; Avanzar hacia una meta | 35 % de las herramientas | Recordar una meta o una tarea, Recordar valores personales, Fijar metas de tiempo; Premiar o castigar | 22 % de las herramientas | Puntos y rachas, Tablas de posiciones o compartir el uso, Premios o castigos reales]
+[FIGURA POR INSERTAR: (doble) esquema de funciones: Bloquear o quitar distracciones | 74 % de las herramientas | Bloquear aplicaciones o sitios, Poner límites de tiempo, Quitar elementos que distraen; Registrar el uso | 38 % de las herramientas | Historial de uso, Gráficos del uso, Temporizador o cuenta regresiva; Avanzar hacia una meta | 35 % de las herramientas | Recordar una meta o una tarea, Recordar valores personales, Fijar metas de tiempo; Premiar o castigar | 22 % de las herramientas | Puntos y rachas, Tablas de posiciones o compartir el uso, Premios o castigos]
 
 *Nota.* Elaboración propia a partir de Lyngs et al. (2019, pp. 7–8). Una herramienta puede tener funciones de más de un grupo.
 
@@ -123,39 +123,39 @@ Meier y Reinecke (2021) reunieron 34 revisiones sobre comunicación digital y sa
 
 Lyngs et al. (2019) analizaron 367 aplicaciones y extensiones de navegador: tres de cada cuatro bloqueaban o quitaban distracciones y alrededor de un tercio ayudaba a avanzar hacia una meta, por ejemplo recordándola o pidiendo fijarla. La mayoría de los estudios de evaluación que revisaron Monge Roffarello y De Russis (2023) duraron pocas semanas. Su metaanálisis estimó un efecto entre pequeño y mediano sobre el tiempo de uso. Los mismos autores advierten que ese tiempo es una medida demasiado general del bienestar.
 
-Otro grupo de herramientas no bloquea: pone una pausa. La aplicación one sec interviene cuando la persona abre una aplicación que ella misma eligió limitar. Antes de dejarla entrar la hace esperar unos segundos, le muestra un mensaje que la invita a pensarlo y le ofrece un botón para no seguir.
+Otro grupo de herramientas no bloquean y ponen una pausa. La aplicación one sec interviene cuando la persona abre una aplicación que ella misma eligió limitar. Antes de dejarla entrar la hace esperar unos segundos, le muestra un mensaje que la invita a pensarlo y le ofrece un botón para no seguir.
 
 Grüning et al. (2023) siguieron durante seis semanas a 280 personas que la usaban. En el 36 % de los intentos decidieron no entrar. En otro experimento probaron por separado las tres partes de esa pausa: la espera, el mensaje y el botón. Lo que más ayudó fue el botón, es decir, tener a la vista la opción de no seguir. El mensaje por sí solo no sirvió.
 
-Haliburton et al. (2024) revisaron los registros de 1039 personas que ya usaban la misma aplicación, a las que siguieron trece semanas en promedio. Cuando alguien desactivaba la pausa por un tiempo, su uso subía. Cuando la volvía a activar, bajaba. Uno de los autores de ambos estudios desarrolló one sec, como declaran los propios artículos.
+Haliburton et al. (2024) revisaron los registros de 1039 personas que ya usaban one sec, a las que siguieron trece semanas en promedio. Cuando alguien desactivaba la pausa por un tiempo, su uso subía. Cuando la volvía a activar, bajaba. Uno de los autores de ambos estudios desarrolló one sec, como declaran los propios artículos.
 
-MindPhone probó otro camino: una pregunta. Al desbloquear el teléfono preguntaba para qué se iba a usar o qué haría la persona después, fuera de él. En un estudio de campo de dos semanas con 28 personas, la segunda pregunta redujo el uso distraído y favoreció volver antes al entorno. La primera hizo que las personas fueran más conscientes de sus motivos (Terzimehić et al., 2022).
+MindPhone probó otro camino: al desbloquear el teléfono preguntaba para qué se iba a usar o qué haría la persona después, fuera de él. En un estudio de campo de dos semanas con 28 personas, la segunda pregunta redujo el uso distraído y favoreció volver antes al entorno. La primera hizo que las personas fueran más conscientes de sus motivos (Terzimehić et al., 2022).
 
-De estos estudios quedan dos ideas para el proyecto. Una opción visible ayuda más que un consejo. Y pensar en lo que viene después, fuera del teléfono, ayuda a dejarlo.
+De estos estudios quedan dos ideas fundamentales. Una opción visible ayuda más que un simple consejo, y pensar en lo que viene después, fuera del teléfono, ayuda a dejarlo.
 
 ## Recordatorios, lugares y objetos
 
-Para acordarnos de algo más tarde solemos dejar un recordatorio fuera de la cabeza: una nota, una alarma, un objeto a la vista. Los estudios que siguen responden cuatro preguntas: si ese recordatorio ayuda, si un lugar puede cumplir esa función, cuánto esfuerzo acepta la gente para dejarlo y qué pasa cuando es un objeto.
+Para acordarnos de algo más tarde solemos dejar un recordatorio fuera de la mente: una nota, una alarma, un objeto a la vista. Los estudios que siguen responden cuatro preguntas: si ese recordatorio ayuda, si un lugar puede cumplir esa función, cuánto esfuerzo acepta la gente para dejarlo y qué pasa cuando es un objeto.
 
-**Un recordatorio a la vista ayuda.** Ball et al. (2025) lo midieron en el laboratorio. Las personas veían palabras en una pantalla y decían si cada una tenía una o dos sílabas. Mientras tanto debían acordarse de algo más: apretar la barra espaciadora cada vez que apareciera una palabra de una lista. Cuando la lista tenía cuatro palabras, dejarla escrita arriba de la pantalla mejoró el resultado de las personas jóvenes y también el de las mayores. Cuando tenía una sola palabra, verla escrita no cambió nada: la memoria bastaba. Un recordatorio sirve sobre todo cuando hay muchas cosas en la cabeza.
+**Un recordatorio a la vista ayuda.** Ball et al. (2025) lo midieron en un laboratorio. Las personas veían palabras en una pantalla y decían si cada una tenía una o dos sílabas. Mientras tanto debían acordarse de algo más: apretar la barra espaciadora cada vez que apareciera una palabra de una lista. Cuando la lista tenía cuatro palabras, dejarla escrita arriba de la pantalla mejoró el resultado de las personas jóvenes y también el de las mayores. Cuando tenía una sola palabra, verla escrita no cambió nada: la memoria bastaba. Un recordatorio sirve sobre todo cuando hay muchas cosas en la cabeza.
 
-**Un lugar puede ser el recordatorio.** La idea se probó primero en el teléfono, en 2005. Con la aplicación Place-Its se escribía una nota y se dejaba colgada de un lugar conocido para que apareciera al llegar ahí o al irse. Diez personas la usaron durante dos semanas. Cerca de una de cada cinco notas tuvo que volver a colgarse, porque apareció en otro lugar o en un momento en que no se podía atender (Sohn et al., 2005). El lugar no basta si el momento no es bueno.
+**Un lugar puede ser el recordatorio.** La idea se probó en 2005 con la aplicación Place-Its en donde se escribía una nota y se dejaba colgada de un lugar conocido para que apareciera al llegar ahí o al irse. Diez personas la usaron durante dos semanas. Cerca de una de cada cinco notas tuvo que volver a colgarse, porque apareció en otro lugar o en un momento en que no se podía atender (Sohn et al., 2005). El lugar no basta si el momento no es bueno.
 
 Años después, O’Rear y Radvansky (2019) lo estudiaron en el laboratorio con un centro comercial virtual. Las personas lo recorrían en la pantalla llevando mensajes de una tienda a otra. Antes de empezar se les pedía, además, hacer ciertas cosas al pasar por ciertas tiendas, y nadie se lo recordaba en el camino. En el primer experimento, llegar a la tienda solía bastar para que se acordaran de lo que tenían que hacer ahí, aunque hubiera pasado más tiempo desde que se lo pidieron.
 
 **Dejar un recordatorio también cuesta.** Chiu y Gilbert (2024) midieron cuánto esfuerzo acepta la gente. En una tarea en el computador, las personas movían círculos y debían recordar que algunos terminaban en un lado distinto al resto. Podían confiar en su memoria o dejarse un recordatorio: mover ese círculo apenas lo veían, para que su posición les dijera después adónde iba. Cuando dejar ese recordatorio obligaba a cerrar cinco veces una ventana, las personas lo usaron menos y perdieron parte de la precisión que les daba. Los autores lo comparan con una aplicación de recordatorios mal diseñada, que pide clics de más para anotar algo.
 
-**El recordatorio puede ser un objeto.** The Tangible Reminder unía cada compromiso con fecha, como una cita o una toma de medicamentos, a un objeto cotidiano que se dejaba en una bandeja. La bandeja cambiaba de color al acercarse la hora (Hermann et al., 2007). Servía para cumplir un plazo, no para algo que la persona puede decidir no hacer.
+**El recordatorio puede ser un objeto.** The Tangible Reminder unía cada compromiso con fecha, como una cita o una toma de medicamentos, a un objeto cotidiano que se dejaba en una bandeja. La bandeja cambiaba de color al acercarse la hora (Hermann et al., 2007). Servía para cumplir un plazo, no para algo que la persona puede decidir no hacer o continuar.
 
-Wobble es un objeto de unos 15 centímetros, parecido a un cono, que gira sobre un mueble y hace un sonido suave cuando hay algo que recordar. Tres personas lo tuvieron en su casa durante ocho días. Lo usaron para cosas simples que no dependían de una hora exacta, como darle un antibiótico al gato. Dos de ellas valoraron poder ignorarlo en el momento, porque volvía a avisar más tarde (Zekveld et al., 2017).
+Wobble es un objeto de unos 15 centímetros, parecido a un cono, que gira sobre un mueble y hace un sonido suave cuando hay algo que recordar. Tres personas lo tuvieron en su casa durante ocho días. Lo usaron para cosas simples que no dependían de una hora exacta. Dos de ellas valoraron poder ignorarlo en el momento, porque volvía a avisar más tarde (Zekveld et al., 2017).
 
-Keppel et al. (2025) compararon durante nueve semanas un objeto físico y uno digital que mostraban en la casa datos de actividad física. Ambos sirvieron de recordatorio. Con el físico las personas se involucraron más.
+Keppel et al. (2025) compararon durante nueve semanas un objeto físico y uno digital que mostraban en la casa datos de actividad física. Ambos sirvieron de recordatorio. Con el físico las personas se involucraron mucho más.
 
 ## Alcance de los antecedentes
 
-Las métricas describen el uso, los bloqueos modifican el acceso, las pausas dan una ocasión de pensarlo de nuevo y los recordatorios ayudan a recordar. Ninguno de estos trabajos explica qué hace falta para que una persona, en plena sesión de ocio digital, recuerde otra cosa que quería hacer y alcance a decidir si la hace.
+Las métricas describen el uso, los bloqueos modifican el acceso, las pausas dan una ocasión de pensarlo de nuevo y los recordatorios ayudan a recordar. Ninguno de estos trabajos explica qué hace falta para que una persona, en plena sesión de ocio digital, recuerde otra cosa que quería hacer y alcance a decidir si la hace o no.
 
-Leídos juntos dejan tres pistas: una opción a la vista ayuda más que un consejo, un lugar o un objeto pueden traer de vuelta lo que se quería hacer, y dejar el recordatorio debe costar poco. El capítulo siguiente busca en la teoría por qué.
+Leídos juntos dejan tres pistas: una opción a la vista ayuda más que un consejo, un lugar o un objeto pueden traer de vuelta lo que se quería hacer, y dejar el recordatorio debe costar poco. El capítulo siguiente lo explica desde la teoría.
 
 # 4. Marco teórico por ámbitos
 
@@ -305,7 +305,7 @@ Los capítulos anteriores explican el fenómeno en general; faltaba saber cómo 
 
 Para entender el problema desde quienes lo viven, el proyecto combinó dos fuentes que se complementan. Las entrevistas dieron profundidad: cómo una actividad que la persona quería hacer —leer, dibujar, ordenar su pieza— se pierde de vista mientras sigue en el teléfono, por qué ocurre y cuándo ese tiempo en el teléfono sí vale la pena. La encuesta mostró qué tan común es esa situación, dónde ocurre y si las personas sabrían cómo empezar lo que dejaron pendiente.
 
-En junio de 2026 se entrevistó a ocho personas de 19 a 27 años sobre su tiempo libre, su última sesión de ocio digital, cómo la valoraban, sus intentos de descansar sin el teléfono y una propuesta de diseño anterior (Anexo A). Las conversaciones se grabaron y se transcribieron.
+En junio de 2026 se entrevistó a ocho personas de 19 a 27 años sobre su tiempo libre, su última sesión de ocio digital, cómo la valoraban, sus intentos de descansar sin el teléfono y una propuesta de diseño anterior (Anexo A).
 
 Después se analizaron con el método Framework, que ordena las entrevistas en una matriz para compararlas (Goldsmith, 2021; Figura 8). Primero se leyeron completas y se definieron los temas. Cada fragmento se asignó a un tema, y cada entrevista quedó resumida en una fila de la matriz, con una columna por tema. Leída por filas, la matriz muestra cada caso. Leída por columnas, muestra qué se repite y qué cambia entre las personas. De esa lectura surgieron dos tipos ideales: situaciones típicas que reúnen casos parecidos (Stapley et al., 2022).
 
@@ -319,9 +319,9 @@ Después se analizaron con el método Framework, que ordena las entrevistas en u
 
 *Nota.* Elaboración propia a partir de Goldsmith (2021), Stapley et al. (2022) y los códigos de cada entrevista (Anexo A, Tabla A4). El color indica a qué tipo acerca cada código. El guion indica que el tema no apareció en esa entrevista.
 
-La encuesta tuvo 16 preguntas y 53 respuestas de personas de 19 a 30 años. Preguntó por la última vez que alguien siguió en una aplicación más tiempo del que quería, qué otra cosa quería hacer en ese momento y cómo la habría empezado. También pidió su opinión sobre una propuesta de diseño. Las respuestas abiertas se agruparon en categorías. Las preguntas, las categorías y los recuentos están en el Anexo B.
+La encuesta tuvo 16 preguntas y 53 respuestas de personas de 19 a 30 años. Se preguntó por la última vez que alguien siguió en una aplicación más tiempo del que quería, qué otra cosa quería hacer en ese momento y cómo la habría empezado. También pidió su opinión sobre una propuesta de diseño. Las respuestas abiertas se agruparon en categorías. Las preguntas, las categorías y los recuentos están en el Anexo B.
 
-Ambas fuentes recogen lo que las personas recuerdan y cuentan, una forma que se completa observando lo que hacen en el momento (E. B.-N. Sanders y Stappers, 2012, p. 69). Por eso sus hallazgos orientan el diseño, y el uso lo pone después a prueba (Figura 9).
+Ambas fuentes recogen lo que las personas recuerdan y cuentan, una forma que se completa observando lo que hacen en el momento (E. B.-N. Sanders y Stappers, 2012, p. 69). Sus hallazgos orientan el diseño, y el uso lo pone después a prueba (Figura 9).
 
 **Figura 9**
 
@@ -337,7 +337,7 @@ Leídas en conjunto, las ocho entrevistas muestran cinco patrones. La síntesis 
 
 **El problema está en el momento.** No pertenece a una persona, a una aplicación ni a una cantidad de tiempo. Dos personas distinguieron usos dirigidos —leer manga, resolver un sudoku— de otros que siguen por rutina. Una videollamada de varias horas, un pódcast al comer y una rutina difícil de describir tuvieron valor para quienes los vivieron. Por eso ni la duración ni el tipo de aplicación bastan para saber cuándo intervenir: una alerta que solo mire el tiempo de uso podría cortar justo una conversación o un descanso.
 
-**No siempre es un olvido.** En el caso más claro la persona reconoció que tenía sueño, recordaba bien lo que hizo y aun así siguió. En otro se perdió la noción del tiempo. Una ayuda tiene que servir en las dos situaciones: cuando la actividad se olvida y cuando se tiene presente, pero no se empieza. Además, una misma sesión puede permitir descansar y a la vez competir con otra intención.
+**No siempre es un olvido.** En el caso más claro la persona reconoció que tenía sueño, recordaba bien lo que hizo y aun así siguió. En otro se perdió la noción del tiempo. Una ayuda tiene que servir en las dos situaciones: cuando la actividad se olvida y cuando se tiene presente, pero no se empieza. Además, una misma sesión puede permitir descansar y a la vez competir con otra intención, como el caso del sueño.
 
 **No toda insatisfacción esconde una intención.** Hubo entretenimiento seguido de aburrimiento sin una meta concreta detrás. Si la persona no dijo antes qué quería hacer, no hay nada que devolverle.
 
@@ -355,7 +355,7 @@ La encuesta mostró que el caso estudiado es frecuente y ocurre mayoritariamente
 
 *Nota.* Elaboración propia a partir de la encuesta en línea del proyecto (53 respuestas). Cada total corresponde a quienes respondieron esa pregunta.
 
-Después de leer la propuesta de diseño casi todas las personas explicaron bien cómo funcionaba. La mayoría pondría un parlante junto a la actividad y preferiría un sonido de 15 segundos o menos. La disposición a probarla quedó repartida (Figura 11). Quienes no la probarían temían sobre todo que sonara en un mal momento, el esfuerzo de prepararla y el ruido que podía causar.
+Después de leer una propuesta de diseño prematura, casi todas las personas explicaron bien cómo funcionaba. La mayoría pondría un parlante junto a la actividad y preferiría un sonido de 15 segundos o menos. La disposición a probarla quedó repartida (Figura 11). Quienes no la probarían temían sobre todo que sonara en un mal momento, el esfuerzo de prepararla y el ruido que podía causar.
 
 **Figura 11**
 
@@ -377,7 +377,7 @@ Los hallazgos dejan ver dos situaciones típicas, o tipos ideales (Stapley et al
 
 *Nota.* Elaboración propia a partir de las entrevistas y la encuesta.
 
-**Usuario principal:** La sesión sigue sin que la persona lo haya decidido, y algo que quería hacer deja de estar presente. Puede pasar de dos formas: la actividad se recuerda tarde o se recuerda a tiempo y aun así no se empieza. En las entrevistas aparece sobre todo la segunda —una persona sabía que tenía sueño y siguió—. En la encuesta el caso más común es una actividad que la persona quiere hacer y sabe cómo empezar, pero no empieza. Lo que necesita es volver a considerarla a tiempo sin que el dispositivo decida por ella.
+**Usuario principal:** La sesión de ocio digital sigue sin que la persona lo haya decidido, y algo que quería hacer deja de estar presente. Puede pasar de dos formas: la actividad se recuerda tarde o se recuerda a tiempo y aun así no se empieza. En las entrevistas aparece sobre todo la segunda —una persona sabía que tenía sueño y siguió—. En la encuesta el caso más común es una actividad que la persona quiere hacer y sabe cómo empezar, pero no empieza. Lo que necesita es volver a considerarla a tiempo sin que el dispositivo decida por ella.
 
 **Usuario límite:** El tiempo en el teléfono es una elección y tiene valor: se comparte, como la videollamada con una amiga; acompaña, como el pódcast al comer; da pie al descanso, o simplemente no hay otra cosa que hacer.
 
@@ -405,7 +405,7 @@ Con esas necesidades a la vista se compararon productos, servicios y proyectos q
 
 ## Herramientas digitales de medición y pausa
 
-Apple Screen Time y Google Digital Wellbeing miden el uso y fijan límites de tiempo en el teléfono (Apple, s. f.-b; Google, s. f.). Las aplicaciones de pausa llevan a una reconsideración al momento de la apertura: one sec la interrumpe con un ejercicio breve (one sec, s. f.). Su evidencia no informa qué hace la persona después de negarse (Grüning et al., 2023; Haliburton et al., 2024). Pause Point impone una espera de 10 segundos al abrir una aplicación que sea considerada distractora (S. Sanders, 2026). Estas herramientas y MindPhone (Terzimehić et al., 2022) intervienen en la pantalla, no en el lugar donde otra actividad puede comenzar.
+Apple Screen Time y Google Digital Wellbeing miden el uso y fijan límites de tiempo en el teléfono (Apple, s. f.-b; Google, s. f.). Las aplicaciones de pausa llevan a una reconsideración al momento de la apertura: como one sec, que la interrumpe con una acción breve (one sec, s. f.). Su evidencia no informa qué hace la persona después de negarse (Grüning et al., 2023; Haliburton et al., 2024). Pause Point impone una espera de 10 segundos al abrir una aplicación que sea considerada distractora (S. Sanders, 2026). Estas herramientas y MindPhone (Terzimehić et al., 2022) intervienen en la pantalla, no en el lugar donde otra actividad puede comenzar.
 
 ## Proyectos de diseño en Chile
 
@@ -457,7 +457,7 @@ De lo investigado surgen ocho criterios de diseño: reglas que guían cada decis
 
 ## Partir de la persona
 
-**Criterio 1. La persona elige qué quiere hacer.** El sistema parte de una actividad que la persona anota, no de algo que deduzca de su uso del teléfono. Como fundamento, el mismo tiempo en una aplicación puede ser descanso o pérdida según el motivo y el tipo de uso (Lukoff et al., 2018). En las entrevistas una sesión parecida fue descanso para unas personas y no para otras. Solo quien usa el teléfono sabe si había otra cosa que quería hacer. Para Parra, partir de lo que la persona declara podría evitar que un sistema premie solo lo inmediato (D. Parra, comunicación personal, 4 de noviembre de 2026).
+**Criterio 1. La persona elige qué quiere hacer.** El sistema parte de una actividad que la persona anota, no de algo que deduzca de su uso del teléfono. Como fundamento, el mismo tiempo en una aplicación puede ser descanso o pérdida según el motivo y el tipo de uso (Lukoff et al., 2018). En las entrevistas una sesión parecida fue descanso para unas personas y no para otras. Solo quien usa el teléfono sabe si había otra cosa que quería hacer. Según Parra, partir de lo que la persona declara podría evitar que un sistema premie solo lo inmediato (D. Parra, comunicación personal, 4 de noviembre de 2026).
 
 **Criterio 2. Cada actividad empieza con un paso concreto.** Junto a la actividad la persona anota cómo empieza: una acción breve que puede hacer enseguida, como abrir un libro o sacar la guitarra. Como fundamento, decidir de antemano cuándo, dónde y cómo actuar ayuda a pasar de la intención a la acción (Gollwitzer y Sheeran, 2006). De esa idea se toman el cómo y el dónde. El compromiso queda en manos de la persona. En la encuesta casi todas las personas que tenían otra cosa que querían hacer supieron decir cómo la habrían empezado.
 
@@ -536,7 +536,9 @@ Los objetivos específicos son:
 1. Entender cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes.
 2. Diseñar una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza.
 3. Comparar el sonido del objeto junto al primer paso con una notificación en el teléfono.
-4. Probar en hogares si las personas reconocen la señal y si les resulta cómoda. El recuerdo oportuno se mide con la proporción de respuestas a la señal en que supieron qué querían hacer antes de mirar la pantalla y recordaron cómo empezar. También se registra en qué proporción de esas respuestas empezaron la actividad.
+4. Probar en hogares si las personas reconocen la señal y si les resulta cómoda.
+
+En esa prueba, el recuerdo oportuno se mide con la proporción de respuestas a la señal en que supieron qué querían hacer antes de mirar la pantalla y recordaron cómo empezar. También se registra en qué proporción de esas respuestas empezaron la actividad.
 
 La Figura 18 muestra cómo se encadenan el problema, la pregunta, la hipótesis, los objetivos, la prueba y las conclusiones.
 
@@ -560,7 +562,7 @@ El proyecto sigue un enfoque de investigación a través del diseño: diseñar e
 
 *Nota.* Elaboración propia. Los cambios están en los Anexos D y G.
 
-Para entender mejor una de las causas del problema —el sistema que decide qué contenido viene después— se consultó por escrito a Denis Parra, especialista en sistemas de recomendación de la Pontificia Universidad Católica de Chile. Su respuesta del 4 de noviembre de 2026 suma a los estudios la mirada de quien diseña esos sistemas. Se usa como opinión experta que aporta un valor importante al proyecto.
+Para entender mejor una de las causas del problema —el sistema que decide qué contenido viene después— se consultó por escrito a Denis Parra, especialista en sistemas de recomendación de la Pontificia Universidad Católica de Chile. Su respuesta suma a los estudios la mirada de quien diseña esos sistemas. Se usa como opinión experta que aporta un valor importante al proyecto.
 
 ### Uso de inteligencia artificial
 
@@ -610,7 +612,7 @@ El recorrido tiene cuatro momentos: preparar, seguir en el teléfono, oír la se
 
 ![Preparar | a. Elige la actividad](figuras/flujo-a-que-quieres-hacer.png) ![Preparar | b. Elige su primer paso](figuras/flujo-b-como-empiezas.png) ![Seguir en el teléfono | c. Usa el teléfono mientras Relevo cuenta el tiempo](figuras/flujo-c-inicio-contando.png) ![Oír la señal | d. Relevo suena desde el lugar de la actividad](figuras/flujo-d-volver-a-elegir.jpg) ![Decidir | e. Responde unas preguntas breves](figuras/flujo-e-cuatro-preguntas.png) ![Decidir | f. Responde qué decidió](figuras/flujo-f-que-decidiste.png)
 
-*Nota.* Capturas de la aplicación, con un perfil de prueba. Preparar un relevo toma seis pantallas; aquí se muestran las dos primeras. La señal suena en el Tag; d muestra la aplicación cuando ya dejó de sonar. Durante la prueba en los hogares, los pasos eran los mismos y la interfaz era otra (Anexo F).
+*Nota.* Capturas de la aplicación, con un perfil de prueba. Preparar un relevo toma seis pantallas; aquí se muestran las dos primeras. La señal suena en el Tag; d muestra la aplicación cuando ya dejó de sonar. Durante la prueba en los hogares, los pasos eran los mismos y la interfaz era una versión antigua (Anexo F).
 
 **Preparar.** En la aplicación cada actividad preparada con su condición se llama un *relevo*. Prepararlo es responder unas pocas preguntas. Las respuestas requieren poco esfuerzo: se eligen entre opciones concretas, como “Abrir el libro” o “En el velador”, porque seleccionar cuesta menos que escribir. Cada esfuerzo de más hace menos probable que un recordatorio se prepare (Chiu y Gilbert, 2024). Escribir sigue disponible. El botón para seguir está siempre en el mismo lugar. Antes de activar, la persona hace sonar Relevo desde donde quedó y confirma que lo oye: sabe desde el primer día que la señal la va a escuchar. Cada dato de un relevo activo puede cambiarse en cualquier momento. Esta opción surgió de los comentarios de una persona durante la prueba.
 
@@ -626,7 +628,7 @@ El recorrido tiene cuatro momentos: preparar, seguir en el teléfono, oír la se
 
 ![Estados de un relevo](figuras/v8/figura-v8-estados.png)
 
-*Nota.* Elaboración propia a partir del código de la aplicación (Anexo G).
+*Nota.* Elaboración propia a partir del funcionamiento de la aplicación (Anexo G).
 
 **Primer uso.** Antes del primer relevo, tres pantallas presentan Relevo, piden el consentimiento y el permiso para contar el tiempo en las aplicaciones. Después la aplicación acompaña a preparar el primer relevo. En la prueba eran once pantallas: las tres personas las completaron, pero el recorrido les resultó largo.
 
@@ -662,7 +664,7 @@ La jerarquía también se construye con lo que pasa: el color aparece relacionad
 
 **Figura 25**
 
-*Calma, presencia y señal: el color sube con el momento*
+*Calma, presencia y señal: el color va aumentando con el momento*
 
 <!-- página -->
 
@@ -714,10 +716,10 @@ Cada color significa siempre lo mismo. Por eso la selección va en negro: si fue
 
 **Cada color.** Donde existe, la asignación sigue la señalética de seguridad, cuya norma da un significado estable a cuatro colores (International Organization for Standardization, 2011). Los códigos de cada color están en el Anexo H.
 
-- **Amarillo, el tiempo**, la condición que hace sonar la señal. En la señalética pide atención sin prohibir, y es el color más asociado con la alegría (Jonauskaite et al., 2024).
-- **Celeste, el primer paso.** En la señalética, el azul indica una acción que hay que realizar.
-- **Verde, el lugar** donde empieza la actividad. En la señalética, el verde indica dónde está algo, como una salida o un botiquín.
-- **Rosa, la decisión.** Conserva el amor que se asocia al rojo sin su asociación con la rabia, para que ninguna respuesta se sienta juzgada (Jonauskaite et al., 2024).
+- **Amarillo para el tiempo**, la condición que hace sonar la señal. En la señalética pide atención sin prohibir, y es el color más asociado con la alegría (Jonauskaite et al., 2024).
+- **Celeste para el primer paso.** En la señalética, el azul indica una acción que hay que realizar.
+- **Verde para el lugar** donde empieza la actividad. En la señalética, el verde indica dónde está algo, como una salida o un botiquín.
+- **Rosa para la decisión.** Conserva el amor que se asocia al rojo sin su asociación con la rabia, para que ninguna respuesta se sienta juzgada (Jonauskaite et al., 2024).
 
 El lila y el durazno completan la paleta; su uso y sus códigos están en el Anexo H. Los círculos del logo son la versión más intensa de los cuatro colores de la lista (Figura 27). El rojo, el tono que más activa y muy ligado a la rabia (Wilms y Oberfeld, 2018), queda solo para los errores, como en la señalética. El negro y el gris no se usan para los estados de la persona.
 
@@ -757,7 +759,7 @@ Su tamaño se ajustó a la vista, no a la medida: cada uno pesa como sus vecinos
 
 **Tag.** Antes de fabricar el objeto propio había que probar la señal y el lugar. Por eso el prototipo usa un llavero antipérdida Bluetooth. Resultó ser barato, se consigue fácilmente y suena cuando la aplicación se lo pide. Un prototipo puede usar medios simples si conserva lo esencial (Nielsen, 1993, pp. 96–97). Aquí lo esencial es el lugar y el sonido.
 
-**Objeto propio.** Relevo es una carcasa que lleva adentro la placa y la pila del Tag: conserva el sonido ya probado y suma forma, control y marca. Su forma sigue la del Tag: redonda y de cara casi plana.
+**Objeto propio.** Relevo es una carcasa que lleva adentro la placa y la pila del Tag: conserva el sonido ya probado y aporta forma, control y marca. Su forma sigue la del Tag: redonda y de cara casi plana.
 
 Tiene dos variantes con las mismas piezas interiores. Relevo Home mide 52 mm de diámetro y 13,4 mm de alto. Se deja junto al primer paso de una actividad: su base ancha y una goma antideslizante lo mantienen quieto sobre una mesa o un estante. Relevo Go mide 44 × 54,5 mm y 11,4 mm de alto. Es más portátil y sirve a quienes cambian de lugar sus actividades constantemente. En los dos la cara entera es el botón para silenciar que se aprieta sobre el logo. El sonido sale por esa misma zona. La tapa de abajo se abre con una moneda para cambiar la pila.
 
@@ -775,9 +777,9 @@ Relevo es más grande que el Tag por tres razones. La primera es encontrarlo: un
 
 ## Señal
 
-La señal es un sonido porque debe alcanzar a quien mira una pantalla, por ejemplo desde otra habitación: una luz o una imagen piden mirar, y la persona está mirando otra cosa. En las entrevistas las personas imaginaban señales visuales, pero una señal visual no alcanza a quien mira otra cosa. Por eso el sonido se diseñó breve y amable. Dura unos 30 segundos y termina sola o se silencia: tiene más presencia que una notificación y es más amable que una alarma.
+La señal es un sonido porque debe alcanzar a quien mira una pantalla, por ejemplo desde otra habitación: una luz o una imagen piden mirar, y la persona está mirando otra cosa. En las entrevistas las personas imaginaban señales visuales, pero una señal visual no alcanza a quien mira otra cosa. Por eso el sonido dura unos 30 segundos y termina solo o se silencia: tiene más presencia que una notificación.
 
-En el teléfono Relevo suena con un tono propio que la persona puede cambiar entre cuatro. El que viene por defecto son dos golpes de madera que bajan de tono y se repiten, más suaves al comienzo. En el Tag suena su pitido de fábrica. Cada sonido se fundamenta: un sonido que desciende y es más grave se percibe menos urgente (Edworthy et al., 1991), menos repeticiones bajan la urgencia (Hellier et al., 1993) y un timbre con muchas frecuencias a la vez ayuda a saber de dónde viene (Middlebrooks y Green, 1991, p. 138). En la encuesta la mayoría prefirió un sonido de 15 segundos o menos. La duración se mantuvo para la prueba y puede acortarse si el uso lo pide.
+En el teléfono Relevo suena con un tono propio que la persona puede cambiar entre cuatro. El que viene por defecto son dos golpes de madera que bajan de tono y se repiten, más suaves al comienzo. En el Tag suena su pitido de fábrica. Un sonido que desciende y es más grave se percibe menos urgente (Edworthy et al., 1991), menos repeticiones bajan la urgencia (Hellier et al., 1993) y un timbre con muchas frecuencias a la vez ayuda a saber de dónde viene (Middlebrooks y Green, 1991, p. 138). En la encuesta la mayoría prefirió un sonido de 15 segundos o menos. La duración se mantuvo para la prueba y puede acortarse si el uso lo pide.
 
 ## Privacidad y datos
 
@@ -800,7 +802,7 @@ Cada una de estas decisiones responde a un criterio y deja atrás otras opciones
 | Funcionamiento | Aplicación, objeto y lugar. | La señal llega desde fuera de la pantalla. | Bloquear o pausar; solo notificar. |
 | Recorrido | Una pregunta por pantalla. | Prepararlo pide poco esfuerzo. | Un formulario único. |
 | Condición | Tiempo en las aplicaciones elegidas. | Es fácil de entender y de ajustar. | Uso continuo y franjas horarias. |
-| Arquitectura de información | Inicio, Actividades y Perfil. | Acompaña a lo esencial del usuario. | Todo a la vez. |
+| Arquitectura de información | Inicio, Actividades y Perfil. | Acompaña a lo esencial del usuario. | Demasiadas opciones en un solo lugar. |
 | Lenguaje visual | Pautas de Apple como referencia. | Equilibran belleza y legibilidad. | Interfaz plana. |
 | Tono de comunicación | De tú, con preguntas cotidianas. | Una orden presiona; una pregunta, no. | Rachas, puntos y apuros. |
 | Identidad | Seis colores pastel de igual peso. | Ningún momento se impone a otro. | Colores por emoción. |
@@ -828,11 +830,11 @@ Entre el teléfono y el objeto solo viajan dos órdenes: sonar y callar. Nada de
 
 ## Fabricación, mantenimiento y costos
 
-El prototipo no exigió fabricar nada: el Tag es un producto terminado. Se compraron cuatro: uno para cada persona de la prueba y uno para el examen, que sirve de repuesto. Su único mantenimiento es cambiar la pila de botón. Los vendedores le dan entre 2 y 8 meses. En la prueba duró cerca de un mes, porque los Tags quedaron siempre encendidos: se agotó unas tres semanas después de la etapa con el Tag y se puede reemplazar.
+El prototipo no exigió fabricar nada: el Tag es un producto terminado. Se compraron cuatro: uno para cada persona de la prueba y uno para el examen, que sirve de repuesto. Su único mantenimiento es cambiar la pila de botón. Los vendedores le dan entre 2 y 8 meses. En la prueba duró cerca de mes y medio, porque los Tags quedaron siempre encendidos: se agotó unas tres semanas después de la etapa con el Tag y se puede reemplazar la pila.
 
 Relevo, el objeto propio, está modelado para imprimirse en 3D en PLA sin soportes. Usa a lo más 20 g de plástico en la variante Home y 13 g en la Go. Su forma se genera a partir de medidas, así que basta cambiar una para ajustarlo a otra placa. La Tabla 2 reúne lo que costó el prototipo y lo que costó el proceso de diseño.
 
-El mayor costo del proyecto es el trabajo de diseño. Como lo hizo un estudiante de último año, cada hora se valora con el ingreso mínimo legal. Son 255 horas y unos 784 000 pesos, más de cinco veces lo desembolsado. Se cuentan las de investigar, escribir, diseñar las pantallas y la identidad, programar con ayuda de inteligencia artificial, modelar el objeto y acompañar la prueba. Las mismas horas de una persona recién titulada de Diseño valdrían unos 1 466 000 pesos (Ministerio de Educación, s. f.). Ese trabajo no se pagó. Es el aporte del diseño al proyecto: investigar el problema, fijar los criterios, diseñar la aplicación, el objeto y la identidad, y probarlos con personas.
+El mayor costo del proyecto es el trabajo de diseño. Como lo hizo un estudiante de último año, cada hora se valora con el ingreso mínimo legal. Son 255 horas y unos 784 000 pesos, más de cinco veces lo desembolsado. Se cuentan las de investigar, escribir, diseñar las pantallas y la identidad, programar con ayuda de inteligencia artificial, modelar el objeto y acompañar la prueba. Las mismas horas de una persona recién titulada de Diseño valdrían unos 1 466 000 pesos (Ministerio de Educación, s. f.). Ese trabajo no se pagó.
 
 **Tabla 2**
 
@@ -868,7 +870,7 @@ El costo del piloto es la cifra que decide el paso siguiente. Cada hogar necesit
 
 Hasta ahora el proyecto se financió con recursos propios: unos 138 000 pesos entre los Tags y las herramientas de inteligencia artificial para el desarrollo de la aplicación, además del trabajo de diseño. Las etapas siguientes pueden postular a fondos públicos concursables, que abren una convocatoria al año:
 
-- **Fondart:** la línea de Investigación de Fondart Nacional, del Ministerio de las Culturas, las Artes y el Patrimonio, financia proyectos que aporten al conocimiento en diseño, entre otras disciplinas. Entrega hasta 15 millones de pesos por proyecto. Su convocatoria 2027 cerró en septiembre de 2026, así que el piloto de Relevo podría postular a la siguiente (Ministerio de las Culturas, las Artes y el Patrimonio, s. f.). Probar Relevo impreso con más personas y en más hogares es investigación en diseño.
+- **Fondart:** la línea de Investigación de Fondart Nacional, del Ministerio de las Culturas, las Artes y el Patrimonio, financia proyectos que aporten al conocimiento en diseño, entre otras disciplinas. Entrega hasta 15 millones de pesos por proyecto. Su convocatoria 2027 cerró en septiembre de 2026, así que el piloto de Relevo podría postular a la siguiente (Ministerio de las Culturas, las Artes y el Patrimonio, s. f.). Probar Relevo impreso con más personas y en más hogares es una investigación en diseño.
 - **Semilla Inicia:** Semilla Inicia de Corfo cofinancia hasta el 75 % de proyectos de negocio innovadores para validarlos técnica y comercialmente, con un tope de 15 millones de pesos. Su convocatoria de 2024 fue para personas mayores de 18 años de cuatro regiones y ya cerró (Corporación de Fomento de la Producción, s. f.). Para formalizar un primer negocio el Capital Semilla Emprende de Sercotec entrega 3,5 millones de pesos a personas sin inicio de actividades, con un aporte propio del 3 % (Servicio de Cooperación Técnica, s. f.).
 
 ## Actores del proyecto
@@ -1003,8 +1005,8 @@ Lo que mostró la prueba se convierte en cambios. Conviene separar los problemas
 | El Tag siguió sonando o respondía lento tras horas sin uso. | No frecuente (2 casos, Anexo G) | Callar con confirmación y esperar a un Tag lento. | Hecho durante la prueba |
 | Corregir un relevo exigía borrarlo y crearlo de nuevo. | No frecuente (1 de 3 personas) | Editar un relevo activo. | Hecho durante la prueba |
 | Fuera de casa, el Tag no sonó. | No frecuente (1 de 24 relevos) | Si el Tag no responde, sonar en el teléfono. | Hecho después de la prueba |
-| La primera vez tenía once pantallas y resultó larga. | Revisión del 28 de octubre | Tres pantallas y un primer relevo guiado. | Hecho después de la prueba |
-| La pantalla del relevo activo mostraba demasiado. | Revisión del 28 de octubre | Solo la actividad, el tiempo y una acción. | Hecho después de la prueba |
+| La primera vez tenía once pantallas y resultó larga. | Comentarios de profesores guía | Tres pantallas y un primer relevo guiado. | Hecho después de la prueba |
+| La pantalla del relevo activo mostraba demasiado. | Comentarios de profesores guía | Solo la actividad, el tiempo y una acción. | Hecho después de la prueba |
 | Un límite de 45 minutos resultó largo frente a un video. | No frecuente (1 de 3 personas) | Proponer un límite breve y sugerir revisarlo. | Hecho después de la prueba |
 | De noche, la señal se oye desde la cama y no lleva a levantarse. | No frecuente (1 de 3 personas) | Excluir horas del día. | Hecho después de la prueba |
 | “La dejé para después” fue una respuesta frecuente. | Frecuente (9 de 21 respuestas con el Tag) | Dejar la actividad lista para otro momento. | Hecho después de la prueba |
@@ -1020,9 +1022,9 @@ El proyecto partió de una situación cotidiana —quedarse en el teléfono más
 
 El prototipo funciona en uso real. Con las tres personas el Tag sonó cuando correspondía, y al oírlo las personas recordaron siempre cómo empezar y casi siempre qué querían hacer antes de mirar la pantalla. Los fallos que reportaron se corrigieron durante la prueba. Lo que la prueba mostró sobre el uso ya cambió la aplicación.
 
-Así se cumplieron los dos primeros objetivos: entender el problema y diseñar el sistema. El cuarto era medir en hogares el recuerdo oportuno y se cumplió con tres personas durante cinco semanas. Con el Tag, la persona recordó a tiempo en 19 de 21 respuestas y empezó la actividad en 10. El tercero era la comparación con el teléfono y se cumplió en parte: con la notificación recordaron igual y cerca de la mitad de las veces la notaron tarde o no la notaron, pero esa comparación no permite decir cuál de los dos ayuda más.
+Así se cumplieron los dos primeros objetivos: entender el problema y diseñar el sistema. El cuarto era probar en hogares si reconocen la señal y si les resulta cómoda, y se cumplió: con el Tag, la reconocieron en 19 de 21 respuestas, el sonido les pareció bueno o neutro en 19 y empezaron la actividad en 10. El tercero era la comparación con el teléfono y se cumplió en parte: con la notificación recordaron igual y cerca de la mitad de las veces la notaron tarde o no la notaron, por eso esa comparación no permite decir cuál de los dos ayuda más.
 
-El avance se ve en el propio prototipo. Entre septiembre y noviembre la propuesta pasó de un objeto donde dejar el teléfono a un sistema probado por tres personas, con una identidad completa, una aplicación rediseñada a partir de lo que contaron durante la prueba (Anexo G) y un objeto propio modelado en dos variantes.
+Entre septiembre y noviembre la propuesta pasó de un objeto donde dejar el teléfono a un sistema probado por tres personas, con una identidad completa, una aplicación rediseñada a partir de lo que contaron durante la prueba (Anexo G) y un objeto propio modelado en dos variantes.
 
 La pregunta de investigación indagaba el efecto de vincular una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno. La prueba permite afirmar que el ciclo funciona en el uso cotidiano de tres personas, con el objeto en ese lugar: al oír la señal, la persona casi siempre supo qué quería hacer antes de leerlo, siempre recordó cómo empezar y decidió con libertad. Esos resultados son compatibles con la hipótesis, aunque no bastan para probarla.
 
@@ -1040,12 +1042,13 @@ La investigación sí precisó las condiciones que debe cumplir una ayuda así: 
 
 ## Alcances y proyecciones
 
-El trabajo puede seguir en cuatro pasos:
+El trabajo puede seguir en cinco pasos:
 
 1. Seguir aplicando lo que mostró la prueba y sumar opciones de control a medida que la persona gana experiencia, como sugirió D. Parra (comunicación personal, 4 de noviembre de 2026).
 2. Imprimir y probar Relevo (Figura 39).
 3. Repetir la prueba con más personas y una comparación sin los sesgos de esta, con un fondo concursable.
 4. Explorar Relevo Home y Relevo Go con localizadores de otras marcas.
+5. Expandir a otras audiencias de diferentes rangos etarios y condiciones, como problemas auditivos o de visión.
 
 **Figura 39**
 
@@ -1055,7 +1058,7 @@ El trabajo puede seguir en cuatro pasos:
 
 *Nota.* Elaboración propia. Vistas desde arriba y de costado del modelo 3D.
 
-Para validar Relevo, el objeto propio, la etapa siguiente debe probar tres aspectos que el Tag no permitió decidir. El primero es la forma: si la persona lo encuentra, lo silencia y halla su botón sin ayuda. El segundo es el sonido: si se oye bien a través de la carcasa sin molestar a quienes están cerca. Con la placa del Tag el pitido es el mismo, así que un volumen regulable y un tono más suave exigen un hardware propio. El tercero es la ubicación: si sonar junto al primer paso ayuda más que sonar en otro lugar de la casa. Los tres se miden con las mismas preguntas de la aplicación.
+Para validar Relevo con el objeto propio, la etapa siguiente debe probar tres aspectos que el Tag no permitió decidir. El primero es la forma: si la persona lo encuentra, lo silencia y halla su botón sin ayuda. El segundo es el sonido: si se oye bien a través de la carcasa sin molestar a quienes están cerca. Con la placa del Tag el pitido es el mismo, así que un volumen regulable y un tono más suave exigen un hardware propio. El tercero es la ubicación: si sonar junto al primer paso ayuda más que sonar en otro lugar de la casa. Los tres se miden con las mismas preguntas de la aplicación.
 
 La comparación con más personas debe evitar dos sesgos de esta prueba. El primero es que la etapa con el teléfono viniera siempre después, cuando las personas ya conocían la señal. El segundo es que pudieran recordar por haber preparado el relevo poco antes y no por la señal. El protocolo de 21 días del Anexo I resuelve el primero. Seis personas pasan por tres semanas en un orden distinto cada una: el objeto junto al primer paso, el mismo objeto en un lugar sin relación con la actividad y una notificación genérica en el teléfono (Figura 40).
 
@@ -1314,7 +1317,7 @@ Zimmerman, J., Forlizzi, J. y Evenson, S. (2007). Research through design as a m
 - Figura 22. Flujo de la aplicación
 - Figura 23. Estados de un relevo
 - Figura 24. Arquitectura de información de la aplicación
-- Figura 25. Calma, presencia y señal: el color sube con el momento
+- Figura 25. Calma, presencia y señal: el color va aumentando con el momento
 - Figura 26. Rasgos del tono de comunicación de Relevo
 - Figura 27. Sistema de identidad de Relevo, con variantes del logo
 - Figura 28. Bocetos del logo
@@ -1424,6 +1427,18 @@ Este glosario explica el sentido que tiene cada término en esta memoria. Cuando
 - **I** Prueba en los hogares: el protocolo, el consentimiento, los instrumentos y los resultados por persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — La versión final del autor
+
+- **Qué cambió:** el borrador tiene el texto de la memoria entregada: la revisión que el autor hizo en Affinity el 1 de diciembre, las nueve correcciones de ortografía y sus decisiones del 2 de diciembre. Entre otros cambios:
+  - agradecimientos nuevos, y redacción en los capítulos 2, 3, 7, 8, 10, 11, 12 y 14;
+  - el objetivo 4 queda separado de su indicador, que empieza con “En esa prueba”, y la Figura 18 y las conclusiones repiten ese objetivo con sus resultados;
+  - la pila duró cerca de mes y medio, la Tabla 4 nombra los comentarios de los profesores guía y lo que sigue tiene un quinto paso;
+  - la Figura 1 dice “Premios o castigos”, y la Figura 27 nombra “Uso normal”, “Pasa el turno (degradado)”, “Sobre oscuro” y “Mal uso”.
+
+  El detalle está en la [revisión de la memoria final](revision-memoria-final-2026-12-02.md).
+- **Cómo estaba antes:** era el texto del 1 de diciembre a las 15.52, antes de la revisión del autor.
+- **Por qué:** el autor pidió el IDML de su versión final, y Affinity no exporta IDML.
 
 ### 2026-12-01 — Revisión final del autor antes de la entrega
 

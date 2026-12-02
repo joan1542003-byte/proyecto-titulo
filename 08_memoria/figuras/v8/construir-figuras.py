@@ -266,13 +266,13 @@ def formulacion():
         ('Lila', 'Problema', 'Ayudar a que una intención propia vuelva a tiempo con el teléfono libre y la decisión en manos de la persona.'),
         ('Cielo', 'Pregunta', '¿Cuál es el efecto de un sistema <i>phygital</i> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?'),
         ('Amarillo', 'Hipótesis', 'Si el sistema vincula la actividad con el lugar donde comienza, la persona la recordará a tiempo. Supuestos: asociación, decisión y soporte.'),
-        ('Lima', 'Objetivos', 'Entender el problema. Diseñar el sistema. Compararlo con una notificación. Medir en hogares el recuerdo oportuno.'),
+        ('Lima', 'Objetivos', 'Entender el problema. Diseñar el sistema. Compararlo con una notificación. Probar en hogares si reconocen la señal y si les resulta cómoda.'),
         ('Durazno', 'Prueba', 'Tres personas durante cinco semanas. Tras cada señal: ¿supo qué quería hacer antes de mirar la pantalla? ¿Recordó cómo empezar? ¿Qué decidió?'),
         ('Rubor', 'Conclusiones', 'El ciclo funciona con tres personas. Aún no se puede afirmar que el objeto supere a la notificación ni que el lugar sea lo que ayuda.'),
     ]
     g = ''.join(f'<div class="et"><span id="p{k}">{punto(color, 28)}</span><span class="tit">{nombre}</span></div><div class="tx">{texto}</div>'
                 for k, (color, nombre, texto) in enumerate(filas))
-    reves = ('<div class="reves"><div></div><div><span class="sb">Al revés también se sostiene.</span> Las conclusiones responden la pregunta '
+    reves = ('<div class="reves"><div></div><div>Al revés también se sostiene: las conclusiones responden la pregunta '
              'y la prueba mide el recuerdo oportuno que anticipa la hipótesis.</div></div>')
     css = f"""
     .esc,.reves{{display:grid;grid-template-columns:232pt 1fr}}
