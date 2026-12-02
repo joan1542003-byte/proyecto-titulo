@@ -81,6 +81,12 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — La memoria revisada por el autor
+
+- **Qué cambió:** la lámina 18 descarta “Demasiadas opciones en un solo lugar”, la lámina 26 y su guion suman abrir el proyecto a otras edades y a personas con problemas de audición o de visión, y el respaldo de la señal ya no dice “más amable que una alarma”. Los dos PDF se rehicieron.
+- **Cómo estaban antes:** decían “Todo a la vez”, no tenían el quinto paso y llamaban a la señal más amable que una alarma.
+- **Por qué:** el autor revisó la memoria final el 1 de diciembre y pidió actualizar la presentación.
+
 ### 2026-12-01 — Cifras de la memoria final
 
 - **Qué cambió:** la página y sus dos PDF usan las cifras y los números de figura de la memoria final.

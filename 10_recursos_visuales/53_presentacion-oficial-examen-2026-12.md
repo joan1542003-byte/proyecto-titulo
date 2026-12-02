@@ -194,7 +194,7 @@ Me quedo con dos límites para el diseño. A la izquierda: la señal depende del
 
 **26. Lo que sigue**
 
-¿Qué sigue? A la izquierda, la próxima prueba: seis personas, tres semanas en distinto orden. Una semana con el objeto junto al primer paso, otra con el mismo objeto en otro lugar y otra con una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas: el prototipo, que ya existe y costó unos 138 mil pesos más mi trabajo, 255 horas; un piloto en seis hogares; y el producto. Cada etapa parte solo si la anterior da evidencia.
+¿Qué sigue? A la izquierda, la próxima prueba: seis personas, tres semanas en distinto orden. Una semana con el objeto junto al primer paso, otra con el mismo objeto en otro lugar y otra con una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas: el prototipo, que ya existe y costó unos 138 mil pesos más mi trabajo, 255 horas; un piloto en seis hogares; y el producto. Cada etapa parte solo si la anterior da evidencia. Más adelante, abrirlo a otras edades y a personas con problemas de audición o de visión.
 
 
 ### Cierre (desde el minuto 13:41)
@@ -237,6 +237,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — La memoria revisada por el autor
+
+- **Qué cambió:** el guion de “Lo que sigue” suma abrir el proyecto a otras edades y a personas con problemas de audición o de visión, como el quinto paso de la memoria. La página cambió también la lámina 18 y el respaldo de la señal.
+- **Cómo estaba antes:** el guion terminaba en las tres etapas de factibilidad.
+- **Por qué:** el autor revisó la memoria final el 1 de diciembre y pidió actualizar la presentación.
 
 ### 2026-12-01 — Cifras y figuras de la memoria final
 

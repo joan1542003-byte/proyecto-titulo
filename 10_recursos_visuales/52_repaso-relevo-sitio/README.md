@@ -39,6 +39,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-02 — La memoria revisada por el autor
+
+- **Qué cambió:** la pila dura cerca de mes y medio, y hay tarjetas nuevas sobre la matriz de la Figura 8, los cinco pasos con que puede seguir el trabajo y los dos cambios de la Tabla 4 que vinieron de los profesores guía. La copia sin internet cambia de versión.
+- **Cómo estaba antes:** la pila duraba cerca de un mes y lo que sigue no incluía abrir el proyecto a otras edades ni a personas con problemas de audición o de visión.
+- **Por qué:** el autor revisó la memoria final el 1 de diciembre y pidió actualizar el material de estudio.
+
 ### 2026-12-01 — Contenido de la memoria final
 
 - **Qué cambió:** el Repaso usa las cifras, los números de figura y los nombres de la memoria final, y la copia sin internet cambia de versión para que el teléfono baje el contenido nuevo.

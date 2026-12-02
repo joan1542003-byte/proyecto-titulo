@@ -11,6 +11,7 @@ Integrar los resultados validados en una narrativa académica clara. Este direct
 - [Figuras nuevas de la v8 (21 de noviembre de 2026)](figuras/v8/README.md): siete diagramas simples que explican los sistemas y los métodos complejos, cada uno a su ancho real en la página, con degradados sutiles; en PDF vectorial para Affinity, en SVG y en PNG, con su generador (D-185 y D-186).
 - [Cambios de la v8 (21 de noviembre de 2026)](cambios-v8-2026-11-21.md): cómo se respondió a cada comentario de los profesores y todos los cambios, cada uno con su página del PDF del Pase, su antes, su después y su motivo, para aplicarlos en Affinity. También dice qué no se cambió y por qué.
 - [Cambios de la memoria final (1 de diciembre de 2026)](cambios-memoria-final-2026-12-01.md): la respuesta a cada una de las notas que el autor dejó sobre la memoria compuesta antes de la entrega, con lo que cambió y dónde (D-196).
+- [Revisión de la memoria final (2 de diciembre de 2026)](revision-memoria-final-2026-12-02.md): lo que cambió el autor en Affinity, las nueve correcciones de ortografía, la revisión de las 103 referencias y lo que queda para decidir.
 - [Cambios tras el Pase (25 de noviembre de 2026)](cambios-tras-el-pase-2026-11-25.md): lo que se cambió después del Pase, según la pauta escrita de los profesores y las notas del autor, cada cambio con su lugar, su antes y su después, para llevarlo a Affinity.
 - [Comentarios de los profesores (18 de noviembre de 2026)](comentarios-de-los-profesores-2026-11-18.md): el texto literal de las 18 notas que Sergio Majluf y el profesor Gallardo dejaron sobre el PDF del Pase —17 comentarios—, quién hizo cada una, y el mensaje con que el autor se las pasó a Claude. Dice qué cambia al leer el PDF: cuatro comentarios que faltaban en la lista y dos que estaban cruzados.
 - [Respuesta a los profesores (21 de noviembre de 2026)](respuesta-a-los-profesores-2026-11-21.md): una propuesta para cada uno de los diecisiete comentarios que los profesores dejaron sobre el PDF del Pase, en su cuarta versión, contrastada con las notas del PDF. Cambia lo mínimo y muestra cada cambio con su texto exacto, antes y después. Indica también qué más arrastra cada cambio: figuras, remisiones, Anexo I y presentación. Cierra con seis preguntas para los profesores, cada una con su destinatario. No modifica la memoria.
@@ -105,6 +106,12 @@ La estructura puede ajustarse por evidencia nueva, pero reemplaza como base a la
 ---
 
 ## Registro de cambios
+
+### 2026-12-02 — Revisión de la memoria final
+
+- **Qué cambió:** se suma el documento de la revisión que hizo el autor en Affinity, con las correcciones de ortografía y la revisión de las citas.
+- **Cómo estaba antes:** el último documento era el de los cambios del 1 de diciembre.
+- **Por qué:** el autor revisó la memoria antes de la entrega y pidió revisar cada cita.
 
 ### 2026-12-01 — Memoria final
 

@@ -1,6 +1,6 @@
 # Ficha de estudio para el examen
 
-Lo que el autor debe saber de memoria para el examen del 14 y el 15 de diciembre de 2026. Todo sale de la [memoria](../08_memoria/borrador-memoria-v8-2026-11-21.md) vigente al 25 de noviembre; lo que va entre comillas está tal cual. Para practicar, conviene decir cada bloque en voz alta en menos de 30 segundos y después responder las [preguntas preparadas del guion](49_guion-presentacion-examen-2026-12.md).
+Lo que el autor debe saber de memoria para el examen del 14 y el 15 de diciembre de 2026. Todo sale de la memoria final, la versión que el autor revisó el 1 de diciembre y se entregó el 2. Su texto base es el [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md). Lo que va entre comillas está tal cual. Para practicar, conviene decir cada bloque en voz alta en menos de 30 segundos y después responder las [preguntas preparadas del guion](49_guion-presentacion-examen-2026-12.md).
 
 ## 1. Los términos
 
@@ -59,7 +59,7 @@ Con la fórmula de la pauta: **Si X** (el sistema que vincula la actividad con s
 | --- | --- | --- |
 | Estudios | Memoria prospectiva, atención y diseño de la atención, experiencia del ocio digital. | Una intención vuelve por dos caminos: vigilarla o que una señal del entorno la traiga. |
 | Herramientas | 367 aplicaciones y extensiones analizadas por otros autores: tres de cada cuatro bloquean o quitan distracciones. | Casi todas actúan sobre el uso del teléfono, no sobre lo que se deja de hacer. |
-| Entrevistas | Ocho personas de 19 a 27 años, en junio de 2026, ordenadas con el método Framework. | Una misma sesión puede ser descanso o pérdida, según el motivo. |
+| Entrevistas | Ocho personas de 19 a 27 años, en junio de 2026, ordenadas con el método Framework. | Una misma sesión puede ser descanso o pérdida, según el motivo. En la matriz (Figura 8), los casos centrales del usuario principal son las personas 2, 3 y 5, y los del usuario límite, las personas 6 y 7. |
 | Encuesta | 53 personas, sobre la última vez que siguieron en una aplicación más de lo que querían. | 39 de 45 siguieron más de lo que querían al menos un día de la semana; 43 de 47 querían hacer otra cosa; 42 de 43 sabían su primer paso; 44 de 47 estaban en casa. |
 
 ## 6. Los ocho criterios, en tres ideas
@@ -95,9 +95,15 @@ Tres personas mayores de edad, en sus hogares, del 7 de octubre al 10 de noviemb
 
 ## 10. Lo que sigue
 
-Una comparación con seis personas y tres semanas en distinto orden: el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Algunos relevos se cumplirían sin señal, para medir cuánto se debe solo a haberlo preparado. Para validar Relevo, el objeto propio, se probaría su forma, su sonido y su ubicación.
+Una comparación con seis personas y tres semanas en distinto orden: el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Algunos relevos se cumplirían sin señal, para medir cuánto se debe solo a haberlo preparado. Para validar Relevo, el objeto propio, se probaría su forma, su sonido y su ubicación. Más adelante, el proyecto podría abrirse a otras edades y a personas con problemas de audición o de visión: es el quinto paso de “Alcances y proyecciones”.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — La memoria revisada por el autor
+
+- **Qué cambió:** la ficha sale de la memoria final que el autor revisó el 1 de diciembre. Suma los casos centrales de cada tipo de usuario, de la nueva Figura 8, y el quinto paso de lo que sigue: abrir el proyecto a otras edades y a personas con problemas de audición o de visión.
+- **Cómo estaba antes:** salía de la memoria vigente al 25 de noviembre, sin esos dos datos.
+- **Por qué:** el autor revisó la memoria y pidió actualizar el material de estudio.
 
 ### 2026-12-01 — Nombre de los dos límites
 
