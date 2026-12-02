@@ -504,13 +504,13 @@ La Tabla A6 resume en qué se diferencian, y qué debe hacer Relevo en cada caso
 
 *Nota.* Elaboración propia.
 
-## Referencias
-
-Goldsmith, L. J. (2021). Using framework analysis in applied qualitative research. *The Qualitative Report, 26*(6), 2061–2076. https://doi.org/10.46743/2160-3715/2021.5011
-
-Stapley, E., O’Keeffe, S. y Midgley, N. (2022). Developing typologies in qualitative research: The use of ideal-type analysis. *International Journal of Qualitative Methods, 21*, Artículo 16094069221100633. https://doi.org/10.1177/16094069221100633
-
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** sale la lista «Referencias» de este anexo; sus obras están en las Referencias de la memoria.
+- **Cómo estaba antes:** el anexo tenía su propia lista de referencias.
+- **Por qué:** APA 7 pide una sola lista para el documento y sus apéndices, y el autor pidió dejar los anexos sin listas propias.
 
 ### 2026-12-01 — Nombre del código de cierre
 

@@ -41,7 +41,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** Herramientas de Android para medir el uso, fijar límites y agregar una pausa antes de abrir una app.
 
-**Funcionamiento.** Digital Wellbeing ofrece informes de uso, temporizadores por app, modos de desconexión y Focus Mode (Google, s. f.). Pause Point agrega una pausa de diez segundos al abrir las apps que la persona escoge, con respiración, temporizador, fotografías o alternativas, y desactivarlo exige reiniciar el teléfono (Sanders, 2026).
+**Funcionamiento.** Digital Wellbeing ofrece informes de uso, temporizadores por app, modos de desconexión y Focus Mode (Google, s. f.-a). Pause Point agrega una pausa de diez segundos al abrir las apps que la persona escoge, con respiración, temporizador, fotografías o alternativas, y desactivarlo exige reiniciar el teléfono (Sanders, 2026).
 
 **Disponibilidad.** Integradas en el sistema, sin costo aparte. Digital Wellbeing varía según el teléfono, y Pause Point está documentado para los Pixel 11 con Android 17 o posterior.
 
@@ -53,7 +53,7 @@ Cada ficha separa lo que el producto declara, que es una afirmación comercial, 
 
 **Descripción.** La herramienta de iPhone para medir el uso, programar descansos y restringir apps.
 
-**Funcionamiento.** Genera informes de actividad, fija límites por app o por categoría, programa periodos sin uso y bloquea apps, sitios y funciones; la persona puede cambiar o quitar los límites (Apple, s. f.).
+**Funcionamiento.** Genera informes de actividad, fija límites por app o por categoría, programa periodos sin uso y bloquea apps, sitios y funciones; la persona puede cambiar o quitar los límites (Apple, s. f.-b).
 
 **Disponibilidad.** Integrada en iPhone, sin costo aparte. Los informes y límites se pueden sincronizar entre iPhone, iPad y Mac.
 
@@ -219,79 +219,13 @@ Estas patentes impiden presentar como nuevo el concepto amplio de recordatorios,
 
 **Oportunidad.** El mercado responde de tres maneras: bloquear con una llave física, interrumpir dentro del teléfono o recordar mediante objetos, lugares o señales ambientales. Queda abierta una pregunta de diseño: si una intención de la persona puede quedar asociada al lugar donde empieza y volver con una señal breve mientras la sesión de ocio digital sigue, con la decisión en sus manos. Relevo no se presenta como inédito: la memoria evalúa si esa combinación aporta algo frente a una notificación en el teléfono.
 
-## Referencias
-
-Apple. (s. f.). *Set up Screen Time for yourself on iPhone*. Apple Support. Recuperado el 25 de septiembre de 2026, de https://support.apple.com/en-ie/guide/iphone/iphbfa595995/ios
-
-Biedermann, D., Schneider, J. y Drachsler, H. (2021). Digital self-control interventions for distracting media multitasking: A systematic review. *Journal of Computer Assisted Learning, 37*(5), 1217–1231. https://doi.org/10.1111/jcal.12581
-
-Brick LLC. (s. f.-a). *Brick — Take back control of your screen time*. Recuperado el 24 de agosto de 2026, de https://getbrick.com/
-
-Brick LLC. (s. f.-b). *Brick Zone*. Recuperado el 24 de agosto de 2026, de https://getbrick.com/pages/brick-zone
-
-Brick LLC. (s. f.-c). *What permissions does Brick need access to on my device and why?* Recuperado el 24 de agosto de 2026, de https://support.getbrick.com/en/articles/7950977
-
-Chiu, G. y Gilbert, S. J. (2024). Influence of the physical effort of reminder-setting on strategic offloading of delayed intentions. *Quarterly Journal of Experimental Psychology, 77*(6), 1295–1311. https://doi.org/10.1177/17470218231199977
-
-Cortés Concha, O. S. (2016). *Ocio digital y vida cotidiana: alcances de la experiencia social de ocio en las social media por parte de jóvenes nativos y nativas digitales* [Memoria de título, Universidad de Chile]. Repositorio Académico de la Universidad de Chile. https://repositorio.uchile.cl/handle/2250/164071
-
-Dong, H., Sathya, A. y Nakagaki, K. (2026). FocuShift: Actuated intervention to prevent smartphone overuse via phone-attached shape-changing device. En *Proceedings of the Twentieth International Conference on Tangible, Embedded, and Embodied Interaction* (pp. 1–7). Association for Computing Machinery. https://doi.org/10.1145/3731459.3779357
-
-Driver, T. J. K. y Nasgowitz, Z. M. (2026). *Electronic device program blocker* (Solicitud de patente de EE. UU. n.º US20260082231A1). Oficina de Patentes y Marcas de Estados Unidos. https://patents.google.com/patent/US20260082231A1/en
-
-Focusaur. (s. f.). *Focusaur: The phone-free focus device for deep work & habits*. Recuperado el 24 de agosto de 2026, de https://www.focusaur.com/products/focusaur-the-phone-free-focus-device-for-deep-work-habits
-
-Focusaur. (2026). *Focusaur: The phone-free focus device for deep work & habits*. Kickstarter. https://www.kickstarter.com/projects/focusaur/focusaur-the-ai-focus-console-for-deep-work-and-habits
-
-Google. (s. f.). *Manage how you spend time on your Pixel phone or Pixel tablet with Digital Wellbeing*. Pixel Phone Help. Recuperado el 11 de octubre de 2026, de https://support.google.com/pixelphone/answer/9137850?hl=en
-
-Grüning, D. J., Riedel, F. y Lorenz-Spreen, P. (2023). Directing smartphone use through the self-nudge app one sec. *Proceedings of the National Academy of Sciences, 120*(8), Artículo e2213114120. https://doi.org/10.1073/pnas.2213114120
-
-Haliburton, L., Grüning, D. J., Riedel, F., Schmidt, A. y Terzimehić, N. (2024). A longitudinal in-the-wild investigation of design frictions to prevent smartphone overuse. En *Proceedings of the CHI Conference on Human Factors in Computing Systems* (Artículo 243). Association for Computing Machinery. https://doi.org/10.1145/3613904.3642370
-
-Herman, B. K. y Akmal, S. (2023). *Contextual reminders* (Solicitud de patente de EE. UU. n.º US20230267422A1). Oficina de Patentes y Marcas de Estados Unidos. https://patents.google.com/patent/US20230267422A1/en
-
-Hermann, M., Mahler, T., de Melo, G. y Weber, M. (2007). The Tangible Reminder. En *3rd IET International Conference on Intelligent Environments (IE 07)* (pp. 144–151). Institution of Engineering and Technology. https://doi.org/10.1049/cp:20070359
-
-Jaye. (2026). *Jaye Band: Frequently asked questions*. Kickstarter. https://www.kickstarter.com/projects/jaye-band/jaye-band-the-worlds-most-discreet-minimalist-smartwatch/faqs
-
-Kim, I. y Xu, M. (2019). *Remind Holder*. https://inhaekim.com/project/remind-holder-2
-
-Kitchen Safe. (s. f.). *kSafe by Kitchen Safe: The time lock safe*. Recuperado el 25 de septiembre de 2026, de https://www.thekitchensafe.com/
-
-Menheere, D., de Haan, A., Vos, S. y Lallemand, C. (2021). Raya: A tangible exercise buddy reminding oneself of the commitment to exercise. En C. Ardito, R. Lanzilotti, A. Malizia, H. Petrie, A. Piccinno, G. Desolda y K. Inkpen (Eds.), *Lecture notes in computer science: Vol. 12936. Human-computer interaction – INTERACT 2021* (pp. 471–475). Springer. https://doi.org/10.1007/978-3-030-85607-6_60
-
-Monge Roffarello, A. y De Russis, L. (2023). Achieving digital wellbeing through digital self-control tools: A systematic review and meta-analysis. *ACM Transactions on Computer-Human Interaction, 30*(4), Artículo 53. https://doi.org/10.1145/3571810
-
-Newman, J. J. y Newman, R. G. (2022). *Action reminder device and method* (Patente de EE. UU. n.º US11321677B1). Oficina de Patentes y Marcas de Estados Unidos. https://patents.google.com/patent/US11321677B1/en
-
-one sec. (s. f.). *Cut your screen time in half*. Recuperado el 24 de agosto de 2026, de https://one-sec.app/
-
-Pavclock. (s. f.). *A physical cue for follow-through*. Recuperado el 24 de agosto de 2026, de https://pavclock.com/
-
-Peña-Albert, A. K., Ingram, S., Khazaal, Y., Litrico, L., Farah, J. C. y Gillet, D. (2026). Restoring engagement in digital self-control tools using nudge reconfiguration prompts: Quasi-experimental study. *JMIR Formative Research, 10*, Artículo e85349. https://doi.org/10.2196/85349
-
-Riveros Oltra, J. (2023). *BetterHumans: explorando la gamificación y la formación de hábitos en la retención de usuarios: un estudio de caso de Betterfly* [Memoria de título, Universidad de Chile]. Repositorio Académico de la Universidad de Chile. https://doi.org/10.58011/khxf-cq52
-
-Rosenberg, L. B. (2009). *Spatially associated personal reminder system and method* (Patente de EE. UU. n.º US7577522B2). Oficina de Patentes y Marcas de Estados Unidos. https://patents.google.com/patent/US7577522B2/en
-
-Sanders, S. (2026, 12 de mayo). *Reclaim your time with Pause Point*. Google. https://blog.google/products-and-platforms/platforms/android/pause-point/
-
-Screenless. (s. f.). *You know you’re scrolling too much. Take your time back*. Recuperado el 9 de noviembre de 2026, de https://screenlessapp.com/en
-
-Smits, T. (2022). *Digital distraction barrier design: Using Lean startup to develop an app that creates intentional friction to create conscious phone usage* [Tesis de maestría, Delft University of Technology]. TU Delft Repository. https://web.archive.org/web/20241124044503/https://repository.tudelft.nl/record/uuid:b4cff558-72d8-4d16-a7f9-ff26a86bba22
-
-Sohn, T., Li, K. A., Lee, G., Smith, I., Scott, J. y Griswold, W. G. (2005). Place-Its: A study of location-based reminders on mobile phones. En M. Beigl, S. Intille, J. Rekimoto y H. Tokuda (Eds.), *Lecture notes in computer science: Vol. 3660. UbiComp 2005: Ubiquitous computing* (pp. 232–250). Springer. https://doi.org/10.1007/11551201_14
-
-Terzimehić, N., Haliburton, L., Greiner, P., Schmidt, A., Hussmann, H. y Mäkelä, V. (2022). MindPhone: Mindful reflection at unlock can reduce absentminded smartphone use. En *Proceedings of the 2022 ACM Designing Interactive Systems Conference* (pp. 1818–1830). Association for Computing Machinery. https://doi.org/10.1145/3532106.3533575
-
-Unpluq. (s. f.). *Unpluq: Stop scrolling. Reduce distractions. Reduce screentime*. Recuperado el 24 de agosto de 2026, de https://www.unpluq.com/
-
-Venegas Álvarez, S. A. (2026). *Gratitud digitalizada: un enfoque en el diseño de aplicaciones para fomentar la gratitud a través de la gamificación narrativa* [Memoria de título, Universidad de Chile]. Repositorio Académico de la Universidad de Chile. https://repositorio.uchile.cl/handle/2250/216623
-
-Zekveld, J., Bakker, S., Zijlema, A. y van den Hoven, E. (2017). Wobble: Shaping unobtrusive reminders for prospective memories in the home context. En *Proceedings of the Eleventh International Conference on Tangible, Embedded, and Embodied Interaction* (pp. 31–35). Association for Computing Machinery. https://doi.org/10.1145/3024969.3024984
-
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** sale la lista «Referencias» de este anexo; sus obras están en las Referencias de la memoria; además, la referencia de Apple sin fecha pasa a «s. f.-b» y la de Google a «s. f.-a», como en la lista de la memoria.
+- **Cómo estaba antes:** el anexo tenía su propia lista de referencias.
+- **Por qué:** APA 7 pide una sola lista para el documento y sus apéndices, y el autor pidió dejar los anexos sin listas propias.
 
 ### 2026-11-25 — Comillas
 

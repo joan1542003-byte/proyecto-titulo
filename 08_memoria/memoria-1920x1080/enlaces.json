@@ -25,6 +25,12 @@
  },
  {
   "nombre": "Apple",
+  "anio": "s. f.-c",
+  "url": "https://developer.apple.com/sf-symbols/",
+  "inicio": "Apple. (s. f.-c)."
+ },
+ {
+  "nombre": "Apple",
   "anio": "2024",
   "url": "https://developer.apple.com/news/?id=5mcfho5g",
   "inicio": "Apple. (2024, 8 de febrero)."
@@ -54,6 +60,12 @@
   "inicio": "Ball, B. H., Peper, P. y Robison, M. K. (2025)."
  },
  {
+  "nombre": "Biedermann et al.",
+  "anio": "2021",
+  "url": "https://doi.org/10.1111/jcal.12581",
+  "inicio": "Biedermann, D., Schneider, J. y Drachsler, H. (2021)."
+ },
+ {
   "nombre": "Brick LLC",
   "anio": "s. f.-a",
   "url": "https://getbrick.com/",
@@ -64,6 +76,12 @@
   "anio": "s. f.-b",
   "url": "https://getbrick.com/pages/brick-zone",
   "inicio": "Brick LLC. (s. f.-b)."
+ },
+ {
+  "nombre": "Brick LLC",
+  "anio": "s. f.-c",
+  "url": "https://support.getbrick.com/en/articles/7950977",
+  "inicio": "Brick LLC. (s. f.-c)."
  },
  {
   "nombre": "Chiu y Gilbert",
@@ -78,6 +96,12 @@
   "inicio": "Corporación de Fomento de la Producción. (s. f.)."
  },
  {
+  "nombre": "Cortés Concha",
+  "anio": "2016",
+  "url": "https://repositorio.uchile.cl/handle/2250/164071",
+  "inicio": "Cortés Concha, O. S. (2016)."
+ },
+ {
   "nombre": "Covington et al.",
   "anio": "2016",
   "url": "https://doi.org/10.1145/2959100.2959190",
@@ -88,6 +112,12 @@
   "anio": "2024",
   "url": "https://doi.org/10.1093/jcmc/zmad056",
   "inicio": "de Segovia Vicente, D., Van Gaeveren, K., Murphy, S. L. y Vanden Abeele, M. M. P. (2024)."
+ },
+ {
+  "nombre": "Dong et al.",
+  "anio": "2026",
+  "url": "https://doi.org/10.1145/3731459.3779357",
+  "inicio": "Dong, H., Sathya, A. y Nakagaki, K. (2026)."
  },
  {
   "nombre": "Driver y Nasgowitz",
@@ -112,6 +142,12 @@
   "anio": "s. f.",
   "url": "https://www.focusaur.com/products/focusaur-the-phone-free-focus-device-for-deep-work-habits",
   "inicio": "Focusaur. (s. f.)."
+ },
+ {
+  "nombre": "Focusaur",
+  "anio": "2026",
+  "url": "https://www.kickstarter.com/projects/focusaur/focusaur-the-ai-focus-console-for-deep-work-and-habits",
+  "inicio": "Focusaur. (2026)."
  },
  {
   "nombre": "Fogg",
@@ -145,9 +181,21 @@
  },
  {
   "nombre": "Google",
-  "anio": "s. f.",
+  "anio": "s. f.-a",
   "url": "https://support.google.com/pixelphone/answer/9137850?hl=en",
-  "inicio": "Google. (s. f.)."
+  "inicio": "Google. (s. f.-a)."
+ },
+ {
+  "nombre": "Google",
+  "anio": "s. f.-b",
+  "url": "https://m2.material.io/design/iconography/system-icons.html",
+  "inicio": "Google. (s. f.-b)."
+ },
+ {
+  "nombre": "Google",
+  "anio": "2024",
+  "url": "https://developers.google.com/fonts/docs/material_symbols",
+  "inicio": "Google. (2024, 26 de septiembre)."
  },
  {
   "nombre": "Google",
@@ -180,6 +228,12 @@
   "inicio": "Haliburton, L., Grüning, D. J., Riedel, F., Schmidt, A. y Terzimehić, N. (2024)."
  },
  {
+  "nombre": "Harley",
+  "anio": "2014",
+  "url": "https://www.nngroup.com/articles/icon-usability/",
+  "inicio": "Harley, A. (2014, 27 de julio)."
+ },
+ {
   "nombre": "Hays",
   "anio": "2026",
   "url": "https://codelabs.developers.google.com/codelabs/material-communication-guidance",
@@ -210,6 +264,12 @@
   "inicio": "Hofmann, W., Vohs, K. D. y Baumeister, R. F. (2012)."
  },
  {
+  "nombre": "Hou y Pan",
+  "anio": "2025",
+  "url": "https://doi.org/10.1080/10447318.2025.2466063",
+  "inicio": "Hou, G. y Pan, Y. (2025)."
+ },
+ {
   "nombre": "Indian Type Foundry",
   "anio": "s. f.",
   "url": "https://www.fontshare.com/fonts/chillax",
@@ -228,10 +288,22 @@
   "inicio": "Ishii, H. y Ullmer, B. (1997)."
  },
  {
+  "nombre": "Jaye",
+  "anio": "2026",
+  "url": "https://www.kickstarter.com/projects/jaye-band/jaye-band-the-worlds-most-discreet-minimalist-smartwatch/faqs",
+  "inicio": "Jaye. (2026)."
+ },
+ {
   "nombre": "Jiang et al.",
   "anio": "2016",
   "url": "https://doi.org/10.1093/jcr/ucv049",
   "inicio": "Jiang, Y., Gorn, G. J., Galli, M. y Chattopadhyay, A. (2016)."
+ },
+ {
+  "nombre": "Jonauskaite et al.",
+  "anio": "2020",
+  "url": "https://doi.org/10.1177/0956797620948810",
+  "inicio": "Jonauskaite, D., Abu-Akel, A., Dael, N., Oberfeld, D., Abdel-Khalek, A. M., Al-Rasheed, A. S., Antonietti, J.-P., Bogushevskaya, V., Chamseddine, A., Chkonia, E., Corona, V., Fonseca-Pedrero, E., Griber, Y. A., Grimshaw, G., Hasan, A. A., Havelka, J., Hirnstein, M., Karlsson, B. S. A., Laurent, E., … Mohr, C. (2020)."
  },
  {
   "nombre": "Jonauskaite et al.",
@@ -240,10 +312,22 @@
   "inicio": "Jonauskaite, D., Epicoco, D., Al-Rasheed, A. S., Aruta, J. J. B. R., Bogushevskaya, V., Brederoo, S. G., Corona, V., Fomins, S., Gizdic, A., Griber, Y. A., Havelka, J., Hirnstein, M., John, G., Jopp, D. S., Karlsson, B., Konstantinou, N., Laurent, É., Marquardt, L., Mefoh, P. C., … Mohr, C. (2024)."
  },
  {
+  "nombre": "Kauppinen-Räisänen y Luomala",
+  "anio": "2010",
+  "url": "https://doi.org/10.1108/13522751011053644",
+  "inicio": "Kauppinen-Räisänen, H. y Luomala, H. T. (2010)."
+ },
+ {
   "nombre": "Keppel et al.",
   "anio": "2025",
   "url": "https://doi.org/10.1145/3715336.3735690",
   "inicio": "Keppel, J., Strauss, M., Haliburton, L., Weingärtner, H., Dominiak, J., Faltaous, S., Gruenefeld, U., Mayer, S., Woźniak, P. W. y Schneegass, S. (2025)."
+ },
+ {
+  "nombre": "Kim y Xu",
+  "anio": "2019",
+  "url": "https://inhaekim.com/project/remind-holder-2",
+  "inicio": "Kim, I. y Xu, M. (2019)."
  },
  {
   "nombre": "Kirsh",
@@ -268,6 +352,12 @@
   "anio": "2011",
   "url": null,
   "inicio": "Kolko, J. (2011)."
+ },
+ {
+  "nombre": "Lally et al.",
+  "anio": "2010",
+  "url": "https://doi.org/10.1002/ejsp.674",
+  "inicio": "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010)."
  },
  {
   "nombre": "Ley 19628",
@@ -296,14 +386,32 @@
  {
   "nombre": "Lucide Contributors",
   "anio": "s. f.-a",
-  "url": "https://lucide.dev/contribute/icons/design-principles",
+  "url": "https://lucide.dev/contribute/icons/specification",
   "inicio": "Lucide Contributors. (s. f.-a)."
  },
  {
   "nombre": "Lucide Contributors",
   "anio": "s. f.-b",
-  "url": "https://lucide.dev/license",
+  "url": "https://lucide.dev/contribute/icons/design-principles",
   "inicio": "Lucide Contributors. (s. f.-b)."
+ },
+ {
+  "nombre": "Lucide Contributors",
+  "anio": "s. f.-c",
+  "url": "https://lucide.dev/license",
+  "inicio": "Lucide Contributors. (s. f.-c)."
+ },
+ {
+  "nombre": "Lucide Contributors",
+  "anio": "2026",
+  "url": "https://github.com/lucide-icons/lucide",
+  "inicio": "Lucide Contributors. (2026)."
+ },
+ {
+  "nombre": "Luffarelli et al.",
+  "anio": "2019",
+  "url": "https://doi.org/10.1177/0022243719845000",
+  "inicio": "Luffarelli, J., Mukesh, M. y Mahmood, A. (2019)."
  },
  {
   "nombre": "Lukoff et al.",
@@ -346,6 +454,12 @@
   "anio": "2021",
   "url": "https://doi.org/10.1177/0093650220958224",
   "inicio": "Meier, A. y Reinecke, L. (2021)."
+ },
+ {
+  "nombre": "Menheere et al.",
+  "anio": "2021",
+  "url": "https://doi.org/10.1007/978-3-030-85607-6_60",
+  "inicio": "Menheere, D., de Haan, A., Vos, S. y Lallemand, C. (2021)."
  },
  {
   "nombre": "Microsoft",
@@ -438,6 +552,12 @@
   "inicio": "Ottosson, B. (2020, 23 de diciembre)."
  },
  {
+  "nombre": "Pavclock",
+  "anio": "s. f.",
+  "url": "https://pavclock.com/",
+  "inicio": "Pavclock. (s. f.)."
+ },
+ {
   "nombre": "Peña-Albert et al.",
   "anio": "2026",
   "url": "https://doi.org/10.2196/85349",
@@ -462,6 +582,12 @@
   "inicio": "Reinecke, L. y Hofmann, W. (2016)."
  },
  {
+  "nombre": "Restrepo Betancur",
+  "anio": "2022",
+  "url": "https://doi.org/10.12804/revistas.urosario.edu.co/disertaciones/a.10455",
+  "inicio": "Restrepo Betancur, L. F. (2022)."
+ },
+ {
   "nombre": "Risko y Gilbert",
   "anio": "2016",
   "url": "https://doi.org/10.1016/j.tics.2016.07.002",
@@ -484,6 +610,12 @@
   "anio": "2000",
   "url": "https://doi.org/10.1037/0003-066X.55.1.68",
   "inicio": "Ryan, R. M. y Deci, E. L. (2000)."
+ },
+ {
+  "nombre": "Sánchez-Borrero et al.",
+  "anio": "2026",
+  "url": "https://doi.org/10.17151/kepes.2026.23.33.5",
+  "inicio": "Sánchez-Borrero, G., Quelal-Moncayo, S. y Bustos-Cevallos, S. (2026)."
  },
  {
   "nombre": "Sanders y Stappers",
@@ -516,10 +648,22 @@
   "inicio": "Sheeran, P. y Webb, T. L. (2016)."
  },
  {
+  "nombre": "Shen et al.",
+  "anio": "2018",
+  "url": "https://doi.org/10.1177/2041669518780807",
+  "inicio": "Shen, Z., Xue, C. y Wang, H. (2018)."
+ },
+ {
   "nombre": "Silverman y Barasch",
   "anio": "2023",
   "url": "https://doi.org/10.1093/jcr/ucac029",
   "inicio": "Silverman, J. y Barasch, A. (2023)."
+ },
+ {
+  "nombre": "Slack",
+  "anio": "2019",
+  "url": "https://slack.com/blog/news/say-hello-new-logo",
+  "inicio": "Slack. (2019, 16 de enero)."
  },
  {
   "nombre": "Smit et al.",
@@ -528,10 +672,22 @@
   "inicio": "Smit, E. S., Zeidler, C., Resnicow, K. y de Vries, H. (2019)."
  },
  {
+  "nombre": "Smits",
+  "anio": "2022",
+  "url": "https://web.archive.org/web/20241124044503/https://repository.tudelft.nl/record/uuid:b4cff558-72d8-4d16-a7f9-ff26a86bba22",
+  "inicio": "Smits, T. (2022)."
+ },
+ {
   "nombre": "Sohn et al.",
   "anio": "2005",
   "url": "https://doi.org/10.1007/11551201_14",
   "inicio": "Sohn, T., Li, K. A., Lee, G., Smith, I., Scott, J. y Griswold, W. G. (2005)."
+ },
+ {
+  "nombre": "Springer Nature",
+  "anio": "s. f.",
+  "url": "https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers",
+  "inicio": "Springer Nature. (s. f.)."
  },
  {
   "nombre": "Stapley et al.",
@@ -564,6 +720,12 @@
   "inicio": "Tonietto, G. N., Malkoc, S. A., Reczek, R. W. y Norton, M. I. (2021)."
  },
  {
+  "nombre": "Universidad Nacional Autónoma de México",
+  "anio": "2023",
+  "url": "https://www.dgcs.unam.mx/boletin/bdboletin/2023_273.html",
+  "inicio": "Universidad Nacional Autónoma de México. (2023, 16 de abril)."
+ },
+ {
   "nombre": "Unpluq",
   "anio": "s. f.",
   "url": "https://www.unpluq.com/",
@@ -580,6 +742,12 @@
   "anio": "2026",
   "url": "https://doi.org/10.1007/s00799-025-00436-6",
   "inicio": "Waggoner, J., Lucky, S., Redick, S., Rizki, A. y Yu, J.-C. (2026)."
+ },
+ {
+  "nombre": "Ward et al.",
+  "anio": "2020",
+  "url": "https://doi.org/10.1057/s41262-020-00187-6",
+  "inicio": "Ward, E., Yang, S., Romaniuk, J. y Beal, V. (2020)."
  },
  {
   "nombre": "Weiser y Brown",

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Une la memoria y los anexos en el PDF que se entrega (2 de diciembre de 2026).
 
-La Escuela pide un solo PDF de 15 MB como máximo. El orden es: la memoria hasta su página «Anexos» (77), los anexos
-completos y, al final, la contraportada. Recomprime las fotos y capturas sin tocar el texto, los vectores ni los enlaces,
-suma marcadores (capítulos y cada anexo) y enlaza cada mención «Anexo X» de la memoria con la primera página de ese anexo.
+La Escuela pide un solo PDF de 15 MB como máximo. El orden es: la memoria completa, con su contraportada al final
+(páginas 1 a 78), y después los anexos, como un documento aparte con su portada, su índice y su propia numeración.
+Recomprime las fotos y capturas sin tocar el texto, los vectores ni los enlaces, suma marcadores (capítulos y cada
+anexo), etiqueta las páginas de los anexos con su propio número («Anexos 6») y enlaza cada mención «Anexo X» de la
+memoria con la primera página de ese anexo. La primera página de cada anexo se lee de los marcadores del PDF de anexos.
 
 Uso:  /usr/bin/python3 unir-memoria-y-anexos.py memoria-con-enlaces.pdf anexos.pdf salida.pdf
 Necesita pypdf y Pillow (están en el Python del sistema) y pdftotext (Poppler). La memoria debe traer sus enlaces
@@ -14,15 +16,13 @@ from pypdf import PdfReader, PdfWriter
 from pypdf.annotations import Link
 from PIL import Image
 
-# Primera página de cada anexo en el PDF de anexos (la del índice de los anexos).
-INICIO = {'A': 6, 'B': 29, 'C': 37, 'D': 53, 'E': 58, 'F': 60, 'G': 76, 'H': 92, 'I': 122}
 CAPITULOS = [('Portada', 1), ('Agradecimientos', 2), ('Resumen', 3), ('Abstract', 4), ('Índice', 5),
     ('1. Motivación personal', 6), ('2. Introducción', 7), ('3. Antecedentes y estado de la cuestión', 9),
     ('4. Marco teórico por ámbitos', 12), ('5. Planteamiento del problema', 16), ('6. Justificación', 19),
     ('7. Usuario, contexto y hallazgos de entrevistas', 20), ('8. Estado del arte y referentes', 26),
     ('9. Criterios de diseño', 29), ('10. Formulación', 31), ('11. Bajada proyectual: decisiones de diseño', 37),
     ('12. Factibilidad y límites', 53), ('13. Plan de desarrollo y validación', 58), ('14. Conclusiones', 67),
-    ('Referencias', 70), ('Índice de tablas y figuras', 74), ('Glosario', 75)]
+    ('Referencias', 70), ('Índice de tablas y figuras', 74), ('Glosario', 75), ('Anexos', 77), ('Contraportada', 78)]
 
 
 def comprimir(origen, destino, lado, calidad):
@@ -64,22 +64,28 @@ def unir(memoria, anexos, salida):
     comprimir(anexos, ac, 1300, 80)
     mem, anx = PdfReader(mc), PdfReader(ac)
     nM, nA = len(mem.pages), len(anx.pages)
+    # Primera página de cada anexo, según los marcadores del PDF de anexos («Anexo A. …»).
+    inicio = {}
+    for o in anx.outline or []:
+        if not isinstance(o, list) and re.match(r'Anexo [A-I]\.', o.title):
+            inicio[o.title[6]] = (anx.get_destination_page_number(o), o.title)
+    if sorted(inicio) != list('ABCDEFGHI'):
+        raise SystemExit(f'Los marcadores de los anexos no traen los nueve anexos: {sorted(inicio)}')
     w = PdfWriter()
-    w.append(mem, pages=(0, nM - 1), import_outline=False)
+    w.append(mem, import_outline=False)
     w.append(anx, import_outline=False)
-    w.append(mem, pages=(nM - 1, nM), import_outline=False)
-    dest = {k: nM - 1 + v - 1 for k, v in INICIO.items()}
+    dest = {k: nM + p for k, (p, _) in inicio.items()}
     for t, p in CAPITULOS: w.add_outline_item(t, p - 1)
-    raiz = w.add_outline_item('Anexos', nM - 2)
-    nombres = [o.title for o in (anx.outline or []) if not isinstance(o, list)]
+    raiz = w.add_outline_item('Documento de anexos', nM)
     for k in 'ABCDEFGHI':
-        w.add_outline_item(next((n for n in nombres if n.startswith(f'Anexo {k}')), f'Anexo {k}'), dest[k], parent=raiz)
-    w.add_outline_item('Contraportada', nM - 1 + nA)
+        w.add_outline_item(inicio[k][1], dest[k], parent=raiz)
+    w.set_page_label(0, nM - 1, style='/D', start=1)
+    w.set_page_label(nM, nM + nA - 1, style='/D', prefix='Anexos ', start=1)
     n = 0
     def enlace(i, x0, y0, x1, y1, H, k):
         nonlocal n
         w.add_annotation(i, Link(rect=(x0 - 1, H - y1 - 1, x1 + 1, H - y0 + 1), border=[0, 0, 0], target_page_index=dest[k])); n += 1
-    for i, (_, H, cuerpo) in enumerate(palabras(mc, nM - 1)):
+    for i, (_, H, cuerpo) in enumerate(palabras(mc, nM)):
         H = float(H)
         ws = [(float(a), float(b), float(c), float(d), html.unescape(t)) for a, b, c, d, t in
               re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>', cuerpo)]
@@ -92,7 +98,7 @@ def unir(memoria, anexos, salida):
                     if base == 'anexos' and j + 3 < len(ws) and ws[j + 2][4] == 'y':
                         s2 = ws[j + 3]; L2 = s2[4].strip('.,;:)')
                         if L2 in dest: enlace(i, s2[0], s2[1], s2[2], s2[3], H, L2)
-        if i == nM - 2:
+        if i == 76:      # la página «Anexos» de la memoria: cada letra lleva a su anexo
             for (x0, y0, x1, y1, t) in ws:
                 if t in dest and (y1 - y0) > 20: enlace(i, x0, y0, x1, y1, H, t)
     w.add_metadata({k: v for k, v in (PdfReader(memoria).metadata or {}).items()})
@@ -100,7 +106,8 @@ def unir(memoria, anexos, salida):
     w.page_mode = '/UseOutlines'
     w.compress_identical_objects(remove_identicals=True, remove_orphans=True)
     with open(salida, 'wb') as f: w.write(f)
-    print(f'{salida}: {len(w.pages)} páginas, {os.path.getsize(salida) / 1e6:.1f} MB, {n} enlaces a los anexos')
+    print(f'{salida}: {len(w.pages)} páginas ({nM} de la memoria y {nA} de los anexos), {os.path.getsize(salida) / 1e6:.1f} MB, '
+          f'{n} enlaces a los anexos; inicio de cada anexo: ' + ', '.join(f'{k} {dest[k] + 1}' for k in 'ABCDEFGHI'))
 
 
 if __name__ == '__main__':

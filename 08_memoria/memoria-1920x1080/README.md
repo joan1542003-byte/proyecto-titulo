@@ -81,7 +81,7 @@ La Escuela pide la memoria y los anexos en un solo PDF de 15 MB como máximo. [`
 /usr/bin/python3 unir-memoria-y-anexos.py memoria-con-enlaces.pdf ../anexos/anexos-relevo.pdf "Johan Yantén Dis.Gráfico.pdf"
 ```
 
-Deja la memoria hasta su página «Anexos», después los anexos y al final la contraportada. Recomprime las fotos y capturas opacas, suma marcadores y enlaza cada «Anexo X» con su primera página. El 2 de diciembre de 2026 dio 216 páginas y 12,1 MB.
+Deja la memoria completa, con su contraportada, y después los anexos, que el lector de PDF numera «Anexos 1» en adelante. Recomprime las fotos y capturas opacas, suma marcadores y enlaza cada «Anexo X» con su primera página. El 2 de diciembre de 2026 dio 205 páginas y 12,0 MB.
 
 ## Cómo se genera
 
@@ -121,6 +121,12 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 - La Biblioteca exige los índices de tablas y de figuras para el depósito.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — La contraportada cierra la memoria
+
+- **Qué cambió:** el unidor deja la contraportada al final de la memoria, antes de los anexos, y numera las páginas de los anexos como su propio índice. `enlaces.json` sale de la lista nueva, con 131 referencias.
+- **Cómo estaba antes:** la contraportada iba al final del PDF, después de los anexos, y `enlaces.json` tenía 103 referencias.
+- **Por qué:** el autor pidió la contraportada al final de la memoria y una sola lista de referencias con las de los anexos.
 
 ### 2026-12-02 — Un solo PDF con los anexos
 

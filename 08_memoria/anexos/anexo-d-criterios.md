@@ -14,7 +14,7 @@ La Tabla D1 se lee de izquierda a derecha: de dónde viene cada criterio, cómo 
 | --- | --- | --- | --- |
 | **1. La persona elige qué quiere hacer** | Lukoff et al. (2018); Meier y Reinecke (2021). En las entrevistas, las personas 2 y 3 reconocieron otra cosa que querían hacer y siguieron en el teléfono, mientras las personas 6, 7 y 8 vivieron su sesión como el descanso que buscaban. | La persona elige o escribe su actividad; la app no la deduce del uso. | Cada persona eligió las suyas: estudiar, ordenar su pieza, dibujar y tocar guitarra. |
 | **2. Cada actividad empieza con un paso concreto** | Gollwitzer y Sheeran (2006). La Persona 2 asoció una tarde bien aprovechada con tener sus materiales a mano (pregunta 10), y en la encuesta 42 de 43 personas nombraron un primer paso. | Dos preguntas al preparar: “¿Cómo empiezas la actividad?” y “¿En qué lugar empieza?”. | En las 21 respuestas, la persona recordó cómo empezar. |
-| **3. La persona decide cuándo suena** | Google (2026): Android permite consultar el uso de cada app, con permiso. En la encuesta, 18 de 53 valoraron el teléfono para aprender o resolver algo. | Suena cuando las apps que la persona eligió suman el tiempo que ella fijó, y lo cambia en un toque. | Cada persona fijó su límite, de 15 a 45 minutos, y una bajó el suyo de 45 a 35. |
+| **3. La persona decide cuándo suena** | Google (2026b): Android permite consultar el uso de cada app, con permiso. En la encuesta, 18 de 53 valoraron el teléfono para aprender o resolver algo. | Suena cuando las apps que la persona eligió suman el tiempo que ella fijó, y lo cambia en un toque. | Cada persona fijó su límite, de 15 a 45 minutos, y una bajó el suyo de 45 a 35. |
 | **4. La persona decide qué hacer cuando suena** | Grüning et al. (2023); Silverman y Barasch (2023). | La señal no bloquea nada. Empezar, dejarlo para después o cambiar de idea pesan lo mismo, sin rachas ni premios. | Se usaron las tres respuestas: empezaron en 10 de 21, lo dejaron para después en 9 y cambiaron de idea en 2. |
 | **5. El sistema interviene solo cuando hace falta** | Tonietto et al. (2021). En las entrevistas, las personas 6 y 7 valoraron una videollamada y un pódcast. | Sin un relevo preparado, Relevo no suena; la activación automática es opcional y viene apagada. | Las personas usaron Relevo a su gusto, cuando quisieron, y activaron 31 relevos en dos semanas. |
 | **6. Prepararlo toma poco esfuerzo** | Chiu y Gilbert (2024). En la encuesta, prepararlo fue uno de los motivos más citados para descartarlo: 7 de 53. | Pocas preguntas de un toque, y “Preparar de nuevo” repite el último relevo. | Siete de los 31 relevos se editaron o eliminaron antes de sonar, con la edición que se sumó el 9 de octubre a pedido de una persona. |
@@ -43,27 +43,13 @@ La prueba y la revisión con los profesores del 28 de octubre de 2026 dejaron un
 
 *Nota.* Elaboración propia a partir del capítulo 13 de la memoria. Los cambios son del 5 de noviembre de 2026, posteriores a la prueba en los hogares, y siguen en la versión más reciente de la app, del 9 de noviembre.
 
-## Referencias
-
-Chiu, G. y Gilbert, S. J. (2024). Influence of the physical effort of reminder-setting on strategic offloading of delayed intentions. *Quarterly Journal of Experimental Psychology, 77*(6), 1295–1311. https://doi.org/10.1177/17470218231199977
-
-Gollwitzer, P. M. y Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. *Advances in Experimental Social Psychology, 38*, 69–119. https://doi.org/10.1016/S0065-2601(06)38002-1
-
-Google. (2026, 28 de agosto). *UsageStatsManager*. Android Developers. https://developer.android.com/reference/android/app/usage/UsageStatsManager
-
-Grüning, D. J., Riedel, F. y Lorenz-Spreen, P. (2023). Directing smartphone use through the self-nudge app one sec. *Proceedings of the National Academy of Sciences, 120*(8), Artículo e2213114120. https://doi.org/10.1073/pnas.2213114120
-
-Lukoff, K., Yu, C., Kientz, J. y Hiniker, A. (2018). What makes smartphone use meaningful or meaningless? *Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2*(1), Artículo 22. https://doi.org/10.1145/3191754
-
-Meier, A. y Reinecke, L. (2021). Computer-mediated communication, social media, and mental health: A conceptual and empirical meta-review. *Communication Research, 48*(8), 1182–1209. https://doi.org/10.1177/0093650220958224
-
-O’Rear, A. E. y Radvansky, G. A. (2019). Location-based prospective memory. *Quarterly Journal of Experimental Psychology, 72*(3), 491–507. https://doi.org/10.1177/1747021818758608
-
-Silverman, J. y Barasch, A. (2023). On or off track: How (broken) streaks affect consumer decisions. *Journal of Consumer Research, 49*(6), 1095–1117. https://doi.org/10.1093/jcr/ucac029
-
-Tonietto, G. N., Malkoc, S. A., Reczek, R. W. y Norton, M. I. (2021). Viewing leisure as wasteful undermines enjoyment. *Journal of Experimental Social Psychology, 97*, Artículo 104198. https://doi.org/10.1016/j.jesp.2021.104198
-
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** sale la lista «Referencias» de este anexo; sus obras están en las Referencias de la memoria; además, la cita de Google de 2026 pasa a «Google (2026b)», como en la lista de la memoria.
+- **Cómo estaba antes:** el anexo tenía su propia lista de referencias.
+- **Por qué:** APA 7 pide una sola lista para el documento y sus apéndices, y el autor pidió dejar los anexos sin listas propias.
 
 ### 2026-12-01 — Preguntas de la app vigente
 

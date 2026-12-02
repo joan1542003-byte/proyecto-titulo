@@ -2,7 +2,7 @@
 
 El 1 de diciembre el autor revisó la memoria en Affinity y pidió leerla entera, revisar cada cita y corregir solo la ortografía. Este documento dice qué cambió el autor, qué se corrigió, cómo quedaron las citas y qué queda para que el autor decida.
 
-**Archivos.** El editable es `Memoria Relevo revisada.af` y el PDF es `Johan Yantén Dis.Gráfico.pdf`. Los dos están en la carpeta de entrega del computador del autor (`Relevo entrega final`), no en el repositorio. El PDF tiene 78 páginas, pesa 12,6 MB y lleva 433 enlaces: 98 direcciones, 218 citas y 117 filas de los índices. El [borrador v8](borrador-memoria-v8-2026-11-21.md) sigue siendo el texto base, pero no tiene los cambios del autor.
+**Archivos.** El editable es `Memoria Relevo revisada.af` y el PDF que se entrega es `Johan Yantén Dis.Gráfico.pdf`, con la memoria y los anexos. Los dos están en la carpeta de entrega del computador del autor (`Relevo entrega final`), no en el repositorio. La memoria tiene 78 páginas y lleva 461 enlaces: 126 direcciones, 218 citas y 117 filas de los índices. El [borrador v8](borrador-memoria-v8-2026-11-21.md) tiene el mismo texto, con las 131 referencias.
 
 ## Lo que cambió el autor
 
@@ -39,8 +39,8 @@ Un corrector ortográfico en español revisó las 4158 palabras distintas del te
 
 ## Las citas
 
-- **Cruce mecánico.** Un script recorrió las 244 menciones de un año en los capítulos, las notas de figuras y el glosario. Las 103 referencias se citan al menos una vez y cada cita tiene su referencia.
-- **Formato APA 7.** Las obras de dos autores llevan los dos nombres y las de tres o más, “et al.”. E. B.-N. Sanders y S. Sanders llevan iniciales. Las letras de Apple (s. f.-a, s. f.-b, 2025a a 2025c), Google (2026a y 2026b), Brick LLC y Lucide coinciden con la lista. Las citas que van juntas siguen el orden de la lista. La lista está en orden alfabético, con las obras sin fecha antes que las fechadas.
+- **Cruce mecánico.** Un script recorrió las 244 menciones de un año en los capítulos, las notas de figuras y el glosario, y después las de los nueve anexos. Las 131 referencias se citan al menos una vez y cada cita tiene su referencia. Norman se cita como 1988/2002, por ser una reedición.
+- **Formato APA 7.** Las obras de dos autores llevan los dos nombres y las de tres o más, “et al.”. E. B.-N. Sanders y S. Sanders llevan iniciales. Las letras de Apple (s. f.-a a s. f.-c y 2025a a 2025c), Brick LLC (s. f.-a a s. f.-c), Google (s. f.-a, s. f.-b, 2026a y 2026b) y Lucide Contributors (s. f.-a a s. f.-c) coinciden con la lista, también en los anexos. Las citas que van juntas siguen el orden de la lista. La lista está en orden alfabético, con las obras sin fecha antes que las fechadas.
 - **Comunicación personal.** Parra se cita tres veces con el formato correcto y no está en la lista, como pide APA 7.
 - **Páginas.** Hay 24 citas con página, en 20 páginas distintas. Los cambios del autor no tocaron ninguna cita ni ninguna referencia. Por eso sigue valiendo la [verificación del 25 de noviembre](verificacion-de-referencias-2026-11-25.md), que contrastó 42 obras con su fuente. Solo Kirsh (1995, p. 38) sigue sin verificarse contra la paginación de la revista: la copia pública del autor ya no está en su sitio.
 
@@ -66,10 +66,26 @@ También se revisó que cada tabla y figura esté en la página que dice el índ
 
 La Escuela pide la memoria y los anexos en un mismo PDF de 15 MB como máximo. Juntos pesaban 21 MB. El [unidor](memoria-1920x1080/unir-memoria-y-anexos.py) arma el PDF así:
 
-- **Orden:** la memoria hasta su página “Anexos” (77), las 138 páginas de los anexos y, al final, la contraportada. Son 216 páginas.
-- **Peso:** 12,1 MB. Las fotos y capturas opacas se recomprimen en JPEG, con el lado mayor hasta 1600 píxeles en la memoria y 1300 en los anexos. Las imágenes con transparencia y los fondos de la portada no se tocan. A tamaño de pantalla no se nota la diferencia.
-- **Lo que no cambia:** el texto de las 216 páginas es idéntico al de los dos PDF de origen, todas las fuentes van incrustadas y los enlaces siguen llevando a su destino: los índices de la memoria y de los anexos, las citas y las direcciones.
+- **Orden:** la memoria completa, con su contraportada (páginas 1 a 78), y después los anexos (79 a 205). El lector de PDF numera esas páginas “Anexos 1” a “Anexos 127”, como el índice de los anexos. Son 205 páginas.
+- **Peso:** 12,0 MB. Las fotos y capturas opacas se recomprimen en JPEG, con el lado mayor hasta 1600 píxeles en la memoria y 1300 en los anexos. Las imágenes con transparencia y los fondos de la portada no se tocan. A tamaño de pantalla no se nota la diferencia.
+- **Lo que no cambia:** el texto de las 205 páginas es idéntico al de los dos PDF de origen, todas las fuentes van incrustadas y los enlaces siguen llevando a su destino: los índices de la memoria y de los anexos, las citas y las direcciones.
 - **Lo que suma:** marcadores por capítulo y por anexo, y 42 enlaces nuevos: cada mención “Anexo X” de la memoria y cada letra de su página “Anexos” llevan al comienzo de ese anexo.
+
+## Las referencias de los anexos
+
+El autor preguntó si los anexos llevan su propia lista. APA 7 pide una sola lista para todo el trabajo: las obras que se citan en un apéndice van en la lista del texto principal. Los anexos siguen siendo un documento aparte, en el mismo PDF, pero ya no tienen una lista por anexo.
+
+- **La lista.** Las Referencias de la memoria suman las 28 obras que solo se citaban en los anexos. Son 131, en orden alfabético y en APA 7. Para que quepan en las mismas cuatro páginas (70 a 73), su letra bajó de 18 a 16 puntos y se quitó el espacio entre una referencia y otra. Ninguna otra página se movió.
+- **Las letras.** Con las obras nuevas, Google y Lucide Contributors tienen más obras sin fecha, y APA 7 las ordena por título y les pone letra. Por eso cambian tres citas de la memoria: Google (s. f.) pasa a s. f.-a, en la página 26, y Lucide Contributors (s. f.-a y s. f.-b) pasa a s. f.-b y s. f.-c, en la página 47. El resto del texto no cambia.
+- **Los anexos.** Perdieron sus listas y sus citas usan las mismas letras. Su índice avisa que las obras están en las Referencias de la memoria. El Word y el PDF se regeneraron, con 127 páginas.
+- **El IDML.** El autor pidió no rehacerlo. Tiene la lista anterior; el editable exacto es el archivo de Affinity.
+
+## Comprobación antes de entregar
+
+- **Índices.** Las 32 filas del índice de la memoria, las 85 del índice de tablas y figuras y los 195 enlaces del índice de los anexos llevan a la página que dicen, y en esa página está el título, la tabla o la figura.
+- **Enlaces.** Ningún enlace interno queda sin destino, y los de la memoria y los anexos son los mismos que en sus PDF de origen.
+- **Fuentes.** Las 126 direcciones de las referencias se probaron una por una. Los DOI llevan a su artículo; varias editoriales (ACM, SAGE, Wiley, Oxford) rechazan a los programas, pero el DOI llega a su página. W3C, ISO y las dos campañas de Kickstarter se abrieron en un navegador; la de Jaye Band aparece cancelada, como dice el Anexo C. Solo mindicador.cl no respondió: el sitio entero estaba caído el 2 de diciembre en la tarde (errores 500 y 502 de su servidor). Su referencia lleva fecha de consulta, como pide APA 7 para datos que cambian.
+- **Palabras.** Los capítulos 1 a 14 tienen unas 19 300 palabras de texto corrido y 20 012 con las tablas. El instructivo sugiere de 15 000 a 20 000.
 
 ## El IDML
 
@@ -82,6 +98,12 @@ Affinity no exporta IDML. Por eso el [borrador v8](borrador-memoria-v8-2026-11-2
 - [Ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md): sale de la memoria revisada y suma los casos centrales y el quinto paso.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Referencias de los anexos en la memoria y comprobación final
+
+- **Qué cambió:** se cuenta cómo pasaron las referencias de los anexos a la lista de la memoria, el PDF nuevo de 205 páginas, con la contraportada al final de la memoria, y la comprobación de índices, enlaces, fuentes y palabras.
+- **Cómo estaba antes:** la memoria tenía 103 referencias, cada anexo tenía su lista y el PDF unido tenía 216 páginas, con la contraportada al final de todo.
+- **Por qué:** el autor pidió la contraportada al final de la memoria, una sola lista en APA 7 y revisar todo antes de la entrega.
 
 ### 2026-12-02 — Fechas del rediseño y un solo PDF
 

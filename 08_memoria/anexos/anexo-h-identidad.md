@@ -155,9 +155,9 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 | Regla | Relevo | Lucide | Origen y fundamento |
 | --- | --- | --- | --- |
-| Retícula y margen | La de Lucide: lienzo de 24, con el trazo a 1 o más del borde. | Igual. | Hasta la 4.7.2, la retícula tenía un área viva de 20, como en Material Design (Google, s. f.). |
+| Retícula y margen | La de Lucide: lienzo de 24, con el trazo a 1 o más del borde. | Igual. | Hasta la 4.7.2, la retícula tenía un área viva de 20, como en Material Design (Google, s. f.-b). |
 | Formas base | El círculo de radio 10 y el cuadrado de 18 de Lucide, con los que se compara el peso de cada ícono al desenfocarlo. | Un peso visual parecido al de su círculo y su cuadrado, que se compara desenfocándolos. | La prueba del desenfoque: cada ícono adaptado o propio debe pesar como sus vecinos de Lucide. |
-| Trazo | 1,6 en el tamaño base de 24. | 2, en todos los tamaños. | En Instrument Sans Medium, el asta mide una décima del cuerpo, según una medición propia: 1,56 en un cuerpo de 15, casi el trazo de un ícono de 24. Así, el ícono pesa lo mismo que su palabra. SF Symbols también alinea sus símbolos con la tipografía (Apple, s. f.). |
+| Trazo | 1,6 en el tamaño base de 24. | 2, en todos los tamaños. | En Instrument Sans Medium, el asta mide una décima del cuerpo, según una medición propia: 1,56 en un cuerpo de 15, casi el trazo de un ícono de 24. Así, el ícono pesa lo mismo que su palabra. SF Symbols también alinea sus símbolos con la tipografía (Apple, s. f.-c). |
 | Tamaños ópticos | El trazo se afina a medida que el ícono crece: 2,0 en los más chicos y 1,3 en los más grandes. | Un solo trazo. | El eje de tamaño óptico de Material Symbols ajusta el trazo al tamaño (Google, 2024): el ícono se ve igual de firme en una fila que en un anillo grande. |
 | Puntas y uniones | Redondas, con el trazo centrado en la línea. | Igual. | A tamaño chico no dejan picos, y conversan con los círculos del logo y los anillos de las actividades. |
 | Esquinas | 2 en las formas de 8 o más y 1 en las menores. | Igual. | Desde la 4.8, como en Lucide. |
@@ -184,7 +184,7 @@ Los íconos de Relevo salen de Lucide, un conjunto abierto de íconos de línea:
 
 *Nota.* Elaboración propia, con las reglas de Lucide (Lucide Contributors, s. f.-a) y las medidas de la app. Las cotas están en unidades de la retícula; en el paso 4, cada número es la mancha del ícono al desenfocarlo, y en el paso 5, cada par indica el tamaño del ícono y su trazo.
 
-**Referentes.** Antes de dibujar se revisaron los sistemas de íconos más usados. De Material Symbols se tomaron los tamaños ópticos (Google, 2024); de SF Symbols, un peso ligado a la tipografía (Apple, s. f.), y de Nielsen Norman Group, acompañar cada ícono con su palabra (Harley, 2014). Desde la 4.8 el dibujo sale de Lucide, un conjunto abierto de íconos de línea que continúa Feather. Su licencia es ISC, y MIT en los íconos que vienen de Feather; las dos permiten usarlos y modificarlos con su aviso de autoría (Lucide Contributors, 2026). Relevo sigue sus reglas publicadas (Lucide Contributors, s. f.-a, s. f.-b) también en los nueve íconos que adapta o dibuja (Figura H9). Usar un solo conjunto tiene tres razones:
+**Referentes.** Antes de dibujar se revisaron los sistemas de íconos más usados. De Material Symbols se tomaron los tamaños ópticos (Google, 2024); de SF Symbols, un peso ligado a la tipografía (Apple, s. f.-c), y de Nielsen Norman Group, acompañar cada ícono con su palabra (Harley, 2014). Desde la 4.8 el dibujo sale de Lucide, un conjunto abierto de íconos de línea que continúa Feather. Su licencia es ISC, y MIT en los íconos que vienen de Feather; las dos permiten usarlos y modificarlos con su aviso de autoría (Lucide Contributors, 2026). Relevo sigue sus reglas publicadas (Lucide Contributors, s. f.-a, s. f.-b) también en los nueve íconos que adapta o dibuja (Figura H9). Usar un solo conjunto tiene tres razones:
 
 - **Lo propio de Relevo se dibuja con sus reglas.** El Tag no está en ningún conjunto: se dibuja como el objeto que la persona tiene en la mano, porque un dibujo directo de un objeto conocido se entiende más rápido (Hou y Pan, 2025; Shen et al., 2018).
 - **Cerca de lo que la persona nombró.** Entre las opciones de Lucide, cada actividad se dibuja con el objeto con que empieza, como lo sugiere la app: el libro abierto para leer, la polera para ordenar, el carrete para tejer.
@@ -392,63 +392,13 @@ Relevo, el objeto propio, es una carcasa que lleva adentro la placa y la pila de
 
 *Nota.* Elaboración propia a partir del modelo 3D. Se imprime en 3D en PLA mate, con boquilla de 0,4 mm, capas de 0,12 mm, tres paredes, relleno de 15 % y sin soportes. Pesa unos 20 g de PLA en Home y 13 g en Go, calculados como si cada pieza fuera maciza. Adentro van la placa del Tag y su pila. No se imprimió para esta entrega (capítulo 11).
 
-## Referencias
-
-Apple. (s. f.). *SF Symbols*. Apple Developer. Recuperado el 10 de noviembre de 2026, de https://developer.apple.com/sf-symbols/
-
-Elliot, A. J. y Maier, M. A. (2014). Color psychology: Effects of perceiving color on psychological functioning in humans. *Annual Review of Psychology, 65*, 95–120. https://doi.org/10.1146/annurev-psych-010213-115035
-
-Google. (s. f.). *System icons*. Material Design. Recuperado el 10 de noviembre de 2026, de https://m2.material.io/design/iconography/system-icons.html
-
-Google. (2024, 26 de septiembre). *Material Symbols guide*. Google for Developers. https://developers.google.com/fonts/docs/material_symbols
-
-Guynn, M. J., McDaniel, M. A. y Einstein, G. O. (1998). Prospective memory: When reminders fail. *Memory & Cognition, 26*(2), 287–298. https://doi.org/10.3758/BF03201140
-
-Harley, A. (2014, 27 de julio). *Icon usability*. Nielsen Norman Group. https://www.nngroup.com/articles/icon-usability/
-
-Hou, G. y Pan, Y. (2025). What’s behind the graphic? The impact of pictogram-semantic mapping structure on icon understanding. *International Journal of Human–Computer Interaction, 41*(20), 12959–12969. https://doi.org/10.1080/10447318.2025.2466063
-
-International Organization for Standardization. (2011). *Graphical symbols — Safety colours and safety signs — Part 1: Design principles for safety signs and safety markings* (Norma ISO n.º 3864-1:2011). https://www.iso.org/standard/51021.html
-
-Jiang, Y., Gorn, G. J., Galli, M. y Chattopadhyay, A. (2016). Does your company have the right logo? How and why circular- and angular-logo shapes influence brand attribute judgments. *Journal of Consumer Research, 42*(5), 709–726. https://doi.org/10.1093/jcr/ucv049
-
-Jonauskaite, D., Abu-Akel, A., Dael, N., Oberfeld, D., Abdel-Khalek, A. M., Al-Rasheed, A. S., Antonietti, J.-P., Bogushevskaya, V., Chamseddine, A., Chkonia, E., Corona, V., Fonseca-Pedrero, E., Griber, Y. A., Grimshaw, G., Hasan, A. A., Havelka, J., Hirnstein, M., Karlsson, B. S. A., Laurent, E., … Mohr, C. (2020). Universal patterns in color-emotion associations are further shaped by linguistic and geographic proximity. *Psychological Science, 31*(10), 1245–1260. https://doi.org/10.1177/0956797620948810
-
-Jonauskaite, D., Epicoco, D., Al-Rasheed, A. S., Aruta, J. J. B. R., Bogushevskaya, V., Brederoo, S. G., Corona, V., Fomins, S., Gizdic, A., Griber, Y. A., Havelka, J., Hirnstein, M., John, G., Jopp, D. S., Karlsson, B., Konstantinou, N., Laurent, É., Marquardt, L., Mefoh, P. C., … Mohr, C. (2024). A comparative analysis of colour–emotion associations in 16–88-year-old adults from 31 countries. *British Journal of Psychology, 115*(2), 275–305. https://doi.org/10.1111/bjop.12687
-
-Kauppinen-Räisänen, H. y Luomala, H. T. (2010). Exploring consumers’ product-specific colour meanings. *Qualitative Market Research: An International Journal, 13*(3), 287–308. https://doi.org/10.1108/13522751011053644
-
-Lucide Contributors. (s. f.-a). *Icon design specification*. Lucide. Recuperado el 10 de noviembre de 2026, de https://lucide.dev/contribute/icons/specification
-
-Lucide Contributors. (s. f.-b). *Lucide design language*. Lucide. Recuperado el 10 de noviembre de 2026, de https://lucide.dev/contribute/icons/design-principles
-
-Lucide Contributors. (2026). *Lucide* (Versión 1.70.0) [Software]. GitHub. https://github.com/lucide-icons/lucide
-
-Luffarelli, J., Mukesh, M. y Mahmood, A. (2019). Let the logo do the talking: The influence of logo descriptiveness on brand equity. *Journal of Marketing Research, 56*(5), 862–878. https://doi.org/10.1177/0022243719845000
-
-Machado, G. M., Oliveira, M. M. y Fernandes, L. A. F. (2009). A physiologically-based model for simulation of color vision deficiency. *IEEE Transactions on Visualization and Computer Graphics, 15*(6), 1291–1298. https://doi.org/10.1109/TVCG.2009.113
-
-Ottosson, B. (2020, 23 de diciembre). *A perceptual color space for image processing*. https://bottosson.github.io/posts/oklab/
-
-Restrepo Betancur, L. F. (2022). Preferencia por los colores en universitarios de la ciudad de Medellín, Colombia. *Anuario Electrónico de Estudios en Comunicación Social “Disertaciones”, 15*(1), 1–15. https://doi.org/10.12804/revistas.urosario.edu.co/disertaciones/a.10455
-
-Sánchez-Borrero, G., Quelal-Moncayo, S. y Bustos-Cevallos, S. (2026). Asociaciones culturales latinoamericanas del color: estudio desde la psicología cromática en estudiantes universitarios de la Pontificia Universidad Católica del Ecuador. *Kepes, 23*(33), 105–145. https://doi.org/10.17151/kepes.2026.23.33.5
-
-Shen, Z., Xue, C. y Wang, H. (2018). Effects of users’ familiarity with the objects depicted in icons on the cognitive performance of icon identification. *i-Perception, 9*(3), Artículo 2041669518780807. https://doi.org/10.1177/2041669518780807
-
-Slack. (2019, 16 de enero). *Say hello, new logo*. https://slack.com/blog/news/say-hello-new-logo
-
-Universidad Nacional Autónoma de México. (2023, 16 de abril). *Relacionamos nuestros miedos con los colores* (Boletín UNAM-DGCS-273). Dirección General de Comunicación Social. https://www.dgcs.unam.mx/boletin/bdboletin/2023_273.html
-
-Ward, E., Yang, S., Romaniuk, J. y Beal, V. (2020). Building a unique brand identity: Measuring the relative ownership potential of brand identity element types. *Journal of Brand Management, 27*(4), 393–407. https://doi.org/10.1057/s41262-020-00187-6
-
-Weiser, M. y Brown, J. S. (1997). The coming age of calm technology. En P. J. Denning y R. M. Metcalfe (Eds.), *Beyond calculation: The next fifty years of computing* (pp. 75–85). Copernicus. https://doi.org/10.1007/978-1-4612-0685-9_6
-
-Wilms, L. y Oberfeld, D. (2018). Color and emotion: Effects of hue, saturation, and brightness. *Psychological Research, 82*(5), 896–914. https://doi.org/10.1007/s00426-017-0880-8
-
-World Wide Web Consortium. (2024, 12 de diciembre). *Web content accessibility guidelines (WCAG) 2.2*. https://www.w3.org/TR/2024/REC-WCAG22-20241212/
-
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** sale la lista «Referencias» de este anexo; sus obras están en las Referencias de la memoria; además, SF Symbols pasa a «Apple, s. f.-c» y System icons a «Google, s. f.-b», como en la lista de la memoria.
+- **Cómo estaba antes:** el anexo tenía su propia lista de referencias.
+- **Por qué:** APA 7 pide una sola lista para el documento y sus apéndices, y el autor pidió dejar los anexos sin listas propias.
 
 ### 2026-12-01 — Figura H10 con los íconos y los neutros de la 4.8.2
 

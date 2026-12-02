@@ -26,11 +26,13 @@ Ayudaron en cinco tareas:
 
 Son trabajo propio la definición del problema, la pregunta, la hipótesis y los objetivos; la investigación y la escritura de la memoria; la convocatoria de las personas entrevistadas, las entrevistas y sus repreguntas; los ocho criterios de diseño; la identidad visual, la elección y la adaptación de los íconos, los prototipos y los *wireframes* en Figma, a partir de bocetos propios; la elección de la app que se instaló en los teléfonos de la prueba, y la responsabilidad por las citas y las conclusiones. Todo lo que propuso una herramienta se revisó, se corrigió o se descartó, y ninguna generó datos, participantes, citas ni resultados.
 
-## Referencias
-
-Springer Nature. (s. f.). *AI guidance for researchers, editors and reviewers*. Recuperado el 8 de noviembre de 2026, de https://group.springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers
-
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** sale la lista «Referencias» de este anexo; sus obras están en las Referencias de la memoria.
+- **Cómo estaba antes:** el anexo tenía su propia lista de referencias.
+- **Por qué:** APA 7 pide una sola lista para el documento y sus apéndices, y el autor pidió dejar los anexos sin listas propias.
 
 ### 2026-12-01 — Bocetos propios e íconos
 

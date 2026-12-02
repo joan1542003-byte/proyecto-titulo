@@ -619,7 +619,7 @@ function construirWord(o) {
   const pagina = new Map((o.paginas || []).map((pg, k) => [`${d.orden[k].clase}:${d.orden[k].i}`, pg]));
   const pagTitulos = d.indice.map((_, i) => pagina.get(`titulo:${i}`));
   const pagPiezas = d.piezas.map((_, i) => pagina.get(`pieza:${i}`));
-  const indice = `<w:p><w:pPr><w:pStyle w:val="TituloIndice"/><w:pageBreakBefore/></w:pPr><w:r><w:t>Índice</w:t></w:r></w:p>` + d.indiceXml(pagTitulos) +
+  const indice = `<w:p><w:pPr><w:pStyle w:val="TituloIndice"/><w:pageBreakBefore/></w:pPr><w:r><w:t>Índice</w:t></w:r></w:p>` + d.parrafo('Las obras que se citan en estos anexos están en las Referencias de la memoria.', null) + d.indiceXml(pagTitulos) +
     d.listaXml('Tabla', 'Índice de tablas', pagPiezas, true) + d.listaXml('Figura', 'Índice de figuras', pagPiezas, false);
 
   const ftr = d.relacion('http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer', 'footer1.xml');

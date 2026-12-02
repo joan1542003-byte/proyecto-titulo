@@ -306,11 +306,13 @@ En la entrevista, las tres contaron que sabían qué querían hacer al sonar, y 
 
 En las tres, empezar dependió de las ganas, la hora y el lugar donde estaban, y ninguna habló de obligación ni de culpa. De los seis fallos críticos del protocolo solo apareció uno, en grado leve: la incomodidad frente a otras personas por el sonido.
 
-## Referencias
-
-Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009. https://doi.org/10.1002/ejsp.674
-
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** sale la lista «Referencias» de este anexo; sus obras están en las Referencias de la memoria.
+- **Cómo estaba antes:** el anexo tenía su propia lista de referencias.
+- **Por qué:** APA 7 pide una sola lista para el documento y sus apéndices, y el autor pidió dejar los anexos sin listas propias.
 
 ### 2026-12-01 — Tabla I7 por columnas
 

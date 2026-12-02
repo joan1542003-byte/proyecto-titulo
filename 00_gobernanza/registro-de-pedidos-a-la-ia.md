@@ -443,6 +443,9 @@
 | 2 dic. | Encargo | Pidió leer la memoria entera, entenderla, revisar cada cita y actualizar la presentación y el material de estudio, sin artefactos de Claude. La entrega es el 2 de diciembre. | Se hicieron nueve correcciones de ortografía en Affinity y el PDF nuevo, con sus enlaces, quedó en la carpeta de entrega junto al editable. Las 103 referencias tienen cita y formato APA 7. La presentación, sus PDF, el Repaso y la ficha siguen la memoria revisada ([revisión](../08_memoria/revision-memoria-final-2026-12-02.md)). | — |
 | 2 dic. | Decisión y encargo | Pidió revisar todo contra su versión. Decidió los cinco puntos pendientes: quitar la repetición si no era necesaria, mes y medio también en el anexo, conservar su cambio del objetivo 4 dándole sentido y cambiar “feedback” por “comentarios”; no entendió el de las fechas del rediseño. Pidió ver el PDF, el IDML y el Word y el PDF de los anexos. | Se aplicaron las cuatro decisiones en la memoria, el Anexo G, la presentación y el Repaso. Se corrigieron una frase oculta al final de la página 8 y el número de la Figura 7 en el índice. Como Affinity no exporta IDML, el borrador recibió el texto final y el generador hizo un IDML nuevo, con el mismo texto ([revisión](../08_memoria/revision-memoria-final-2026-12-02.md)). | — |
 | 2 dic. | Decisión y encargo | Pidió corregir las fechas del rediseño para que queden correctas. Avisó que los anexos van en el mismo PDF que la memoria, bien unidos y con 15 MB como máximo. | La nota de la Tabla 4 dice “Entre el 5 y el 9 de noviembre, el rediseño de la aplicación incorporó…”. La memoria y los anexos quedaron en un PDF de 216 páginas y 12,1 MB, con marcadores, todos sus enlaces y enlaces a cada anexo ([unidor](../08_memoria/memoria-1920x1080/unir-memoria-y-anexos.py)). | — |
+| 2 dic. | Encargo y consulta | Preguntó si los anexos llevan su propia lista de referencias. Pidió la contraportada al final de la memoria y no del anexo, revisar que cada fuente y cada enlace funcione, contar las palabras, enlazar los índices de la memoria y de los anexos con sus páginas y comprobarlo, y decir si está listo para la entrega. | La contraportada cierra la memoria (página 78) y los anexos van de la 79 a la 205. Los índices llevan a su página: 32 filas, 85 tablas y figuras y 195 enlaces de los anexos. Las 126 direcciones se probaron; solo mindicador.cl estaba caído. Los capítulos tienen unas 19 300 palabras ([revisión](../08_memoria/revision-memoria-final-2026-12-02.md)). | — |
+| 2 dic. | Decisión | Confirmó que el anexo sigue como documento aparte, en el mismo PDF, sin listas por anexo, y que sus referencias van a la lista de la memoria si así lo piden la UDP y APA 7. Pidió no mover la Figura 7. | APA 7 pide una sola lista. Las Referencias de la memoria suman las 28 obras de los anexos: son 131. Cambian las letras de tres citas (Google s. f.-a y Lucide Contributors s. f.-b y s. f.-c). La Figura 7 no se movió. | — |
+| 2 dic. | Decisión | Dijo que no hace falta editar el IDML si se puede hacer sin él: solo falta que las referencias de la memoria incorporen las de los anexos, en APA 7. | La lista se cambió en Affinity, con la letra en 16 puntos para que quepa en las mismas páginas. El PDF de 205 páginas y 12,0 MB y el editable quedaron en la carpeta de entrega. El IDML conserva la lista anterior. | — |
 
 ## Lo que muestra el registro
 
@@ -453,6 +456,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Referencias de los anexos y revisión final
+
+- **Qué cambió:** se suman los pedidos del 2 de diciembre sobre la lista de referencias, la contraportada, los enlaces, las fuentes y las palabras.
+- **Cómo estaba antes:** el registro llegaba hasta el PDF unido de 216 páginas.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-01 — Visuales para el examen
 

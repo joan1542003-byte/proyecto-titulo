@@ -8,7 +8,7 @@ Los nueve anexos que nombra la memoria. Cada uno recopila lo más relevante de l
 
 - **[`anexos-relevo.docx`](anexos-relevo.docx):** el Word. Carta, márgenes de 3,5 cm a la izquierda y 2,5 cm en los demás, Arial 12, interlineado 1,5, texto negro y el número de página centrado abajo. La portada sigue la pauta de la Biblioteca UDP, con el logo de la Universidad arriba y los datos en tres grupos: el título, en negrita, con su subtítulo y «Anexos»; el autor en mayúsculas, el título al que se opta y los profesores guía con la modalidad, y, al pie, la facultad y la escuela en mayúsculas, con la ciudad y el año en Arial 11. Después del índice vienen el índice de tablas y el de figuras, que la pauta pide. Usa los estilos de título, índice y tabla de Word, así que al pegarlo en otro documento toma los de ese documento. Al abrirlo, Word pregunta si actualiza los campos: con un sí, el índice queda con las páginas que calcula Word.
 - **[`anexos-relevo.pdf`](anexos-relevo.pdf):** el mismo Word, exportado a PDF, con las páginas en el índice.
-- **Estado:** el Word y el PDF se regeneraron el 2 de diciembre de 2026 con los Markdown de esta carpeta, en 138 páginas, con lo de la revisión final (Anexos A, D, E, G, H e I) sobre lo del 26 de noviembre: el texto del Pase, los primeros conceptos de Relevo (Anexo F), las pantallas de la 4.7.2, los íconos de Lucide de la 4.8.2, las variantes del logo y los planos del objeto (Anexo H) y la pregunta de investigación vigente y la aceptación del consentimiento de cada persona, en la Tabla I4 (Anexo I).
+- **Estado:** el Word y el PDF se regeneraron el 2 de diciembre de 2026 con los Markdown de esta carpeta, en 127 páginas y sin listas de referencias propias: las obras que citan están en las Referencias de la memoria, como pide APA 7. Antes de eso tenían 138 páginas, con lo de la revisión final (Anexos A, D, E, G, H e I) sobre lo del 26 de noviembre: el texto del Pase, los primeros conceptos de Relevo (Anexo F), las pantallas de la 4.7.2, los íconos de Lucide de la 4.8.2, las variantes del logo y los planos del objeto (Anexo H) y la pregunta de investigación vigente y la aceptación del consentimiento de cada persona, en la Tabla I4 (Anexo I).
 - **Un Markdown por anexo:** para leer en GitHub. Es también la fuente de los otros dos.
 
 ## Los nueve anexos
@@ -56,6 +56,12 @@ Queda en el repositorio como respaldo del proceso:
 - el registro de decisiones completo, el registro de pedidos a la IA y las exploraciones visuales descartadas, salvo su resumen en los anexos E y H.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Las referencias pasan a la memoria
+
+- **Qué cambió:** los Anexos A, C, D, E, H e I ya no tienen lista de referencias; sus 28 obras propias se sumaron a la lista de la memoria, que tiene 131. Sus citas usan las letras de esa lista (Google s. f.-b, Lucide Contributors s. f.-a) y el índice avisa dónde están las obras. El Word y el PDF se regeneraron, con 127 páginas.
+- **Cómo estaba antes:** cada uno de esos anexos cerraba con su propia lista, y eran 138 páginas.
+- **Por qué:** el autor pidió una sola lista en APA 7, que pide que las obras citadas en los apéndices vayan en la lista del trabajo.
 
 ### 2026-12-02 — La pila
 
