@@ -73,6 +73,16 @@ El generador dibuja once tipos de figura, que leen su contenido de la propia v6 
 - **Gráfico de barras:** opiniones de la encuesta (Figura 8), con barras horizontales y el número al lado.
 - **Flujo con flechas:** el flujo de la aplicación, de preparar a decidir, en seis capturas (Figura 14); las pantallas de la prueba están en el Anexo F.
 
+## El PDF que se entrega
+
+La Escuela pide la memoria y los anexos en un solo PDF de 15 MB como máximo. [`unir-memoria-y-anexos.py`](unir-memoria-y-anexos.py) lo arma con el PDF de la memoria que exporta Affinity, ya con sus enlaces, y el de los anexos:
+
+```bash
+/usr/bin/python3 unir-memoria-y-anexos.py memoria-con-enlaces.pdf ../anexos/anexos-relevo.pdf "Johan Yantén Dis.Gráfico.pdf"
+```
+
+Deja la memoria hasta su página «Anexos», después los anexos y al final la contraportada. Recomprime las fotos y capturas opacas, suma marcadores y enlaza cada «Anexo X» con su primera página. El 2 de diciembre de 2026 dio 216 páginas y 12,1 MB.
+
 ## Cómo se genera
 
 ```bash
@@ -111,6 +121,12 @@ Necesita Node y Google Chrome, y tarda unos cuatro minutos. Escribe el IDML, el 
 - La Biblioteca exige los índices de tablas y de figuras para el depósito.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Un solo PDF con los anexos
+
+- **Qué cambió:** se suma `unir-memoria-y-anexos.py`, que une la memoria y los anexos en un PDF de 12,1 MB, con marcadores y enlaces a cada anexo. El IDML se generó otra vez con la nota corregida de la Tabla 4.
+- **Cómo estaba antes:** la memoria y los anexos se entregaban en dos PDF.
+- **Por qué:** al autor le indicaron que los anexos van en el mismo PDF que la memoria, con 15 MB como máximo.
 
 ### 2026-12-02 — IDML de la versión final
 

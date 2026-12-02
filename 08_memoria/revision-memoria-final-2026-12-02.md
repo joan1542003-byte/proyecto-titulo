@@ -53,7 +53,7 @@ El autor respondió los cinco puntos el 2 de diciembre.
 | 1. Página 11: “puede decidir no hacer algo o continuarlo” | Va si es necesario. | No lo es: el “que” ya nombra ese “algo”, y el “lo” de “continuarlo” lo repite otra vez. Ahora dice “puede decidir no hacer o continuar”. |
 | 2. La pila | Mes y medio también en el anexo. | El Anexo G y el presupuesto dicen “cerca de mes y medio”. El Word y el PDF de los anexos se regeneraron. |
 | 3. El objetivo 4 | Conservar su cambio y darle sentido. | El autor separó el objetivo de su indicador. Se conserva, y el indicador empieza con “En esa prueba”, para que se entienda que se mide en la prueba del objetivo 4. La Figura 18 y las conclusiones repiten ahora ese objetivo y dan sus resultados: con el Tag reconocieron la señal en 19 de 21 respuestas, el sonido les pareció bueno o neutro en 19 y empezaron la actividad en 10. |
-| 4. Las fechas del rediseño | No lo entendió. | Se le explicó de nuevo. Queda sin cambios hasta que decida. |
+| 4. Las fechas del rediseño | Cambiarlo para que quede correcto. | La Figura 20 fecha el rediseño del 29 de octubre al 9 de noviembre, como lo contó el autor, y la nota de la Tabla 4 decía “El rediseño de la aplicación, entre el 5 y el 9 de noviembre, incorporó…”. Ahora dice “Entre el 5 y el 9 de noviembre, el rediseño de la aplicación incorporó…”: esos días llegaron a la app los nueve cambios (versiones 4.0 a 4.8), y ya no parecen dos fechas de inicio. |
 | 5. “Feedback” | Cambiarlo por “Comentarios”. | La Tabla 4 dice “Comentarios de profesores guía”. |
 
 ## Dos errores de diagramación que se corrigieron
@@ -61,6 +61,15 @@ El autor respondió los cinco puntos el 2 de diciembre.
 Al alargarse el capítulo 2, su última frase quedó oculta al final de la página 8: “…ni decidir por ella qué forma de descanso vale más.” El marco de esa columna se alargó una línea en Affinity, sin tocar el texto, y la frase volvió. Se comparó el texto de todas las páginas con la versión anterior y no hay otro texto oculto.
 
 También se revisó que cada tabla y figura esté en la página que dice el índice. Solo fallaba la Figura 7: el autor la movió a la página 18 y el índice seguía diciendo 17. Ahora dice 18.
+
+## Un solo PDF
+
+La Escuela pide la memoria y los anexos en un mismo PDF de 15 MB como máximo. Juntos pesaban 21 MB. El [unidor](memoria-1920x1080/unir-memoria-y-anexos.py) arma el PDF así:
+
+- **Orden:** la memoria hasta su página “Anexos” (77), las 138 páginas de los anexos y, al final, la contraportada. Son 216 páginas.
+- **Peso:** 12,1 MB. Las fotos y capturas opacas se recomprimen en JPEG, con el lado mayor hasta 1600 píxeles en la memoria y 1300 en los anexos. Las imágenes con transparencia y los fondos de la portada no se tocan. A tamaño de pantalla no se nota la diferencia.
+- **Lo que no cambia:** el texto de las 216 páginas es idéntico al de los dos PDF de origen, todas las fuentes van incrustadas y los enlaces siguen llevando a su destino: los índices de la memoria y de los anexos, las citas y las direcciones.
+- **Lo que suma:** marcadores por capítulo y por anexo, y 42 enlaces nuevos: cada mención “Anexo X” de la memoria y cada letra de su página “Anexos” llevan al comienzo de ese anexo.
 
 ## El IDML
 
@@ -73,6 +82,12 @@ Affinity no exporta IDML. Por eso el [borrador v8](borrador-memoria-v8-2026-11-2
 - [Ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md): sale de la memoria revisada y suma los casos centrales y el quinto paso.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-02 — Fechas del rediseño y un solo PDF
+
+- **Qué cambió:** se aplica el punto 4 y se cuenta cómo se unieron la memoria y los anexos en un PDF de 12,1 MB.
+- **Cómo estaba antes:** el punto 4 esperaba la decisión del autor y la memoria y los anexos iban en PDF separados.
+- **Por qué:** el autor pidió dejar las fechas correctas, y a él le indicaron que los anexos van en el mismo PDF que la memoria, con 15 MB como máximo.
 
 ### 2026-12-02 — Decisiones del autor, la página 8 y el IDML
 

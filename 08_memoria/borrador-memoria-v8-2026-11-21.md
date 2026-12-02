@@ -1014,7 +1014,7 @@ Lo que mostró la prueba se convierte en cambios. Conviene separar los problemas
 | El botón del Tag no se encontraba ni se sentía. | No frecuente (1 de 3 personas) | La cara de Relevo como botón. | Diseñado en Relevo |
 | Con el teléfono, el aviso se notó tarde o no se notó. | Frecuente (10 de 21 respuestas con el teléfono) | Mantener el objeto como señal principal. | Propuesta |
 
-*Nota.* Elaboración propia a partir de la prueba y de la revisión con los profesores del 28 de octubre de 2026. La frecuencia se cuenta sobre la base que indica cada fila, de preferencia las 21 respuestas a la señal de cada etapa: no ocurre, ninguna vez; no frecuente, hasta un tercio; frecuente, más de un tercio y hasta dos tercios, y muy frecuente, más de dos tercios. Estados al 9 de noviembre de 2026. El rediseño de la aplicación, entre el 5 y el 9 de noviembre, incorporó nueve cambios que surgieron de la prueba; todos están en los Anexos D y G.
+*Nota.* Elaboración propia a partir de la prueba y de la revisión con los profesores del 28 de octubre de 2026. La frecuencia se cuenta sobre la base que indica cada fila, de preferencia las 21 respuestas a la señal de cada etapa: no ocurre, ninguna vez; no frecuente, hasta un tercio; frecuente, más de un tercio y hasta dos tercios, y muy frecuente, más de dos tercios. Estados al 9 de noviembre de 2026. Entre el 5 y el 9 de noviembre, el rediseño de la aplicación incorporó nueve cambios que surgieron de la prueba; todos están en los Anexos D y G.
 
 # 14. Conclusiones
 
@@ -1435,6 +1435,7 @@ Este glosario explica el sentido que tiene cada término en esta memoria. Cuando
   - el objetivo 4 queda separado de su indicador, que empieza con “En esa prueba”, y la Figura 18 y las conclusiones repiten ese objetivo con sus resultados;
   - la pila duró cerca de mes y medio, la Tabla 4 nombra los comentarios de los profesores guía y lo que sigue tiene un quinto paso;
   - la Figura 1 dice “Premios o castigos”, y la Figura 27 nombra “Uso normal”, “Pasa el turno (degradado)”, “Sobre oscuro” y “Mal uso”.
+  - la nota de la Tabla 4 dice “Entre el 5 y el 9 de noviembre, el rediseño de la aplicación incorporó…”, para que no choque con la Figura 20.
 
   El detalle está en la [revisión de la memoria final](revision-memoria-final-2026-12-02.md).
 - **Cómo estaba antes:** era el texto del 1 de diciembre a las 15.52, antes de la revisión del autor.
