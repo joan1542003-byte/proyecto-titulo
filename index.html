@@ -1008,7 +1008,7 @@ Object.assign(CLAVES, {
 /* Capítulos 7 a 10 */
 Object.assign(TEMAS, {
   estado: { nombre: "Estado del arte", parte: 2 },
-  metodo: { nombre: "Método e IA", parte: 3 },
+  metodo: { nombre: "Método e inteligencia artificial", parte: 3 },
 });
 TARJETAS.push(
   // Capítulo 7: usuario, contexto y hallazgos
@@ -2574,7 +2574,7 @@ function vPlan() {
       ${p.examen ? "<span></span>" : `<button class="check" type="button" aria-pressed="${!!S.dias[p.f]}" aria-label="Marcar ${esc(f.dia + " " + f.num)} como hecho" data-act="dia" data-k="${p.f}">${S.dias[p.f] ? ICON.check : ""}</button>`}</div>`;
   }
   const hechos = PLAN.filter((p) => S.dias[p.f]).length;
-  return `<section class="card"><h2>El plan</h2><p>Dieciocho días de estudio, de 10 a 45 minutos. La primera semana es corta porque entregas la memoria el 1 de diciembre. La segunda es para recordar sin mirar. La tercera, para ensayar como en el examen.</p>
+  return `<section class="card"><h2>El plan</h2><p>Dieciocho días de estudio, de 10 a 60 minutos. La primera semana es corta porque entregas la memoria el 1 de diciembre. La segunda es para recordar sin mirar. La tercera, para ensayar como en el examen.</p>
       <p class="num muted">${hechos} de ${PLAN.length - 2} días hechos.</p><div class="row"><a class="btn" href="#avance">Recordatorios en tu calendario</a></div></section>
     <section class="card planbox">${html}</section>`;
 }
