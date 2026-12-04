@@ -43,6 +43,12 @@ El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-03 — Repaso completo de la memoria
+
+- **Qué cambió:** el sitio pasó de 77 a 374 tarjetas, de 39 a 102 cifras y de 36 a 102 preguntas. Cubre todos los capítulos, el glosario, los anexos, la retroalimentación del Seminario y del Pase, la pauta y el formato del examen. Hay seis temas nuevos: antecedentes y teoría, estado del arte, método e IA, decisiones de diseño, factibilidad y costos, y la comisión y la pauta. El plan del 4 al 9 de diciembre abre un tema por día con preguntas de Aarón Montoya-Moraga y Sofía Suazo, y el 9 junta las preguntas difíciles. La sesión guiada suma la opción de una hora. Se corrigieron dos datos: el piloto suma 60 600 pesos, no 60 500, y la sesión de ocio digital se define como en el glosario.
+- **Cómo estaba antes:** el sitio cubría lo central del problema, la prueba y las preguntas probables, sin el detalle de cada capítulo.
+- **Por qué:** el autor pidió un repaso muy completo para aprender todo el proyecto antes del examen.
+
 ### 2026-12-03 — Servidor siempre activo
 
 - **Qué cambió:** se añadió el trabajo de GitHub Actions que mantiene activo el servidor y esta sección.
