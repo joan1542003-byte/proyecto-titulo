@@ -1845,7 +1845,7 @@ const LS_NUBE = "repaso-relevo-servidor";
 const nube = { clave: "", ultima: 0, estado: "", error: "" };
 let tSubida = null, tReintento = null, sincronizando = null, pendiente = false;
 const normalizarClave = (s) => String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
-const claveVisible = (k) => k.replace(/(.{4})(?=.)/g, "$1-");
+const claveVisible = (k) => (k.length === 20 ? k.replace(/(.{4})(?=.)/g, "$1-") : k);
 function leerNube() {
   try { const o = JSON.parse(localStorage.getItem(LS_NUBE) || "{}"); if (/^[A-Z0-9]{20}$/.test(o.clave || "")) nube.clave = o.clave; if (typeof o.ultima === "number") nube.ultima = o.ultima; } catch (e) {}
 }
@@ -1888,7 +1888,7 @@ function subirAlSalir() { if (!nube.clave || !pendiente) return; pendiente = fal
 function refrescar() { const a = document.activeElement; if (a && a.matches && a.matches("input, textarea, select")) return; render(); }
 async function conectar(texto) {
   const k = normalizarClave(texto);
-  if (k.length !== 20) { aviso("La clave tiene 20 letras y números."); return; }
+  if (k.length < 4) { aviso("Escribe tu clave completa."); return; }
   try { await rpc("repaso_leer", { clave: k }); }
   catch (e) { aviso(e.status === 403 ? "Esa clave no sirve. Revisa que esté bien escrita." : "No se pudo llegar al servidor. Revisa tu conexión."); return; }
   nube.clave = k; nube.estado = ""; nube.error = ""; guardarNube();
@@ -2627,8 +2627,8 @@ function vAvance() {
         <p class="small muted">Para sumar otro dispositivo, abre Repaso Relevo allá y escribe la misma clave aquí, en Mi avance.${verClave ? ` Tu clave: <b class="num">${esc(claveVisible(nube.clave))}</b>` : ""}</p>
         <div class="row"><button class="btn" type="button" data-act="sincronizar">Guardar ahora</button><button class="btn ghost" type="button" data-act="ver-clave">${verClave ? "Ocultar la clave" : "Ver la clave"}</button><button class="btn ghost" type="button" data-act="desconectar">Desconectar este dispositivo</button></div>`
       : `<p>Conecta este dispositivo para que tu avance se guarde en el servidor y aparezca en el teléfono y en el computador. Se hace una vez en cada dispositivo.</p>
-        <p class="small muted">Tu clave está en tu computador, en Documentos: “Repaso Relevo - clave del servidor”. Los guiones son opcionales.</p>
-        <label class="campo"><span>Clave de sincronización</span><input id="clave-servidor" type="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX" maxlength="40"></label>
+        <p class="small muted">Tu clave está en tu computador, en Documentos: “Repaso Relevo - clave del servidor”.</p>
+        <label class="campo"><span>Clave de sincronización</span><input id="clave-servidor" type="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Tu clave" maxlength="40"></label>
         <div class="row"><button class="btn primary" type="button" data-act="conectar">Conectar</button></div>`}
       <h3>En este navegador</h3>
       <p>Además se guarda aquí, para que funcione sin internet. Si borras los datos del navegador, el servidor lo devuelve al conectarte otra vez.</p>

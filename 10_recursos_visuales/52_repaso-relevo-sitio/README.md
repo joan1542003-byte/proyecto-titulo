@@ -43,6 +43,12 @@ El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-03 — Clave del servidor nueva
+
+- **Qué cambió:** el autor eligió una clave nueva, más corta. Se registró su huella en el servidor y se borró la de la clave anterior. La página ya no exige 20 caracteres: acepta cualquier clave de al menos 4. El archivo de la clave en Documentos tiene la nueva.
+- **Cómo estaba antes:** la clave era un código de 20 letras y números generado al crear el servidor.
+- **Por qué:** el autor pidió cambiarla. El servidor todavía no tenía avance guardado, así que no se perdió nada.
+
 ### 2026-12-03 — Repaso completo de la memoria
 
 - **Qué cambió:** el sitio pasó de 77 a 374 tarjetas, de 39 a 102 cifras y de 36 a 102 preguntas. Cubre todos los capítulos, el glosario, los anexos, la retroalimentación del Seminario y del Pase, la pauta y el formato del examen. Hay seis temas nuevos: antecedentes y teoría, estado del arte, método e IA, decisiones de diseño, factibilidad y costos, y la comisión y la pauta. El plan del 4 al 9 de diciembre abre un tema por día con preguntas de Aarón Montoya-Moraga y Sofía Suazo, y el 9 junta las preguntas difíciles. La sesión guiada suma la opción de una hora. Se corrigieron dos datos: el piloto suma 60 600 pesos, no 60 500, y la sesión de ocio digital se define como en el glosario.
