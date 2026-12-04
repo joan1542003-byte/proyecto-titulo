@@ -37,7 +37,17 @@ El script arma la rama `gh-pages` con `index.html` (la página), estos archivos 
 
 La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla (`noindex`). El avance no es público.
 
+## Servidor siempre activo
+
+El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
+
 ## Registro de cambios (disclaimer)
+
+### 2026-12-03 — Servidor siempre activo
+
+- **Qué cambió:** se añadió el trabajo de GitHub Actions que mantiene activo el servidor y esta sección.
+- **Cómo estaba antes:** el servidor dependía de que alguien estudiara; tras una semana sin uso Supabase lo pausó.
+- **Por qué:** el autor pidió que el avance se siga guardando sin que el servidor se pause.
 
 ### 2026-12-02 — Cómo se cumplió el objetivo 4
 

@@ -1,0 +1,26 @@
+# Mantiene activo el servidor de Repaso Relevo (Supabase, plan gratis), que se pausa tras 7 días sin uso.
+# Cada dos días hace una consulta a la base de datos con una clave falsa: la base responde "Clave no registrada"
+# y no lee ni escribe ningún avance. La clave publicable es la misma que ya está en la página publicada.
+# Si el servidor no responde (por ejemplo, ya está pausado), el trabajo falla y GitHub avisa por correo.
+name: Repaso Relevo - servidor activo
+on:
+  schedule:
+    - cron: "17 12 */2 * *"
+  workflow_dispatch:
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar la base de datos
+        run: |
+          codigo=$(curl -s -o respuesta.txt -w "%{http_code}" --max-time 60 \
+            -X POST "https://vogqmiuhlgcajhhzvrws.supabase.co/rest/v1/rpc/repaso_leer" \
+            -H "apikey: sb_publishable_KOupW-UYx-x0xwxRFABlqw_UfuQyl2m" \
+            -H "Content-Type: application/json" \
+            -d '{"clave":"mantener-activo"}' || echo 000)
+          echo "Respuesta $codigo: $(head -c 200 respuesta.txt)"
+          if [ "$codigo" -ge 200 ] && [ "$codigo" -lt 500 ] && grep -q -E "Clave no registrada|^null$" respuesta.txt; then
+            echo "El servidor respondió."
+          else
+            echo "El servidor no respondió como se esperaba. Revisa si está pausado en supabase.com/dashboard."; exit 1
+          fi
