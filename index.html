@@ -374,6 +374,22 @@ details.preg[open] > summary { border-bottom: 1px solid var(--line) }
   .tile { min-height: 118px; padding: 14px }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important } }
+
+/* Mis errores y preparación (7 de diciembre) */
+.errs { display: grid; gap: 10px }
+.err { background: var(--surface-2); border-radius: 16px; padding: 12px 14px; display: grid; gap: 6px }
+.err .q { font-weight: 650; line-height: 1.38 }
+.err p { margin: 0 }
+.pasitos { display: inline-flex; gap: 4px; align-items: center }
+.pasitos i { width: 16px; height: 6px; border-radius: 3px; background: var(--surface-3) }
+.pasitos i.ya { background: var(--ok) }
+.prep { display: grid; gap: 6px; margin-top: 4px; text-decoration: none; color: inherit }
+.card .a { font-size: 1.04rem; line-height: 1.55; white-space: pre-line; border-top: 1px dashed var(--line); padding-top: 14px; margin: 0; animation: entra .25s var(--ease) both }
+.investiga { display: grid; gap: 12px }
+.investiga > div { background: var(--surface-2); border-radius: 16px; padding: 14px 16px; display: grid; gap: 6px }
+.investiga p { margin: 0 }
+.refs { padding-left: 0; list-style: none; display: grid; gap: 8px; font-size: .86rem; color: var(--muted) }
+.refs li { padding-left: 1.6em; text-indent: -1.6em; overflow-wrap: anywhere }
 </style>
 </head>
 <body>
@@ -2250,6 +2266,55 @@ const COMPLETAR = [
   { id: "co60", tema: "comision", t: "Sofía Suazo pidió profundizar por qué no gamificar, porque no todo lo lúdico es ___.", r: "punitivo", ops: ["productivo", "infantil", "adictivo"], x: "Relevo excluye puntajes, rachas y comparaciones, no el juego como tal." },
 ];
 
+/* El tema de cada pregunta de la comisión, para estudiar por tema y guardar los errores por tema. */
+const TEMA_PREG = {"c1": "comision", "c2": "objeto", "c3": "objeto", "c4": "factibilidad", "c5": "metodo", "c6": "factibilidad", "c7": "prueba", "c8": "prueba", "c9": "prueba", "c10": "diseno", "c11": "criterios", "c12": "relevo", "c13": "diseno", "c14": "factibilidad", "c15": "terminos", "g1": "terminos", "g2": "antecedentes", "g3": "problema", "g4": "investigacion", "g5": "investigacion", "g6": "criterios", "g7": "estado", "g8": "metodo", "g9": "investigacion", "g10": "factibilidad", "g11": "factibilidad", "g12": "factibilidad", "g13": "respuesta", "g14": "prueba", "g15": "respuesta", "g16": "prueba", "g17": "prueba", "g18": "factibilidad", "g19": "formulacion", "g20": "metodo", "g21": "prueba", "o1": "objeto", "o2": "objeto", "pe1": "personas", "qa1": "investigacion", "qa2": "problema", "qa3": "problema", "qa4": "investigacion", "qa5": "problema", "qa6": "investigacion", "qa7": "investigacion", "qa8": "problema", "qa9": "problema", "qa10": "antecedentes", "qa11": "antecedentes", "qb1": "investigacion", "qb2": "investigacion", "qb3": "investigacion", "qb4": "investigacion", "qb5": "estado", "qb6": "estado", "qb7": "estado", "qb8": "estado", "qb9": "metodo", "qb10": "investigacion", "qb11": "criterios", "qb12": "estado", "qb13": "formulacion", "qc1": "diseno", "qc2": "diseno", "qc3": "diseno", "qc4": "diseno", "qc5": "factibilidad", "qc6": "relevo", "qc7": "factibilidad", "qc8": "factibilidad", "qc9": "factibilidad", "qc10": "diseno", "qc11": "factibilidad", "qc12": "diseno", "qd1": "comision", "qd2": "diseno", "qd3": "problema", "qd4": "decir", "qd5": "prueba", "qd6": "estado", "qd7": "metodo", "qd8": "investigacion", "qd9": "respuesta", "qd10": "criterios", "qd11": "respuesta", "qd12": "prueba", "qd13": "criterios", "qd14": "prueba", "qd15": "decir", "qd16": "prueba", "qd17": "respuesta", "qd18": "personas", "qd19": "criterios", "qd20": "diseno", "qd21": "comision", "qd22": "respuesta", "qd23": "personas", "qd24": "prueba", "qd25": "decir", "qd26": "comision", "qd27": "relevo"};
+for (const q of PREGUNTAS) q.tema = TEMA_PREG[q.id] || "comision";
+
+/* ------------------------------------------------------------------ Lo que dice la investigación (7 de diciembre de 2026)
+   Referencias verificadas en Crossref y PubMed. Ver 52_repaso-relevo-sitio/README.md. */
+const INVESTIGA = [
+  { t: "Recordar, no releer", dice: "A la semana, quien se puso a prueba tres veces recordó el 61 % de un texto y quien lo leyó cuatro veces, el 40 %. Releer da una falsa sensación de saber.", app: "Todo aquí es responder antes de mirar: tarjetas, juegos y preguntas.", cita: "Roediger y Karpicke (2006); Dunlosky et al. (2013)" },
+  { t: "Lo que más protege de los nervios", dice: "Bajo estrés, quienes estudiaron releyendo recordaron menos. Quienes estudiaron respondiendo de memoria rindieron igual que sin estrés.", app: "Los simulacros y las preguntas con cronómetro entrenan justo eso.", cita: "Smith et al. (2016)" },
+  { t: "Espaciar cada 1 a 3 días", dice: "El mejor intervalo entre repasos depende de cuánto falta para la prueba. Con una semana de plazo, ronda entre el 20 y el 40 % de ese plazo.", app: "Con 8 días, lo que sabes vuelve en unos días y lo que fallas, mañana. La app lo programa sola y todo vuelve antes del sábado 12.", cita: "Cepeda et al. (2008)" },
+  { t: "Acertar en días distintos", dice: "Practicar hasta acertar y volver a hacerlo en sesiones espaciadas tuvo un efecto fuerte en el recuerdo meses después, con poco tiempo extra. Recomiendan 3 aciertos al aprender y 3 sesiones de repaso.", app: "Lo que fallas vuelve en la misma ronda hasta que sale bien. Queda en Mis errores hasta que lo aciertas en tres días distintos.", cita: "Rawson y Dunlosky (2011)" },
+  { t: "Equivocarse, con corrección", dice: "Equivocarse y ver la respuesta correcta ayuda a aprender. Con corrección, el acierto a la semana subió de 31 % a entre 45 y 56 %, y las alternativas falsas se colaron menos.", app: "Cada respuesta muestra la correcta y por qué. Tu error queda guardado con lo que respondiste.", cita: "Butler y Roediger (2008); Metcalfe (2017)" },
+  { t: "Mezclar lo que se parece", dice: "Intercalar temas ayuda en promedio, con un efecto moderado, sobre todo para distinguir ideas parecidas. Para aprender un texto la evidencia no es clara.", app: "La práctica mezclada junta temas que se confunden, como las cifras de la prueba, los objetivos y los criterios. Las lecciones se leen de a una.", cita: "Brunmair y Richter (2019)" },
+  { t: "Intentar antes de leer", dice: "Responder preguntas antes de leer un texto mejoró el resultado final, incluso en las preguntas que se respondieron mal.", app: "Cada lección parte con una pregunta de la comisión para intentarla antes de leer. El diagnóstico hace lo mismo con cada tema.", cita: "Richland et al. (2009)" },
+  { t: "Decir en voz alta lo clave", dice: "Decir algo en voz alta lo hace más fácil de recordar que leerlo en silencio, sobre todo cuando se hace solo con lo importante.", app: "Di en voz alta las respuestas, las cifras y la frase de Relevo. El resto puede ir en silencio.", cita: "MacLeod et al. (2010)" },
+  { t: "Un recorrido para el orden", dice: "El palacio de la memoria produjo recuerdos que duraron meses, aunque se entrenó por semanas.", app: "La casa de Relevo usa un recorrido que ya conoces solo para el orden de la exposición: de la puerta a la ventana.", cita: "Wagner et al. (2021)" },
+  { t: "Que cueste un poco", dice: "Espaciar, mezclar y ponerse a prueba hacen que el avance se sienta más lento, pero lo aprendido dura más. Si fallas casi todo, primero falta la base.", app: "No midas tu avance por lo fácil que se siente. Si un tema está bajo 30 %, lee su lección antes de jugar.", cita: "Bjork y Bjork (2011)" },
+  { t: "Dormir completo", dice: "Mientras duermes, el cerebro reactiva lo aprendido en el día y lo consolida.", app: "Duerme todas las noches hasta el examen. No cambies horas de sueño por horas de estudio.", cita: "Diekelmann y Born (2010)" },
+  { t: "Los nervios a tu favor", dice: "A quienes se les dijo que la activación ayuda a rendir les fue mejor en un examen real, aunque el estudio fue pequeño. Escribir las preocupaciones antes de un examen mejoró las notas en un estudio, pero una réplica no lo confirmó.", app: "El día del examen, escribe unos minutos lo que te preocupa. Si el corazón se acelera, piensa que tu cuerpo se prepara para rendir.", cita: "Jamieson et al. (2010); Ramirez y Beilock (2011); Myers et al. (2021)" },
+];
+const REFERENCIAS = [
+  "Bjork, E. L. y Bjork, R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. En M. A. Gernsbacher, R. W. Pew, L. M. Hough y J. R. Pomerantz (Eds.), *Psychology and the real world: Essays illustrating fundamental contributions to society* (pp. 56–64). Worth Publishers.",
+  "Brunmair, M. y Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. *Psychological Bulletin*, *145*(11), 1029–1052. https://doi.org/10.1037/bul0000209",
+  "Butler, A. C. y Roediger, H. L., III (2008). Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing. *Memory & Cognition*, *36*(3), 604–616. https://doi.org/10.3758/MC.36.3.604",
+  "Cepeda, N. J., Vul, E., Rohrer, D., Wixted, J. T. y Pashler, H. (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. *Psychological Science*, *19*(11), 1095–1102. https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+  "Diekelmann, S. y Born, J. (2010). The memory function of sleep. *Nature Reviews Neuroscience*, *11*(2), 114–126. https://doi.org/10.1038/nrn2762",
+  "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. y Willingham, D. T. (2013). Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest*, *14*(1), 4–58. https://doi.org/10.1177/1529100612453266",
+  "Jamieson, J. P., Mendes, W. B., Blackstock, E. y Schmader, T. (2010). Turning the knots in your stomach into bows: Reappraising arousal improves performance on the GRE. *Journal of Experimental Social Psychology*, *46*(1), 208–212. https://doi.org/10.1016/j.jesp.2009.08.015",
+  "MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, *36*(3), 671–685. https://doi.org/10.1037/a0018785",
+  "Metcalfe, J. (2017). Learning from errors. *Annual Review of Psychology*, *68*, 465–489. https://doi.org/10.1146/annurev-psych-010416-044022",
+  "Myers, S. J., Davis, S. D. y Chan, J. C. K. (2021). Does expressive writing or an instructional intervention reduce the impacts of test anxiety in a college classroom? *Cognitive Research: Principles and Implications*, *6*(1), Artículo 44. https://doi.org/10.1186/s41235-021-00309-x",
+  "Ramirez, G. y Beilock, S. L. (2011). Writing about testing worries boosts exam performance in the classroom. *Science*, *331*(6014), 211–213. https://doi.org/10.1126/science.1199427",
+  "Rawson, K. A. y Dunlosky, J. (2011). Optimizing schedules of retrieval practice for durable and efficient learning: How much is enough? *Journal of Experimental Psychology: General*, *140*(3), 283–302. https://doi.org/10.1037/a0023956",
+  "Richland, L. E., Kornell, N. y Kao, L. S. (2009). The pretesting effect: Do unsuccessful retrieval attempts enhance learning? *Journal of Experimental Psychology: Applied*, *15*(3), 243–257. https://doi.org/10.1037/a0016496",
+  "Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, *17*(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+  "Smith, A. M., Floerke, V. A. y Thomas, A. K. (2016). Retrieval practice protects memory against acute stress. *Science*, *354*(6315), 1046–1048. https://doi.org/10.1126/science.aah5067",
+  "Wagner, I. C., Konrad, B. N., Schuster, P., Weisig, S., Repantis, D., Ohla, K., Kühn, S., Fernández, G., Steiger, A., Lamm, C., Czisch, M. y Dresler, M. (2021). Durable memories and efficient neural coding through mnemonic training using the method of loci. *Science Advances*, *7*(10), Artículo eabc7606. https://doi.org/10.1126/sciadv.abc7606",
+];
+const PLAN_FINAL = [
+  ["Hoy o mañana, el diagnóstico", "Dos preguntas por tema. Te dice por dónde partir y guarda lo que falles."],
+  ["Cada día, la sesión de hoy", "Elige 1 hora. Parte con tus errores y sigue con una lección, tarjetas, cifras, práctica mezclada y preguntas."],
+  ["Las 15 lecciones antes del viernes 11", "Dos o tres por día. Antes de leer, intenta responder la pregunta del inicio, aunque no la sepas."],
+  ["Tus errores, todos los días", "Reforzar al final del día, de 5 a 10 minutos. Un error se supera al acertarlo en tres días distintos."],
+  ["Simulacros en voz alta el jueves 10 y el sábado 12", "Con cronómetro y, si puedes, frente a alguien. Responder de memoria bajo presión es lo que te protege de los nervios."],
+  ["El domingo 13, liviano", "Nada nuevo. Recorre la casa dos veces y duerme temprano."],
+  ["Todas las noches, dormir completo", "El sueño fija lo que estudiaste ese día."],
+  ["El lunes 14, antes de entrar", "Escribe unos minutos lo que te preocupa, recorre la casa y di la frase de Relevo. Si el corazón se acelera, es tu cuerpo preparándose para rendir."],
+];
+
 /* ------------------------------------------------------------------ Estado y guardado
    El avance vive en el navegador (localStorage), con la misma clave que la primera versión, así que no se pierde,
    y se sincroniza solo con el servidor. También se puede pasar con una copia o un código. */
@@ -2258,11 +2323,12 @@ const EN_WEB = location.protocol === "https:" || location.protocol === "http:";
 const ULTIMO_REPASO = "2026-12-12";       // todo lo aprendido vuelve al menos una vez antes del examen
 const INTERVALO = [0, 1, 2, 4, 7, 12];   // días hasta volver a ver una tarjeta, según su caja
 const LS = "repaso-relevo-v1";
-const base = () => ({ v: 2, t: 0, lugares: {}, cards: {}, preg: {}, dias: {}, pasos: {}, cifras: {}, estaciones: {}, ajustes: {}, copia: 0, intro: false, xp: {}, vf: {}, co: {}, or: {}, lec: {}, rec: {} });
+const base = () => ({ v: 2, t: 0, lugares: {}, cards: {}, preg: {}, dias: {}, pasos: {}, cifras: {}, estaciones: {}, ajustes: {}, copia: 0, intro: false, xp: {}, vf: {}, co: {}, or: {}, lec: {}, rec: {}, err: {}, diag: null });
 let S = base();
 const esObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
 const esFecha = (x) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x);
 const IDS = { cards: new Set(TARJETAS.map((c) => c.id)), cifras: new Set(CIFRAS.map((c) => c.id)), preg: new Set(PREGUNTAS.map((q) => q.id)), vf: new Set(VF.map((x) => x.id)), co: new Set(COMPLETAR.map((x) => x.id)), or: new Set(ORDENAR.map((x) => x.id)), lec: new Set(LECCIONES.map((x) => x.id)) };
+const ERR_IDS = { tar: IDS.cards, cf: IDS.cifras, vf: IDS.vf, co: IDS.co, id: IDS.preg, or: IDS.or, pq: IDS.preg };
 const entero = (x, min, max) => Math.max(min, Math.min(max, parseInt(x, 10) || 0));
 
 /* Revisa todo lo que se lee (del navegador, de una copia o de un código) y descarta lo que no calce. */
@@ -2299,6 +2365,17 @@ function limpiar(o) {
   if (esObj(o.lec)) for (const [id, v] of Object.entries(o.lec)) if (IDS.lec.has(id) && esObj(v)) { const st = { p: entero(v.p, 0, 50) }; if (esFecha(v.f)) st.f = v.f; b.lec[id] = st; }
   if (esObj(o.xp)) for (const [f, v] of Object.entries(o.xp)) { const n = entero(v, 0, 100000); if (esFecha(f) && n) b.xp[f] = n; }
   if (esObj(o.rec)) { const n = entero(o.rec.rel, 0, 999); if (n) b.rec.rel = n; }
+  if (esObj(o.err)) for (const [key, v] of Object.entries(o.err)) {
+    const i = key.indexOf(":"), k = key.slice(0, i), id = key.slice(i + 1);
+    if (!ERR_IDS[k] || !ERR_IDS[k].has(id) || !esObj(v) || !esFecha(v.f)) continue;
+    const st = { n: entero(v.n, 1, 9999), f: v.f, ok: entero(v.ok, 0, 9) };
+    if (esFecha(v.u)) st.u = v.u; if (esFecha(v.dom)) st.dom = v.dom; if (typeof v.r === "string" && v.r) st.r = v.r.slice(0, 140);
+    b.err[key] = st;
+  }
+  if (esObj(o.diag) && esFecha(o.diag.f) && esObj(o.diag.r)) {
+    const r = {}; for (const [k, v] of Object.entries(o.diag.r)) if (TEMAS[k] && Array.isArray(v) && v.length === 2) r[k] = [entero(v[0], 0, 99), entero(v[1], 0, 99)];
+    b.diag = { f: o.diag.f, r };
+  }
   if (typeof o.copia === "number" && o.copia > 0) b.copia = o.copia;
   if (typeof o.t === "number" && o.t > 0) b.t = o.t;
   b.intro = !!o.intro;
@@ -2321,6 +2398,12 @@ function unir(a, b) {
   for (const [id, v] of Object.entries(b.lec)) { const x = r.lec[id] || { p: 0 }, st = { p: Math.max(x.p, v.p) }; const f = x.f || v.f; if (f) st.f = f; r.lec[id] = st; }
   for (const [f, n] of Object.entries(b.xp)) r.xp[f] = Math.max(r.xp[f] || 0, n);
   if (b.rec.rel > (r.rec.rel || 0)) r.rec.rel = b.rec.rel;
+  for (const [key, v] of Object.entries(b.err)) {
+    const x = r.err[key];
+    if (!x || v.f > x.f || (v.f === x.f && (v.ok > x.ok || (v.dom && !x.dom)))) r.err[key] = Object.assign({}, v, { n: Math.max(v.n, x ? x.n : 0) });
+    else x.n = Math.max(x.n, v.n);
+  }
+  if (b.diag && (!r.diag || b.diag.f > r.diag.f)) r.diag = b.diag;
   r.copia = Math.max(r.copia, b.copia); r.intro = r.intro || b.intro;
   return r;
 }
@@ -2645,6 +2728,7 @@ function calificar(nota) {
   else if (nota === "medias") { st.b = Math.max(1, st.b); st.d = proxima(1); }
   else { st.b = 1; st.d = hoy(); if ((sesion.repes[id] || 0) < 2) { sesion.repes[id] = (sesion.repes[id] || 0) + 1; sesion.cola.push(id); } }
   S.cards[id] = st; sesion.i += 1; sesion.vista = false; sesion.hechas += 1; sesion.notas[nota] += 1;
+  anotar("tar", id, nota === "si", nota === "medias" ? "A medias" : "No la sabía");
   cambio();
   if (sesion.guia && sesion.i >= sesion.cola.length) { guia.res.tarjetas = (guia.res.tarjetas || 0) + sesion.hechas; sesion = null; avanzarGuia(); return; }
   render();
@@ -2680,7 +2764,7 @@ function responderCifra(k) {
   st.n += 1; st.l = ok ? "si" : "no";
   if (ok) { st.b = Math.min(5, st.b + 1); st.d = proxima(INTERVALO[st.b]); }
   else { st.b = 1; st.d = hoy(); if (!quiz.repes[c.id]) { quiz.repes[c.id] = 1; quiz.cola.push(c.id); } }
-  S.cifras[c.id] = st; ganar(ok ? 8 : 2); vibrar(ok ? 10 : [25, 40, 25]); cambio(); render();
+  S.cifras[c.id] = st; anotar("cf", c.id, ok, quiz.orden[k]); ganar(ok ? 8 : 2); vibrar(ok ? 10 : [25, 40, 25]); cambio(); render();
 }
 function siguienteCifra() {
   if (!quiz) return;
@@ -2727,10 +2811,16 @@ function planearSesion(p, min) {
   if (p.estacion && min >= 15) est.push(p.estacion);
   if (min >= 15) { const pend = estacionesPendientes().filter((n) => !est.includes(n)); if (pend.length && (min >= 30 || !est.length)) est.push(pend[0]); }
   est.forEach((n) => pasos.push({ tipo: "estacion", n }));
-  const maxT = min <= 5 ? 8 : min <= 15 ? 15 : min < 60 ? 30 : 70;
+  // Primero lo que fallaste: volver a recordarlo es lo que más rinde (reaprendizaje sucesivo).
+  const nErr = erroresPendientes().length;
+  if (nErr) pasos.push({ tipo: "errores", n: min <= 5 ? 5 : min <= 15 ? 8 : min < 60 ? 12 : 15 });
+  if (min >= 30 && lecSiguiente()) pasos.push({ tipo: "leccion" });
+  const maxT = min <= 5 ? (nErr ? 4 : 8) : min <= 15 ? 12 : min < 60 ? 20 : 35;
   if (p.debiles && min >= 15) pasos.push({ tipo: "debiles", max: maxT });
   pasos.push({ tipo: "tarjetas", max: p.debiles && min >= 15 ? 10 : maxT });
-  pasos.push({ tipo: "cifras", n: min <= 5 ? 3 : min <= 15 ? 5 : min < 60 ? 8 : 15 });
+  pasos.push({ tipo: "cifras", n: min <= 5 ? 3 : min <= 15 ? 5 : min < 60 ? 8 : 12 });
+  // Práctica mezclada de varios temas: intercalar ayuda a distinguir una idea de otra.
+  if (min >= 30) pasos.push({ tipo: "mezcla", n: min >= 60 ? 12 : 8, temas: p.temas.length ? p.temas : temasDebiles(3) });
   let preg = p.preg.slice();
   if (min >= 30) preg = preg.concat(preguntasPendientes().filter((id) => !preg.includes(id)).slice(0, min >= 60 ? 4 : 2));
   if (min <= 5) preg = []; else if (min <= 15) preg = preg.slice(0, 1);
@@ -2753,6 +2843,9 @@ function nombrePaso(ps) {
     case "casa": return { t: "La casa sin mirar", d: "De la puerta a la ventana, unos 3 minutos." };
     case "respirar": return { t: "Antes de entrar", d: "Respira lento tres veces." };
     case "puentes": return { t: "Si te quedas en blanco", d: "Las frases puente." };
+    case "errores": { const n = Math.min(ps.n, erroresPendientes().length); return { t: "Tus errores", d: n ? `${n} que fallaste antes. Vuelven hasta que salgan bien en tres días.` : "No quedan: se salta." }; }
+    case "leccion": { const l = (lector && lecDe(lector.id)) || lecSiguiente(); return l ? { t: `Lección ${l.cap}: ${l.titulo}`, d: "Léela y comprueba lo que aprendiste." } : { t: "Lección", d: "Ya hiciste todas: se salta." }; }
+    case "mezcla": return { t: "Práctica mezclada", d: "Tarjetas, juegos y una pregunta de " + ps.temas.map((t) => TEMAS[t].nombre.toLowerCase()).join(", ") + "." };
     case "cierre": return { t: "Cierre", d: "Lo que hiciste y el repaso antes de dormir." };
   }
   return { t: "", d: "" };
@@ -2773,14 +2866,19 @@ function prepararPaso() {
       if (sesion.cola.length) return; sesion = null; guia.i += 1; continue;
     }
     if (ps.tipo === "cifras") { empezarQuiz({ n: ps.n, guia: true }); if (quiz.cola.length) return; quiz = null; guia.i += 1; continue; }
+    if (ps.tipo === "errores" || ps.tipo === "mezcla") {
+      const ok = ps.tipo === "errores" ? empezarJuego("errores", { guia: true, dentro: true, n: ps.n }) : empezarJuego("tema", { guia: true, dentro: true, n: ps.n, temas: ps.temas, titulo: "Práctica mezclada" });
+      if (ok) return; guia.i += 1; continue;
+    }
+    if (ps.tipo === "leccion") { const l = lecSiguiente(); if (!l) { guia.i += 1; continue; } iniciarLector(l.id, true); return; }
     if (ps.tipo === "simulacro") { if (!ps.ids) ps.ids = elegirSimulacro(ps.n); ps.j = ps.j || 0; return; }
     if (ps.tipo === "preguntas") { ps.j = ps.j || 0; return; }
     if (ps.tipo === "cierre") { const pl = planDe(guia.f); if (pl && !pl.examen && !S.dias[guia.f]) { S.dias[guia.f] = true; cambio(); } return; }
     return;
   }
 }
-function avanzarGuia() { if (!guia) return; pararReloj(); callar(true); guia.i += 1; prepararPaso(); render(); window.scrollTo(0, 0); }
-function salirGuia() { guia = null; sesion = null; quiz = null; pararReloj(); callar(true); render(); window.scrollTo(0, 0); }
+function avanzarGuia() { if (!guia) return; lector = null; if (juego) { clearInterval(juego.tick); juego = null; } pararReloj(); callar(true); guia.i += 1; prepararPaso(); render(); window.scrollTo(0, 0); }
+function salirGuia() { guia = null; sesion = null; quiz = null; lector = null; if (juego) { clearInterval(juego.tick); juego = null; } pararReloj(); callar(true); render(); window.scrollTo(0, 0); }
 function siguientePregunta() {
   const ps = guia && guia.pasos[guia.i]; if (!ps || !ps.ids) return;
   ps.j += 1; pararReloj();
@@ -2935,7 +3033,23 @@ function itOR(x) {
   for (let t = 0; t < 6 && orden.every((v, i) => v === i); t++) orden = mezclarLista(orden);
   return { k: "or", id: x.id, x, orden, hechos: [], errores: 0, mal: null };
 }
-const itPar = (cs) => ({ k: "par", id: "par-" + cs.map((c) => c.id).join("-"), cs, der: mezclarLista(cs.map((c) => c.id)), sel: null, ok: [], errores: 0, mal: null });
+const itPar = (cs) => ({ k: "par", id: "par-" + cs.map((c) => c.id).join("-"), cs, der: mezclarLista(cs.map((c) => c.id)), sel: null, ok: [], errores: 0, mal: null, malos: [] });
+const itTar = (x) => ({ k: "tar", id: x.id, x, ver: false });
+const itPQ = (q) => ({ k: "pq", id: q.id, x: q, ver: false });
+function marcarTarjeta(id, nota) {
+  const st = Object.assign({ b: 0, n: 0 }, S.cards[id]); st.n += 1; st.l = nota;
+  if (nota === "si") { st.b = Math.min(5, st.b + 1); st.d = proxima(INTERVALO[st.b]); }
+  else if (nota === "medias") { st.b = Math.max(1, st.b); st.d = proxima(1); } else { st.b = 1; st.d = hoy(); }
+  S.cards[id] = st;
+}
+function marcarPreg(id, val) {
+  const st = Object.assign({ n: 0 }, S.preg[id]); st.n += 1; st.nota = { si: "bien", medias: "medias", no: "trabe" }[val]; st.f = hoy(); S.preg[id] = st;
+}
+/* Preguntas de unos temas: primero las que no has practicado y las que te trabaron. */
+function elegirPreg(temas, n) {
+  const peso = (q) => { const st = S.preg[q.id]; if (!st || !st.n) return 0; return { trabe: 1, medias: 2, bien: 3 }[st.nota] || 2; };
+  return PREGUNTAS.filter((q) => temas.includes(q.tema)).map((q) => ({ q, w: peso(q) + Math.random() })).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.q);
+}
 const JUEGOS = {
   mix: { t: "5 minutos", d: "Diez preguntas rápidas de todo un poco.", i: "cronometro", c: "var(--p1)" },
   vf: { t: "Verdadero o falso", d: "Pilla el error antes que la comisión.", i: "vf", c: "var(--p3)" },
@@ -2945,24 +3059,42 @@ const JUEGOS = {
   idea: { t: "La idea central", d: "Elige con qué frase parte cada respuesta.", i: "diana", c: "var(--p1)" },
   rel: { t: "Relámpago", d: "60 segundos. Todo lo que alcances.", i: "rayo", c: "var(--p4)" },
   refuerzo: { t: "Reforzar", d: "Solo lo que fallaste.", i: "pesa", c: "var(--p2)" },
+  errores: { t: "Mis errores", d: "Cada error vuelve hasta que sale bien tres días.", i: "pesa", c: "var(--p4)" },
+  tema: { t: "Estudiar el tema", d: "Tarjetas, juegos y una pregunta, mezclados.", i: "capas", c: "var(--p3)" },
+  diag: { t: "Diagnóstico", d: "Dos preguntas de cada tema.", i: "diana", c: "var(--p1)" },
   leccion: { t: "Comprueba lo que leíste", d: "", i: "check", c: "var(--p3)" },
 };
 function empezarJuego(tipo, op = {}) {
-  limpiarActividad(!!op.leccion);
+  if (op.dentro) { if (juego) clearInterval(juego.tick); juego = null; } else limpiarActividad(!!op.leccion);
   let cola = [], limite = 0;
   const tm = op.tema ? { tema: op.tema } : {};
   if (tipo === "vf") cola = elegir(VF, "vf", op.n || 12, tm).map(itVF);
   else if (tipo === "co") cola = elegir(COMPLETAR, "co", op.n || 10, tm).map(itCO);
   else if (tipo === "cifras") cola = elegir(CIFRAS, "cifras", op.n || 10, tm).map(itCF);
-  else if (tipo === "or") cola = mezclarLista(ORDENAR.slice()).sort((a, b) => ((S.or[a.id] && S.or[a.id].ok) ? 1 : 0) - ((S.or[b.id] && S.or[b.id].ok) ? 1 : 0)).slice(0, op.n || 4).map(itOR);
+  else if (tipo === "or") cola = mezclarLista(ORDENAR.filter((x) => !op.tema || x.tema === op.tema)).sort((a, b) => ((S.or[a.id] && S.or[a.id].ok) ? 1 : 0) - ((S.or[b.id] && S.or[b.id].ok) ? 1 : 0)).slice(0, op.n || 4).map(itOR);
   else if (tipo === "par") { const cs = elegir(CIFRAS, "cifras", 12); for (let i = 0; i + 4 <= cs.length; i += 4) cola.push(itPar(cs.slice(i, i + 4))); }
   else if (tipo === "idea") cola = mezclarLista(PREGUNTAS.filter((q) => CLAVES[q.id])).slice(0, op.n || 8).map(itIdea);
   else if (tipo === "mix") cola = mezclarLista([...elegir(VF, "vf", 4).map(itVF), ...elegir(COMPLETAR, "co", 3).map(itCO), ...elegir(CIFRAS, "cifras", 3).map(itCF)]);
   else if (tipo === "rel") { limite = 60; cola = mezclarLista([...elegir(VF, "vf", 40).map(itVF), ...elegir(CIFRAS, "cifras", 20).map(itCF), ...elegir(COMPLETAR, "co", 20).map(itCO)]); }
   else if (tipo === "refuerzo") cola = mezclarLista([...elegir(VF, "vf", 8, { falladas: true }).map(itVF), ...elegir(COMPLETAR, "co", 6, { falladas: true }).map(itCO), ...elegir(CIFRAS, "cifras", 6, { falladas: true }).map(itCF)]);
   else if (tipo === "leccion") cola = mezclarLista([...elegir(VF, "vf", 3, tm).map(itVF), ...elegir(COMPLETAR, "co", 2, tm).map(itCO), ...elegir(CIFRAS, "cifras", 1, tm).map(itCF)]);
+  else if (tipo === "errores") {
+    const h = hoy(), e = (d) => S.err[d.k + ":" + d.id];
+    cola = mezclarLista(erroresPendientes(op.tema).sort((a, b) => ((e(a).u === h) - (e(b).u === h)) || (e(b).n - e(a).n) || (e(a).f < e(b).f ? -1 : 1)).slice(0, op.n || 15).map(itemDeError));
+  }
+  else if (tipo === "tema") {
+    const ts = op.temas && op.temas.length ? op.temas : [op.tema], f = { temas: ts }, n = op.n || 12;
+    cola = mezclarLista([...elegir(TARJETAS, "cards", Math.ceil(n * 0.3), f).map(itTar), ...elegir(VF, "vf", Math.ceil(n * 0.25), f).map(itVF),
+      ...elegir(COMPLETAR, "co", Math.ceil(n * 0.15), f).map(itCO), ...elegir(CIFRAS, "cifras", Math.ceil(n * 0.15), f).map(itCF),
+      ...mezclarLista(ORDENAR.filter((x) => ts.includes(x.tema))).slice(0, 1).map(itOR), ...elegirPreg(ts, 1).map(itPQ)]);
+  }
+  else if (tipo === "diag") {
+    for (const k of Object.keys(TEMAS)) cola.push(...mezclarLista([...VF.filter((x) => x.tema === k).map(itVF), ...COMPLETAR.filter((x) => x.tema === k).map(itCO), ...CIFRAS.filter((x) => x.tema === k).map(itCF)]).slice(0, 2));
+    cola = mezclarLista(cola);
+  }
   const info = JUEGOS[tipo] || { t: tipo === "cifras" ? "Cifras" : "Juego" };
-  juego = { tipo, titulo: op.titulo || info.t, cola, total: cola.length, i: 0, resp: null, ok: null, bien: 0, hechas: 0, combo: 0, maxCombo: 0, puntos: 0, limite, fin: false, leccion: op.leccion || null };
+  const titulo = op.titulo || (tipo === "tema" && op.tema ? TEMAS[op.tema].nombre : tipo === "errores" && op.tema ? "Mis errores · " + TEMAS[op.tema].nombre : info.t);
+  juego = { tipo, op, titulo, cola, total: cola.length, i: 0, resp: null, ok: null, bien: 0, hechas: 0, combo: 0, maxCombo: 0, puntos: 0, limite, fin: false, leccion: op.leccion || null, guia: !!op.guia, res: {} };
   if (!cola.length) { juego = null; return false; }
   if (limite) { juego.hasta = Date.now() + limite * 1000; juego.tick = setInterval(tickJuego, 200); }
   return true;
@@ -2974,20 +3106,34 @@ function tickJuego() {
   if (el) { el.textContent = Math.ceil(resto / 1000) + " s"; el.classList.toggle("poco", resto < 10000); }
   if (resto <= 0) terminarJuego();
 }
+const KERR = { vf: "vf", co: "co", cifra: "cf", idea: "id", tar: "tar", pq: "pq" };
+function textoResp(it, val) {
+  if (it.k === "vf") return val === "v" ? "Verdadero" : "Falso";
+  if (it.k === "tar" || it.k === "pq") return val === "medias" ? "A medias" : "No la sabía";
+  return it.ops ? String(it.ops[val] || "") : "";
+}
 function respuestaOk(it, val) {
+  if (it.k === "tar" || it.k === "pq") return val === "si";
   if (it.k === "vf") return (val === "v") === !!it.x.v;
   if (it.k === "idea") return it.ops[val] === it.r;
   return it.ops[val] === it.x.r;
 }
 function responderJuego(val) {
   const it = juego && juego.cola[juego.i]; if (!it || juego.resp !== null || juego.fin) return;
+  if ((it.k === "tar" || it.k === "pq") && !it.ver) return;
   const ok = respuestaOk(it, val);
   juego.resp = val; juego.ok = ok; juego.hechas += 1;
   if (ok) { juego.bien += 1; juego.combo += 1; juego.maxCombo = Math.max(juego.maxCombo, juego.combo); } else juego.combo = 0;
   if (it.k === "vf") marcarItem("vf", it.id, ok); else if (it.k === "co") marcarItem("co", it.id, ok); else if (it.k === "cifra") marcarItem("cifras", it.id, ok);
-  const pts = ok ? ({ vf: 5, co: 8, cifra: 8, idea: 6 }[it.k] || 5) + (juego.combo >= 3 ? 2 : 0) : 1;
+  else if (it.k === "tar") marcarTarjeta(it.id, val); else if (it.k === "pq") marcarPreg(it.id, val);
+  anotar(KERR[it.k], it.id, ok, textoResp(it, val));
+  if (juego.tipo === "diag" && it.x.tema) { const r = juego.res[it.x.tema] || (juego.res[it.x.tema] = [0, 0]); r[1] += 1; if (ok) r[0] += 1; }
+  const flash = it.k === "tar" || it.k === "pq";
+  const pts = ok ? ({ vf: 5, co: 8, cifra: 8, idea: 6, tar: 10, pq: 12 }[it.k] || 5) + (juego.combo >= 3 ? 2 : 0) : flash ? (val === "medias" ? 5 : 3) : 1;
   juego.puntos += pts; ganar(pts); vibrar(ok ? 10 : [25, 40, 25]);
-  if (!ok && !juego.limite && !it.repe && juego.cola.length < juego.total + 6) juego.cola.push(Object.assign({}, it, { repe: true, ops: it.ops ? mezclarLista(it.ops.slice()) : undefined }));
+  /* Lo fallado vuelve en la misma ronda hasta salir bien: el criterio del reaprendizaje sucesivo. */
+  const maxRepe = juego.tipo === "errores" ? 3 : 1;
+  if (!ok && !juego.limite && juego.tipo !== "diag" && (it.repe || 0) < maxRepe && juego.cola.length < juego.total + 15) juego.cola.push(Object.assign({}, it, { repe: (it.repe || 0) + 1, ver: false, ops: it.ops ? mezclarLista(it.ops.slice()) : undefined }));
   cambio();
   if (juego.limite) setTimeout(() => { if (juego && juego.resp !== null && !juego.fin) siguienteJuego(); }, ok ? 420 : 1300);
   render();
@@ -3001,6 +3147,7 @@ function tocarOrden(pos) {
     if (it.hechos.length === it.x.pasos.length) {
       const ok = it.errores === 0, pts = ok ? 15 : Math.max(4, 12 - it.errores * 2);
       const st = Object.assign({ n: 0 }, S.or[it.id]); st.n += 1; st.ok = !!(st.ok || ok); S.or[it.id] = st;
+      anotar("or", it.id, ok, `${it.errores} ${it.errores === 1 ? "error" : "errores"} al ordenar`);
       juego.resp = "ok"; juego.ok = ok; juego.hechas += 1; if (ok) { juego.bien += 1; juego.combo += 1; juego.maxCombo = Math.max(juego.maxCombo, juego.combo); } else juego.combo = 0;
       juego.puntos += pts; ganar(pts); cambio();
     }
@@ -3015,10 +3162,11 @@ function tocarPar(lado, id) {
     it.ok.push(id); it.sel = null; it.mal = null; vibrar(8);
     if (it.ok.length === it.cs.length) {
       const ok = it.errores === 0, pts = ok ? 12 : Math.max(4, 12 - it.errores * 2);
+      for (const c of it.cs) { const bien = !it.malos.includes(c.id); marcarItem("cifras", c.id, bien); anotar("cf", c.id, bien, "La uniste con otra cifra"); }
       juego.resp = "ok"; juego.ok = ok; juego.hechas += 1; if (ok) { juego.bien += 1; juego.combo += 1; } else juego.combo = 0;
       juego.puntos += pts; ganar(pts); cambio();
     }
-  } else { it.errores += 1; it.mal = id; vibrar([25, 40, 25]); }
+  } else { it.errores += 1; it.mal = id; if (!it.malos.includes(it.sel)) it.malos.push(it.sel); vibrar([25, 40, 25]); }
   render();
 }
 function siguienteJuego() {
@@ -3031,10 +3179,12 @@ function terminarJuego() {
   if (!juego || juego.fin) return;
   juego.fin = true; clearInterval(juego.tick);
   if (juego.tipo === "rel" && juego.bien > (S.rec.rel || 0)) { S.rec.rel = juego.bien; juego.record = true; }
+  if (juego.tipo === "diag") S.diag = { f: hoy(), r: juego.res };
   if (juego.leccion && lector) {
     const id = juego.leccion; juego = null;
     S.lec[id] = { p: 0, f: hoy() }; lector.fase = "fin"; ganar(30); cambio(); celebrar(); render(); window.scrollTo(0, 0); return;
   }
+  if (juego.guia && guia) { guia.res.juegos = (guia.res.juegos || 0) + juego.bien; juego = null; cambio(); avanzarGuia(); return; }
   if (juego.bien && juego.bien === juego.hechas && juego.hechas >= 5) celebrar();
   cambio(); render(); window.scrollTo(0, 0);
 }
@@ -3048,11 +3198,13 @@ function lecSiguiente() {
   const enCurso = LECCIONES.find((l) => S.lec[l.id] && !S.lec[l.id].f && S.lec[l.id].p > 0);
   return enCurso || LECCIONES.find((l) => !(S.lec[l.id] && S.lec[l.id].f)) || null;
 }
+function iniciarLector(id, enGuia) {
+  const l = lecDe(id), st = S.lec[id], i = st && !st.f && st.p > 0 ? Math.min(st.p, l.pantallas.length) : -1;
+  lector = { id, i, fase: "leer", guia: !!enGuia };
+}
 function abrirLeccion(id) {
-  const l = lecDe(id); if (!l) return;
-  limpiarActividad();
-  const st = S.lec[id], i = st && !st.f && st.p > 0 ? Math.min(st.p, l.pantallas.length) : -1;
-  lector = { id, i, fase: "leer" };
+  if (!lecDe(id)) return;
+  limpiarActividad(); iniciarLector(id);
   render(); window.scrollTo(0, 0);
 }
 function pasoLeccion(dir) {
@@ -3066,11 +3218,76 @@ function pasoLeccion(dir) {
 }
 function comprobarLeccion() {
   const l = lecDe(lector.id);
-  if (!empezarJuego("leccion", { tema: l.tema, leccion: l.id, titulo: "Comprueba: " + l.titulo })) {
+  if (!empezarJuego("leccion", { tema: l.tema, leccion: l.id, titulo: "Comprueba: " + l.titulo, dentro: !!lector.guia })) {
     S.lec[l.id] = { p: 0, f: hoy() }; lector.fase = "fin"; ganar(30); cambio(); celebrar();
   }
   render(); window.scrollTo(0, 0);
 }
+
+/* ------------------------------------------------------------------ Mis errores
+   Cada error queda guardado con lo que respondiste y vuelve hasta que lo respondas bien en tres días distintos.
+   Es el reaprendizaje sucesivo: recordar hasta acertar y volver a hacerlo en otras sesiones (Rawson y Dunlosky, 2011). */
+const TIPO_ERR = { tar: "Tarjeta", cf: "Cifra", vf: "Verdadero o falso", co: "Completar", id: "Idea central", or: "Ordenar", pq: "Pregunta" };
+const LISTA_ERR = () => ({ tar: TARJETAS, cf: CIFRAS, vf: VF, co: COMPLETAR, id: PREGUNTAS, or: ORDENAR, pq: PREGUNTAS });
+const porId = {};
+function itemDe(k, id) {
+  if (!porId[k]) { const l = LISTA_ERR()[k]; if (!l) return null; porId[k] = new Map(l.map((x) => [x.id, x])); }
+  return porId[k].get(id) || null;
+}
+function datosError(key) {
+  const i = key.indexOf(":"), k = key.slice(0, i), id = key.slice(i + 1), x = itemDe(k, id);
+  if (!x) return null;
+  let q = x.p, a = x.r;
+  if (k === "vf") { q = x.a; a = x.x; }
+  else if (k === "co") { q = x.t.replace("___", "______"); a = x.r + ". " + x.x; }
+  else if (k === "id") { q = x.q; a = CLAVES[id] ? CLAVES[id][0] : x.r; }
+  else if (k === "or") { q = x.titulo; a = x.pasos.join(" → "); }
+  else if (k === "pq") { q = x.q; a = x.r; }
+  else if (k === "cf") a = x.r + ". " + x.x;
+  return { key, k, id, x, tema: x.tema || "comision", tipo: TIPO_ERR[k], q, a };
+}
+function anotar(k, id, ok, resp) {
+  if (!k) return;
+  const key = k + ":" + id, e = S.err[key], h = hoy();
+  if (ok) {
+    if (!e || e.dom) return;
+    if (e.u !== h) { e.ok = (e.ok || 0) + 1; e.u = h; }
+    if (e.ok >= 3) e.dom = h;   // superado: bien en tres días distintos
+    return;
+  }
+  S.err[key] = { n: (e ? e.n : 0) + 1, f: h, ok: 0, r: String(resp || "").slice(0, 140) };
+}
+const erroresPendientes = (tema) => Object.keys(S.err).filter((key) => !S.err[key].dom).map(datosError).filter((d) => d && (!tema || d.tema === tema));
+const erroresSuperados = () => Object.keys(S.err).filter((key) => S.err[key].dom).map(datosError).filter(Boolean);
+function itemDeError(d) {
+  if (d.k === "vf") return itVF(d.x); if (d.k === "co") return itCO(d.x); if (d.k === "cf") return itCF(d.x);
+  if (d.k === "id") return CLAVES[d.id] ? itIdea(d.x) : itPQ(d.x); if (d.k === "or") return itOR(d.x);
+  if (d.k === "tar") return itTar(d.x); return itPQ(d.x);
+}
+
+/* ------------------------------------------------------------------ Temas: qué tan preparado estás en cada uno */
+const POR_TEMA = {};
+for (const k of Object.keys(TEMAS)) POR_TEMA[k] = { tar: TARJETAS.filter((x) => x.tema === k), cf: CIFRAS.filter((x) => x.tema === k), vf: VF.filter((x) => x.tema === k),
+  co: COMPLETAR.filter((x) => x.tema === k), or: ORDENAR.filter((x) => x.tema === k), pq: PREGUNTAS.filter((x) => x.tema === k), lec: LECCIONES.filter((x) => x.tema === k) };
+/* Cuenta cada cosa del tema según qué tan bien la recuerdas. Las preguntas pesan el doble y las lecciones el triple. */
+function puntajeTema(k) {
+  const t = POR_TEMA[k]; let s = 0, n = 0;
+  const add = (v, w = 1) => { s += v * w; n += w; };
+  const nivel = (st) => !st ? 0 : st.l === "si" ? (st.b >= 2 ? 1 : 0.7) : st.l === "medias" ? 0.4 : 0.1;
+  t.tar.forEach((x) => add(nivel(S.cards[x.id])));
+  t.cf.forEach((x) => add(nivel(S.cifras[x.id]))); t.vf.forEach((x) => add(nivel(S.vf[x.id]))); t.co.forEach((x) => add(nivel(S.co[x.id])));
+  t.or.forEach((x) => add(!S.or[x.id] ? 0 : S.or[x.id].ok ? 1 : 0.4));
+  t.pq.forEach((x) => { const st = S.preg[x.id]; add(!st || !st.n ? 0 : { bien: 1, medias: 0.5, trabe: 0.2 }[st.nota] || 0.3, 2); });
+  t.lec.forEach((x) => add(!S.lec[x.id] ? 0 : S.lec[x.id].f ? 1 : 0.3, 3));
+  return { s, n };
+}
+const dominio = (k) => { const r = puntajeTema(k); return r.n ? r.s / r.n : 0; };
+function dominioTotal() { let s = 0, n = 0; for (const k of Object.keys(TEMAS)) { const r = puntajeTema(k); s += r.s; n += r.n; } return n ? s / n : 0; }
+function temasDebiles(n) {
+  const diag = (k) => (S.diag && S.diag.r[k] && S.diag.r[k][1] ? S.diag.r[k][0] / S.diag.r[k][1] : 1);
+  return Object.keys(TEMAS).map((k) => ({ k, d: dominio(k), g: diag(k), e: erroresPendientes(k).length })).sort((a, b) => (a.d - b.d) || (a.g - b.g) || (b.e - a.e)).slice(0, n).map((x) => x.k);
+}
+const pc = (x) => Math.round(Math.max(0, Math.min(1, x)) * 100);
 
 /* ------------------------------------------------------------------ Atajos de la portada */
 function atajoRetomar() {
@@ -3081,23 +3298,22 @@ function atajoRetomar() {
   if (l) return { t: "Retomar", d: `Lección ${l.cap}: ${l.titulo}`, go: () => abrirLeccion(l.id) };
   return { t: "Retomar", d: "Tarjetas nuevas", go: () => { limpiarActividad(); empezarSesion({ max: 20 }); render(); } };
 }
-function cuantasDebiles() { return cardsDebiles().length + falladasDe(VF, "vf") + falladasDe(COMPLETAR, "co") + falladasDe(CIFRAS, "cifras"); }
-function atajoReforzar() {
-  const nc = cardsDebiles().length, nj = falladasDe(VF, "vf") + falladasDe(COMPLETAR, "co") + falladasDe(CIFRAS, "cifras");
-  limpiarActividad();
-  if (nc) { empezarSesion({ debiles: true, max: 15 }); render(); return; }
-  if (nj && empezarJuego("refuerzo")) { render(); return; }
-  aviso("Todavía no hay nada débil. Te dejo un repaso al azar.");
-  empezarJuego("mix"); render();
+function cuantasDebiles() { return erroresPendientes().length; }
+function atajoReforzar(tema) {
+  if (empezarJuego("errores", { tema })) { render(); return; }
+  if (!tema) { limpiarActividad(); if (cardsDebiles().length) { empezarSesion({ debiles: true, max: 15 }); render(); return; } }
+  aviso("No tienes errores por reforzar. Te dejo un repaso " + (tema ? "del tema." : "al azar."));
+  empezarJuego(tema ? "tema" : "mix", { tema }); render();
 }
 
 /* ------------------------------------------------------------------ Vistas */
 let vista = "hoy";
 let filtroQuien = "todas", soloTuyas = false, practica = false, simul = null, codigoHecho = "", busca = "";
 const verFrase = { una: false, tres: false };
-const VISTAS = ["hoy", "aprender", "casa", "practicar", "preguntas", "plan", "yo", "metodo"];
-const PESTANA = { hoy: "hoy", aprender: "aprender", casa: "aprender", practicar: "practicar", preguntas: "preguntas", plan: "yo", yo: "yo", metodo: "yo" };
-const TITULO = { hoy: "Repaso Relevo", aprender: "Aprender", casa: "La casa", practicar: "Practicar", preguntas: "Preguntas", plan: "El plan", yo: "Yo", metodo: "Cómo estudiar" };
+const VISTAS = ["hoy", "aprender", "casa", "practicar", "preguntas", "plan", "yo", "metodo", "temas", "tema", "errores"];
+const PESTANA = { hoy: "hoy", aprender: "aprender", casa: "aprender", practicar: "practicar", preguntas: "preguntas", plan: "yo", yo: "yo", metodo: "yo", temas: "aprender", tema: "aprender", errores: "practicar" };
+const TITULO = { hoy: "Repaso Relevo", aprender: "Aprender", casa: "La casa", practicar: "Practicar", preguntas: "Preguntas", plan: "El plan", yo: "Yo", metodo: "Cómo estudiar", temas: "Por tema", errores: "Mis errores" };
+let temaVista = null, filtroErr = "";
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const tras = (s) => (s.startsWith("Relevo") ? s : s.charAt(0).toLowerCase() + s.slice(1));   // después de dos puntos, en minúscula
 const MARCA = '<svg viewBox="0 0 100 100" aria-hidden="true"><path style="fill:var(--p1)" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/><path style="fill:var(--p2)" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/><path style="fill:var(--p3)" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/><path style="fill:var(--p4)" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/></svg>';
@@ -3119,21 +3335,21 @@ function barraFoco(pc, lado = "") {
 }
 let ultimaClave = "";
 function claveDePantalla() {
-  if (guia) return "g" + guia.i + (sesion ? "s" + sesion.i + (sesion.vista ? "v" : "") : "") + (quiz ? "q" + quiz.i : "") + ((guia.pasos[guia.i] || {}).j || "");
+  if (guia) return "g" + guia.i + (sesion ? "s" + sesion.i + (sesion.vista ? "v" : "") : "") + (quiz ? "q" + quiz.i : "") + (juego ? "j" + juego.i : "") + (lector ? "l" + lector.i + lector.fase : "") + ((guia.pasos[guia.i] || {}).j || "");
   if (juego) return "j" + juego.tipo + juego.i + (juego.fin ? "f" : "");
   if (lector) return "l" + lector.id + lector.i + lector.fase;
   if (sesion) return "s" + sesion.i + (sesion.vista ? "v" : "");
   if (quiz) return "q" + quiz.i + (quiz.fin ? "f" : "");
   if (simul) return "m" + simul.i;
-  return "v" + vista;
+  return "v" + vista + (vista === "tema" ? temaVista : "");
 }
 function render() {
   const main = document.getElementById("vista");
   const foco = enFoco();
   document.body.classList.toggle("foco", foco);
   document.querySelectorAll("nav.tabbar a").forEach((a) => a.setAttribute("aria-current", a.dataset.v === PESTANA[vista] ? "page" : "false"));
-  const t = document.getElementById("titulo-seccion"); if (t) t.textContent = TITULO[vista] || "Repaso Relevo";
-  main.innerHTML = foco ? vFoco() : ({ hoy: vHoy, aprender: vAprender, casa: vCasa, practicar: vPracticar, preguntas: vPreguntas, plan: vPlan, yo: vYo, metodo: vMetodo }[vista] || vHoy)();
+  const t = document.getElementById("titulo-seccion"); if (t) t.textContent = vista === "tema" && TEMAS[temaVista] ? TEMAS[temaVista].nombre : TITULO[vista] || "Repaso Relevo";
+  main.innerHTML = foco ? vFoco() : ({ hoy: vHoy, aprender: vAprender, casa: vCasa, practicar: vPracticar, preguntas: vPreguntas, plan: vPlan, yo: vYo, metodo: vMetodo, temas: vTemas, tema: vTema, errores: vErrores }[vista] || vHoy)();
   const clave = claveDePantalla();
   if (clave !== ultimaClave) { main.classList.remove("entra"); void main.offsetWidth; main.classList.add("entra"); ultimaClave = clave; }
   pintarBarra();
@@ -3167,13 +3383,14 @@ function vHoy() {
   const x = xpHoy(), r = racha(), hecho = S.dias[p.f] && cuando !== "despues";
   const tiempos = p.examen && cuando === "hoy" ? "" : `<div class="tiempos" role="group" aria-label="Tiempo de estudio">${[5, 15, 30, 60].map((m) => `<button class="chip" type="button" aria-pressed="${m === min}" data-act="min" data-k="${m}">${m === 60 ? "1 hora" : m + " min"}</button>`).join("")}</div>`;
   const lista = pasos.filter((s) => s.tipo !== "cierre").map((s) => { const np = nombrePaso(s); return `<li><div><b>${esc(np.t)}</b><br><span class="small muted">${esc(np.d)}</span></div></li>`; }).join("");
-  const ret = atajoRetomar(), sig = lecSiguiente(), deb = cuantasDebiles();
+  const ret = atajoRetomar(), sig = lecSiguiente(), deb = cuantasDebiles(), prep = dominioTotal(), debil = temasDebiles(1)[0];
   const local = EN_WEB ? "" : `<p class="small muted">Esta es la copia local. En el teléfono, abre <a href="${SITIO}">${esc(SITIO.replace("https://", ""))}</a></p>`;
   return `<section class="hero">
       <span class="eyebrow">${saludo} · examen el lunes 14</span>
       <div class="cuenta num">${grande}</div>
       <div class="meta-box"><div class="big-ring">${anillo(x / META, 64, 7)}<b class="num">${Math.min(100, Math.round((100 * x) / META))}%</b></div>
         <div><b>${x >= META ? "Meta de hoy cumplida" : `${x} de ${META} puntos hoy`}</b><br><span class="small muted">${r ? `${r} ${r === 1 ? "día" : "días"} seguidos · ` : ""}${xpTotal()} puntos en total</span></div></div>
+      <a class="prep" href="#temas"><span class="entre"><b class="small">Preparación para el examen</b><b class="num">${pc(prep)}%</b></span><span class="progreso" style="--c:var(--ok)"><i style="width:${pc(prep)}%"></i></span></a>
     </section>
     <section class="card">
       <div class="entre"><div><span class="eyebrow">Sesión de hoy</span><h2>${esc(pBase.titulo)}</h2></div></div>
@@ -3185,11 +3402,17 @@ function vHoy() {
     <div class="tiles tres">
       ${tile("atajo", "mix", "cronometro", "var(--p1)", "5 minutos", "Diez preguntas rápidas")}
       ${tile("atajo", "retomar", "retomar", "var(--p2)", ret.t, ret.d)}
-      ${tile("atajo", "reforzar", "pesa", "var(--p4)", "Reforzar", deb ? `${deb} cosas que te costaron` : "Lo que fallas vuelve aquí")}
+      ${tile("atajo", "reforzar", "pesa", "var(--p4)", "Reforzar", deb ? `${deb} ${deb === 1 ? "error" : "errores"} por reforzar` : "Tus errores vuelven aquí", deb ? `<span class="badge num">${deb}</span>` : "")}
       ${tile("atajo", "profundo", "libro", "var(--p3)", "Profundo", sig ? `Lección ${sig.cap}: ${sig.titulo}` : "Todas las lecciones hechas")}
       ${tile("atajo", "rel", "rayo", "var(--lila)", "Relámpago", S.rec.rel ? `Tu récord: ${S.rec.rel} en 60 s` : "60 segundos a toda velocidad")}
       ${tile("atajo", "simulacro", "birrete", "oscuro", "Simulacro", "5 preguntas de la comisión")}
     </div>
+    ${!S.diag ? `<section class="card"><span class="eyebrow">Empieza por aquí</span><h2>Diagnóstico por tema</h2>
+      <p class="muted small">Dos preguntas de cada uno de los ${Object.keys(TEMAS).length} temas, unos 8 minutos. Te muestra qué estudiar primero y guarda lo que falles.</p>
+      <button class="btn primary big full" type="button" data-act="juego" data-k="diag">${ic("diana", 20)}Hacer el diagnóstico</button></section>`
+    : `<section class="card"><span class="eyebrow">Tu tema más débil</span><div class="entre"><h2>${esc(TEMAS[debil].nombre)}</h2><b class="num">${pc(dominio(debil))}%</b></div>
+      <div class="progreso" style="--c:${colorParte(TEMAS[debil].parte)}"><i style="width:${pc(dominio(debil))}%"></i></div>
+      <div class="row"><button class="btn primary" type="button" data-act="tema-estudiar" data-k="${debil}">Estudiarlo ahora</button><a class="btn line" href="#tema-${debil}">Ver el tema</a><a class="btn ghost" href="#temas">Todos los temas</a></div></section>`}
     ${sig ? `<section class="card"><span class="eyebrow">Sigue aprendiendo · ${lecHechas()} de ${LECCIONES.length} lecciones</span>
       <div class="progreso" style="--c:var(--p3)"><i style="width:${Math.round((100 * lecHechas()) / LECCIONES.length)}%"></i></div>
       ${uiLecBoton(sig)}</section>` : ""}
@@ -3203,9 +3426,13 @@ function vGuia() {
   if (!ps) { guia = null; return enFoco() ? vFoco() : vHoy(); }
   if ((ps.tipo === "tarjetas" || ps.tipo === "debiles") && !(sesion && sesion.guia)) { prepararPaso(); return vGuia(); }
   if (ps.tipo === "cifras" && !(quiz && quiz.guia)) { prepararPaso(); return vGuia(); }
+  if ((ps.tipo === "errores" || ps.tipo === "mezcla") && !(juego && juego.guia)) { prepararPaso(); return vGuia(); }
+  if (ps.tipo === "leccion" && !lector && !juego) { prepararPaso(); return vGuia(); }
   let sub = 0;
   if (sesion && sesion.guia) sub = sesion.i / Math.max(1, sesion.cola.length);
   else if (quiz && quiz.guia) sub = quiz.i / Math.max(1, quiz.cola.length);
+  else if (juego) sub = juego.i / Math.max(1, juego.cola.length);
+  else if (lector) sub = (lector.i + 1) / (lecDe(lector.id).pantallas.length + 2);
   else if (ps.ids) sub = (ps.j || 0) / ps.ids.length;
   const top = barraFoco((guia.i + sub) / guia.pasos.length, `${guia.i + 1}/${guia.pasos.length}`) + `<p class="eyebrow">${esc(nombrePaso(ps).t)}</p>`;
   const sig = '<button class="btn primary big full" type="button" data-act="guia-sig">Siguiente</button>';
@@ -3215,6 +3442,8 @@ function vGuia() {
   else if (ps.tipo === "estacion") cuerpo = uiEstacion(ESTACIONES[ps.n - 1], { practica: true, guia: true });
   else if (ps.tipo === "tarjetas" || ps.tipo === "debiles") cuerpo = uiTarjeta(true);
   else if (ps.tipo === "cifras") cuerpo = uiCifra(true);
+  else if (ps.tipo === "errores" || ps.tipo === "mezcla") cuerpo = uiJuego(true);
+  else if (ps.tipo === "leccion") cuerpo = juego ? uiJuego(true) : uiLector(true);
   else if (ps.tipo === "preguntas" || ps.tipo === "simulacro") {
     const q = PREGUNTAS.find((x) => x.id === ps.ids[ps.j]);
     cuerpo = `<p class="muted small num">${ps.tipo === "simulacro" ? "Simulacro: imagina a la comisión frente a ti. " : ""}Pregunta ${ps.j + 1} de ${ps.ids.length}</p>
@@ -3222,7 +3451,7 @@ function vGuia() {
       <div class="row"><button class="btn ghost" type="button" data-act="guia-saltar">Saltar esta pregunta</button></div>`;
   }
   else if (ps.tipo === "casa") cuerpo = uiCasaRapida();
-  else if (ps.tipo === "respirar") cuerpo = `<section class="card"><h2>Antes de entrar</h2><ul class="lista"><li>Respira lento tres veces.</li><li>Di la frase de Relevo.</li><li>Recuerda la fórmula: respuesta, dato y límite.</li></ul>${sig}</section>`;
+  else if (ps.tipo === "respirar") cuerpo = `<section class="card"><h2>Antes de entrar</h2><ul class="lista"><li>Escribe unos minutos lo que te preocupa del examen.</li><li>Respira lento tres veces.</li><li>Si el corazón se acelera, es tu cuerpo preparándose para rendir.</li><li>Di la frase de Relevo.</li><li>Recuerda la fórmula: respuesta, dato y límite.</li></ul>${sig}</section>`;
   else if (ps.tipo === "puentes") cuerpo = `<section class="card"><h2>Si te quedas en blanco</h2><ul class="lista">${PUENTES.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p>Y vuelve a la puerta de tu casa: el problema. Desde ahí la historia sigue sola.</p>${sig}</section>`;
   else if (ps.tipo === "cierre") cuerpo = uiCierre();
   return top + cuerpo;
@@ -3238,6 +3467,7 @@ function uiCierre() {
   if (r.tarjetas) partes.push(`${r.tarjetas} tarjetas`);
   if (r.cifras) partes.push(`${r.cifras} cifras bien`);
   if (r.preguntas) partes.push(`${r.preguntas} ${r.preguntas === 1 ? "pregunta" : "preguntas"}`);
+  if (r.juegos) partes.push(`${r.juegos} respuestas bien en los juegos`);
   return `<section class="card fin"><span class="eyebrow">Sesión terminada</span><div class="grande">${ex ? "Adelante" : "Listo"}</div>
       <p>${partes.length ? "Repasaste " + esc(partes.join(", ")) + "." : "Terminaste la sesión."}${ex ? " Confía en lo que estudiaste." : pl ? " El día quedó marcado como hecho." : ""}</p>
       <p class="muted small">${xpHoy()} puntos hoy${racha() > 1 ? ` · ${racha()} días seguidos` : ""}</p></section>
@@ -3261,16 +3491,20 @@ function vAprender() {
       <div class="entre"><span class="small muted num">${n} de ${LECCIONES.length} hechas</span>${sig ? `<button class="btn primary" type="button" data-act="leccion" data-k="${sig.id}">${S.lec[sig.id] && S.lec[sig.id].p ? "Seguir" : "Empezar"} la ${sig.cap}</button>` : ""}</div></section>
     <div class="camino-lec">${LECCIONES.map(uiLecBoton).join("")}</div>
     <div class="tiles">
+      ${tile("nav", "#temas", "capas", "var(--p4)", "Por tema", `${Object.keys(TEMAS).length} temas en 4 partes · preparación ${pc(dominioTotal())}%`)}
       ${tile("nav", "#casa", "puerta", "var(--p1)", "La casa de Relevo", `${dichas} de 7 estaciones · para contarlo en orden`)}
       ${hayVoz() ? tile("nav", "#practicar", "audifonos", "var(--p2)", "Escuchar", "Las tarjetas en voz alta") : tile("nav", "#metodo", "foco", "var(--p2)", "Cómo estudiar", "El método y las frases")}
     </div>`;
 }
-function uiLector() {
-  const l = lecDe(lector.id), n = l.pantallas.length, c = colorLec(l);
+function uiLector(enGuia) {
+  const l = lecDe(lector.id), n = l.pantallas.length, c = colorLec(l), barra = (x) => (enGuia ? "" : barraFoco(x, ""));
   if (lector.fase === "fin") {
     const qs = (l.preg || []).map((id) => PREGUNTAS.find((q) => q.id === id)).filter(Boolean);
     const idx = LECCIONES.indexOf(l), prox = LECCIONES[idx + 1];
-    return `${barraFoco(1, "")}<section class="card fin" style="--c:${c}"><span class="eyebrow">Lección ${l.cap} terminada</span><div class="grande">+30</div><h2>${esc(l.titulo)}</h2>
+    if (enGuia) return `<section class="card fin" style="--c:${c}"><span class="eyebrow">Lección ${l.cap} terminada</span><div class="grande">+30</div><h2>${esc(l.titulo)}</h2>
+        <p class="quote">${fmt(l.idea)}</p></section><section class="card"><h3>Lo que sigue</h3><p>${fmt(l.conecta)}</p></section>
+      <button class="btn primary big full" type="button" data-act="guia-sig">Seguir con la sesión</button>`;
+    return `${barra(1)}<section class="card fin" style="--c:${c}"><span class="eyebrow">Lección ${l.cap} terminada</span><div class="grande">+30</div><h2>${esc(l.titulo)}</h2>
         <p class="quote">${fmt(l.idea)}</p></section>
       <section class="card"><h3>Lo que sigue</h3><p>${fmt(l.conecta)}</p></section>
       ${qs.length ? `<section class="card"><h3>Lo que pueden preguntarte</h3><div class="stack">${qs.map((q) => `<a class="btn line" style="justify-content:flex-start;text-align:left;border-radius:16px;height:auto;padding:12px 16px" href="#pregunta-${q.id}" data-act="ir-pregunta" data-k="${q.id}">${fmt(q.q)}</a>`).join("")}</div></section>` : ""}
@@ -3280,13 +3514,15 @@ function uiLector() {
   const pc = (lector.i + 1) / (n + 2);
   const puntos = `<div class="puntitos" aria-hidden="true">${Array.from({ length: n + 2 }, (_, k) => `<i class="${k === lector.i + 1 ? "aqui" : k < lector.i + 1 ? "ya" : ""}"></i>`).join("")}</div>`;
   let cuerpo;
+  const pre = PREGUNTAS.find((q) => q.id === (l.preg || [])[0]);
   if (lector.i < 0) cuerpo = `<span class="eyebrow">Lección ${l.cap} · ${n} pantallas</span><div class="pt">${esc(l.titulo)}</div>
       <div class="pd" style="--c:${c}"><span>${ic("diana", 20)}</span><span>${fmt(l.idea)}</span></div>
+      ${pre ? `<div class="pd" style="--c:var(--p4)"><span>${ic("preg", 20)}</span><span><b>Antes de leer, intenta responder en voz alta:</b> ${fmt(pre.q)}<br><span class="small">Aunque no la sepas: intentarlo antes ayuda a aprender lo que viene.</span></span></div>` : ""}
       <p class="muted">Lee cada pantalla y, antes de pasar, intenta decirla con tus palabras.</p>`;
   else if (lector.i < n) { const s = l.pantallas[lector.i]; cuerpo = `<span class="eyebrow">${lector.i + 1} de ${n}</span><div class="pt">${fmt(s.t)}</div><p class="px">${fmt(s.x)}</p>${s.d ? `<div class="pd" style="--c:${c}"><span>${ic("pista", 20)}</span><span>${fmt(s.d)}</span></div>` : ""}`; }
   else cuerpo = `<span class="eyebrow">Para no olvidar</span><div class="pt">Lo que tienes que poder decir</div><ul class="lista px">${l.recuerda.map((x) => `<li>${fmt(x)}</li>`).join("")}</ul>`;
   const ultima = lector.i >= n;
-  return `${barraFoco(pc, "")}<section class="card lector" id="lector" style="--c:${c}">${cuerpo}</section>${puntos}
+  return `${barra(pc)}<section class="card lector" id="lector" style="--c:${c}">${cuerpo}</section>${puntos}
     <div class="pasa">${lector.i >= 0 ? `<button class="btn line big" type="button" data-act="lec-ant" aria-label="Anterior">${ic("izq", 20)}</button>` : "<span></span>"}
       ${ultima ? `<button class="btn primary big" type="button" data-act="lec-check">Comprobar lo que aprendí</button>` : `<button class="btn primary big" type="button" data-act="lec-sig">${lector.i < 0 ? "Empezar" : "Siguiente"}</button>`}</div>
     <p class="muted small teclas" style="text-align:center">Flechas para avanzar y volver. En el teléfono, desliza.</p>`;
@@ -3313,7 +3549,9 @@ function vPracticar() {
       ${tile("juego", "par", "unir", "var(--lila)", JUEGOS.par.t, JUEGOS.par.d)}
       ${tile("juego", "idea", "diana", "var(--p1)", JUEGOS.idea.t, JUEGOS.idea.d)}
       ${tile("juego", "rel", "rayo", "var(--p4)", JUEGOS.rel.t, S.rec.rel ? `Récord: ${S.rec.rel}` : JUEGOS.rel.d)}
-      ${tile("atajo", "reforzar", "pesa", "var(--p3)", "Reforzar", deb ? `${deb} por reforzar` : "Nada débil aún")}
+      ${tile("nav", "#errores", "pesa", "var(--p3)", "Mis errores", deb ? `${deb} por reforzar` : "Aquí se guarda lo que fallas", deb ? `<span class="badge num">${deb}</span>` : "")}
+      ${tile("nav", "#temas", "capas", "var(--p2)", "Por tema", `Preparación ${pc(dominioTotal())}%`)}
+      ${tile("juego", "diag", "diana", "var(--p4)", "Diagnóstico", S.diag ? `El último fue el ${fmtCorto(S.diag.f).num}` : "Dos preguntas por tema")}
       ${tile("atajo", "mix", "cronometro", "oscuro", "5 minutos", "De todo un poco")}
     </div>
     <section class="card"><h3>Tarjetas por tema</h3><p class="muted small">Repasa un tema completo cuando quieras.</p><div class="mazo">${mazos}</div></section>
@@ -3368,7 +3606,7 @@ function uiFinCifras() {
 }
 
 /* Un juego: cada tipo de pregunta con su pantalla. */
-function uiJuego() {
+function uiJuego(enGuia) {
   const j = juego, info = JUEGOS[j.tipo] || {};
   if (j.fin) return uiFinJuego();
   const it = j.cola[j.i], resp = j.resp !== null;
@@ -3377,12 +3615,19 @@ function uiJuego() {
   const tema = it.x && it.x.tema && TEMAS[it.x.tema];
   const cab = `<div class="entre"><span class="tag">${tema ? `<span class="dot" style="background:${colorParte(tema.parte)}"></span>${esc(tema.nombre)}` : esc(j.titulo)}</span>${j.combo >= 2 ? `<span class="combo${resp && j.ok ? " pulso" : ""}">${ic("llama", 16)}${j.combo}</span>` : ""}</div>`;
   let cuerpo = "", pie = "";
-  const veredicto = (txt) => resp ? `<div class="veredicto ${j.ok ? "si" : "no"}" role="status"><b>${j.ok ? "¡Bien!" : "No esta vez."}</b>${txt ? `<span>${txt}</span>` : ""}</div>` : "";
-  if (it.k === "vf") {
+  const guardado = j.ok ? "" : `<span class="small">${ic("pesa", 14)} Quedó en Mis errores. Vuelve hasta que salga bien en tres días.</span>`;
+  const veredicto = (txt) => resp ? `<div class="veredicto ${j.ok ? "si" : "no"}" role="status"><b>${j.ok ? "¡Bien!" : "No esta vez."}</b>${txt ? `<span>${txt}</span>` : ""}${guardado}</div>` : "";
+  if (it.k === "tar" || it.k === "pq") {
+    const esT = it.k === "tar";
+    cuerpo = `${cab}<p class="eyebrow">${esT ? "Tarjeta" : "Pregunta de la comisión"} · dilo en voz alta antes de mirar</p><p class="afirma">${fmt(esT ? it.x.p : it.x.q)}</p>
+      ${it.ver ? (esT ? `<p class="a">${fmt(it.x.r)}</p>` : rdl(it.x)) : `<button class="btn line big full" type="button" data-act="jver">${ICON.ojo}Mostrar la respuesta</button>`}
+      ${it.ver && !resp ? `<p class="muted small" style="text-align:center">¿Lo sabías antes de mirar?</p><div class="notas"><button class="btn no" type="button" data-act="jv" data-k="no">No<small>vuelve pronto</small></button><button class="btn me" type="button" data-act="jv" data-k="medias">A medias<small>vuelve pronto</small></button><button class="btn si" type="button" data-act="jv" data-k="si">Sí<small>sigue</small></button></div>` : ""}
+      ${veredicto("")}`;
+  } else if (it.k === "vf") {
     const e = (v) => !resp ? "" : (v === "v") === !!it.x.v ? " bien" : j.resp === v ? " mal" : "";
     cuerpo = `${cab}<p class="eyebrow">¿Verdadero o falso?</p><p class="afirma">${fmt(it.x.a)}</p>
       <div class="vf"><button type="button" class="v${e("v")}" data-act="jv" data-k="v"${resp ? " disabled" : ""}>Verdadero</button><button type="button" class="f${e("f")}" data-act="jv" data-k="f"${resp ? " disabled" : ""}>Falso</button></div>
-      ${veredicto((j.ok ? "" : `Es ${it.x.v ? "verdadera" : "falsa"}. `) + fmt(it.x.x))}`;
+      ${veredicto(fmt(it.x.x))}`;
   } else if (it.k === "co" || it.k === "cifra" || it.k === "idea") {
     const correcta = it.k === "idea" ? it.r : it.x.r;
     const ops = it.ops.map((o, k) => {
@@ -3409,16 +3654,28 @@ function uiJuego() {
       ${resp ? `<div class="veredicto ${j.ok ? "si" : "no"}"><b>${j.ok ? "¡Todas a la primera!" : `Listo, con ${it.errores} ${it.errores === 1 ? "error" : "errores"}.`}</b></div>` : ""}`;
   }
   if (resp && !j.limite) pie = `<button class="btn primary big full" type="button" data-act="jsig">${j.i + 1 < j.cola.length ? "Siguiente" : "Terminar"}</button>`;
-  return `${barraFoco(pc, lado)}<section class="card" style="gap:14px">${cuerpo}</section>${pie}
-    <p class="muted small teclas" style="text-align:center">${it.k === "vf" ? "V o F para responder." : it.k === "or" || it.k === "par" ? "" : "1 a 4 eligen."} Enter sigue.</p>`;
+  const teclas = it.k === "tar" || it.k === "pq" ? "Espacio muestra la respuesta. 1 No, 2 A medias, 3 Sí." : it.k === "vf" ? "V o F para responder." : it.k === "or" || it.k === "par" ? "" : "1 a 4 eligen.";
+  return `${enGuia ? "" : barraFoco(pc, lado)}<section class="card" style="gap:14px">${cuerpo}</section>${pie}
+    <p class="muted small teclas" style="text-align:center">${teclas} Enter sigue.</p>`;
+}
+function uiFinDiag() {
+  const j = juego, filas = Object.entries(j.res).map(([k, [b, t]]) => ({ k, b, t, p: t ? b / t : 0 })).sort((a, b) => a.p - b.p || b.t - a.t);
+  const fila = (f) => `<button type="button" data-act="tema-estudiar" data-k="${f.k}"><span class="entre"><span class="row" style="gap:8px"><span class="dot" style="background:${colorParte(TEMAS[f.k].parte)}"></span><b>${esc(TEMAS[f.k].nombre)}</b></span><span class="small muted num">${f.b}/${f.t}</span></span><span class="progreso" style="--c:${f.p === 1 ? "var(--ok)" : f.p ? "var(--mid)" : "var(--bad)"};height:6px"><i style="width:${pc(f.p)}%"></i></span></button>`;
+  const debiles = filas.filter((f) => f.p < 1);
+  return `${barraFoco(1)}<section class="card fin"><span class="eyebrow">Diagnóstico</span><div class="grande num">${j.bien}/${j.hechas}</div><p>bien. Lo que fallaste quedó en Mis errores.</p></section>
+    <section class="card"><h2>Por tema</h2><p class="small muted">De lo más débil a lo más fuerte. Toca un tema para estudiarlo.</p><div class="mazo">${filas.map(fila).join("")}</div></section>
+    <div class="stack">${debiles.length ? `<button class="btn primary big full" type="button" data-act="tema-estudiar" data-k="${debiles[0].k}">Estudiar ${esc(TEMAS[debiles[0].k].nombre)}</button>` : ""}
+    ${erroresPendientes().length ? `<button class="btn line big full" type="button" data-act="juego" data-k="errores">Reforzar mis errores</button>` : ""}
+    <button class="btn line big full" type="button" data-act="cerrar">Volver</button></div>`;
 }
 function uiFinJuego() {
+  if (juego.tipo === "diag") return uiFinDiag();
   const j = juego, pc = j.hechas ? Math.round((100 * j.bien) / j.hechas) : 0;
   const titulo = j.tipo === "rel" ? (j.record ? "¡Nuevo récord!" : "Tiempo") : pc === 100 ? "¡Perfecto!" : pc >= 70 ? "¡Muy bien!" : "Sigue así";
   return `${barraFoco(1)}<section class="card fin"><span class="eyebrow">${esc(j.titulo)}</span><div class="grande">${esc(titulo)}</div>
     <div class="medallas"><div><b class="num">${j.bien}/${j.hechas}</b><span class="small muted">bien</span></div><div><b class="num">${j.maxCombo}</b><span class="small muted">mejor racha</span></div><div><b class="num">+${j.puntos}</b><span class="small muted">puntos</span></div></div>
-    ${j.tipo === "rel" ? `<p class="small muted">Tu récord: ${S.rec.rel || 0} en 60 segundos.</p>` : `<p class="small muted">Lo que fallaste vuelve pronto.</p>`}</section>
-    <div class="stack"><button class="btn primary big full" type="button" data-act="juego" data-k="${j.tipo === "leccion" ? "mix" : j.tipo}">Otra ronda</button><button class="btn line big full" type="button" data-act="cerrar">Volver</button></div>`;
+    ${j.tipo === "rel" ? `<p class="small muted">Tu récord: ${S.rec.rel || 0} en 60 segundos.</p>` : j.tipo === "errores" ? `<p class="small muted">Te quedan ${erroresPendientes().length} errores por reforzar. Cada uno se supera al acertarlo en tres días distintos.</p>` : `<p class="small muted">Lo que fallaste quedó en Mis errores y vuelve pronto.</p>`}</section>
+    <div class="stack"><button class="btn primary big full" type="button" data-act="otra">Otra ronda</button>${j.tipo !== "errores" && erroresPendientes().length ? `<button class="btn line big full" type="button" data-act="juego" data-k="errores">Reforzar mis errores</button>` : ""}<button class="btn line big full" type="button" data-act="cerrar">Volver</button></div>`;
 }
 
 /* La casa */
@@ -3493,6 +3750,7 @@ function bloquePregunta(q, abierta, op = {}) {
 }
 function calificarPregunta(id, nota) {
   const st = Object.assign({ n: 0 }, S.preg[id]); st.n += 1; st.nota = nota; st.f = hoy(); S.preg[id] = st;
+  anotar("pq", id, nota === "bien", nota === "trabe" ? "Me trabé" : "Más o menos");
   ganar(nota === "bien" ? 15 : nota === "medias" ? 12 : 10); vibrar(10); cambio();
   if (simul && simul.ids[simul.i] === id && !simul.marcadas[id]) { simul.marcadas[id] = true; simul.res[nota] += 1; }
   const ps = guia && guia.pasos[guia.i];
@@ -3538,6 +3796,70 @@ function vPreguntas() {
     <section class="stack" id="lista-preg">${listaPreguntas()}</section>`;
 }
 
+/* Por tema: las 4 partes y sus 17 temas, con qué tan preparado estás en cada uno. */
+function filaTema(k) {
+  const t = TEMAS[k], d = dominio(k), e = erroresPendientes(k).length, col = colorParte(t.parte);
+  return `<button type="button" data-act="nav" data-k="#tema-${k}"><span class="entre"><b>${esc(t.nombre)}</b><span class="row" style="gap:8px">${e ? `<span class="tag">${ic("pesa", 12)}${e}</span>` : ""}<b class="small num">${pc(d)}%</b></span></span><span class="progreso" style="--c:${col};height:6px"><i style="width:${pc(d)}%"></i></span></button>`;
+}
+function vTemas() {
+  const tot = dominioTotal();
+  const partes = [1, 2, 3, 4].map((n) => {
+    const ks = Object.keys(TEMAS).filter((k) => TEMAS[k].parte === n);
+    return `<section class="card"><div class="row" style="gap:8px"><span class="dot" style="background:${colorParte(n)}"></span><span class="eyebrow">Parte ${n}</span></div><h2>${esc(PARTES[n].nombre)}</h2><div class="mazo">${ks.map(filaTema).join("")}</div></section>`;
+  }).join("");
+  return `<a class="volver" href="#aprender">${ic("izq", 18)}Aprender</a>
+    <section class="hero"><span class="eyebrow">Por tema</span><h1>Preparación: ${pc(tot)}%</h1>
+      <div class="progreso" style="--c:var(--ok)"><i style="width:${pc(tot)}%"></i></div>
+      <p class="muted small">Cuenta lo que ya recuerdas bien de cada tema: tarjetas, cifras, juegos, preguntas y lecciones. Lo que fallas baja el porcentaje hasta que lo superas.</p>
+      <div class="row"><button class="btn primary" type="button" data-act="tema-estudiar" data-k="${temasDebiles(1)[0]}">Estudiar el más débil</button>${S.diag ? "" : '<button class="btn line" type="button" data-act="juego" data-k="diag">Hacer el diagnóstico</button>'}</div></section>
+    ${partes}`;
+}
+function vTema() {
+  const k = temaVista, t = TEMAS[k]; if (!t) return vTemas();
+  const T = POR_TEMA[k], d = dominio(k), errs = erroresPendientes(k), col = colorParte(t.parte);
+  const tj = (tipo, i, nombre, n, sub) => n ? tile("tema-juego", tipo + "|" + k, i, col, nombre, sub || `${n} en este tema`) : "";
+  const diag = S.diag && S.diag.r[k] ? `<span class="small muted num">Diagnóstico: ${S.diag.r[k][0]} de ${S.diag.r[k][1]}</span>` : "";
+  return `<a class="volver" href="#temas">${ic("izq", 18)}Por tema</a>
+    <section class="hero" style="--c:${col}"><span class="eyebrow">Parte ${t.parte} · ${esc(PARTES[t.parte].nombre)}</span><h1>${esc(t.nombre)}</h1>
+      <div class="meta-box"><div class="big-ring">${anillo(d, 64, 7, col)}<b class="num">${pc(d)}%</b></div>
+        <div><b>${errs.length ? `${errs.length} ${errs.length === 1 ? "error" : "errores"} por reforzar` : "Sin errores pendientes"}</b><br>${diag}</div></div>
+      <button class="btn primary big full" type="button" data-act="tema-estudiar" data-k="${k}">${ic("capas", 20)}Estudiar este tema</button>
+      ${errs.length ? `<button class="btn line big full" type="button" data-act="errores-tema" data-k="${k}">${ic("pesa", 20)}Reforzar los errores de este tema</button>` : ""}
+    </section>
+    ${T.lec.length ? `<section class="card"><h3>${T.lec.length === 1 ? "La lección" : "Las lecciones"}</h3>${d < 0.3 && T.lec.some((l) => !(S.lec[l.id] && S.lec[l.id].f)) ? '<p class="small muted">Este tema va bajo 30 %. Lee primero la lección: la dificultad ayuda cuando ya tienes la base.</p>' : ""}<div class="camino-lec">${T.lec.map(uiLecBoton).join("")}</div></section>` : ""}
+    <div class="tiles">
+      ${tile("mazo", k, "capas", col, "Tarjetas", `${T.tar.filter((c) => S.cards[c.id] && S.cards[c.id].b >= 3).length} de ${T.tar.length} sabidas`)}
+      ${tj("cifras", "numero", "Cifras", T.cf.length)}
+      ${tj("vf", "vf", "Verdadero o falso", T.vf.length)}
+      ${tj("co", "completar", "Completa la frase", T.co.length)}
+      ${tj("or", "ordenar", "Ordena", T.or.length)}
+    </div>
+    ${T.pq.length ? `<section class="stack"><h2>Preguntas de este tema</h2>${T.pq.map((q) => bloquePregunta(q, false)).join("")}</section>` : ""}`;
+}
+
+/* Mis errores: todo lo que fallaste, por tema, con lo que respondiste y la respuesta correcta. */
+function vErrores() {
+  const pend = erroresPendientes(), sup = erroresSuperados();
+  const temas = [...new Set(pend.map((d) => d.tema))].sort((a, b) => (TEMAS[a].parte - TEMAS[b].parte) || TEMAS[a].nombre.localeCompare(TEMAS[b].nombre));
+  if (filtroErr && !temas.includes(filtroErr)) filtroErr = "";
+  const fila = (d) => { const e = S.err[d.key];
+    return `<div class="err"><div class="entre"><span class="tag">${esc(d.tipo)}</span><span class="pasitos" title="Días acertado: ${e.ok || 0} de 3"><i class="${e.ok >= 1 ? "ya" : ""}"></i><i class="${e.ok >= 2 ? "ya" : ""}"></i><i class="${e.ok >= 3 ? "ya" : ""}"></i></span></div>
+      <p class="q">${fmt(d.q)}</p><p class="small"><b>Correcta:</b> ${fmt(d.a)}</p>
+      ${e.r ? `<p class="small muted">Respondiste: ${esc(e.r)}</p>` : ""}<span class="small muted num">Fallada ${e.n} ${e.n === 1 ? "vez" : "veces"} · la última el ${esc(fmtCorto(e.f).num)}</span></div>`; };
+  const grupos = temas.filter((k) => !filtroErr || k === filtroErr).map((k) => {
+    const ds = pend.filter((d) => d.tema === k).sort((a, b) => S.err[b.key].n - S.err[a.key].n);
+    return `<section class="card"><div class="entre"><div class="row" style="gap:8px"><span class="dot" style="background:${colorParte(TEMAS[k].parte)}"></span><h3>${esc(TEMAS[k].nombre)}</h3><span class="small muted num">${ds.length}</span></div>
+      <button class="btn ghost" type="button" data-act="errores-tema" data-k="${k}">Reforzar</button></div><div class="errs">${ds.map(fila).join("")}</div></section>`;
+  }).join("");
+  const chips = temas.length > 1 ? `<div class="chips"><button class="chip" type="button" aria-pressed="${!filtroErr}" data-act="filtro-err" data-k="">Todos</button>${temas.map((k) => `<button class="chip" type="button" aria-pressed="${filtroErr === k}" data-act="filtro-err" data-k="${k}">${esc(TEMAS[k].nombre)}</button>`).join("")}</div>` : "";
+  return `<a class="volver" href="#practicar">${ic("izq", 18)}Practicar</a>
+    <section class="hero"><span class="eyebrow">Mis errores</span><h1>${pend.length ? `${pend.length} por reforzar` : "Nada por reforzar"}</h1>
+      <p class="muted small">Todo lo que fallas queda aquí, con lo que respondiste. Vuelve en Reforzar y en tu sesión de hoy. Un error se supera cuando lo respondes bien en tres días distintos.${sup.length ? ` Ya superaste ${sup.length}.` : ""}</p>
+      ${pend.length ? `<button class="btn primary big full" type="button" data-act="juego" data-k="errores">${ic("pesa", 20)}Reforzar mis errores</button>` : `<button class="btn primary big full" type="button" data-act="juego" data-k="diag">${ic("diana", 20)}Hacer el diagnóstico</button>`}</section>
+    ${chips}${grupos}
+    ${sup.length ? `<details class="card mas"><summary>${ic("der", 16)}Superados (${sup.length})</summary><div class="errs">${sup.map((d) => `<div class="err"><span class="tag">${esc(d.tipo)}</span><p class="q">${fmt(d.q)}</p><p class="small"><b>Correcta:</b> ${fmt(d.a)}</p></div>`).join("")}</div></details>` : ""}`;
+}
+
 /* Plan */
 function vPlan() {
   let html = "", sem = 0;
@@ -3572,12 +3894,11 @@ function vYo() {
     const a = Math.round((100 * s) / cs.length), b = Math.round((100 * v) / cs.length);
     return `<div class="medidor"><span class="small">${esc(t.nombre)}</span><div class="barra"><i style="width:100%;background:linear-gradient(90deg, ${col} ${a}%, color-mix(in srgb, ${col} 40%, var(--surface-2)) ${a}% ${b}%, transparent ${b}%)"></i></div><span class="small muted num">${s}/${cs.length}</span></div>`;
   }).join("");
-  const dif = cardsDebiles().sort((x, y) => (S.cards[x.id].b - S.cards[y.id].b) || (S.cards[y.id].n - S.cards[x.id].n)).slice(0, 5);
-  const pDif = PREGUNTAS.filter((q) => S.preg[q.id] && (S.preg[q.id].nota === "trabe" || S.preg[q.id].nota === "medias")).slice(0, 5);
-  const cuesta = dif.length || pDif.length ? `${dif.length ? `<b>Tarjetas</b><ul class="lista">${dif.map((c) => `<li>${fmt(c.p)}</li>`).join("")}</ul>` : ""}
-      ${pDif.length ? `<b>Preguntas</b><ul class="lista">${pDif.map((q) => `<li><a href="#pregunta-${q.id}">${fmt(q.q)}</a></li>`).join("")}</ul>` : ""}
-      <button class="btn primary" type="button" data-act="atajo" data-k="reforzar">${ic("pesa", 18)}Reforzar ahora</button>`
-    : "<p class=\"muted\">Todavía nada. Lo que no salga aparecerá aquí.</p>";
+  const nPend = erroresPendientes().length, nSup = erroresSuperados().length;
+  const cuesta = nPend || nSup ? `<p>${nPend} ${nPend === 1 ? "error" : "errores"} por reforzar${nSup ? ` · ${nSup} superados` : ""}.</p>
+      <div class="row">${nPend ? `<button class="btn primary" type="button" data-act="juego" data-k="errores">${ic("pesa", 18)}Reforzar ahora</button>` : ""}<a class="btn line" href="#errores">Ver mis errores</a></div>`
+    : "<p class=\"muted\">Todavía nada. Lo que falles aparecerá aquí.</p>";
+  const porTema = Object.keys(TEMAS).sort((a, b) => dominio(a) - dominio(b)).map(filaTema).join("");
   const ultima = S.copia ? `Tu última copia es del ${fmtLargo(iso(new Date(S.copia)))}.` : "Aún no guardas una copia.";
   const puedePersistir = !!(navigator.storage && navigator.storage.persist) && persistente !== true;
   const sync = nube.estado === "offline" ? "Sin internet: tu avance está aquí y se sube cuando vuelva la conexión." : nube.estado === "error" ? "El servidor no responde. Tu avance está aquí y se vuelve a intentar solo." : `Tu avance se guarda solo en el servidor y aparece en todos tus dispositivos${nube.ultima ? `. Última vez: ${horaDe(nube.ultima)}` : ""}.`;
@@ -3605,8 +3926,9 @@ function vYo() {
       ${tile("nav", "#plan", "calendario", "var(--p1)", "El plan", `${hechos} de ${PLAN.length - 2} días hechos`)}
       ${tile("nav", "#metodo", "foco", "var(--p2)", "Cómo estudiar", "El método, las frases y el día del examen")}
     </div>
-    <section class="card"><h2>Lo que más cuesta</h2>${cuesta}</section>
-    <section class="card"><h2>Tarjetas por tema</h2><p class="small muted">La parte fuerte son las sabidas y la suave, las vistas.</p><div class="medidores">${medidores}</div></section>
+    <section class="card"><h2>Mis errores</h2>${cuesta}</section>
+    <section class="card"><h2>Preparación por tema: ${pc(dominioTotal())}%</h2><p class="small muted">De lo más débil a lo más fuerte. Toca un tema para estudiarlo.</p><div class="mazo">${porTema}</div></section>
+    <details class="card mas"><summary>${ic("der", 16)}Tarjetas por tema</summary><p class="small muted">La parte fuerte son las sabidas y la suave, las vistas.</p><div class="medidores">${medidores}</div></details>
     <section class="card"><h2>Ajustes</h2><div class="ajustes">${ajustes}</div></section>
     <section class="card"><div class="row">${ic("nube", 22)}<h2>Guardado</h2></div><p>${sync}</p>
       <div class="row"><button class="btn" type="button" data-act="sincronizar">Guardar ahora</button></div>
@@ -3630,16 +3952,6 @@ function vYo() {
 
 /* Cómo estudiar */
 function vMetodo() {
-  const reglas = [
-    ["Un primer paso pequeño", "Empieza siempre igual: di la frase de Relevo en voz alta. Empezar es lo que más cuesta, y un paso concreto lo vuelve fácil. Es el criterio 2 de tu propio proyecto."],
-    ["Una señal en un lugar", "Cada parte del proyecto vive en un lugar de tu casa. Al recorrerla en la mente, la historia sale en orden. Es la memoria prospectiva: un lugar trae de vuelta lo que dejaste ahí."],
-    ["Recordar antes de mirar", "Cada tarjeta y cada pregunta se responden en voz alta antes de ver la respuesta. El esfuerzo de recordar es lo que fija el recuerdo, aunque te equivoques."],
-    ["Volver a lo que cuesta", "Lo que no supiste vuelve hoy o mañana; lo que supiste, en unos días. Todo vuelve al menos una vez antes del 12 de diciembre."],
-    ["Mezclar formas", "Lee una lección, después juega verdadero o falso, completa frases y ordena. Ver lo mismo de formas distintas lo fija mejor que releer."],
-    ["Decirlo como en el examen", "En voz alta, con cronómetro y con la fórmula: respuesta, dato y límite. Grábate y escúchate."],
-    ["Sin culpa", "La racha y los puntos son un juego, no una obligación. Si un día no puedes, sigue al siguiente: el plan se acomoda."],
-    ["Dormir", "Lo que repasas antes de dormir se fija mejor. Termina cada día recorriendo la casa."],
-  ];
   const mnemos = [
     ["Tres causas", "Te ACOmodas en el sofá: Atención ocupada, Continuidad sin final, Ocio juzgado."],
     ["Tres ámbitos", "Sofá, imán y nudo en el dedo: el ocio, la atención y la memoria."],
@@ -3659,10 +3971,13 @@ function vMetodo() {
       <li><b>¿Quieres entender?</b> Aprender: la memoria en lecciones cortas, con una comprobación al final.</li>
       <li><b>¿Quieres jugar?</b> Practicar: verdadero o falso, completar, ordenar, parejas y relámpago.</li>
       <li><b>¿Te costó algo?</b> Reforzar junta solo lo que fallaste.</li>
+      <li><b>¿Te costó algo?</b> Mis errores guarda todo lo que fallas, por tema, y Reforzar lo trae de vuelta.</li>
+      <li><b>¿No sabes por dónde partir?</b> Diagnóstico: dos preguntas de cada tema y ves cuál está más débil.</li>
       <li><b>¿Examen cerca?</b> Preguntas: simulacros con cronómetro y la fórmula R, D y L.</li></ol></section>
-    <section class="card"><h2>Cómo estudiar</h2>
-      <p>Este método usa las mismas ideas que Relevo. Si en el examen te preguntan cómo te preparaste, también es una buena respuesta.</p>
-      <ul class="lista">${reglas.map(([t, x]) => `<li><b>${esc(t)}.</b> ${esc(x)}</li>`).join("")}</ul></section>
+    <section class="card"><h2>Tu plan hasta el examen</h2><ol class="lista">${PLAN_FINAL.map(([t, x]) => `<li><b>${esc(t)}.</b> ${esc(x)}</li>`).join("")}</ol></section>
+    <section class="card"><h2>Lo que dice la investigación</h2>
+      <p class="muted small">Cómo aprender mucho en pocos días y que no se borre con los nervios. Cada idea dice qué encontró el estudio y cómo la usa esta app. Este método usa las mismas ideas que Relevo: si en el examen te preguntan cómo te preparaste, también es una buena respuesta.</p>
+      <div class="investiga">${INVESTIGA.map((x) => `<div><b>${esc(x.t)}</b><p class="small">${esc(x.dice)}</p><p class="small"><b>Aquí:</b> ${esc(x.app)}</p><span class="small muted">${esc(x.cita)}</span></div>`).join("")}</div></section>
     <section class="card"><h3>Relevo en tres tamaños</h3><p class="muted small">Aprende primero la frase corta. Cuando salga sola, pasa a la de tres frases. Al final, la casa completa.</p>
       ${bloqueFrase("una", "Una frase")}${bloqueFrase("tres", "Tres frases")}
       <p><b>La casa completa, unos 3 minutos:</b> la frase de 20 segundos de cada lugar, de la puerta a la ventana. <a href="#casa">Ir a la casa</a>.</p></section>
@@ -3672,7 +3987,8 @@ function vMetodo() {
     <section class="card"><h3>Cómo responder a la comisión</h3>
       <div class="rdl"><div><b>R</b><p><strong>Respuesta:</strong> una frase directa.</p></div><div><b>D</b><p><strong>Dato:</strong> una cifra, un caso o el capítulo.</p></div><div><b>L</b><p><strong>Límite o lo que sigue:</strong> qué no puedes afirmar y cómo lo probarías.</p></div></div>
       <p class="hint"><b>Ejemplo.</b> ¿Por qué un objeto y no una notificación? R: Porque la notificación llega a la misma pantalla que tiene tu atención, y el objeto suena fuera de ella, donde empieza la actividad. D: Con el teléfono, el aviso se notó tarde o no se notó en 10 de 21 respuestas. L: Pero el orden de las etapas no permite decir cuál ayuda más; eso lo compararía el protocolo de 21 días.</p></section>
-    <section class="card"><h3>El día del examen</h3><ul class="lista"><li>Antes de entrar: respira lento tres veces, di la frase de Relevo y recorre la casa en un minuto.</li><li>Escucha la pregunta entera. Si no la entendiste, pide que la repitan.</li><li>Responde corto: respuesta, dato y límite. Callar después de responder está bien.</li><li>Si te quedas en blanco, usa una frase puente y vuelve a la puerta de tu casa.</li></ul></section>`;
+    <section class="card"><h3>El día del examen</h3><ul class="lista"><li>Antes de salir: escribe unos minutos lo que te preocupa del examen.</li><li>Antes de entrar: respira lento tres veces, di la frase de Relevo y recorre la casa en un minuto.</li><li>Si el corazón se acelera, no tienes que calmarlo: es tu cuerpo preparándose para rendir.</li><li>Escucha la pregunta entera. Si no la entendiste, pide que la repitan.</li><li>Responde corto: respuesta, dato y límite. Callar después de responder está bien.</li><li>Si te quedas en blanco, usa una frase puente y vuelve a la puerta de tu casa.</li></ul></section>
+    <details class="card mas"><summary>${ic("der", 16)}Referencias (APA 7)</summary><ul class="refs">${REFERENCIAS.map((r) => `<li>${fmt(r)}</li>`).join("")}</ul></details>`;
 }
 
 /* ------------------------------------------------------------------ Eventos */
@@ -3683,6 +3999,7 @@ function mostrarVista(desdeHash) {
   else if (h.startsWith("pregunta-")) { v = "preguntas"; ancla = h; }
   else if (h === "tarjetas") v = "practicar";
   else if (h === "avance") v = "yo";
+  else if (h.startsWith("tema-")) { v = "tema"; temaVista = h.slice(5); if (!TEMAS[temaVista]) v = "temas"; }
   if (!VISTAS.includes(v)) v = "hoy";
   if (v === "preguntas" && ancla) { filtroQuien = "todas"; soloTuyas = false; busca = ""; }
   if (enFoco() && desdeHash) limpiarActividad();
@@ -3723,8 +4040,14 @@ document.addEventListener("click", async (ev) => {
   else if (act === "cifra") responderCifra(Number(k));
   else if (act === "cifra-sig") siguienteCifra();
   else if (act === "cifra-salir") { quiz = null; render(); }
-  else if (act === "juego") { if (!empezarJuego(k)) aviso(k === "refuerzo" ? "No hay nada fallado todavía." : "No hay preguntas para este juego."); render(); arriba(); }
+  else if (act === "juego") { if (!empezarJuego(k)) aviso(k === "refuerzo" || k === "errores" ? "No tienes errores por reforzar." : "No hay preguntas para este juego."); render(); arriba(); }
   else if (act === "jv") responderJuego(k);
+  else if (act === "jver") { const it = juego && juego.cola[juego.i]; if (it) { it.ver = true; render(); } }
+  else if (act === "otra") { const t = juego.tipo === "leccion" ? "mix" : juego.tipo, op = t === "mix" ? {} : Object.assign({}, juego.op, { guia: false, dentro: false }); if (!empezarJuego(t, op)) { limpiarActividad(); aviso(t === "errores" ? "No te quedan errores por reforzar. ¡Bien!" : "No hay más por ahora."); } render(); arriba(); }
+  else if (act === "tema-estudiar") { if (!empezarJuego("tema", { tema: k })) aviso("Este tema no tiene preguntas para jugar."); render(); arriba(); }
+  else if (act === "tema-juego") { const [t, tema] = k.split("|"); if (!empezarJuego(t, { tema })) aviso("No hay más por ahora."); render(); arriba(); }
+  else if (act === "errores-tema") { atajoReforzar(k); arriba(); }
+  else if (act === "filtro-err") { filtroErr = k; render(); }
   else if (act === "jo") responderJuego(Number(k));
   else if (act === "jsig") siguienteJuego();
   else if (act === "orden") tocarOrden(Number(k));
@@ -3785,6 +4108,11 @@ document.addEventListener("keydown", (ev) => {
   if (juego && !juego.fin) {
     const it = juego.cola[juego.i];
     if (juego.resp === null && it) {
+      if (it.k === "tar" || it.k === "pq") {
+        if (!it.ver && (key === " " || key === "enter")) { ev.preventDefault(); it.ver = true; render(); return; }
+        if (it.ver && ["1", "2", "3"].includes(key)) { ev.preventDefault(); responderJuego({ 1: "no", 2: "medias", 3: "si" }[key]); return; }
+        return;
+      }
       if (it.k === "vf" && (key === "v" || key === "f" || key === "1" || key === "2")) { ev.preventDefault(); responderJuego(key === "v" || key === "1" ? "v" : "f"); return; }
       if (it.ops && ["1", "2", "3", "4"].includes(key)) { ev.preventDefault(); responderJuego(Number(key) - 1); return; }
     } else if (key === "enter" && !juego.limite) { ev.preventDefault(); siguienteJuego(); return; }
