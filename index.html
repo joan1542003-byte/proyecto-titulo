@@ -390,6 +390,55 @@ details.preg[open] > summary { border-bottom: 1px solid var(--line) }
 .investiga p { margin: 0 }
 .refs { padding-left: 0; list-style: none; display: grid; gap: 8px; font-size: .86rem; color: var(--muted) }
 .refs li { padding-left: 1.6em; text-indent: -1.6em; overflow-wrap: anywhere }
+
+/* ---------- Aprender haciendo (7 de diciembre): escribir o decir, y comparar */
+.escribe { display: grid; gap: 10px }
+.escribe textarea, .escribe-linea { font: inherit; font-size: 1.02rem; line-height: 1.5; width: 100%; min-height: 0; border-radius: 16px; border: 0;
+  box-shadow: inset 0 0 0 1.5px var(--line); background: var(--surface-2); color: var(--ink); padding: 12px 14px; word-break: normal; resize: vertical;
+  transition: box-shadow .16s var(--ease), background-color .16s var(--ease) }
+.escribe textarea:focus, .escribe-linea:focus { outline: none; box-shadow: inset 0 0 0 2px var(--ink); background: var(--surface) }
+.escribe-linea { min-height: 52px; font-size: 1.1rem }
+.escribe .row { gap: 8px }
+.escribe .row .btn.primary { flex: 1 }
+.revision { display: grid; gap: 12px; animation: entra .25s var(--ease) both }
+.revision .tuya { border-radius: 16px; padding: 12px 14px; background: var(--surface-2); display: grid; gap: 4px }
+.revision .tuya p { margin: 0; white-space: pre-line; font-size: .98rem; line-height: 1.5 }
+.ideas { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px }
+.ideas li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; padding: 10px 12px; border-radius: 14px; line-height: 1.4 }
+.ideas .marca { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: .78rem; font-weight: 750 }
+.ideas .marca svg { width: 14px; height: 14px }
+.ideas li.si { background: color-mix(in srgb, var(--ok) 13%, var(--surface)) }
+.ideas li.si .marca { background: var(--ok); color: var(--surface) }
+.ideas li.no { background: color-mix(in srgb, var(--mid) 12%, var(--surface)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--mid) 45%, transparent) }
+.ideas li.no .marca { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--mid) 70%, transparent); color: var(--mid) }
+.ideas li.neutro { background: var(--surface-2) }
+.ideas li.neutro .marca { box-shadow: inset 0 0 0 2px var(--line) }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.a.marcado { border-top: 0; padding-top: 0 }
+mark.si { background: color-mix(in srgb, var(--ok) 22%, transparent); color: inherit; border-radius: 5px; padding: 0 2px }
+mark.no { background: transparent; color: inherit; font-weight: 700; text-decoration: underline 2px color-mix(in srgb, var(--mid) 80%, transparent); text-underline-offset: 3px }
+.notas .btn.sugerida { box-shadow: inset 0 0 0 2.5px var(--ink) }
+.chip.sugerida { box-shadow: inset 0 0 0 2px var(--ink); font-weight: 700 }
+.hueco.corregido { color: var(--ink); border-color: var(--bad); border-bottom-style: dashed }
+.card .pd { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; border-radius: 16px; padding: 12px 14px; background: color-mix(in srgb, var(--c) 30%, var(--surface)); font-weight: 560 }
+.rdl.mini { gap: 4px } .rdl.mini > div { align-items: center } .rdl.mini p { margin: 0; font-size: .9rem; color: var(--muted) } .rdl.mini b { width: 1.7em; height: 1.7em; font-size: .78rem }
+/* Lecciones: tápala y dila */
+.leer { display: grid; gap: 16px; border-radius: 14px; transition: filter .2s var(--ease), opacity .2s var(--ease) }
+.leer.tapado { filter: blur(7px); opacity: .55; cursor: pointer; user-select: none }
+.btn.tapar { justify-self: center; color: var(--muted) }
+.btn.tapar[aria-pressed="true"] { color: var(--ink) }
+/* Cifras: las opciones veladas hasta decir la cifra */
+.velo { position: relative; display: grid }
+.velo > div { filter: blur(6px); opacity: .5; pointer-events: none; user-select: none }
+.velo > .btn { position: absolute; inset: 0; margin: auto; width: fit-content; height: fit-content; box-shadow: 0 8px 28px rgba(0,0,0,.18) }
+/* Practicar por secciones */
+.seccion { display: grid; gap: 2px; margin-top: 10px; padding-inline: 4px }
+.seccion h2 { font-size: 1.2rem }
+.seccion p { margin: 0 }
+.tiles.chicos .tile { min-height: 104px; padding: 14px }
+.tiles.chicos .tile .ico { width: 34px; height: 34px; border-radius: 11px }
+.tiles.chicos .tile b { font-size: .95rem }
+.investiga .nuevo { font-size: .72rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; color: var(--ok) }
 </style>
 </head>
 <body>
@@ -2274,6 +2323,11 @@ for (const q of PREGUNTAS) q.tema = TEMA_PREG[q.id] || "comision";
    Referencias verificadas en Crossref y PubMed. Ver 52_repaso-relevo-sitio/README.md. */
 const INVESTIGA = [
   { t: "Recordar, no releer", dice: "A la semana, quien se puso a prueba tres veces recordó el 61 % de un texto y quien lo leyó cuatro veces, el 40 %. Releer da una falsa sensación de saber.", app: "Todo aquí es responder antes de mirar: tarjetas, juegos y preguntas.", cita: "Roediger y Karpicke (2006); Dunlosky et al. (2013)" },
+  { t: "Escribir la respuesta, no elegirla", dice: "Con corrección, responder escribiendo rindió más tres días después que elegir entre opciones o releer. En un metaanálisis, recordar sin opciones dio más beneficio que reconocer la respuesta.", app: "Completar se responde escribiendo y las cifras se dicen antes de ver las opciones. Elegir entre opciones queda para entrar en calor.", cita: "Kang et al. (2007); Rowland (2014)" },
+  { t: "Lo que generas lo recuerdas mejor", dice: "En cinco experimentos, las palabras que las personas generaron se recordaron mejor que las mismas palabras leídas.", app: "Tarjetas y preguntas traen una caja para escribir o dictar tu respuesta antes de verla. La app marca qué ideas clave dijiste. El dictado usa el reconocimiento de voz del navegador.", cita: "Slamecka y Graf (1978)" },
+  { t: "Leer, decir y revisar", dice: "Leer, decirlo en voz alta sin mirar y revisar mejoró el recuerdo inmediato y a la semana frente a releer y tomar apuntes, con menos tiempo que los apuntes.", app: "En cada pantalla de una lección, Tápala y dila. Al final dices los puntos sin mirar y ves cuáles faltaron.", cita: "McDaniel et al. (2009)" },
+  { t: "Explicar con tus palabras", dice: "Pedir que uno se explique lo que estudia mejoró el aprendizaje en 69 comparaciones (g = 0,55). Explicar en voz alta produjo más elaboración y mejor transferencia que hacerlo por escrito. Explicar un tema en video a un compañero imaginario superó a releer una semana después.", app: "Explícalo te pide contar una lección a alguien que no conoce tu proyecto. Es lo más parecido al examen.", cita: "Bisra et al. (2018); Lachner et al. (2018); Fiorella y Kuhlmann (2020)" },
+  { t: "Recordar rinde más que esquematizar", dice: "Practicar el recuerdo produjo más aprendizaje que estudiar haciendo mapas conceptuales, también en preguntas de inferencia.", app: "Por eso la app no te pide resúmenes ni esquemas: te pide reconstruir lo que sabes.", cita: "Karpicke y Blunt (2011)" },
   { t: "Lo que más protege de los nervios", dice: "Bajo estrés, quienes estudiaron releyendo recordaron menos. Quienes estudiaron respondiendo de memoria rindieron igual que sin estrés.", app: "Los simulacros y las preguntas con cronómetro entrenan justo eso.", cita: "Smith et al. (2016)" },
   { t: "Espaciar cada 1 a 3 días", dice: "El mejor intervalo entre repasos depende de cuánto falta para la prueba. Con una semana de plazo, ronda entre el 20 y el 40 % de ese plazo.", app: "Con 8 días, lo que sabes vuelve en unos días y lo que fallas, mañana. La app lo programa sola y todo vuelve antes del sábado 12.", cita: "Cepeda et al. (2008)" },
   { t: "Acertar en días distintos", dice: "Practicar hasta acertar y volver a hacerlo en sesiones espaciadas tuvo un efecto fuerte en el recuerdo meses después, con poco tiempo extra. Recomiendan 3 aciertos al aprender y 3 sesiones de repaso.", app: "Lo que fallas vuelve en la misma ronda hasta que sale bien. Queda en Mis errores hasta que lo aciertas en tres días distintos.", cita: "Rawson y Dunlosky (2011)" },
@@ -2287,27 +2341,35 @@ const INVESTIGA = [
   { t: "Los nervios a tu favor", dice: "A quienes se les dijo que la activación ayuda a rendir les fue mejor en un examen real, aunque el estudio fue pequeño. Escribir las preocupaciones antes de un examen mejoró las notas en un estudio, pero una réplica no lo confirmó.", app: "El día del examen, escribe unos minutos lo que te preocupa. Si el corazón se acelera, piensa que tu cuerpo se prepara para rendir.", cita: "Jamieson et al. (2010); Ramirez y Beilock (2011); Myers et al. (2021)" },
 ];
 const REFERENCIAS = [
+  "Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F. y Winne, P. H. (2018). Inducing self-explanation: A meta-analysis. *Educational Psychology Review*, *30*(3), 703–725. https://doi.org/10.1007/s10648-018-9434-x",
   "Bjork, E. L. y Bjork, R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. En M. A. Gernsbacher, R. W. Pew, L. M. Hough y J. R. Pomerantz (Eds.), *Psychology and the real world: Essays illustrating fundamental contributions to society* (pp. 56–64). Worth Publishers.",
   "Brunmair, M. y Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. *Psychological Bulletin*, *145*(11), 1029–1052. https://doi.org/10.1037/bul0000209",
   "Butler, A. C. y Roediger, H. L., III (2008). Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing. *Memory & Cognition*, *36*(3), 604–616. https://doi.org/10.3758/MC.36.3.604",
   "Cepeda, N. J., Vul, E., Rohrer, D., Wixted, J. T. y Pashler, H. (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. *Psychological Science*, *19*(11), 1095–1102. https://doi.org/10.1111/j.1467-9280.2008.02209.x",
   "Diekelmann, S. y Born, J. (2010). The memory function of sleep. *Nature Reviews Neuroscience*, *11*(2), 114–126. https://doi.org/10.1038/nrn2762",
   "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. y Willingham, D. T. (2013). Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest*, *14*(1), 4–58. https://doi.org/10.1177/1529100612453266",
+  "Fiorella, L. y Kuhlmann, S. (2020). Creating drawings enhances learning by teaching. *Journal of Educational Psychology*, *112*(4), 811–822. https://doi.org/10.1037/edu0000392",
   "Jamieson, J. P., Mendes, W. B., Blackstock, E. y Schmader, T. (2010). Turning the knots in your stomach into bows: Reappraising arousal improves performance on the GRE. *Journal of Experimental Social Psychology*, *46*(1), 208–212. https://doi.org/10.1016/j.jesp.2009.08.015",
+  "Kang, S. H. K., McDermott, K. B. y Roediger, H. L., III (2007). Test format and corrective feedback modify the effect of testing on long-term retention. *European Journal of Cognitive Psychology*, *19*(4–5), 528–558. https://doi.org/10.1080/09541440601056620",
+  "Karpicke, J. D. y Blunt, J. R. (2011). Retrieval practice produces more learning than elaborative studying with concept mapping. *Science*, *331*(6018), 772–775. https://doi.org/10.1126/science.1199327",
+  "Lachner, A., Ly, K.-T. y Nückles, M. (2018). Providing written or oral explanations? Differential effects of the modality of explaining on students’ conceptual learning and transfer. *The Journal of Experimental Education*, *86*(3), 344–361. https://doi.org/10.1080/00220973.2017.1363691",
   "MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, *36*(3), 671–685. https://doi.org/10.1037/a0018785",
+  "McDaniel, M. A., Howard, D. C. y Einstein, G. O. (2009). The read-recite-review study strategy: Effective and portable. *Psychological Science*, *20*(4), 516–522. https://doi.org/10.1111/j.1467-9280.2009.02325.x",
   "Metcalfe, J. (2017). Learning from errors. *Annual Review of Psychology*, *68*, 465–489. https://doi.org/10.1146/annurev-psych-010416-044022",
   "Myers, S. J., Davis, S. D. y Chan, J. C. K. (2021). Does expressive writing or an instructional intervention reduce the impacts of test anxiety in a college classroom? *Cognitive Research: Principles and Implications*, *6*(1), Artículo 44. https://doi.org/10.1186/s41235-021-00309-x",
   "Ramirez, G. y Beilock, S. L. (2011). Writing about testing worries boosts exam performance in the classroom. *Science*, *331*(6014), 211–213. https://doi.org/10.1126/science.1199427",
   "Rawson, K. A. y Dunlosky, J. (2011). Optimizing schedules of retrieval practice for durable and efficient learning: How much is enough? *Journal of Experimental Psychology: General*, *140*(3), 283–302. https://doi.org/10.1037/a0023956",
   "Richland, L. E., Kornell, N. y Kao, L. S. (2009). The pretesting effect: Do unsuccessful retrieval attempts enhance learning? *Journal of Experimental Psychology: Applied*, *15*(3), 243–257. https://doi.org/10.1037/a0016496",
   "Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, *17*(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+  "Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. *Psychological Bulletin*, *140*(6), 1432–1463. https://doi.org/10.1037/a0037559",
+  "Slamecka, N. J. y Graf, P. (1978). The generation effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Human Learning and Memory*, *4*(6), 592–604. https://doi.org/10.1037/0278-7393.4.6.592",
   "Smith, A. M., Floerke, V. A. y Thomas, A. K. (2016). Retrieval practice protects memory against acute stress. *Science*, *354*(6315), 1046–1048. https://doi.org/10.1126/science.aah5067",
   "Wagner, I. C., Konrad, B. N., Schuster, P., Weisig, S., Repantis, D., Ohla, K., Kühn, S., Fernández, G., Steiger, A., Lamm, C., Czisch, M. y Dresler, M. (2021). Durable memories and efficient neural coding through mnemonic training using the method of loci. *Science Advances*, *7*(10), Artículo eabc7606. https://doi.org/10.1126/sciadv.abc7606",
 ];
 const PLAN_FINAL = [
   ["Hoy o mañana, el diagnóstico", "Dos preguntas por tema. Te dice por dónde partir y guarda lo que falles."],
-  ["Cada día, la sesión de hoy", "Elige 1 hora. Parte con tus errores y sigue con una lección, tarjetas, cifras, práctica mezclada y preguntas."],
-  ["Las 15 lecciones antes del viernes 11", "Dos o tres por día. Antes de leer, intenta responder la pregunta del inicio, aunque no la sepas."],
+  ["Cada día, la sesión de hoy", "Elige 1 hora. Parte con tus errores y sigue con una lección, tarjetas, cifras, Explícalo, práctica mezclada y preguntas. Escribe o di cada respuesta antes de mirar."],
+  ["Las 15 lecciones antes del viernes 11", "Dos o tres por día. Antes de leer, intenta responder la pregunta del inicio. En cada pantalla, tápala y dila. Al final, di los puntos sin mirar."],
   ["Tus errores, todos los días", "Reforzar al final del día, de 5 a 10 minutos. Un error se supera al acertarlo en tres días distintos."],
   ["Simulacros en voz alta el jueves 10 y el sábado 12", "Con cronómetro y, si puedes, frente a alguien. Responder de memoria bajo presión es lo que te protege de los nervios."],
   ["El domingo 13, liviano", "Nada nuevo. Recorre la casa dos veces y duerme temprano."],
@@ -2328,7 +2390,7 @@ let S = base();
 const esObj = (x) => !!x && typeof x === "object" && !Array.isArray(x);
 const esFecha = (x) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x);
 const IDS = { cards: new Set(TARJETAS.map((c) => c.id)), cifras: new Set(CIFRAS.map((c) => c.id)), preg: new Set(PREGUNTAS.map((q) => q.id)), vf: new Set(VF.map((x) => x.id)), co: new Set(COMPLETAR.map((x) => x.id)), or: new Set(ORDENAR.map((x) => x.id)), lec: new Set(LECCIONES.map((x) => x.id)) };
-const ERR_IDS = { tar: IDS.cards, cf: IDS.cifras, vf: IDS.vf, co: IDS.co, id: IDS.preg, or: IDS.or, pq: IDS.preg };
+const ERR_IDS = { tar: IDS.cards, cf: IDS.cifras, vf: IDS.vf, co: IDS.co, id: IDS.preg, or: IDS.or, pq: IDS.preg, rc: IDS.lec };
 const entero = (x, min, max) => Math.max(min, Math.min(max, parseInt(x, 10) || 0));
 
 /* Revisa todo lo que se lee (del navegador, de una copia o de un código) y descarta lo que no calce. */
@@ -2815,10 +2877,12 @@ function planearSesion(p, min) {
   const nErr = erroresPendientes().length;
   if (nErr) pasos.push({ tipo: "errores", n: min <= 5 ? 5 : min <= 15 ? 8 : min < 60 ? 12 : 15 });
   if (min >= 30 && lecSiguiente()) pasos.push({ tipo: "leccion" });
-  const maxT = min <= 5 ? (nErr ? 4 : 8) : min <= 15 ? 12 : min < 60 ? 20 : 35;
+  const maxT = min <= 5 ? (nErr ? 4 : 8) : min <= 15 ? 10 : min < 60 ? 18 : 30;
   if (p.debiles && min >= 15) pasos.push({ tipo: "debiles", max: maxT });
   pasos.push({ tipo: "tarjetas", max: p.debiles && min >= 15 ? 10 : maxT });
   pasos.push({ tipo: "cifras", n: min <= 5 ? 3 : min <= 15 ? 5 : min < 60 ? 8 : 12 });
+  // Explicar con tus palabras, sin mirar: aprender haciendo (Bisra et al., 2018; Lachner et al., 2018).
+  if (min >= 15) pasos.push({ tipo: "explica", n: min >= 60 ? 2 : 1 });
   // Práctica mezclada de varios temas: intercalar ayuda a distinguir una idea de otra.
   if (min >= 30) pasos.push({ tipo: "mezcla", n: min >= 60 ? 12 : 8, temas: p.temas.length ? p.temas : temasDebiles(3) });
   let preg = p.preg.slice();
@@ -2845,6 +2909,7 @@ function nombrePaso(ps) {
     case "puentes": return { t: "Si te quedas en blanco", d: "Las frases puente." };
     case "errores": { const n = Math.min(ps.n, erroresPendientes().length); return { t: "Tus errores", d: n ? `${n} que fallaste antes. Vuelven hasta que salgan bien en tres días.` : "No quedan: se salta." }; }
     case "leccion": { const l = (lector && lecDe(lector.id)) || lecSiguiente(); return l ? { t: `Lección ${l.cap}: ${l.titulo}`, d: "Léela y comprueba lo que aprendiste." } : { t: "Lección", d: "Ya hiciste todas: se salta." }; }
+    case "explica": return { t: "Explícalo", d: ps.n === 1 ? "Cuenta una lección con tus palabras, sin mirar, y compárala." : `Cuenta ${ps.n} lecciones con tus palabras, sin mirar, y compáralas.` };
     case "mezcla": return { t: "Práctica mezclada", d: "Tarjetas, juegos y una pregunta de " + ps.temas.map((t) => TEMAS[t].nombre.toLowerCase()).join(", ") + "." };
     case "cierre": return { t: "Cierre", d: "Lo que hiciste y el repaso antes de dormir." };
   }
@@ -2866,8 +2931,8 @@ function prepararPaso() {
       if (sesion.cola.length) return; sesion = null; guia.i += 1; continue;
     }
     if (ps.tipo === "cifras") { empezarQuiz({ n: ps.n, guia: true }); if (quiz.cola.length) return; quiz = null; guia.i += 1; continue; }
-    if (ps.tipo === "errores" || ps.tipo === "mezcla") {
-      const ok = ps.tipo === "errores" ? empezarJuego("errores", { guia: true, dentro: true, n: ps.n }) : empezarJuego("tema", { guia: true, dentro: true, n: ps.n, temas: ps.temas, titulo: "Práctica mezclada" });
+    if (ps.tipo === "errores" || ps.tipo === "mezcla" || ps.tipo === "explica") {
+      const ok = ps.tipo === "errores" ? empezarJuego("errores", { guia: true, dentro: true, n: ps.n }) : ps.tipo === "explica" ? empezarJuego("explica", { guia: true, dentro: true, n: ps.n }) : empezarJuego("tema", { guia: true, dentro: true, n: ps.n, temas: ps.temas, titulo: "Práctica mezclada" });
       if (ok) return; guia.i += 1; continue;
     }
     if (ps.tipo === "leccion") { const l = lecSiguiente(); if (!l) { guia.i += 1; continue; } iniciarLector(l.id, true); return; }
@@ -2949,6 +3014,10 @@ const LU = {
   foco: '<circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/>',
   ajustes: '<path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>',
   nube: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
+  habla: '<path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/>',
+  lapiz: '<path d="M13 21h8"/><path d="m15 5 4 4"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/>',
+  presenta: '<path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/>',
+  tapa: '<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/>',
   pista: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
 };
 const ic = (n, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LU[n] || ""}</svg>`;
@@ -3019,6 +3088,130 @@ function elegir(lista, k, n, op = {}) {
 const pendientesDe = (lista, k) => { const h = hoy(); return lista.filter((x) => !S[k][x.id] || S[k][x.id].d <= h).length; };
 const falladasDe = (lista, k) => lista.filter((x) => S[k][x.id] && S[k][x.id].l === "no").length;
 
+/* ------------------------------------------------------------------ Aprender haciendo: escribir o decir la respuesta y compararla
+   Producir la respuesta rinde más que reconocerla entre opciones (Kang et al., 2007; Rowland, 2014). La app compara lo
+   que escribes o dictas con las ideas clave y te muestra cuáles dijiste y cuáles faltaron. La nota la confirmas tú:
+   la comparación es por palabras y puede equivocarse con sinónimos. */
+const VACIAS = new Set(("para pero como cuando donde desde hasta entre sobre segun sino aunque porque pues tambien solo mas menos muy " +
+  "este esta esto estos estas ese esos esas aquel cada todo toda todos todas otro otra otros otras mismo misma algo nada cual cuales " +
+  "quien quienes hace hacer tiene tener sido sera estan estaba fueron fuera eran haber habia puede pueden debe deben cosa cosas veces " +
+  "aqui alli luego ahora siempre nunca tanto tanta ella ellas ellos usted nosotros sobre segun dentro fuera hacia mientras").split(" "));
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\*/g, "");
+const raiz = (w) => (/^\d/.test(w) ? w.replace(/\./g, ",") : w.slice(0, w.length > 7 ? 6 : 5));
+const esClave = (w) => /^\d/.test(w) || (w.length >= 4 && !VACIAS.has(w));
+function palabrasClave(s) {
+  const out = [], vistos = new Set();
+  for (const m of norm(s).matchAll(/\d+(?:[.,]\d+)?|[a-z]+/g)) {
+    if (!esClave(m[0])) continue;
+    const r = raiz(m[0]); if (!vistos.has(r)) { vistos.add(r); out.push(r); }
+  }
+  return out;
+}
+/* Cada idea clave cuenta como dicha si aparece al menos la mitad de sus palabras importantes (o 2 de 5). */
+function cobertura(texto, ideas) {
+  const dichas = new Set(palabrasClave(texto));
+  return ideas.map((p) => {
+    const ks = palabrasClave(p), hit = ks.filter((k) => dichas.has(k)).length;
+    return { p, ok: ks.length ? hit >= Math.max(1, Math.ceil(ks.length * (ks.length >= 5 ? 0.4 : 0.5))) : false };
+  });
+}
+/* La respuesta modelo con sus palabras importantes marcadas: las que dijiste y las que faltaron. */
+function marcarTexto(texto, dichas) {
+  return String(texto).replace(/\*/g, "").split(/([\p{L}\d]+(?:[.,]\d+)?)/u).map((tok, i) => {
+    if (i % 2 === 0) return esc(tok);
+    const w = norm(tok); if (!esClave(w)) return esc(tok);
+    return `<mark class="${dichas.has(raiz(w)) ? "si" : "no"}">${esc(tok)}</mark>`;
+  }).join("");
+}
+function sugerirNota(parte) { return parte >= 0.8 ? "si" : parte >= 0.4 ? "medias" : "no"; }
+/* Completar escribiendo: acepta mayúsculas, tildes, artículos y un error de tipeo por cada seis letras. */
+function distancia(a, b) {
+  const d = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) { let prev = d[0]; d[0] = i; for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; } }
+  return d[b.length];
+}
+function coincideTexto(dicho, correcta) {
+  const limpia = (s) => norm(s).replace(/[^a-z0-9 ]/g, " ").replace(/\b(el|la|los|las|un|una|unos|unas|de|del|al)\b/g, " ").replace(/\s+/g, " ").trim();
+  const a = limpia(dicho), b = limpia(correcta);
+  if (!a || !b) return false;
+  if (a === b || (` ${a} `).includes(` ${b} `)) return true;
+  const nums = (x) => (x.match(/\d+/g) || []).join(" ");
+  if (nums(a) !== nums(b)) return false;   // las cifras tienen que ser exactas
+  return distancia(a, b) <= (b.length <= 3 ? 0 : Math.max(1, Math.floor(b.length / 6)));
+}
+
+/* Lo que escribes queda aquí mientras respondes; no se guarda en el avance. */
+const borrador = {};
+const RECON = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+let dicta = null;
+function pararDicta() { if (dicta) { const r = dicta.rec; dicta = null; try { r.stop(); } catch (e) {} pintarDicta(); } }
+function dictar(key) {
+  if (dicta) { const k = dicta.key; pararDicta(); if (k === key) return; }
+  if (!RECON) return;
+  const rec = new RECON(); rec.lang = "es-CL"; rec.continuous = true; rec.interimResults = true;
+  let fijo = (borrador[key] || "").trim(); if (fijo) fijo += " ";
+  rec.onresult = (ev) => {
+    let inter = "";
+    for (let i = ev.resultIndex; i < ev.results.length; i++) { const r = ev.results[i]; if (r.isFinal) fijo += r[0].transcript.trim() + " "; else inter += r[0].transcript; }
+    borrador[key] = (fijo + inter).trimStart();
+    const a = document.querySelector(`[data-escribe="${key}"]`); if (a) { a.value = borrador[key]; botonComprobar(a); }
+  };
+  rec.onerror = (e) => { if (e.error === "not-allowed" || e.error === "service-not-allowed") aviso("El navegador no dio permiso para el micrófono. Escribe o usa el dictado del teclado."); };
+  rec.onend = () => { if (dicta && dicta.rec === rec) { dicta = null; pintarDicta(); } };
+  dicta = { key, rec };
+  try { rec.start(); } catch (e) { dicta = null; }
+  pintarDicta();
+}
+function pintarDicta() {
+  document.querySelectorAll('[data-act="dictar"]').forEach((b) => { const on = !!(dicta && dicta.key === b.dataset.k); b.classList.toggle("rec", on); b.innerHTML = on ? "Detener" : ICON.mic + "Hablar"; });
+}
+function botonComprobar(area) {
+  const b = document.querySelector(`[data-act="comprobar"][data-k="${area.dataset.escribe}"]`);
+  if (b) b.textContent = area.value.trim() ? "Comprobar" : b.dataset.vacio;
+}
+/* La caja para responder: escribir o dictar. Sin texto, el botón solo muestra la respuesta. */
+function uiEscribe(key, op = {}) {
+  const v = borrador[key] || "", vacio = op.vacio || "Ver la respuesta";
+  const campo = op.linea
+    ? `<input type="text" class="escribe-linea" data-escribe="${key}" value="${esc(v)}" placeholder="${esc(op.ph || "Escribe la respuesta")}" aria-label="Tu respuesta" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">`
+    : `<textarea data-escribe="${key}" rows="${op.filas || 3}" placeholder="${esc(op.ph || "Escribe o di tu respuesta")}" aria-label="Tu respuesta">${esc(v)}</textarea>`;
+  const voz = op.linea ? "" : RECON ? `<button class="btn" type="button" data-act="dictar" data-k="${key}">${ICON.mic}Hablar</button>` : "";
+  return `<div class="escribe">${campo}<div class="row">${voz}<button class="btn primary" type="button" data-act="comprobar" data-k="${key}" data-vacio="${esc(vacio)}">${v.trim() ? "Comprobar" : esc(vacio)}</button>${op.extra || ""}</div>
+    ${op.linea || RECON ? "" : '<span class="small muted">Puedes dictar con el micrófono del teclado.</span>'}</div>`;
+}
+/* Lo que dijiste frente a las ideas clave. Devuelve el HTML y la nota sugerida. */
+function uiRevision(txt, ideas, op = {}) {
+  const res = cobertura(txt, ideas), n = res.filter((r) => r.ok).length;
+  const html = `<div class="revision">
+    <div class="tuya"><span class="eyebrow">Lo que dijiste</span><p>${esc(txt)}</p></div>
+    <div class="entre"><b>${esc(op.titulo || "Ideas clave")}</b><b class="num">${n} de ${res.length}</b></div>
+    <ul class="ideas">${res.map((r, i) => `<li class="${r.ok ? "si" : "no"}"><span class="marca" aria-hidden="true">${r.ok ? ICON.check : (op.letras && op.letras[i]) || ""}</span><span>${op.letras && op.letras[i] && r.ok ? `<b>${op.letras[i]}</b> ` : ""}${fmt(r.p)}</span><span class="sr">${r.ok ? "dicha" : "faltó"}</span></li>`).join("")}</ul></div>`;
+  return { html, nota: sugerirNota(res.length ? n / res.length : 0), n, total: res.length };
+}
+/* Para una tarjeta: la respuesta con las palabras importantes marcadas. */
+function uiRevisionTexto(txt, modelo) {
+  const dichas = new Set(palabrasClave(txt)), ks = palabrasClave(modelo), n = ks.filter((k) => dichas.has(k)).length;
+  const html = `<div class="revision"><div class="tuya"><span class="eyebrow">Lo que dijiste</span><p>${esc(txt)}</p></div>
+    <div class="entre"><b>La respuesta</b><span class="small muted num">${n} de ${ks.length} palabras clave</span></div>
+    <p class="a marcado">${marcarTexto(modelo, dichas)}</p></div>`;
+  /* Una tarjeta tiene más palabras que ideas: basta con la mayoría de lo importante. */
+  const parte = ks.length ? n / ks.length : 0;
+  return { html, nota: parte >= 0.6 ? "si" : parte >= 0.25 ? "medias" : "no" };
+}
+/* Botones de nota con la sugerida marcada. */
+function uiNotas(act, sug, extra = "") {
+  const b = (k, t, s) => `<button class="btn ${k === "no" ? "no" : k === "medias" ? "me" : "si"}${sug === k ? " sugerida" : ""}" type="button" data-act="${act}" data-k="${k}"${extra}>${t}<small>${s}</small></button>`;
+  return `${sug ? '<p class="muted small" style="text-align:center">La marcada es la sugerencia según las ideas clave. Tú decides.</p>' : '<p class="muted small" style="text-align:center">¿Lo sabías antes de mirar?</p>'}
+    <div class="notas">${b("no", "No", "vuelve pronto")}${b("medias", "A medias", "vuelve mañana")}${b("si", "Sí", "en unos días")}</div>`;
+}
+/* Las ideas clave de una pregunta de la comisión: respuesta, datos y límite. */
+function clavesDe(q) {
+  const k = CLAVES[q.id];
+  if (!k) return { ideas: [q.r, q.l].filter(Boolean), letras: ["R", "L"] };
+  const d = String(k[1]).split(" · ").filter(Boolean);
+  return { ideas: [k[0], ...d, k[2]], letras: ["R", ...d.map(() => "D"), "L"] };
+}
+
 /* ------------------------------------------------------------------ Juegos: verdadero o falso, completar, cifras, idea central, ordenar, parejas */
 let juego = null;
 const itVF = (x) => ({ k: "vf", id: x.id, x });
@@ -3036,6 +3229,15 @@ function itOR(x) {
 const itPar = (cs) => ({ k: "par", id: "par-" + cs.map((c) => c.id).join("-"), cs, der: mezclarLista(cs.map((c) => c.id)), sel: null, ok: [], errores: 0, mal: null, malos: [] });
 const itTar = (x) => ({ k: "tar", id: x.id, x, ver: false });
 const itPQ = (q) => ({ k: "pq", id: q.id, x: q, ver: false });
+const itArma = (q) => ({ k: "arma", id: q.id, x: q, ver: false });
+const itEx = (l) => ({ k: "ex", id: l.id, x: l, ver: false });
+/* Tarjetas, preguntas y explicaciones: primero respondes, después comparas y pones la nota. */
+const FLASH = new Set(["tar", "pq", "arma", "ex"]);
+/* Lecciones para explicar: primero las que ya leíste y te costaron, después las leídas y al final las que faltan. */
+function elegirExplica(temas, n) {
+  const peso = (l) => (S.err["rc:" + l.id] && !S.err["rc:" + l.id].dom ? 0 : S.lec[l.id] && S.lec[l.id].f ? 1 : 2) + Math.random();
+  return LECCIONES.filter((l) => !temas || temas.includes(l.tema)).map((l) => ({ l, w: peso(l) })).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.l);
+}
 function marcarTarjeta(id, nota) {
   const st = Object.assign({ b: 0, n: 0 }, S.cards[id]); st.n += 1; st.l = nota;
   if (nota === "si") { st.b = Math.min(5, st.b + 1); st.d = proxima(INTERVALO[st.b]); }
@@ -3051,9 +3253,9 @@ function elegirPreg(temas, n) {
   return PREGUNTAS.filter((q) => temas.includes(q.tema)).map((q) => ({ q, w: peso(q) + Math.random() })).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.q);
 }
 const JUEGOS = {
-  mix: { t: "5 minutos", d: "Diez preguntas rápidas de todo un poco.", i: "cronometro", c: "var(--p1)" },
+  mix: { t: "5 minutos", d: "Tarjetas, frases y cifras, de memoria.", i: "cronometro", c: "var(--p1)" },
   vf: { t: "Verdadero o falso", d: "Pilla el error antes que la comisión.", i: "vf", c: "var(--p3)" },
-  co: { t: "Completa la frase", d: "Las frases clave, palabra por palabra.", i: "completar", c: "var(--p2)" },
+  co: { t: "Completa la frase", d: "Escribe la palabra que falta.", i: "completar", c: "var(--p2)" },
   or: { t: "Ordena", d: "Pon en orden recorridos, etapas y piezas.", i: "ordenar", c: "var(--p4)" },
   par: { t: "Une las parejas", d: "Cada cifra con su pregunta.", i: "unir", c: "var(--lila)" },
   idea: { t: "La idea central", d: "Elige con qué frase parte cada respuesta.", i: "diana", c: "var(--p1)" },
@@ -3063,9 +3265,12 @@ const JUEGOS = {
   tema: { t: "Estudiar el tema", d: "Tarjetas, juegos y una pregunta, mezclados.", i: "capas", c: "var(--p3)" },
   diag: { t: "Diagnóstico", d: "Dos preguntas de cada tema.", i: "diana", c: "var(--p1)" },
   leccion: { t: "Comprueba lo que leíste", d: "", i: "check", c: "var(--p3)" },
+  arma: { t: "Arma tu respuesta", d: "Responde a la comisión con respuesta, dato y límite.", i: "lapiz", c: "var(--p4)" },
+  explica: { t: "Explícalo", d: "Cuenta una lección con tus palabras, sin mirar.", i: "presenta", c: "var(--p3)" },
 };
 function empezarJuego(tipo, op = {}) {
   if (op.dentro) { if (juego) clearInterval(juego.tick); juego = null; } else limpiarActividad(!!op.leccion);
+  delete borrador.j; pararDicta();
   let cola = [], limite = 0;
   const tm = op.tema ? { tema: op.tema } : {};
   if (tipo === "vf") cola = elegir(VF, "vf", op.n || 12, tm).map(itVF);
@@ -3074,7 +3279,9 @@ function empezarJuego(tipo, op = {}) {
   else if (tipo === "or") cola = mezclarLista(ORDENAR.filter((x) => !op.tema || x.tema === op.tema)).sort((a, b) => ((S.or[a.id] && S.or[a.id].ok) ? 1 : 0) - ((S.or[b.id] && S.or[b.id].ok) ? 1 : 0)).slice(0, op.n || 4).map(itOR);
   else if (tipo === "par") { const cs = elegir(CIFRAS, "cifras", 12); for (let i = 0; i + 4 <= cs.length; i += 4) cola.push(itPar(cs.slice(i, i + 4))); }
   else if (tipo === "idea") cola = mezclarLista(PREGUNTAS.filter((q) => CLAVES[q.id])).slice(0, op.n || 8).map(itIdea);
-  else if (tipo === "mix") cola = mezclarLista([...elegir(VF, "vf", 4).map(itVF), ...elegir(COMPLETAR, "co", 3).map(itCO), ...elegir(CIFRAS, "cifras", 3).map(itCF)]);
+  else if (tipo === "mix") cola = mezclarLista([...elegir(TARJETAS, "cards", 3).map(itTar), ...elegir(COMPLETAR, "co", 3).map(itCO), ...elegir(VF, "vf", 2).map(itVF), ...elegir(CIFRAS, "cifras", 2).map(itCF)]);
+  else if (tipo === "arma") cola = elegirPreg(op.tema ? [op.tema] : Object.keys(TEMAS), op.n || 4).map(itArma);
+  else if (tipo === "explica") cola = elegirExplica(op.tema ? [op.tema] : op.temas || null, op.n || 3).map(itEx);
   else if (tipo === "rel") { limite = 60; cola = mezclarLista([...elegir(VF, "vf", 40).map(itVF), ...elegir(CIFRAS, "cifras", 20).map(itCF), ...elegir(COMPLETAR, "co", 20).map(itCO)]); }
   else if (tipo === "refuerzo") cola = mezclarLista([...elegir(VF, "vf", 8, { falladas: true }).map(itVF), ...elegir(COMPLETAR, "co", 6, { falladas: true }).map(itCO), ...elegir(CIFRAS, "cifras", 6, { falladas: true }).map(itCF)]);
   else if (tipo === "leccion") cola = mezclarLista([...elegir(VF, "vf", 3, tm).map(itVF), ...elegir(COMPLETAR, "co", 2, tm).map(itCO), ...elegir(CIFRAS, "cifras", 1, tm).map(itCF)]);
@@ -3092,6 +3299,8 @@ function empezarJuego(tipo, op = {}) {
     for (const k of Object.keys(TEMAS)) cola.push(...mezclarLista([...VF.filter((x) => x.tema === k).map(itVF), ...COMPLETAR.filter((x) => x.tema === k).map(itCO), ...CIFRAS.filter((x) => x.tema === k).map(itCF)]).slice(0, 2));
     cola = mezclarLista(cola);
   }
+  /* Completar se responde escribiendo, salvo en Relámpago, que va contra el reloj. */
+  if (tipo !== "rel") for (const it of cola) if (it.k === "co") it.escribe = true;
   const info = JUEGOS[tipo] || { t: tipo === "cifras" ? "Cifras" : "Juego" };
   const titulo = op.titulo || (tipo === "tema" && op.tema ? TEMAS[op.tema].nombre : tipo === "errores" && op.tema ? "Mis errores · " + TEMAS[op.tema].nombre : info.t);
   juego = { tipo, op, titulo, cola, total: cola.length, i: 0, resp: null, ok: null, bien: 0, hechas: 0, combo: 0, maxCombo: 0, puntos: 0, limite, fin: false, leccion: op.leccion || null, guia: !!op.guia, res: {} };
@@ -3106,34 +3315,40 @@ function tickJuego() {
   if (el) { el.textContent = Math.ceil(resto / 1000) + " s"; el.classList.toggle("poco", resto < 10000); }
   if (resto <= 0) terminarJuego();
 }
-const KERR = { vf: "vf", co: "co", cifra: "cf", idea: "id", tar: "tar", pq: "pq" };
+const KERR = { vf: "vf", co: "co", cifra: "cf", idea: "id", tar: "tar", pq: "pq", arma: "pq", ex: "rc" };
 function textoResp(it, val) {
   if (it.k === "vf") return val === "v" ? "Verdadero" : "Falso";
-  if (it.k === "tar" || it.k === "pq") return val === "medias" ? "A medias" : "No la sabía";
+  if (FLASH.has(it.k)) return (it.txt ? "«" + it.txt.slice(0, 110) + "» · " : "") + (val === "medias" ? "A medias" : "No la sabía");
+  if (typeof val === "string") return val;
   return it.ops ? String(it.ops[val] || "") : "";
 }
 function respuestaOk(it, val) {
-  if (it.k === "tar" || it.k === "pq") return val === "si";
+  if (FLASH.has(it.k)) return val === "si";
   if (it.k === "vf") return (val === "v") === !!it.x.v;
+  if (it.k === "co" && typeof val === "string") return coincideTexto(val, it.x.r);
   if (it.k === "idea") return it.ops[val] === it.r;
   return it.ops[val] === it.x.r;
 }
 function responderJuego(val) {
   const it = juego && juego.cola[juego.i]; if (!it || juego.resp !== null || juego.fin) return;
-  if ((it.k === "tar" || it.k === "pq") && !it.ver) return;
+  if (FLASH.has(it.k) && !it.ver) return;
+  if (it.k === "co" && typeof val === "string") it.dicho = val;
+  pararDicta();
   const ok = respuestaOk(it, val);
   juego.resp = val; juego.ok = ok; juego.hechas += 1;
   if (ok) { juego.bien += 1; juego.combo += 1; juego.maxCombo = Math.max(juego.maxCombo, juego.combo); } else juego.combo = 0;
   if (it.k === "vf") marcarItem("vf", it.id, ok); else if (it.k === "co") marcarItem("co", it.id, ok); else if (it.k === "cifra") marcarItem("cifras", it.id, ok);
-  else if (it.k === "tar") marcarTarjeta(it.id, val); else if (it.k === "pq") marcarPreg(it.id, val);
+  else if (it.k === "tar") marcarTarjeta(it.id, val); else if (it.k === "pq" || it.k === "arma") marcarPreg(it.id, val);
   anotar(KERR[it.k], it.id, ok, textoResp(it, val));
   if (juego.tipo === "diag" && it.x.tema) { const r = juego.res[it.x.tema] || (juego.res[it.x.tema] = [0, 0]); r[1] += 1; if (ok) r[0] += 1; }
-  const flash = it.k === "tar" || it.k === "pq";
-  const pts = ok ? ({ vf: 5, co: 8, cifra: 8, idea: 6, tar: 10, pq: 12 }[it.k] || 5) + (juego.combo >= 3 ? 2 : 0) : flash ? (val === "medias" ? 5 : 3) : 1;
+  const flash = FLASH.has(it.k);
+  /* Escribir de memoria suma más que elegir: cuesta más y enseña más. */
+  const extra = (typeof val === "string" && ok ? 4 : 0) + (flash && it.txt ? 4 : 0);
+  const pts = (ok ? ({ vf: 5, co: 8, cifra: 8, idea: 6, tar: 10, pq: 12, arma: 15, ex: 15 }[it.k] || 5) + (juego.combo >= 3 ? 2 : 0) : flash ? (val === "medias" ? 5 : 3) : 1) + extra;
   juego.puntos += pts; ganar(pts); vibrar(ok ? 10 : [25, 40, 25]);
   /* Lo fallado vuelve en la misma ronda hasta salir bien: el criterio del reaprendizaje sucesivo. */
   const maxRepe = juego.tipo === "errores" ? 3 : 1;
-  if (!ok && !juego.limite && juego.tipo !== "diag" && (it.repe || 0) < maxRepe && juego.cola.length < juego.total + 15) juego.cola.push(Object.assign({}, it, { repe: (it.repe || 0) + 1, ver: false, ops: it.ops ? mezclarLista(it.ops.slice()) : undefined }));
+  if (!ok && !juego.limite && juego.tipo !== "diag" && it.k !== "arma" && it.k !== "ex" && (it.repe || 0) < maxRepe && juego.cola.length < juego.total + 15) juego.cola.push(Object.assign({}, it, { repe: (it.repe || 0) + 1, ver: false, txt: "", dicho: undefined, verOps: false, porque: false, ops: it.ops ? mezclarLista(it.ops.slice()) : undefined }));
   cambio();
   if (juego.limite) setTimeout(() => { if (juego && juego.resp !== null && !juego.fin) siguienteJuego(); }, ok ? 420 : 1300);
   render();
@@ -3171,7 +3386,7 @@ function tocarPar(lado, id) {
 }
 function siguienteJuego() {
   if (!juego) return;
-  juego.i += 1; juego.resp = null; juego.ok = null;
+  juego.i += 1; juego.resp = null; juego.ok = null; delete borrador.j; pararDicta();
   if (juego.i >= juego.cola.length) { terminarJuego(); return; }
   render(); window.scrollTo(0, 0);
 }
@@ -3200,7 +3415,7 @@ function lecSiguiente() {
 }
 function iniciarLector(id, enGuia) {
   const l = lecDe(id), st = S.lec[id], i = st && !st.f && st.p > 0 ? Math.min(st.p, l.pantallas.length) : -1;
-  lector = { id, i, fase: "leer", guia: !!enGuia };
+  lector = { id, i, fase: "leer", guia: !!enGuia, tapa: false, rev: false, txt: "" }; delete borrador.lec;
 }
 function abrirLeccion(id) {
   if (!lecDe(id)) return;
@@ -3210,7 +3425,7 @@ function abrirLeccion(id) {
 function pasoLeccion(dir) {
   if (!lector || lector.fase !== "leer") return;
   const l = lecDe(lector.id), max = l.pantallas.length;   // -1 portada, 0..n-1 pantallas, n recuerda
-  lector.i = Math.max(-1, Math.min(max, lector.i + dir));
+  lector.i = Math.max(-1, Math.min(max, lector.i + dir)); lector.tapa = false;
   const st = S.lec[l.id] || { p: 0 };
   S.lec[l.id] = { p: Math.max(0, lector.i), f: st.f || undefined }; if (!S.lec[l.id].f) delete S.lec[l.id].f;
   if (dir > 0) vibrar(6);
@@ -3227,8 +3442,8 @@ function comprobarLeccion() {
 /* ------------------------------------------------------------------ Mis errores
    Cada error queda guardado con lo que respondiste y vuelve hasta que lo respondas bien en tres días distintos.
    Es el reaprendizaje sucesivo: recordar hasta acertar y volver a hacerlo en otras sesiones (Rawson y Dunlosky, 2011). */
-const TIPO_ERR = { tar: "Tarjeta", cf: "Cifra", vf: "Verdadero o falso", co: "Completar", id: "Idea central", or: "Ordenar", pq: "Pregunta" };
-const LISTA_ERR = () => ({ tar: TARJETAS, cf: CIFRAS, vf: VF, co: COMPLETAR, id: PREGUNTAS, or: ORDENAR, pq: PREGUNTAS });
+const TIPO_ERR = { tar: "Tarjeta", cf: "Cifra", vf: "Verdadero o falso", co: "Completar", id: "Idea central", or: "Ordenar", pq: "Pregunta", rc: "Explícalo" };
+const LISTA_ERR = () => ({ tar: TARJETAS, cf: CIFRAS, vf: VF, co: COMPLETAR, id: PREGUNTAS, or: ORDENAR, pq: PREGUNTAS, rc: LECCIONES });
 const porId = {};
 function itemDe(k, id) {
   if (!porId[k]) { const l = LISTA_ERR()[k]; if (!l) return null; porId[k] = new Map(l.map((x) => [x.id, x])); }
@@ -3243,6 +3458,7 @@ function datosError(key) {
   else if (k === "id") { q = x.q; a = CLAVES[id] ? CLAVES[id][0] : x.r; }
   else if (k === "or") { q = x.titulo; a = x.pasos.join(" → "); }
   else if (k === "pq") { q = x.q; a = x.r; }
+  else if (k === "rc") { q = `Explica «${x.titulo}» sin mirar`; a = x.recuerda.join(" · "); }
   else if (k === "cf") a = x.r + ". " + x.x;
   return { key, k, id, x, tema: x.tema || "comision", tipo: TIPO_ERR[k], q, a };
 }
@@ -3262,7 +3478,7 @@ const erroresSuperados = () => Object.keys(S.err).filter((key) => S.err[key].dom
 function itemDeError(d) {
   if (d.k === "vf") return itVF(d.x); if (d.k === "co") return itCO(d.x); if (d.k === "cf") return itCF(d.x);
   if (d.k === "id") return CLAVES[d.id] ? itIdea(d.x) : itPQ(d.x); if (d.k === "or") return itOR(d.x);
-  if (d.k === "tar") return itTar(d.x); return itPQ(d.x);
+  if (d.k === "tar") return itTar(d.x); if (d.k === "rc") return itEx(d.x); return itPQ(d.x);
 }
 
 /* ------------------------------------------------------------------ Temas: qué tan preparado estás en cada uno */
@@ -3323,7 +3539,7 @@ const enFoco = () => !!(guia || lector || juego || sesion || quiz || simul);
 function limpiarActividad(dejarLector) {
   if (juego) clearInterval(juego.tick);
   guia = null; sesion = null; quiz = null; juego = null; simul = null; if (!dejarLector) lector = null;
-  pararReloj(); callar(true);
+  pararReloj(); callar(true); pararDicta();
 }
 function cerrarActividad() {
   if (juego && juego.leccion && lector) { clearInterval(juego.tick); juego = null; render(); return; }   // vuelve a la lección
@@ -3400,11 +3616,11 @@ function vHoy() {
       <button class="btn primary big full" type="button" data-act="guia-empezar">${hecho ? "Repasar otra vez" : "Empezar la sesión"}</button>
     </section>
     <div class="tiles tres">
-      ${tile("atajo", "mix", "cronometro", "var(--p1)", "5 minutos", "Diez preguntas rápidas")}
+      ${tile("atajo", "mix", "cronometro", "var(--p1)", "5 minutos", "Diez, de memoria")}
       ${tile("atajo", "retomar", "retomar", "var(--p2)", ret.t, ret.d)}
       ${tile("atajo", "reforzar", "pesa", "var(--p4)", "Reforzar", deb ? `${deb} ${deb === 1 ? "error" : "errores"} por reforzar` : "Tus errores vuelven aquí", deb ? `<span class="badge num">${deb}</span>` : "")}
       ${tile("atajo", "profundo", "libro", "var(--p3)", "Profundo", sig ? `Lección ${sig.cap}: ${sig.titulo}` : "Todas las lecciones hechas")}
-      ${tile("atajo", "rel", "rayo", "var(--lila)", "Relámpago", S.rec.rel ? `Tu récord: ${S.rec.rel} en 60 s` : "60 segundos a toda velocidad")}
+      ${tile("juego", "explica", "presenta", "var(--lila)", "Explícalo", "Una lección con tus palabras")}
       ${tile("atajo", "simulacro", "birrete", "oscuro", "Simulacro", "5 preguntas de la comisión")}
     </div>
     ${!S.diag ? `<section class="card"><span class="eyebrow">Empieza por aquí</span><h2>Diagnóstico por tema</h2>
@@ -3426,7 +3642,7 @@ function vGuia() {
   if (!ps) { guia = null; return enFoco() ? vFoco() : vHoy(); }
   if ((ps.tipo === "tarjetas" || ps.tipo === "debiles") && !(sesion && sesion.guia)) { prepararPaso(); return vGuia(); }
   if (ps.tipo === "cifras" && !(quiz && quiz.guia)) { prepararPaso(); return vGuia(); }
-  if ((ps.tipo === "errores" || ps.tipo === "mezcla") && !(juego && juego.guia)) { prepararPaso(); return vGuia(); }
+  if ((ps.tipo === "errores" || ps.tipo === "mezcla" || ps.tipo === "explica") && !(juego && juego.guia)) { prepararPaso(); return vGuia(); }
   if (ps.tipo === "leccion" && !lector && !juego) { prepararPaso(); return vGuia(); }
   let sub = 0;
   if (sesion && sesion.guia) sub = sesion.i / Math.max(1, sesion.cola.length);
@@ -3442,7 +3658,7 @@ function vGuia() {
   else if (ps.tipo === "estacion") cuerpo = uiEstacion(ESTACIONES[ps.n - 1], { practica: true, guia: true });
   else if (ps.tipo === "tarjetas" || ps.tipo === "debiles") cuerpo = uiTarjeta(true);
   else if (ps.tipo === "cifras") cuerpo = uiCifra(true);
-  else if (ps.tipo === "errores" || ps.tipo === "mezcla") cuerpo = uiJuego(true);
+  else if (ps.tipo === "errores" || ps.tipo === "mezcla" || ps.tipo === "explica") cuerpo = uiJuego(true);
   else if (ps.tipo === "leccion") cuerpo = juego ? uiJuego(true) : uiLector(true);
   else if (ps.tipo === "preguntas" || ps.tipo === "simulacro") {
     const q = PREGUNTAS.find((x) => x.id === ps.ids[ps.j]);
@@ -3518,13 +3734,25 @@ function uiLector(enGuia) {
   if (lector.i < 0) cuerpo = `<span class="eyebrow">Lección ${l.cap} · ${n} pantallas</span><div class="pt">${esc(l.titulo)}</div>
       <div class="pd" style="--c:${c}"><span>${ic("diana", 20)}</span><span>${fmt(l.idea)}</span></div>
       ${pre ? `<div class="pd" style="--c:var(--p4)"><span>${ic("preg", 20)}</span><span><b>Antes de leer, intenta responder en voz alta:</b> ${fmt(pre.q)}<br><span class="small">Aunque no la sepas: intentarlo antes ayuda a aprender lo que viene.</span></span></div>` : ""}
-      <p class="muted">Lee cada pantalla y, antes de pasar, intenta decirla con tus palabras.</p>`;
-  else if (lector.i < n) { const s = l.pantallas[lector.i]; cuerpo = `<span class="eyebrow">${lector.i + 1} de ${n}</span><div class="pt">${fmt(s.t)}</div><p class="px">${fmt(s.x)}</p>${s.d ? `<div class="pd" style="--c:${c}"><span>${ic("pista", 20)}</span><span>${fmt(s.d)}</span></div>` : ""}`; }
-  else cuerpo = `<span class="eyebrow">Para no olvidar</span><div class="pt">Lo que tienes que poder decir</div><ul class="lista px">${l.recuerda.map((x) => `<li>${fmt(x)}</li>`).join("")}</ul>`;
+      <p class="muted">Lee cada pantalla y, antes de pasar, tápala y dila con tus palabras. Al final dices los puntos sin mirar.</p>`;
+  else if (lector.i < n) {
+    const s = l.pantallas[lector.i], tapa = !!lector.tapa;
+    cuerpo = `<span class="eyebrow">${lector.i + 1} de ${n}</span><div class="pt">${fmt(s.t)}</div>
+      <div class="leer${tapa ? " tapado" : ""}"${tapa ? ' data-act="lec-tapar" role="button" tabindex="0" aria-label="Destapar el texto"' : ""}><p class="px">${fmt(s.x)}</p>${s.d ? `<div class="pd" style="--c:${c}"><span>${ic("pista", 20)}</span><span>${fmt(s.d)}</span></div>` : ""}</div>
+      ${tapa ? `<p class="small">${ic("habla", 16)} Dila en voz alta sin mirar. Después toca el texto y revisa qué te faltó.</p>` : ""}`;
+  } else {
+    let res = "";
+    if (lector.rev) res = lector.txt ? uiRevision(lector.txt, l.recuerda, { titulo: "Los puntos de la lección" }).html
+      : `<ul class="ideas">${l.recuerda.map((x) => `<li class="neutro"><span class="marca" aria-hidden="true"></span><span>${fmt(x)}</span></li>`).join("")}</ul>`;
+    cuerpo = `<span class="eyebrow">Ahora tú</span><div class="pt">${lector.rev ? "Lo que tienes que poder decir" : `Di los ${l.recuerda.length} puntos sin mirar`}</div>
+      ${lector.rev ? res + (lector.txt && lector.falto ? '<p class="small muted">Lo que faltó volverá en Mis errores, como Explícalo.</p>' : "")
+        : `<p class="muted">Escribe o di lo que recuerdas de esta lección. Recordarlo ahora es lo que lo fija.</p>${uiEscribe("lec", { filas: 5, ph: "Lo que recuerdo de la lección…", vacio: "Ver los puntos" })}`}`;
+  }
   const ultima = lector.i >= n;
-  return `${barra(pc)}<section class="card lector" id="lector" style="--c:${c}">${cuerpo}</section>${puntos}
+  const tapar = lector.i >= 0 && lector.i < n ? `<button class="btn ghost tapar" type="button" data-act="lec-tapar" aria-pressed="${!!lector.tapa}">${ic("tapa", 18)}${lector.tapa ? "Destapar" : "Tápala y dila"}</button>` : "";
+  return `${barra(pc)}<section class="card lector" id="lector" style="--c:${c}">${cuerpo}</section>${tapar}${puntos}
     <div class="pasa">${lector.i >= 0 ? `<button class="btn line big" type="button" data-act="lec-ant" aria-label="Anterior">${ic("izq", 20)}</button>` : "<span></span>"}
-      ${ultima ? `<button class="btn primary big" type="button" data-act="lec-check">Comprobar lo que aprendí</button>` : `<button class="btn primary big" type="button" data-act="lec-sig">${lector.i < 0 ? "Empezar" : "Siguiente"}</button>`}</div>
+      ${ultima ? (lector.rev ? `<button class="btn primary big" type="button" data-act="lec-check">Comprobar lo que aprendí</button>` : "<span></span>") : `<button class="btn primary big" type="button" data-act="lec-sig">${lector.i < 0 ? "Empezar" : "Siguiente"}</button>`}</div>
     <p class="muted small teclas" style="text-align:center">Flechas para avanzar y volver. En el teléfono, desliza.</p>`;
 }
 
@@ -3538,21 +3766,31 @@ function vPracticar() {
     return `<button type="button" data-act="mazo" data-k="${k}"><span class="entre"><span class="row" style="gap:8px"><span class="dot" style="background:${colorParte(t.parte)}"></span><b>${esc(t.nombre)}</b></span><span class="small muted num">${bien}/${cs.length}</span></span><span class="progreso" style="--c:${colorParte(t.parte)};height:6px"><i style="width:${Math.round((100 * bien) / Math.max(1, cs.length))}%"></i></span></button>`;
   }).join("");
   const opciones = [["hoy", "Las de hoy"], ["debiles", "Lo que más cuesta"], ...Object.entries(TEMAS).map(([k, t]) => [k, t.nombre])].map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("");
-  return `<section class="hero"><span class="eyebrow">Practicar</span><h1>Elige cómo jugar</h1>
-      <p class="muted">Todo cuenta para la meta del día. Lo que fallas vuelve pronto; lo que sabes, en unos días.</p></section>
+  const sec = (t, d) => `<div class="seccion"><h2>${t}</h2><p class="small muted">${d}</p></div>`;
+  return `<section class="hero"><span class="eyebrow">Practicar</span><h1>Aprende haciendo</h1>
+      <p class="muted">Lo que más enseña es producir la respuesta: escribirla, decirla o explicarla. Elegir entre opciones sirve para entrar en calor.</p></section>
+    ${sec("Hacer", "Explicar y responder como en el examen. Es lo que más rinde.")}
     <div class="tiles">
-      ${tile("empezar", "", "capas", "var(--p1)", "Tarjetas", totalT ? `${totalT} para hoy` : "Al día", totalT ? `<span class="badge num">${totalT}</span>` : "")}
+      ${tile("juego", "explica", "presenta", "var(--p3)", JUEGOS.explica.t, "Cuenta una lección sin mirar")}
+      ${tile("juego", "arma", "lapiz", "var(--p4)", JUEGOS.arma.t, "Respuesta, dato y límite")}
+      ${tile("simulacro", "5", "birrete", "oscuro", "Simulacro", "5 preguntas, 90 s cada una")}
+      ${tile("nav", "#errores", "pesa", "var(--p2)", "Mis errores", deb ? `${deb} por reforzar` : "Aquí se guarda lo que fallas", deb ? `<span class="badge num">${deb}</span>` : "")}
+    </div>
+    ${sec("Recordar", "Escribes o dices la respuesta antes de verla. Vuelve justo cuando la ibas a olvidar.")}
+    <div class="tiles">
+      ${tile("empezar", "", "capas", "var(--p1)", "Tarjetas", totalT ? `${Math.min(25, totalT)} ahora · ${totalT} pendientes` : "Al día", totalT ? `<span class="badge num">${totalT}</span>` : "")}
+      ${tile("juego", "co", "completar", "var(--p2)", JUEGOS.co.t, "Escribe la palabra que falta")}
       ${tile("cifras", "hoy", "numero", "var(--p2)", "Cifras", totalC ? `${totalC} para hoy` : "Al día", totalC ? `<span class="badge num">${totalC}</span>` : "")}
-      ${tile("juego", "vf", "vf", "var(--p3)", JUEGOS.vf.t, `${pendientesDe(VF, "vf")} por ver`)}
-      ${tile("juego", "co", "completar", "var(--p2)", JUEGOS.co.t, `${pendientesDe(COMPLETAR, "co")} por ver`)}
-      ${tile("juego", "or", "ordenar", "var(--p4)", JUEGOS.or.t, `${ORDENAR.filter((x) => S.or[x.id] && S.or[x.id].ok).length} de ${ORDENAR.length} perfectas`)}
-      ${tile("juego", "par", "unir", "var(--lila)", JUEGOS.par.t, JUEGOS.par.d)}
-      ${tile("juego", "idea", "diana", "var(--p1)", JUEGOS.idea.t, JUEGOS.idea.d)}
-      ${tile("juego", "rel", "rayo", "var(--p4)", JUEGOS.rel.t, S.rec.rel ? `Récord: ${S.rec.rel}` : JUEGOS.rel.d)}
-      ${tile("nav", "#errores", "pesa", "var(--p3)", "Mis errores", deb ? `${deb} por reforzar` : "Aquí se guarda lo que fallas", deb ? `<span class="badge num">${deb}</span>` : "")}
-      ${tile("nav", "#temas", "capas", "var(--p2)", "Por tema", `Preparación ${pc(dominioTotal())}%`)}
-      ${tile("juego", "diag", "diana", "var(--p4)", "Diagnóstico", S.diag ? `El último fue el ${fmtCorto(S.diag.f).num}` : "Dos preguntas por tema")}
-      ${tile("atajo", "mix", "cronometro", "oscuro", "5 minutos", "De todo un poco")}
+      ${tile("nav", "#temas", "capas", "var(--p3)", "Por tema", `Preparación ${pc(dominioTotal())}%`)}
+    </div>
+    ${sec("Para entrar en calor", "Reconocer es más fácil que recordar. Úsalos para partir o para un rato corto.")}
+    <div class="tiles tres chicos">
+      ${tile("atajo", "mix", "cronometro", "oscuro", "5 minutos", "De memoria")}
+      ${tile("juego", "vf", "vf", "var(--p3)", "Verdadero o falso", `${pendientesDe(VF, "vf")} por ver`)}
+      ${tile("juego", "or", "ordenar", "var(--p4)", "Ordena", `${ORDENAR.filter((x) => S.or[x.id] && S.or[x.id].ok).length} de ${ORDENAR.length}`)}
+      ${tile("juego", "par", "unir", "var(--lila)", "Parejas", "Cifra y pregunta")}
+      ${tile("juego", "rel", "rayo", "var(--p1)", "Relámpago", S.rec.rel ? `Récord: ${S.rec.rel}` : "60 segundos")}
+      ${tile("juego", "diag", "diana", "var(--p4)", "Diagnóstico", S.diag ? `El ${fmtCorto(S.diag.f).num}` : "Por tema")}
     </div>
     <section class="card"><h3>Tarjetas por tema</h3><p class="muted small">Repasa un tema completo cuando quieras.</p><div class="mazo">${mazos}</div></section>
     ${hayVoz() ? `<section class="card"><h3>Escuchar las tarjetas</h3>
@@ -3564,16 +3802,14 @@ function vPracticar() {
 function uiTarjeta(enGuia) {
   const c = TARJETAS.find((x) => x.id === sesion.cola[sesion.i]), tema = TEMAS[c.tema];
   const top = enGuia ? "" : barraFoco(sesion.i / Math.max(1, sesion.cola.length), `${sesion.i + 1}/${sesion.cola.length}`);
-  return `${top}<section class="card flash${sesion.vista ? "" : " tocable"}" ${sesion.vista ? "" : 'data-act="mostrar"'} style="--c:${colorParte(tema.parte)}">
+  const rev = sesion.vista && sesion.txt ? uiRevisionTexto(sesion.txt, c.r) : null;
+  return `${top}<section class="card flash" style="--c:${colorParte(tema.parte)}">
     <div class="entre"><span class="tag"><span class="dot" style="background:${colorParte(tema.parte)}"></span>${esc(tema.nombre)}</span>${c.tal ? '<span class="tag tal">Tal cual</span>' : ""}</div>
     <p class="q">${fmt(c.p)}</p>
-    ${sesion.vista ? `<p class="a">${fmt(c.r)}</p>${vizDe(VIZ[c.id])}` : `<div class="toca">${ic("mano", 18)}Dilo en voz alta y toca para ver</div>`}
+    ${sesion.vista ? (rev ? rev.html : `<p class="a">${fmt(c.r)}</p>`) + vizDe(VIZ[c.id]) : uiEscribe("tar", { ph: "Escribe o di tu respuesta antes de mirar" })}
   </section>
-  ${sesion.vista ? `<p class="muted small" style="text-align:center">¿Lo sabías antes de mirar?</p>
-    <div class="notas"><button class="btn no" type="button" data-act="nota" data-k="no">No<small>vuelve hoy</small></button>
-    <button class="btn me" type="button" data-act="nota" data-k="medias">A medias<small>mañana</small></button>
-    <button class="btn si" type="button" data-act="nota" data-k="si">Sí<small>en unos días</small></button></div>` : ""}
-  <p class="muted small teclas" style="text-align:center">Espacio muestra la respuesta. 1 No, 2 A medias, 3 Sí.</p>`;
+  ${sesion.vista ? uiNotas("nota", rev && rev.nota) : '<p class="muted small" style="text-align:center">Responder antes de mirar es lo que más enseña. Si no la sabes, mira igual: también sirve.</p>'}
+  <p class="muted small teclas" style="text-align:center">Espacio muestra la respuesta. 1, 2 y 3 ponen la nota.</p>`;
 }
 function uiFinTarjetas() {
   const s = sesion, n = s.notas;
@@ -3594,11 +3830,15 @@ function uiCifra(enGuia) {
   return `${top}<section class="card" style="--c:${colorParte(tema.parte)}">
     <span class="tag"><span class="dot" style="background:${colorParte(tema.parte)}"></span>Cifras · ${esc(tema.nombre)}</span>
     <p class="afirma" style="font-size:1.22rem">${fmt(c.p)}</p>
-    <div class="ops" role="group" aria-label="Opciones">${ops}</div>
+    ${velo(quiz.velo !== quiz.i && !resp, `<div class="ops" role="group" aria-label="Opciones">${ops}</div>`)}
     ${resp ? `<div class="veredicto ${ok ? "si" : "no"}" role="status"><b>${ok ? "¡Bien!" : "Era " + esc(c.r) + "."}</b><span>${fmt(c.x)}</span></div>${vizDe(VIZ[c.id])}` : ""}
   </section>
   ${resp ? `<button class="btn primary big full" type="button" data-act="cifra-sig">${quiz.i + 1 < quiz.cola.length ? "Siguiente" : "Terminar"}</button>` : ""}
   <p class="muted small teclas" style="text-align:center">1 a 4 eligen. Enter sigue.</p>`;
+}
+/* Las opciones quedan veladas hasta que dices la cifra: comprometerse con una respuesta antes de reconocerla. */
+function velo(tapado, html) {
+  return tapado ? `<div class="velo"><div inert>${html}</div><button class="btn primary" type="button" data-act="velo">${ic("habla", 18)}Ya la dije · ver opciones</button></div>` : html;
 }
 function uiFinCifras() {
   return `${barraFoco(1)}<section class="card fin"><span class="eyebrow">Cifras listas</span><div class="grande num">${quiz.bien}/${quiz.hechas}</div><p>bien</p><p class="small muted">Las que fallaste vuelven hoy.</p></section>
@@ -3617,17 +3857,38 @@ function uiJuego(enGuia) {
   let cuerpo = "", pie = "";
   const guardado = j.ok ? "" : `<span class="small">${ic("pesa", 14)} Quedó en Mis errores. Vuelve hasta que salga bien en tres días.</span>`;
   const veredicto = (txt) => resp ? `<div class="veredicto ${j.ok ? "si" : "no"}" role="status"><b>${j.ok ? "¡Bien!" : "No esta vez."}</b>${txt ? `<span>${txt}</span>` : ""}${guardado}</div>` : "";
-  if (it.k === "tar" || it.k === "pq") {
-    const esT = it.k === "tar";
-    cuerpo = `${cab}<p class="eyebrow">${esT ? "Tarjeta" : "Pregunta de la comisión"} · dilo en voz alta antes de mirar</p><p class="afirma">${fmt(esT ? it.x.p : it.x.q)}</p>
-      ${it.ver ? (esT ? `<p class="a">${fmt(it.x.r)}</p>` : rdl(it.x)) : `<button class="btn line big full" type="button" data-act="jver">${ICON.ojo}Mostrar la respuesta</button>`}
-      ${it.ver && !resp ? `<p class="muted small" style="text-align:center">¿Lo sabías antes de mirar?</p><div class="notas"><button class="btn no" type="button" data-act="jv" data-k="no">No<small>vuelve pronto</small></button><button class="btn me" type="button" data-act="jv" data-k="medias">A medias<small>vuelve pronto</small></button><button class="btn si" type="button" data-act="jv" data-k="si">Sí<small>sigue</small></button></div>` : ""}
+  const pendientePorque = it.k === "vf" && resp && !it.x.v && !j.limite && !it.porque;
+  if (FLASH.has(it.k)) {
+    const l = it.k === "ex" ? it.x : null;
+    const q = l ? `Explícale «${l.titulo}» a alguien que no conoce tu proyecto.` : it.k === "tar" ? it.x.p : it.x.q;
+    const eb = { tar: "Tarjeta · respóndela antes de mirar", pq: "Pregunta de la comisión · respóndela antes de mirar", arma: "Arma tu respuesta", ex: "Explícalo con tus palabras" }[it.k];
+    let ayuda = "", ver = "", sug = "";
+    if (it.k === "arma") ayuda = `<div class="row" style="gap:6px"><span class="tag">${esc(QUIEN[it.x.quien])}</span></div><div class="rdl mini"><div><b>R</b><p>Una frase directa.</p></div><div><b>D</b><p>Un dato, un caso o el capítulo.</p></div><div><b>L</b><p>Lo que no puedes afirmar.</p></div></div>`;
+    if (l) ayuda = `<p class="small muted">La idea central y los ${l.recuerda.length} puntos de la lección, como si se los contaras a alguien. Un minuto basta. Sin mirar.</p>`;
+    if (it.ver) {
+      if (it.k === "tar") { const r = it.txt ? uiRevisionTexto(it.txt, it.x.r) : null; ver = r ? r.html : `<p class="a">${fmt(it.x.r)}</p>`; sug = r ? r.nota : ""; }
+      else if (l) {
+        const r = it.txt ? uiRevision(it.txt, l.recuerda, { titulo: "Los puntos de la lección" }) : null; sug = r ? r.nota : "";
+        ver = (r ? r.html : `<ul class="ideas">${l.recuerda.map((x) => `<li class="neutro"><span class="marca" aria-hidden="true"></span><span>${fmt(x)}</span></li>`).join("")}</ul>`)
+          + `<div class="pd" style="--c:${colorLec(l)}"><span>${ic("diana", 20)}</span><span>${fmt(l.idea)}</span></div>`;
+      } else { const cl = clavesDe(it.x), r = it.txt ? uiRevision(it.txt, cl.ideas, { titulo: "Respuesta, dato y límite", letras: cl.letras }) : null; sug = r ? r.nota : ""; ver = (r ? r.html : "") + rdl(it.x); }
+    }
+    cuerpo = `${cab}<p class="eyebrow">${eb}</p><p class="afirma">${fmt(q)}</p>${it.ver ? "" : ayuda}
+      ${it.ver ? ver : uiEscribe("j", { filas: it.k === "tar" ? 3 : 5, ph: it.k === "tar" ? "Escribe o di tu respuesta" : it.k === "ex" ? "Lo que recuerdo de la lección…" : "Respuesta, dato y límite…", vacio: l ? "Ver los puntos" : "Ver la respuesta" })}
+      ${it.ver && !resp ? uiNotas("jv", sug) : ""}
       ${veredicto("")}`;
   } else if (it.k === "vf") {
     const e = (v) => !resp ? "" : (v === "v") === !!it.x.v ? " bien" : j.resp === v ? " mal" : "";
+    const ver = pendientePorque ? `<div class="veredicto ${j.ok ? "si" : "no"}" role="status"><b>${j.ok ? "¡Bien! Es falsa." : "No esta vez: es falsa."}</b><span>Antes de ver por qué, corrígela en voz alta: ¿cómo sería verdadera?</span>${guardado}</div>` : veredicto(fmt(it.x.x));
     cuerpo = `${cab}<p class="eyebrow">¿Verdadero o falso?</p><p class="afirma">${fmt(it.x.a)}</p>
       <div class="vf"><button type="button" class="v${e("v")}" data-act="jv" data-k="v"${resp ? " disabled" : ""}>Verdadero</button><button type="button" class="f${e("f")}" data-act="jv" data-k="f"${resp ? " disabled" : ""}>Falso</button></div>
-      ${veredicto(fmt(it.x.x))}`;
+      ${ver}`;
+  } else if (it.k === "co" && it.escribe && !it.verOps) {
+    const partes = String(it.x.t).split("___");
+    const hueco = resp ? `<span class="hueco ${j.ok ? "lleno" : "corregido"}">${esc(it.x.r)}</span>` : '<span class="hueco">?</span>';
+    cuerpo = `${cab}<p class="eyebrow">Completa la frase · escríbela de memoria</p><p class="afirma">${fmt(partes[0])}${hueco}${fmt(partes.slice(1).join("___"))}</p>
+      ${resp ? `<div class="veredicto ${j.ok ? "si" : "no"}" role="status"><b>${j.ok ? "¡Bien! La escribiste de memoria." : `Era «${esc(it.x.r)}».`}</b>${j.ok ? "" : `<span>Escribiste «${esc(it.dicho)}».</span>`}<span>${fmt(it.x.x)}</span>${guardado}</div>`
+        : uiEscribe("j", { linea: true, ph: "La palabra que falta", vacio: "Comprobar", extra: '<button class="btn ghost" type="button" data-act="ver-ops">Ver opciones</button>' })}`;
   } else if (it.k === "co" || it.k === "cifra" || it.k === "idea") {
     const correcta = it.k === "idea" ? it.r : it.x.r;
     const ops = it.ops.map((o, k) => {
@@ -3639,7 +3900,8 @@ function uiJuego(enGuia) {
     else if (it.k === "cifra") enunciado = `<p class="eyebrow">Cifras</p><p class="afirma" style="font-size:1.22rem">${fmt(it.x.p)}</p>`;
     else enunciado = `<p class="eyebrow">¿Con qué idea parte tu respuesta?</p><span class="tag">${esc(QUIEN[it.x.quien])}</span><p class="afirma" style="font-size:1.18rem">${fmt(it.x.q)}</p>`;
     const expl = it.k === "idea" ? `Respuesta: ${fmt(it.x.r)}` : (j.ok ? "" : `Era ${esc(correcta)}. `) + fmt(it.x.x);
-    cuerpo = `${cab}${enunciado}<div class="ops" role="group" aria-label="Opciones">${ops}</div>${veredicto(expl)}`;
+    const opsHtml = `<div class="ops" role="group" aria-label="Opciones">${ops}</div>`;
+    cuerpo = `${cab}${enunciado}${it.k === "cifra" && !j.limite && !resp ? velo(!it.verOps, opsHtml) : opsHtml}${veredicto(expl)}`;
   } else if (it.k === "or") {
     const hechos = it.hechos.map((i) => `<li>${esc(it.x.pasos[i])}</li>`).join("");
     const restantes = it.orden.map((p, pos) => it.hechos.includes(p) ? "" : `<button type="button" class="opt${it.mal === pos ? " mal" : ""}" data-act="orden" data-k="${pos}"${resp ? " disabled" : ""}>${esc(it.x.pasos[p])}</button>`).join("");
@@ -3653,8 +3915,9 @@ function uiJuego(enGuia) {
       <div class="par-izq">${izq}</div><div class="par-der">${der}</div>
       ${resp ? `<div class="veredicto ${j.ok ? "si" : "no"}"><b>${j.ok ? "¡Todas a la primera!" : `Listo, con ${it.errores} ${it.errores === 1 ? "error" : "errores"}.`}</b></div>` : ""}`;
   }
-  if (resp && !j.limite) pie = `<button class="btn primary big full" type="button" data-act="jsig">${j.i + 1 < j.cola.length ? "Siguiente" : "Terminar"}</button>`;
-  const teclas = it.k === "tar" || it.k === "pq" ? "Espacio muestra la respuesta. 1 No, 2 A medias, 3 Sí." : it.k === "vf" ? "V o F para responder." : it.k === "or" || it.k === "par" ? "" : "1 a 4 eligen.";
+  if (pendientePorque) pie = `<button class="btn primary big full" type="button" data-act="jporque">Ver la corrección</button>`;
+  else if (resp && !j.limite) pie = `<button class="btn primary big full" type="button" data-act="jsig">${j.i + 1 < j.cola.length ? "Siguiente" : "Terminar"}</button>`;
+  const teclas = FLASH.has(it.k) ? "Espacio muestra la respuesta. 1, 2 y 3 ponen la nota." : it.k === "vf" ? "V o F para responder." : it.k === "co" && it.escribe && !it.verOps ? "Enter comprueba." : it.k === "or" || it.k === "par" ? "" : "1 a 4 eligen.";
   return `${enGuia ? "" : barraFoco(pc, lado)}<section class="card" style="gap:14px">${cuerpo}</section>${pie}
     <p class="muted small teclas" style="text-align:center">${teclas} Enter sigue.</p>`;
 }
@@ -3725,30 +3988,34 @@ function vCasa() {
 function rdl(q) {
   return `<div class="rdl"><div><b>R</b><p><strong>Respuesta.</strong> ${fmt(q.r)}</p></div><div><b>D</b><p><strong>Dato.</strong> ${fmt(q.d)}</p></div><div><b>L</b><p><strong>Límite o lo que sigue.</strong> ${fmt(q.l)}</p></div></div>`;
 }
+const revisada = {};
 function bloquePregunta(q, abierta, op = {}) {
-  const st = S.preg[q.id] || {}, seg = op.seg || 60, k = CLAVES[q.id];
+  const st = S.preg[q.id] || {}, seg = op.seg || 60, k = CLAVES[q.id], rv = revisada[q.id], visto = rv !== undefined;
   const nota = st.nota ? { bien: "Me salió bien", medias: "Más o menos", trabe: "Me trabé" }[st.nota] : "";
-  return `<details class="preg" id="pregunta-${q.id}"${abierta ? " open" : ""}>
+  let rev = null; if (visto && rv) { const cl = clavesDe(q); rev = uiRevision(rv, cl.ideas, { titulo: "Respuesta, dato y límite", letras: cl.letras }); }
+  const sg = rev ? { si: "bien", medias: "medias", no: "trabe" }[rev.nota] : "";
+  const chip = (kk, t) => `<button class="chip${sg === kk ? " sugerida" : ""}" type="button" data-act="calif" data-id="${q.id}" data-k="${kk}">${t}</button>`;
+  return `<details class="preg" id="pregunta-${q.id}"${abierta || visto ? " open" : ""}>
     <summary><span class="row"><span class="tag">${esc(QUIEN[q.quien])}</span>${q.tuya ? '<span class="tag tuya">Hazla tuya</span>' : ""}${st.n ? `<span class="small muted num">${ICON.check.replace('width="', 'width="14" data-w="')}${st.n}×${nota ? " · " + nota : ""}</span>` : ""}</span>
       <span class="q">${fmt(q.q)}</span><span class="small muted">Por qué puede salir: ${fmt(q.porque)}</span></summary>
     <div class="cuerpo" data-reloj="q-${q.id}">
-      <p>Respóndela en voz alta antes de mirar: respuesta, dato y límite.</p>
-      <div class="row"><button class="btn primary" type="button" data-act="reloj" data-k="q-${q.id}" data-s="${seg}">${ICON.reloj}Responder en ${seg} s</button><span class="reloj num"></span></div>
+      ${visto ? "" : `<p>Respóndela antes de mirar: respuesta, dato y límite. Escríbela, díctala o dila en voz alta.</p>
+      <div class="row"><button class="btn" type="button" data-act="reloj" data-k="q-${q.id}" data-s="${seg}">${ICON.reloj}${seg} segundos</button><span class="reloj num"></span>${k ? `<button class="btn ghost" type="button" data-act="pista" data-k="${q.id}">${ICON.pista}Pista</button>` : ""}${uiGrab("q-" + q.id)}</div>
       <div class="anillo" aria-hidden="true"><i></i></div>
-      <div class="row">${k ? `<button class="btn" type="button" data-act="pista" data-k="${q.id}">${ICON.pista}Pista</button>` : ""}<button class="btn" type="button" data-act="ver-resp" data-k="q-${q.id}">${ICON.ojo}Respuesta</button>${uiGrab("q-" + q.id)}</div>
       ${k ? `<div class="claves" data-pista="${q.id}" hidden><span class="small muted">Tres claves para armar tu respuesta</span><div><b>R</b><p>${esc(k[0])}</p></div><div><b>D</b><p>${esc(k[1])}</p></div><div><b>L</b><p>${esc(k[2])}</p></div></div>` : ""}
-      <div class="stack" data-mostrar="q-${q.id}" hidden>
+      ${uiEscribe("q-" + q.id, { filas: 4, ph: "Respuesta, dato y límite…" })}`}
+      <div class="stack" data-mostrar="q-${q.id}"${visto ? "" : " hidden"}>
+        ${rev ? rev.html : ""}
         ${rdl(q)}
         <p class="small muted">Dónde está: ${fmt(q.fuente)}.</p>
-        <div class="row">${botonVoz("q-" + q.id, "Escuchar la respuesta")}</div>
-        <div class="row"><span class="small">¿Cómo te salió?</span>
-          <button class="chip" type="button" data-act="calif" data-id="${q.id}" data-k="trabe">Me trabé</button>
-          <button class="chip" type="button" data-act="calif" data-id="${q.id}" data-k="medias">Más o menos</button>
-          <button class="chip" type="button" data-act="calif" data-id="${q.id}" data-k="bien">Bien</button></div>
+        <div class="row">${botonVoz("q-" + q.id, "Escuchar la respuesta")}${visto ? uiGrab("q-" + q.id) : ""}</div>
+        <div class="row"><span class="small">¿Cómo te salió?</span>${chip("trabe", "Me trabé")}${chip("medias", "Más o menos")}${chip("bien", "Bien")}</div>
+        ${sg ? '<p class="small muted">La marcada es la sugerencia según las ideas clave. Tú decides.</p>' : ""}
       </div>
     </div></details>`;
 }
 function calificarPregunta(id, nota) {
+  delete revisada[id]; delete borrador["q-" + id];
   const st = Object.assign({ n: 0 }, S.preg[id]); st.n += 1; st.nota = nota; st.f = hoy(); S.preg[id] = st;
   anotar("pq", id, nota === "bien", nota === "trabe" ? "Me trabé" : "Más o menos");
   ganar(nota === "bien" ? 15 : nota === "medias" ? 12 : 10); vibrar(10); cambio();
@@ -3788,7 +4055,7 @@ function vPreguntas() {
     <div class="tiles tres">
       ${tile("simulacro", "5", "birrete", "oscuro", "Simulacro de 5", "Al azar, 90 s cada una")}
       ${tile("simulacro", "10", "birrete", "var(--p4)", "Simulacro de 10", "Como en el examen")}
-      ${tile("juego", "idea", "diana", "var(--p1)", "La idea central", "Practica cómo partir")}
+      ${tile("juego", "arma", "lapiz", "var(--p1)", "Arma tu respuesta", "Escríbela y compárala")}
     </div>
     <details class="card mas"><summary>${ic("der", 16)}Si te quedas en blanco: frases puente</summary><ul class="lista">${PUENTES.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>
     <input type="search" id="buscar-preg" placeholder="Buscar en las preguntas" value="${esc(busca)}" aria-label="Buscar en las preguntas" autocomplete="off">
@@ -3833,6 +4100,8 @@ function vTema() {
       ${tj("vf", "vf", "Verdadero o falso", T.vf.length)}
       ${tj("co", "completar", "Completa la frase", T.co.length)}
       ${tj("or", "ordenar", "Ordena", T.or.length)}
+      ${tj("explica", "presenta", "Explícalo", T.lec.length, "Cuenta la lección sin mirar")}
+      ${tj("arma", "lapiz", "Arma tu respuesta", T.pq.length, `${T.pq.length} ${T.pq.length === 1 ? "pregunta" : "preguntas"} de la comisión`)}
     </div>
     ${T.pq.length ? `<section class="stack"><h2>Preguntas de este tema</h2>${T.pq.map((q) => bloquePregunta(q, false)).join("")}</section>` : ""}`;
 }
@@ -3966,14 +4235,14 @@ function vMetodo() {
   const decir = TARJETAS.filter((c) => c.tema === "decir");
   return `<a class="volver" href="#yo">${ic("izq", 18)}Yo</a>
     <section class="card"><h2>Cómo usar Repaso Relevo</h2><ol class="lista">
-      <li><b>Hoy › Empezar la sesión.</b> Elige el tiempo y la sesión se arma sola.</li>
-      <li><b>¿Poco tiempo?</b> 5 minutos: diez preguntas rápidas de todo.</li>
-      <li><b>¿Quieres entender?</b> Aprender: la memoria en lecciones cortas, con una comprobación al final.</li>
-      <li><b>¿Quieres jugar?</b> Practicar: verdadero o falso, completar, ordenar, parejas y relámpago.</li>
-      <li><b>¿Te costó algo?</b> Reforzar junta solo lo que fallaste.</li>
-      <li><b>¿Te costó algo?</b> Mis errores guarda todo lo que fallas, por tema, y Reforzar lo trae de vuelta.</li>
+      <li><b>Hoy › Empezar la sesión.</b> Elige el tiempo y la sesión se arma sola: parte por tus errores.</li>
+      <li><b>Responde antes de mirar.</b> Escribe, dicta o di la respuesta. La app marca qué ideas clave dijiste y cuáles faltaron. La nota la pones tú.</li>
+      <li><b>¿Quieres que se quede?</b> Practicar › Explícalo: cuenta una lección sin mirar. Arma tu respuesta: responde a la comisión con R, D y L.</li>
+      <li><b>¿Quieres entender?</b> Aprender: lecciones cortas. En cada pantalla, tápala y dila. Al final dices los puntos sin mirar.</li>
+      <li><b>¿Poco tiempo?</b> 5 minutos: tarjetas, frases y cifras, de memoria.</li>
+      <li><b>¿Te costó algo?</b> Mis errores guarda todo lo que fallas, por tema, y Reforzar lo trae de vuelta hasta que sale bien en tres días distintos.</li>
       <li><b>¿No sabes por dónde partir?</b> Diagnóstico: dos preguntas de cada tema y ves cuál está más débil.</li>
-      <li><b>¿Examen cerca?</b> Preguntas: simulacros con cronómetro y la fórmula R, D y L.</li></ol></section>
+      <li><b>¿Examen cerca?</b> Preguntas: simulacros con cronómetro y la fórmula R, D y L. Verdadero o falso, ordenar y parejas sirven para entrar en calor.</li></ol></section>
     <section class="card"><h2>Tu plan hasta el examen</h2><ol class="lista">${PLAN_FINAL.map(([t, x]) => `<li><b>${esc(t)}.</b> ${esc(x)}</li>`).join("")}</ol></section>
     <section class="card"><h2>Lo que dice la investigación</h2>
       <p class="muted small">Cómo aprender mucho en pocos días y que no se borre con los nervios. Cada idea dice qué encontró el estudio y cómo la usa esta app. Este método usa las mismas ideas que Relevo: si en el examen te preguntan cómo te preparaste, también es una buena respuesta.</p>
@@ -4034,7 +4303,13 @@ document.addEventListener("click", async (ev) => {
   else if (act === "debiles") { limpiarActividad(); empezarSesion({ debiles: true }); if (!sesion.cola.length) { sesion = null; aviso("No tienes tarjetas débiles."); } render(); arriba(); }
   else if (act === "mazo") { limpiarActividad(); empezarSesion({ tema: k }); render(); arriba(); }
   else if (act === "mostrar") { if (sesion && !sesion.vista) { sesion.vista = true; render(); } }
-  else if (act === "nota") { if (sesion) { ganar({ si: 10, medias: 6, no: 3 }[k]); vibrar(8); calificar(k); } }
+  else if (act === "nota") { if (sesion) { ganar({ si: 10, medias: 6, no: 3 }[k] + (sesion.txt ? 4 : 0)); vibrar(8); delete borrador.tar; sesion.txt = ""; calificar(k); } }
+  else if (act === "dictar") dictar(k);
+  else if (act === "comprobar") comprobarResp(k);
+  else if (act === "jporque") { const it = juego && juego.cola[juego.i]; if (it) { it.porque = true; render(); } }
+  else if (act === "ver-ops") { const it = juego && juego.cola[juego.i]; if (it) { it.verOps = true; pararDicta(); render(); } }
+  else if (act === "velo") { const it = juego && !juego.fin && juego.cola[juego.i]; if (it) it.verOps = true; else if (quiz) quiz.velo = quiz.i; render(); }
+  else if (act === "lec-tapar") { if (lector) { lector.tapa = !lector.tapa; render(); } }
   else if (act === "salir") { sesion = null; render(); }
   else if (act === "cifras") { limpiarActividad(); empezarQuiz(k === "todas" ? { todas: true, n: 10 } : k === "falladas" ? { falladas: true } : { n: 12 }); if (!quiz.cola.length) { quiz = null; aviso("No hay cifras pendientes. Te dejo diez al azar."); empezarQuiz({ todas: true, n: 10 }); } render(); arriba(); }
   else if (act === "cifra") responderCifra(Number(k));
@@ -4099,8 +4374,33 @@ document.addEventListener("click", async (ev) => {
   else if (act === "instalar") { if (instalarApp) { instalarApp.prompt(); instalarApp = null; } }
   else if (act === "sincronizar") { await sincronizar(); aviso(nube.estado === "ok" ? "Guardado en el servidor." : "No se pudo llegar al servidor. Tu avance está guardado aquí."); render(); }
 });
+/* Comprobar lo que escribiste o dictaste, según dónde estés. */
+function comprobarResp(key) {
+  pararDicta();
+  const txt = String(borrador[key] || "").trim();
+  if (key === "tar") { if (sesion) { sesion.txt = txt; sesion.vista = true; render(); } return; }
+  if (key === "j") {
+    const it = juego && juego.cola[juego.i]; if (!it || juego.resp !== null) return;
+    if (it.k === "co") { if (!txt) { aviso("Escribe la palabra o toca Ver opciones."); return; } responderJuego(txt); return; }
+    it.txt = txt; it.ver = true; render(); return;
+  }
+  if (key === "lec") {
+    if (!lector) return;
+    const l = lecDe(lector.id); lector.txt = txt; lector.rev = true; lector.falto = false;
+    if (txt) {
+      const r = cobertura(txt, l.recuerda), n = r.filter((x) => x.ok).length, ok = sugerirNota(n / r.length) === "si";
+      anotar("rc", l.id, ok, `Dijiste ${n} de ${r.length} puntos`); lector.falto = !ok; ganar(6 + 2 * n); cambio();
+    }
+    render(); return;
+  }
+  if (key.startsWith("q-")) {
+    const id = key.slice(2); revisada[id] = txt; pararReloj(); render();
+    const d = document.getElementById("pregunta-" + id); if (d) { d.open = true; const m = d.querySelector("[data-mostrar]"); if (m) m.scrollIntoView({ block: "start" }); }
+  }
+}
 document.addEventListener("keydown", (ev) => {
   const t = ev.target;
+  if (ev.key === "Enter" && t.matches && t.matches("input.escribe-linea")) { ev.preventDefault(); comprobarResp(t.dataset.escribe); return; }
   if ((ev.key === "Enter" || ev.key === " ") && t.matches && t.matches('[data-act="destapar"], p[data-act="frase"]')) { ev.preventDefault(); t.click(); return; }
   if (ev.key === "Escape" && enFoco()) { ev.preventDefault(); cerrarActividad(); return; }
   if (ev.altKey || ev.ctrlKey || ev.metaKey || (t.closest && t.closest("input, textarea, select, button, summary, a"))) return;
@@ -4108,23 +4408,23 @@ document.addEventListener("keydown", (ev) => {
   if (juego && !juego.fin) {
     const it = juego.cola[juego.i];
     if (juego.resp === null && it) {
-      if (it.k === "tar" || it.k === "pq") {
-        if (!it.ver && (key === " " || key === "enter")) { ev.preventDefault(); it.ver = true; render(); return; }
+      if (FLASH.has(it.k)) {
+        if (!it.ver && (key === " " || key === "enter")) { ev.preventDefault(); comprobarResp("j"); return; }
         if (it.ver && ["1", "2", "3"].includes(key)) { ev.preventDefault(); responderJuego({ 1: "no", 2: "medias", 3: "si" }[key]); return; }
         return;
       }
       if (it.k === "vf" && (key === "v" || key === "f" || key === "1" || key === "2")) { ev.preventDefault(); responderJuego(key === "v" || key === "1" ? "v" : "f"); return; }
       if (it.ops && ["1", "2", "3", "4"].includes(key)) { ev.preventDefault(); responderJuego(Number(key) - 1); return; }
-    } else if (key === "enter" && !juego.limite) { ev.preventDefault(); siguienteJuego(); return; }
+    } else if (key === "enter" && !juego.limite) { ev.preventDefault(); if (it && it.k === "vf" && !it.x.v && !it.porque) { it.porque = true; render(); } else siguienteJuego(); return; }
     return;
   }
   if (lector && lector.fase === "leer") {
-    if (key === "arrowright" || key === " ") { ev.preventDefault(); if (lector.i >= lecDe(lector.id).pantallas.length) comprobarLeccion(); else pasoLeccion(1); return; }
+    if (key === "arrowright" || key === " ") { ev.preventDefault(); if (lector.i >= lecDe(lector.id).pantallas.length) { if (lector.rev) comprobarLeccion(); } else pasoLeccion(1); return; }
     if (key === "arrowleft") { ev.preventDefault(); pasoLeccion(-1); return; }
   }
   if (sesion && sesion.i < sesion.cola.length) {
-    if (!sesion.vista && (key === " " || key === "enter")) { ev.preventDefault(); sesion.vista = true; render(); return; }
-    if (sesion.vista && ["1", "2", "3"].includes(key)) { ev.preventDefault(); const n = { 1: "no", 2: "medias", 3: "si" }[key]; ganar({ si: 10, medias: 6, no: 3 }[n]); calificar(n); return; }
+    if (!sesion.vista && (key === " " || key === "enter")) { ev.preventDefault(); comprobarResp("tar"); return; }
+    if (sesion.vista && ["1", "2", "3"].includes(key)) { ev.preventDefault(); const n = { 1: "no", 2: "medias", 3: "si" }[key]; ganar({ si: 10, medias: 6, no: 3 }[n] + (sesion.txt ? 4 : 0)); delete borrador.tar; sesion.txt = ""; calificar(n); return; }
   }
   if (quiz && !quiz.fin && quiz.i < quiz.cola.length) {
     if (quiz.elegida === null && ["1", "2", "3", "4"].includes(key)) { ev.preventDefault(); responderCifra(Number(key) - 1); return; }
@@ -4133,15 +4433,16 @@ document.addEventListener("keydown", (ev) => {
 });
 /* Deslizar en las lecciones, como pasar páginas. */
 let toque = null;
-document.addEventListener("touchstart", (ev) => { if (lector && lector.fase === "leer" && !juego && ev.target.closest("#lector")) { const p = ev.touches[0]; toque = { x: p.clientX, y: p.clientY }; } }, { passive: true });
+document.addEventListener("touchstart", (ev) => { if (lector && lector.fase === "leer" && !juego && ev.target.closest("#lector") && !ev.target.closest("textarea, input")) { const p = ev.touches[0]; toque = { x: p.clientX, y: p.clientY }; } }, { passive: true });
 document.addEventListener("touchend", (ev) => {
   if (!toque) return; const p = ev.changedTouches[0], dx = p.clientX - toque.x, dy = p.clientY - toque.y; toque = null;
   if (Math.abs(dx) < 60 || Math.abs(dy) > Math.abs(dx)) return;
-  if (dx < 0) { if (lector.i >= lecDe(lector.id).pantallas.length) comprobarLeccion(); else pasoLeccion(1); } else pasoLeccion(-1);
+  if (dx < 0) { if (lector.i >= lecDe(lector.id).pantallas.length) { if (lector.rev) comprobarLeccion(); } else pasoLeccion(1); } else pasoLeccion(-1);
 }, { passive: true });
 let tLugar = null;
 document.addEventListener("input", (ev) => {
   const el = ev.target;
+  if (el.dataset && el.dataset.escribe !== undefined) { borrador[el.dataset.escribe] = el.value; botonComprobar(el); return; }
   if (el.id === "buscar-preg") { busca = el.value; const l = document.getElementById("lista-preg"); if (l) l.innerHTML = listaPreguntas(); return; }
   if (el.dataset.act !== "lugar") return;
   S.lugares[el.dataset.k] = el.value.slice(0, 40);
