@@ -1,6 +1,6 @@
 # Cómo estudiar para el examen: base de investigación de Repaso Relevo
 
-La investigación la hizo Claude (IA) el 6 de diciembre de 2026, a pedido del autor, para decidir cómo estudia la app antes del examen del 14 de diciembre. La sección “Cómo estudiar” de Repaso Relevo resume estos puntos y sus referencias.
+La investigación la hizo Claude (IA) el 6 de diciembre de 2026, a pedido del autor, para decidir cómo estudia la app antes del examen del 14 de diciembre. La sección “Cómo estudiar” de Repaso Relevo resume estos puntos y sus referencias. Las secciones 16 a 20 se sumaron el 7 de diciembre.
 
 Se verificaron los datos de cada referencia en Crossref (DOI) y PubMed. Se leyó el texto completo cuando estaba disponible: PMC, el manuscrito de autor o el PDF publicado. Cuando solo se leyó el resumen, se indica en la lista final.
 
@@ -162,6 +162,64 @@ Sin DOI. Cita en el texto: (Bjork y Bjork, 2011).
 
 ---
 
+## Aprender haciendo (7 de diciembre de 2026)
+
+El autor pidió que los métodos ayudaran más a aprender haciendo. Se buscó qué dice la investigación sobre producir la respuesta en vez de reconocerla, leer y decir, y explicar con las propias palabras. Se verificaron los datos de cada referencia en Crossref. Los hallazgos salen de los resúmenes publicados (OpenAlex y ERIC), no del texto completo.
+
+## 16. Escribir la respuesta rinde más que elegirla
+
+Kang, S. H. K., McDermott, K. B. y Roediger, H. L., III (2007). Test format and corrective feedback modify the effect of testing on long-term retention. *European Journal of Cognitive Psychology*, *19*(4–5), 528–558. https://doi.org/10.1080/09541440601056620
+
+Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. *Psychological Bulletin*, *140*(6), 1432–1463. https://doi.org/10.1037/a0037559
+
+**Hallazgo.** Kang et al. (2007): sin corrección, la prueba de opciones rindió más a los tres días que la de respuesta corta. Con corrección, la de respuesta corta fue la mejor. Rowland (2014): en el metaanálisis, las pruebas de recuerdo dieron más beneficio que las de reconocimiento.
+
+**Aplicación.** Completar se responde escribiendo, con tolerancia a tildes, mayúsculas, artículos y un error de tipeo. Las cifras se dicen antes de ver las opciones. Verdadero o falso, ordenar y parejas quedan como calentamiento.
+
+## 17. Lo que generas lo recuerdas mejor
+
+Slamecka, N. J. y Graf, P. (1978). The generation effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Human Learning and Memory*, *4*(6), 592–604. https://doi.org/10.1037/0278-7393.4.6.592
+
+**Hallazgo.** En cinco experimentos, las palabras que las personas generaron se recordaron mejor que las mismas palabras leídas.
+
+**Aplicación.** Tarjetas, preguntas y lecciones traen una caja para escribir o dictar antes de ver la respuesta.
+
+## 18. Leer, decir y revisar
+
+McDaniel, M. A., Howard, D. C. y Einstein, G. O. (2009). The read-recite-review study strategy: Effective and portable. *Psychological Science*, *20*(4), 516–522. https://doi.org/10.1111/j.1467-9280.2009.02325.x
+
+**Hallazgo.** Leer, decirlo sin mirar y revisar mejoró el recuerdo libre inmediato y a la semana frente a releer y tomar apuntes. Con textos más complejos superó a releer y empató con los apuntes en menos tiempo.
+
+**Aplicación.** Cada pantalla de una lección tiene Tápala y dila. Al final de la lección se dicen los puntos sin mirar.
+
+## 19. Explicar con las propias palabras
+
+Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F. y Winne, P. H. (2018). Inducing self-explanation: A meta-analysis. *Educational Psychology Review*, *30*(3), 703–725. https://doi.org/10.1007/s10648-018-9434-x
+
+Lachner, A., Ly, K.-T. y Nückles, M. (2018). Providing written or oral explanations? Differential effects of the modality of explaining on students’ conceptual learning and transfer. *The Journal of Experimental Education*, *86*(3), 344–361. https://doi.org/10.1080/00220973.2017.1363691
+
+Fiorella, L. y Kuhlmann, S. (2020). Creating drawings enhances learning by teaching. *Journal of Educational Psychology*, *112*(4), 811–822. https://doi.org/10.1037/edu0000392
+
+**Hallazgo.** Bisra et al. (2018): pedir que uno se explique lo que estudia tuvo un efecto medio de g = 0,55 en 69 comparaciones. Lachner et al. (2018): explicar por escrito ayudó a organizar y explicar en voz alta produjo más elaboración y mejor transferencia. Fiorella y Kuhlmann (2020): explicar un tema en video a un compañero imaginario superó a releer una semana después.
+
+**Aplicación.** Explícalo pide contar una lección a alguien que no conoce el proyecto, por escrito o en voz alta. Arma tu respuesta pide responder a la comisión con respuesta, dato y límite.
+
+## 20. Recordar rinde más que esquematizar
+
+Karpicke, J. D. y Blunt, J. R. (2011). Retrieval practice produces more learning than elaborative studying with concept mapping. *Science*, *331*(6018), 772–775. https://doi.org/10.1126/science.1199327
+
+**Hallazgo.** Practicar el recuerdo produjo más aprendizaje que estudiar con mapas conceptuales, también en preguntas de inferencia y cuando la prueba final era hacer un mapa.
+
+**Aplicación.** La app no pide resúmenes ni esquemas. Pide reconstruir lo que se sabe.
+
+## Cómo compara la app lo que escribes
+
+Compara palabras, no significados. Toma las palabras importantes de cada idea clave, sin tildes ni palabras vacías, y las busca por su raíz en lo que escribiste o dictaste. Una idea cuenta como dicha si aparece al menos la mitad de sus palabras importantes. Con las respuestas completas de la memoria detectó 444 de 460 ideas de las preguntas y 61 de 70 puntos de las lecciones. Con la respuesta de otra pregunta no sugirió nunca un Sí. Puede no reconocer un sinónimo: por eso la nota la confirma la persona.
+
+El dictado usa el reconocimiento de voz del navegador. En Chrome, el audio puede procesarse en los servidores de Google. Lo escrito no se guarda en el avance.
+
+---
+
 ## No verificado
 
 - **Metcalfe (2017).** El texto completo es de pago y no se pudo leer. Solo se verificó el resumen. No está confirmado que la revisión recomiende retroalimentación inmediata. El dato verificado va en otra dirección: Butler y Roediger (2008) hallaron que la retroalimentación al final de la prueba superó a la inmediata.
@@ -172,3 +230,5 @@ Sin DOI. Cita en el texto: (Bjork y Bjork, 2011).
 - **Bjork y Bjork (2011).** La editorial sale del CV de R. A. Bjork: Worth Publishers. Un buscador mencionó Psychology Press, pero no se confirmó. Hay una 2.ª edición de 2014 con otras páginas (59–68); no confundirlas.
 - **Wagner et al. (2021).** PubMed da el 3 de marzo de 2021 como fecha en línea y Crossref da el 5 de marzo. Para APA basta con 2021.
 - **Metcalfe (2017), número.** Crossref le asigna el número 1, pero la revista no lo usa en sus citas. Se omitió.
+- **Fiorella y Mayer (2014).** Sobre aprender enseñando. No tenía resumen disponible y no se usó.
+- **Butterfield y Metcalfe (2001).** Sobre corregir errores cometidos con confianza. No se usó.

@@ -14,7 +14,7 @@ Esta carpeta publica [Repaso Relevo](../52_repaso-relevo.html), la herramienta d
 | `icono-180.png`, `icono-192.png`, `icono-512.png`, `icono-maskable-512.png` | El ícono de la app, hecho con el ícono oficial de Relevo ([`relevo-icono-app.svg`](../logo-relevo-2026-10-11/relevo-icono-app.svg)). |
 | `publicar.sh` | Sube la página y estos archivos a la rama `gh-pages`, que es la que muestra GitHub Pages. |
 | `servidor-supabase.sql` | Las tablas y funciones del servidor que guarda el avance. No se publica en el sitio. |
-| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 16 referencias en APA 7. No se publica en el sitio. |
+| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 24 referencias en APA 7. No se publica en el sitio. |
 
 ## Cómo se publica un cambio
 
@@ -43,6 +43,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-07 — Aprender haciendo: escribir, decir y explicar
+
+- **Qué cambió:** tarjetas y preguntas traen una caja para escribir o dictar la respuesta antes de verla. La app compara lo escrito con las ideas clave: marca qué dijiste y qué faltó, y sugiere la nota, que la persona confirma. Completar se responde escribiendo, con opciones solo si se piden. En las cifras se dice la respuesta antes de ver las opciones. En verdadero o falso, cada frase falsa pide corregirla en voz alta antes de ver por qué. Hay dos modos nuevos: Explícalo (contar una lección sin mirar y comparar con sus puntos) y Arma tu respuesta (responder a la comisión con respuesta, dato y límite). Cada pantalla de una lección tiene Tápala y dila, y al final se dicen los puntos sin mirar. Lo que falta vuelve en Mis errores como Explícalo (tipo `rc`). Practicar se ordena en Hacer, Recordar y Para entrar en calor. La sesión del día suma Explícalo desde 15 minutos. Cómo estudiar suma cinco hallazgos y ocho referencias, verificadas en Crossref (secciones 16 a 20 de [`como-estudiar-investigacion.md`](como-estudiar-investigacion.md)).
+- **Cómo estaba antes:** casi todo se respondía eligiendo entre opciones o mirando la respuesta y marcando si se sabía. Las lecciones se leían y terminaban con una lista para releer.
+- **Por qué:** el autor sintió que algunos métodos no ayudaban a aprender haciendo. La investigación muestra que producir la respuesta, decirla sin mirar y explicarla rinden más que reconocerla.
 
 ### 2026-12-07 — Mis errores, temas, diagnóstico y método investigado
 
