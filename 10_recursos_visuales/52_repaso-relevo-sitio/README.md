@@ -14,6 +14,7 @@ Esta carpeta publica [Repaso Relevo](../52_repaso-relevo.html), la herramienta d
 | `icono-180.png`, `icono-192.png`, `icono-512.png`, `icono-maskable-512.png` | El ícono de la app, hecho con el ícono oficial de Relevo ([`relevo-icono-app.svg`](../logo-relevo-2026-10-11/relevo-icono-app.svg)). |
 | `publicar.sh` | Sube la página y estos archivos a la rama `gh-pages`, que es la que muestra GitHub Pages. |
 | `servidor-supabase.sql` | Las tablas y funciones del servidor que guarda el avance. No se publica en el sitio. |
+| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 16 referencias en APA 7. No se publica en el sitio. |
 
 ## Cómo se publica un cambio
 
@@ -42,6 +43,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-07 — Mis errores, temas, diagnóstico y método investigado
+
+- **Qué cambió:** todo lo que se falla queda guardado en Mis errores, con lo que se respondió, agrupado por tema. Cuenta para tarjetas, cifras, verdadero o falso, completar, ordenar, idea central y preguntas. Un error vuelve en Reforzar y en la sesión del día hasta que sale bien en tres días distintos; ahí queda como superado. El contenido se ordenó en los 17 temas de las cuatro partes de la presentación. Cada tema tiene su página con su preparación, sus lecciones, sus juegos y sus preguntas. Hay un diagnóstico de 34 preguntas, dos por tema, que ordena los temas del más débil al más fuerte. Hoy muestra la preparación total y el tema más débil. La sesión guiada parte por los errores y, desde 30 minutos, suma una lección y una práctica mezclada de los temas débiles. Las lecciones parten con una pregunta para intentar responder antes de leer. La sección Cómo estudiar trae el plan hasta el examen, 12 hallazgos de la investigación con lo que la app hace con cada uno y 16 referencias en APA 7. La investigación completa está en [`como-estudiar-investigacion.md`](como-estudiar-investigacion.md). El estado del avance suma `err` y `diag`, y `limpiar` y `unir` los validan y los juntan entre dispositivos.
+- **Cómo estaba antes:** Reforzar repetía solo las tarjetas marcadas como no sabidas, sin guardar qué se había respondido mal. El contenido estaba separado por tipo de juego, no por tema. Cómo estudiar tenía reglas generales sin referencias.
+- **Por qué:** el autor pidió perfeccionar la app, ordenarla por categorías, guardar sus errores para reforzarlos y que se investigara cómo aprenderse todo antes del examen del 14 de diciembre.
 
 ### 2026-12-06 — Repaso Relevo como app: sin clave, lecciones y juegos
 
