@@ -26,6 +26,7 @@ La estructura, el guion completo y lo que se hizo con el feedback del Pase está
 | ← | Lámina anterior |
 | F | Pantalla completa |
 | P | Vista del presentador |
+| T | Código QR para controlar la presentación desde el teléfono |
 | R | Abre el respaldo; otra vez R, o Esc, vuelve |
 | G | Todas las láminas en una grilla; un clic abre una |
 | B | Pantalla negra; se vuelve con B |
@@ -33,9 +34,30 @@ La estructura, el guion completo y lo que se hizo con el feedback del Pase está
 | H | Muestra la ayuda de teclas |
 | Inicio y Fin | Primera lámina y “Gracias” |
 
-Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF y Editar. Se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
+Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Teléfono, Pantalla completa, PDF y Editar. Se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
 
 Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `index.html#14` o `index.html#14.2` para el tercer momento de la lámina 14.
+
+## Controlar desde el teléfono
+
+El teléfono sirve de control remoto, por internet. No hace falta que esté en la misma red wifi que el computador.
+
+1. En el computador, abrir la presentación y pulsar **T**, o el botón **Teléfono** de la barra. Aparece un código QR.
+2. Apuntar la cámara del teléfono al código y tocar el enlace. El panel dice “Teléfono conectado” y se cierra solo.
+3. En el teléfono se ve la lámina que está en pantalla, el número de lámina, cuál sigue, el guion y un cronómetro. **Siguiente** avanza y la flecha vuelve. También se puede deslizar el dedo sobre la lámina.
+4. **Láminas** abre la lista para saltar a cualquiera, también a las del respaldo. **Negro** deja la pantalla en negro. **Respaldo** abre el respaldo y, adentro, **Volver** regresa a donde se estaba.
+
+El cronómetro parte con el primer avance y se pone rosado a los 14 minutos. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del teléfono no se apaga.
+
+El código queda guardado en el computador. Si se usa el mismo computador, el enlace del teléfono sirve otra vez sin escanear. En otro computador hay que pulsar **T** y escanear de nuevo. **Cambiar código** hace uno nuevo y desconecta al teléfono anterior.
+
+Cómo funciona:
+
+- El computador y el teléfono se hablan por Realtime de Supabase, en el mismo proyecto de los cambios de texto (`repaso-relevo`), en un canal que lleva el código. No se guarda nada en el servidor.
+- Cada orden del teléfono dice desde qué lámina se mandó. Si la presentación ya estaba en otra, no se mueve. Así, un toque atrasado no salta dos láminas.
+- Si la presentación no responde en tres segundos y medio, el teléfono lo avisa. Si se corta internet, los dos se reconectan solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
+- En el teléfono la lámina se ve sin las grabaciones, para no gastar datos.
+- Si la presentación se abrió con doble clic desde el disco, el código lleva a la dirección de internet, porque el teléfono no puede abrir un archivo del computador.
 
 ## Cambiar textos
 
@@ -110,6 +132,12 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Control desde el teléfono
+
+- **Qué cambió:** con T, o el botón Teléfono, aparece un código QR. El teléfono lo escanea y queda como control remoto por internet: muestra la lámina en pantalla, el guion, el cronómetro, la lista de láminas, la pantalla negra y el respaldo. Se suma la sección “Controlar desde el teléfono”.
+- **Cómo estaba antes:** la presentación se avanzaba con el teclado, el mouse o un control de diapositivas, y el guion se leía en la vista del presentador del computador.
+- **Por qué:** el autor pidió controlar las diapositivas desde el teléfono el día del examen, con internet.
 
 ### 2026-12-08 — En internet, con textos que se pueden cambiar
 
