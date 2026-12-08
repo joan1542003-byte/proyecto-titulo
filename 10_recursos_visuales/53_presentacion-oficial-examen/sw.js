@@ -3,11 +3,11 @@
    más nueva de cada página. Los cambios de texto no pasan por aquí: viven en el navegador (localStorage) y en el
    servidor. El video en loop (46 MB) se guarda aparte y solo si se pide, con el botón de video.html; ese guardado no se
    borra al actualizar. */
-const CACHE = "relevo-presentacion-2026-12-08-rediseno";
+const CACHE = "relevo-presentacion-2026-12-08-cascada";
 const ARCHIVOS = [
   "./", "./index.html", "./laminas.html", "./video.html",
   "./fuentes/InstrumentSans-Regular.ttf", "./fuentes/InstrumentSans-Medium.ttf", "./fuentes/InstrumentSans-SemiBold.ttf", "./fuentes/InstrumentSans-Italic.ttf", "./fuentes/InstrumentSans-SemiBoldItalic.ttf",
-  "./imagenes/faad-udp-escuela-de-diseno-negro.svg", "./imagenes/relevo-logo-horizontal.svg", "./imagenes/tag-relevo-preparado.jpg", "./imagenes/tag-en-un-mueble.jpg", "./imagenes/tag-en-un-escritorio.jpg",
+  "./imagenes/faad-udp-escuela-de-diseno-negro.svg", "./imagenes/relevo-logo-horizontal.svg", "./imagenes/tag-en-un-mueble.jpg", "./imagenes/tag-en-un-escritorio.jpg",
   "./imagenes/relevo-home.png", "./imagenes/relevo-go.png", "./imagenes/relevo-planos.png", "./imagenes/relevo-piezas.png", "./imagenes/app-todo-listo.jpg",
   "./imagenes/app-preparar-inicio.jpg", "./imagenes/app-seguir-inicio.jpg", "./imagenes/app-oir-inicio.jpg", "./imagenes/app-decidir-inicio.jpg",
   "./imagenes/app-primera-vez-inicio.jpg", "./imagenes/app-actividades-inicio.jpg", "./imagenes/app-ayuda-inicio.jpg", "./imagenes/app-ajustes-inicio.jpg",

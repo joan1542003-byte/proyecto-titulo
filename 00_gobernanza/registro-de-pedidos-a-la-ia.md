@@ -460,6 +460,7 @@
 | 8 dic. | Pedido | Aclaró que el día del examen habrá internet y pidió controlar las diapositivas desde el teléfono. | La tecla T, o el botón Teléfono, muestra un código QR. El teléfono lo escanea y queda como control remoto por internet, con la lámina en pantalla, el guion, el cronómetro, la lista de láminas, la pantalla negra y el respaldo. Usa Realtime de Supabase en el mismo proyecto, sin guardar nada. Se probó en dos pestañas y con el lector de QR de macOS; falta probarlo con su teléfono. Ver [documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md). |
 | 8 dic. | Pedido | Pidió que la presentación quedara perfectamente planeada y planteada: el orden, los textos, las animaciones y las microanimaciones. Aclaró que no hace falta un código QR: basta que el sitio, que solo él conoce, tenga un inicio con el editor, la presentación, el video en loop y el control. | La presentación se replanteó en 29 láminas, con una figura por idea, y lo de cada lámina aparece cuando el guion lo nombra. El sitio abre un inicio con cuatro entradas y el control usa siempre el mismo canal, sin código QR. [Documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md) | — |
 | 8 dic. | Corrección y consulta | Pidió que las animaciones partan antes, sin abusar del desenfoque y sin el subrayado amarillo, con degradados sutiles en vez de colores planos y colores con una asociación real, como en los supuestos y objetivos de “Qué respondió el proyecto”. Pidió quitar palabras y frases que no aportan, ordenar todo de forma natural y que no haya errores en el diseño, los textos ni el panel del día de la presentación. Preguntó si un proyector genérico HY300 puede conectarse a internet para proyectar el loop. | Lo de cada lámina parte apenas llega, en medio segundo y sin desenfoque, y no quedan subrayados. Cada color significa lo mismo en toda la presentación y lo demás es neutro, con degradados suaves. El objeto pasó después de la app y “Qué respondió el proyecto” se rehízo con “Se cumplió” y “En parte”. El editor y el control pasaron sus pruebas automáticas. Sobre el proyector, se recomendó reproducir el video desde un pendrive en loop, sin depender de internet, y confirmar el modelo exacto, porque con ese nombre se venden equipos distintos. | — |
+| 8 dic. | Corrección | Pidió que lo de cada lámina aparezca casi a la vez, sin esperar 5 o 10 segundos, como en “Dónde nace el problema”, donde los tres orígenes tardaban en estar. Pidió que las animaciones sigan suaves y bien hechas, un diseño más legible y quitar la foto de la lámina que explica *phygital*. | Lo de cada lámina entra en una cascada breve, en orden de lectura, y queda completo en menos de dos segundos; solo la grabación de Preparar sigue al guion. Ya nada se atenúa, los grises son más oscuros y los criterios entran en el orden en que se leen. Se quitó la foto, y las dos definiciones con fuente quedaron con el mismo formato. Las pruebas del editor y del control pasaron, y las 35 páginas del PDF no tienen desbordes. | — |
 
 ## Lo que muestra el registro
 
@@ -470,6 +471,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Todo a la vista en menos de dos segundos
+
+- **Qué cambió:** se suma el pedido de que lo de cada lámina aparezca casi a la vez, con un diseño más legible y sin la foto de la lámina de *phygital*.
+- **Cómo estaba antes:** el registro llegaba hasta el pedido de una presentación más rápida, sin destacador ni desenfoque.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-08 — Presentación replanteada y rediseñada
 
