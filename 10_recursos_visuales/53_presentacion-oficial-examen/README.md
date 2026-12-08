@@ -1,22 +1,39 @@
 # Presentación oficial del examen
 
-La presentación del examen de título, en dos formatos:
+La presentación del examen de título vive en un sitio con cuatro entradas y en dos PDF:
 
-- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Es la misma página de esta carpeta, publicada en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). Se abre en cualquier computador con Chrome y, después de abrirla una vez, funciona aunque se corte internet.
-- **[`index.html`](index.html):** la versión animada, para proyectar. Tiene 28 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad.
-- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 34 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa menos de 15 MB.
+- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cuatro entradas: la presentación, el control para el celular, el editor y el video en loop. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
+- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo de cada lámina aparece cuando el guion lo nombra.
+- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,2 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
-La estructura, el guion completo y lo que se hizo con el feedback del Pase están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
+La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
+
+## El inicio del sitio
+
+[`index.html`](index.html) es la página que se abre en la dirección de internet. Tiene cuatro tarjetas:
+
+| Entrada | Dirección | Para qué |
+| --- | --- | --- |
+| Presentación | `laminas.html` | Proyectar las láminas desde el computador |
+| Control | `laminas.html?control` | Avanzar desde el celular, con el guion y el cronómetro |
+| Editor | `laminas.html?editor` | Ver todas las láminas con su guion y cambiar textos |
+| Video en loop | `video.html` | Las visuales del proyecto a pantalla completa, sin fin |
+
+En el celular, Control aparece primero. La tarjeta del control dice en vivo si hay una presentación abierta y en qué lámina va, o si hay dos abiertas. Abajo están los dos PDF, las láminas sin cambios (`laminas.html?original`) y Repaso Relevo.
+
+Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones de entonces siguen sirviendo: `index.html#5`, `?pdf` o `?control=…` pasan solas a `laminas.html`.
 
 ## Cómo presentar
 
-1. Abrir la dirección de internet en Chrome, o `index.html` con doble clic. Las dos muestran los mismos textos, con los cambios guardados. Desde el disco funciona sin internet: las letras, las imágenes y las grabaciones están en esta carpeta.
+1. En el computador, abrir la dirección de internet en Chrome y tocar **Presentación**. También sirve abrir `laminas.html` con doble clic desde el disco: las letras, las imágenes y las grabaciones están en esta carpeta.
 2. Pulsar **F** para la pantalla completa.
 3. Pulsar **P** para abrir la vista del presentador en otra ventana. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance. A los 14 minutos el cronómetro se pone rosado.
-4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas.
+4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas o desde el celular.
 
-**Todo lo de cada lámina entra solo**, en orden y sin tocar nada: los textos, las líneas, los puntos, las barras y las grabaciones. La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: la rueda de las tres palabras (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 14). Ahí cada pulsación pasa a la palabra o al momento siguiente.
+**Lo de cada lámina aparece cuando el guion lo nombra.** Cada texto, línea, punto, barra y grabación tiene su momento, calculado con las palabras del guion que van antes. La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: las tres palabras (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 15). Ahí cada pulsación pasa a la palabra o al momento siguiente.
+
+**Al volver con ←**, la lámina anterior aparece completa y quieta, como quedó.
 
 **La presentación se detiene en “Gracias”.** Después de esa lámina, la tecla no avanza. El respaldo se abre con **R** y se cierra con **R** o **Esc**, que vuelven a la lámina donde se estaba.
 
@@ -26,7 +43,6 @@ La estructura, el guion completo y lo que se hizo con el feedback del Pase está
 | ← | Lámina anterior |
 | F | Pantalla completa |
 | P | Vista del presentador |
-| T | Código QR para controlar la presentación desde el teléfono |
 | R | Abre el respaldo; otra vez R, o Esc, vuelve |
 | G | Todas las láminas en una grilla; un clic abre una |
 | B | Pantalla negra; se vuelve con B |
@@ -34,104 +50,130 @@ La estructura, el guion completo y lo que se hizo con el feedback del Pase está
 | H | Muestra la ayuda de teclas |
 | Inicio y Fin | Primera lámina y “Gracias” |
 
-Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Teléfono, Pantalla completa, PDF y Editar. Se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
+Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
 
-Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `index.html#14` o `index.html#14.2` para el tercer momento de la lámina 14.
+Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#15` o `laminas.html#15.2` para el segundo momento de la lámina 15.
 
-## Controlar desde el teléfono
+## Controlar desde el celular
 
-El teléfono sirve de control remoto, por internet. No hace falta que esté en la misma red wifi que el computador.
+El celular sirve de control remoto, por internet. No hace falta que esté en la misma red wifi que el computador, y no hay código que escanear.
 
-1. En el computador, abrir la presentación y pulsar **T**, o el botón **Teléfono** de la barra. Aparece un código QR.
-2. Apuntar la cámara del teléfono al código y tocar el enlace. El panel dice “Teléfono conectado” y se cierra solo.
-3. En el teléfono se ve la lámina que está en pantalla, el número de lámina, cuál sigue, el guion y un cronómetro. **Siguiente** avanza y la flecha vuelve. También se puede deslizar el dedo sobre la lámina.
+1. En el computador, abrir la presentación.
+2. En el celular, abrir la misma dirección de internet y tocar **Control**. En el computador aparece “Celular conectado” y el punto de la barra se pone verde.
+3. En el celular se ve la lámina que está en pantalla, el número de lámina, cuál sigue, el guion y un cronómetro. **Siguiente** avanza y la flecha vuelve. También se puede deslizar el dedo sobre la lámina.
 4. **Láminas** abre la lista para saltar a cualquiera, también a las del respaldo. **Negro** deja la pantalla en negro. **Respaldo** abre el respaldo y, adentro, **Volver** regresa a donde se estaba.
 
-El cronómetro parte con el primer avance y se pone rosado a los 14 minutos. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del teléfono no se apaga.
-
-El código queda guardado en el computador. Si se usa el mismo computador, el enlace del teléfono sirve otra vez sin escanear. En otro computador hay que pulsar **T** y escanear de nuevo. **Cambiar código** hace uno nuevo y desconecta al teléfono anterior.
+El cronómetro parte con el primer avance y se pone rosado a los 14 minutos. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del celular no se apaga.
 
 Cómo funciona:
 
-- El computador y el teléfono se hablan por Realtime de Supabase, en el mismo proyecto de los cambios de texto (`repaso-relevo`), en un canal que lleva el código. No se guarda nada en el servidor.
-- Cada orden del teléfono dice desde qué lámina se mandó. Si la presentación ya estaba en otra, no se mueve. Así, un toque atrasado no salta dos láminas.
-- Si la presentación no responde en tres segundos y medio, el teléfono lo avisa. Si se corta internet, los dos se reconectan solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
-- En el teléfono la lámina se ve sin las grabaciones, para no gastar datos.
-- Si la presentación se abrió con doble clic desde el disco, el código lleva a la dirección de internet, porque el teléfono no puede abrir un archivo del computador.
+- El computador y el celular se hablan por Realtime de Supabase, en el mismo proyecto de los cambios de texto (`repaso-relevo`), siempre en el mismo canal (`relevo-presentacion-control`). No se guarda nada en el servidor.
+- Cada orden del celular dice desde qué lámina se mandó. Si la presentación ya estaba en otra, no se mueve. Así, un toque atrasado no salta dos láminas.
+- Si hay dos presentaciones abiertas, el celular y el inicio lo avisan, para cerrar una.
+- Si la presentación no responde en tres segundos y medio, el celular lo avisa. Si se corta internet, los dos se reconectan solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
+- En el celular la lámina se ve sin las grabaciones, para no gastar datos.
 
 ## Cambiar textos
 
-Los textos de las láminas y el guion se pueden cambiar desde la misma página, sin tocar el código. Los cambios se guardan en la nube y aparecen en cualquier computador o teléfono que abra la presentación, también en el que se use el día del examen.
+Los textos de las láminas y el guion se pueden cambiar sin tocar el código. Los cambios se guardan en la nube y aparecen en cualquier computador o celular que abra la presentación, también en el que se use el día del examen. Hay dos maneras:
 
-1. Pulsar **E**, o el botón **Editar** de la barra. Cada texto que se puede cambiar se marca en celeste al pasar el mouse, y la lámina se muestra completa.
-2. Hacer clic en un texto y escribir. **Enter** termina; **Mayúscula + Enter** hace un salto de línea. Los textos dentro de un dibujo, como los de la línea de la lámina 4, se cambian en un cuadro que aparece encima.
-3. La barra dice si el cambio quedó guardado en la nube o solo en este equipo, cuando no hay internet. Lo que quedó en el equipo se sube solo al volver la conexión.
-4. **Original** deja el texto elegido como estaba. **Versiones** muestra las últimas 30 versiones guardadas, para volver a una, y permite quitar todos los cambios.
-5. **Listo**, **E** o **Esc** terminan. Los textos cambiados quedan con un borde rosado mientras se edita.
+- **El editor** (`laminas.html?editor`, desde el inicio). Muestra cada lámina y cada estado en una columna, con su guion al lado. Arriba dice cuánto dura el guion completo y en qué minuto parte cada parte. Debajo de cada guion dice cuántos segundos dura esa lámina a 2,7 palabras por segundo. Los textos de las láminas se cambian con un clic, como con la tecla E. **Volver al guion original** deshace el cambio de un guion. **Versiones** permite volver a una versión anterior y **Presentar** abre la presentación.
+- **Dentro de la presentación**, con **E** o el botón **Editar** de la barra:
+  1. Cada texto que se puede cambiar se marca en celeste al pasar el mouse, y la lámina se muestra completa.
+  2. Hacer clic en un texto y escribir. **Enter** termina; **Mayúscula + Enter** hace un salto de línea. Los textos dentro de un dibujo, como los de la línea de la lámina 4, se cambian en un cuadro que aparece encima.
+  3. La barra dice si el cambio quedó guardado en la nube o solo en este equipo, cuando no hay internet. Lo que quedó en el equipo se sube solo al volver la conexión.
+  4. **Original** deja el texto elegido como estaba. **Versiones** muestra las últimas 30 versiones guardadas, para volver a una, y permite quitar todos los cambios.
+  5. **Listo**, **E** o **Esc** terminan. Los textos cambiados quedan con un borde rosado mientras se edita.
 
-El guion se cambia en la vista del presentador (P), con el botón **Editar guion**.
+El guion también se cambia en la vista del presentador (P), con el botón **Editar guion**. Si cambia el guion de una lámina, el momento en que aparece cada cosa se calcula con el texto nuevo.
 
 Cómo funciona:
 
-- Se guarda solo lo que cambió. El texto original sigue en `index.html`, y la dirección `index.html?original` muestra la presentación sin ningún cambio.
+- Se guarda solo lo que cambió. El texto original sigue en `laminas.html`, y la dirección `laminas.html?original` muestra la presentación sin ningún cambio.
 - Cada cambio queda en el navegador (`localStorage`, clave `relevo-presentacion-cambios`) y en el servidor de Supabase de Repaso Relevo (`repaso-relevo`), con la misma clave fija de esa página. Si dos equipos cambian el mismo texto, queda el cambio más reciente.
 - Las funciones del servidor están en [`servidor-supabase.sql`](servidor-supabase.sql). Cada vez que se guarda, la versión anterior pasa a un historial con las últimas 200.
 - Solo se aceptan negritas, cursivas y saltos de línea. Lo demás que se pegue se guarda como texto simple.
-- El PDF de la barra se arma con los cambios. Los PDF de esta carpeta se hicieron sin cambios. Para que un cambio quede para siempre en el archivo, se puede pedir a Claude que lo pase a `index.html`.
+- El PDF de la barra se arma con los cambios. Los PDF de esta carpeta se hicieron sin cambios. Para que un cambio quede para siempre en el archivo, se puede pedir a Claude que lo pase a `laminas.html`.
+
+## Video en loop
+
+[`video.html`](video.html) muestra las visuales del proyecto (2 min 6 s) en loop, sin que se note el empalme: dos copias del video se turnan. **F** o doble clic pone la pantalla completa, la barra espaciadora pausa y **Esc** vuelve al inicio. El cursor y los botones se esconden a los 1,5 segundos, y la pantalla no se apaga mientras corre.
+
+El video pesa 46 MB y va solo en el sitio publicado, no en la rama de trabajo. `publicar.sh` lo toma de `Documentos/Relevo visuales examen/relevo-visuales-web.mp4` y, si no está, conserva el que ya estaba publicado. Desde el disco, la página avisa que el video está solo en el sitio. El botón **Guardar sin internet** deja el video en el navegador de ese computador.
 
 ## Sin internet
 
-[`sw.js`](sw.js) guarda en el navegador la página, las letras, las imágenes y las grabaciones la primera vez que se abre la dirección de internet. Si después falla la conexión, la presentación se abre igual en ese navegador. Conviene abrirla una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `index.html` desde el disco y el PDF.
+[`sw.js`](sw.js) guarda en el navegador el inicio, las láminas, la página del video, las letras, las imágenes y las grabaciones de la app la primera vez que se abre la dirección de internet en un computador. Si después falla la conexión, todo se abre igual en ese navegador. El video en loop se guarda solo con su botón, porque pesa más. Conviene abrir la dirección una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `laminas.html` desde el disco y el PDF.
 
 ## Las grabaciones de la app
 
-Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md). Están aceleradas a 1,2 veces dentro del mismo archivo, así que se ven igual en cualquier navegador. Cada una parte desde el comienzo cuando aparece y se repite sin fin.
+Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md). Están aceleradas a 1,2 veces dentro del mismo archivo, así que se ven igual en cualquier navegador. Cada una parte desde el comienzo cuando aparece. La de Preparar avanza con el guion y se detiene al final. Las demás se repiten sin fin.
 
 | Lámina | Archivo | Tramo de la grabación original | Duración |
 | --- | --- | --- | --- |
-| 14 · Preparar | [`videos/app-preparar.mp4`](videos/app-preparar.mp4) | `01-primera-vez`, de 0:33,4 a 1:20,8: las seis preguntas para leer | 41 s |
-| 14 · Seguir en el teléfono | [`videos/app-seguir.mp4`](videos/app-seguir.mp4) | `02-cuando-suena`, de 0:00 a 0:09,9: Inicio cuenta el tiempo y la persona usa otra app | 9 s |
-| 14 · Oír la señal | [`videos/app-oir.mp4`](videos/app-oir.mp4) | `04-relevo-activo-y-aviso-sonando`, de 0:25,6 a 0:33,6: el aviso suena y se silencia | 7 s |
-| 14 · Decidir | [`videos/app-decidir.mp4`](videos/app-decidir.mp4) | `02-cuando-suena`, de 0:16,2 al final: las preguntas breves y la decisión | 16 s |
-| 15 · La primera vez | [`videos/app-primera-vez.mp4`](videos/app-primera-vez.mp4) | `01-primera-vez`, de 0:03 a 0:27,5: la bienvenida, el consentimiento y el permiso | 21 s |
-| 15 · Actividades | [`videos/app-actividades.mp4`](videos/app-actividades.mp4) | `06-actividades-y-nueva-actividad`, de 0:05,5 al final | 27 s |
-| 15 · Ayuda | [`videos/app-ayuda.mp4`](videos/app-ayuda.mp4) | `07-perfil-y-ayuda`, de 0:13,6 a 0:53,8: cómo funciona Relevo y cómo usar el Tag | 35 s |
-| 15 · Ajustes | [`videos/app-ajustes.mp4`](videos/app-ajustes.mp4) | `08-ajustes`, de 0:02,6 al final: sonido, horas sin sonar, avisos, permisos y datos | 31 s |
+| 15 · Preparar | [`videos/app-preparar.mp4`](videos/app-preparar.mp4) | `01-primera-vez`, de 0:33,4 a 1:20,8: las seis preguntas para leer | 41 s |
+| 15 · Seguir en el teléfono | [`videos/app-seguir.mp4`](videos/app-seguir.mp4) | `02-cuando-suena`, de 0:00 a 0:09,9: Inicio cuenta el tiempo y la persona usa otra app | 9 s |
+| 15 · Oír la señal | [`videos/app-oir.mp4`](videos/app-oir.mp4) | `04-relevo-activo-y-aviso-sonando`, de 0:25,6 a 0:33,6: el aviso suena y se silencia | 7 s |
+| 15 · Decidir | [`videos/app-decidir.mp4`](videos/app-decidir.mp4) | `02-cuando-suena`, de 0:16,2 al final: las preguntas breves y la decisión | 16 s |
+| 16 · La primera vez | [`videos/app-primera-vez.mp4`](videos/app-primera-vez.mp4) | `01-primera-vez`, de 0:03 a 0:27,5: la bienvenida, el consentimiento y el permiso | 21 s |
+| 16 · Actividades | [`videos/app-actividades.mp4`](videos/app-actividades.mp4) | `06-actividades-y-nueva-actividad`, de 0:05,5 al final | 27 s |
+| 16 · Ayuda | [`videos/app-ayuda.mp4`](videos/app-ayuda.mp4) | `07-perfil-y-ayuda`, de 0:13,6 a 0:53,8: cómo funciona Relevo y cómo usar el Tag | 35 s |
+| 16 · Ajustes | [`videos/app-ajustes.mp4`](videos/app-ajustes.mp4) | `08-ajustes`, de 0:02,6 al final: sonido, horas sin sonar, avisos, permisos y datos | 31 s |
 
-En Preparar, la lista de la izquierda marca la pregunta que se ve en la grabación. En el PDF, cada grabación es una captura de la misma versión.
+En Preparar, cuando el guion nombra una pregunta, la lista de la izquierda la marca y la grabación salta a esa pantalla. En el PDF, cada grabación es una captura de la misma versión.
 
-Las grabaciones se hicieron en el emulador de Android, así que los textos del sistema salen en inglés y el aviso suena por notificación (ver las [notas de la grabación](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md#lo-que-hay-que-saber)). La lámina 15 lo dice abajo. La pantalla de “Todo listo” en Criterios (lámina 17) sigue siendo de la 4.7.2, la versión de la prueba, porque dice “15 min en Chrome”, el mismo ejemplo del dibujo de la lámina 14.
+Las grabaciones se hicieron en el emulador de Android, así que los textos del sistema salen en inglés y el aviso suena por notificación (ver las [notas de la grabación](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md#lo-que-hay-que-saber)). La lámina 16 lo dice abajo. La pantalla de “Todo listo” en Criterios (lámina 19) sigue siendo de la 4.7.2, la versión de la prueba, porque dice “15 min en Chrome”, el mismo ejemplo del dibujo de la lámina 15.
+
+## Color
+
+Los colores significan lo mismo en toda la presentación, como en el logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y lo demás es neutro. Ninguna superficie es de un color plano: todas tienen un degradado suave, y los puntos y los círculos tienen un brillo arriba a la izquierda. Solo el logo mantiene sus colores planos.
 
 ## Movimiento
 
-- Las láminas se funden entre sí en menos de un segundo.
-- Lo de adentro entra en orden, cada unos 1,9 segundos, con un resorte sin rebote: sube un poco, se enfoca y se queda quieto. Las líneas se dibujan en casi 2 segundos y las barras crecen en 1,7.
+- La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro.
+- Lo de adentro entra cuando el guion lo nombra: sube 14 píxeles y aparece en medio segundo, con una curva que frena al final, sin desenfoque. Lo primero de cada lámina aparece apenas llega. El momento sale de las palabras que van antes, a 3 palabras por segundo, un poco más rápido que el habla (2,7), para que lo visual llegue justo antes de nombrarlo. Las frases que marcan cada momento están en `ANCLAS`, dentro de `laminas.html`.
+- Hay microanimaciones con un fin: las líneas se dibujan, las barras crecen, las cifras cuentan hasta su valor, un punto recorre el camino de una intención y un anillo late sobre lo que se nombra. Cuando lo nuevo se nombra, lo anterior se atenúa, como en las matrices de la encuesta (lámina 9) y en la tabla de decisiones (lámina 20). No hay subrayados ni desenfoques: lo importante va en negrita.
+- En el PDF y en el editor todo se ve completo, sin movimiento y sin atenuar.
 - Si el computador tiene activado “Reducir movimiento”, todo aparece con un fundido simple.
 
 ## Cómo rehacer los PDF
 
-La dirección `index.html?pdf` pone cada lámina y cada estado en una página de 1920 × 1080, y `index.html?pdf=respaldo` hace lo mismo con el respaldo. Chrome las imprime sin ventana:
+La dirección `laminas.html?pdf` pone cada lámina y cada estado en una página de 1920 × 1080, y `laminas.html?pdf=respaldo` hace lo mismo con el respaldo. Chrome las imprime sin ventana. Conviene usar la dirección del archivo (`file://`) y no un servidor local, para que las imágenes alcancen a cargar:
 
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf=presentacion-relevo-examen.pdf "file://$PWD/index.html?pdf"
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=15000 --print-to-pdf=presentacion-relevo-examen.pdf "file://$PWD/laminas.html?pdf"
 ```
 
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf=respaldo-para-preguntas.pdf "file://$PWD/index.html?pdf=respaldo"
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --no-pdf-header-footer --virtual-time-budget=15000 --print-to-pdf=respaldo-para-preguntas.pdf "file://$PWD/laminas.html?pdf=respaldo"
 ```
 
 Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la dirección.
 
 ## Contenido de la carpeta
 
-- `index.html`: las láminas, los estilos, el guion (`NOTAS`) y el código, en un solo archivo.
-- `sw.js`: guarda la presentación en el navegador para abrirla sin internet. Solo funciona en la dirección de internet.
+- `index.html`: el inicio del sitio, con las cuatro entradas y el estado en vivo de la presentación.
+- `laminas.html`: las láminas, los estilos, el guion (`NOTAS`), la coreografía (`ANCLAS`) y el código, en un solo archivo. El mismo archivo es el control (`?control`), el editor (`?editor`) y el PDF (`?pdf`).
+- `video.html`: el video en loop. El video mismo está solo en el sitio publicado.
+- `sw.js`: guarda el sitio en el navegador para abrirlo sin internet. Solo funciona en la dirección de internet.
 - `servidor-supabase.sql`: las tablas y funciones del servidor que guardan los cambios de texto. No se publica en el sitio.
 - `imagenes/`: fotos del Tag, modelos de Relevo Home y Go, planos, el logo, el logo de la Escuela, la pantalla “Todo listo”, el primer cuadro de cada grabación y la captura que la reemplaza en el PDF.
 - `videos/`: las ocho grabaciones de la app.
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Más rápida, sin destacador ni desenfoque, y con color que significa algo
+
+- **Qué cambió:** la sección “Movimiento” dice que lo de cada lámina aparece apenas llega, en medio segundo y sin desenfoque, y que ya no hay subrayados. Se suma la sección “Color”, con lo que significa cada color y los degradados. Criterios pasó a la lámina 19 y la tabla de decisiones a la 20, porque el objeto va ahora después de la app. El PDF pesa 6,2 MB.
+- **Cómo estaba antes:** lo de adentro subía, se enfocaba y un subrayado amarillo pasaba bajo la palabra clave. Los colores no tenían un significado fijo. Criterios era la lámina 18 y el PDF pesaba 5,8 MB.
+- **Por qué:** el autor pidió que las animaciones partieran antes, sin abusar del desenfoque ni del subrayado amarillo, con degradados sutiles, colores con una asociación real y todo ordenado de forma natural.
+
+### 2026-12-08 — Inicio del sitio, láminas replanteadas y control sin código QR
+
+- **Qué cambió:** la dirección de internet abre un inicio con cuatro entradas: la presentación, el control, el editor y el video en loop. La presentación pasó a `laminas.html` y tiene 29 láminas. Lo de cada lámina aparece cuando el guion lo nombra, con microanimaciones con un fin. El control del celular usa siempre el mismo canal, sin código QR ni tecla T, y avisa si hay dos presentaciones abiertas. Se suman el editor con todas las láminas y su guion, la página del video en loop y el PDF de 35 páginas. Se reescribieron las secciones de este README.
+- **Cómo estaba antes:** la presentación estaba en `index.html`, con 28 láminas. Lo de cada lámina entraba cada unos 1,9 segundos, sin relación con el guion. El celular se conectaba escaneando un código QR que aparecía con la tecla T. No había editor aparte ni video en loop en el sitio.
+- **Por qué:** el autor pidió una presentación perfectamente planeada en orden, textos, animaciones y microanimaciones, y un sitio con un inicio que reúna el editor, la presentación, el video en loop y el control, sin código QR.
 
 ### 2026-12-08 — Control desde el teléfono
 

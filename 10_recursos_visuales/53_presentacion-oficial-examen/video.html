@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Relevo · Video en loop</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FDFCFB">
+<!-- Video en loop con las visuales del proyecto, para antes o después de presentar. Dos copias del mismo video se
+     turnan para que el empalme no se note. F o doble clic: pantalla completa. Espacio: pausa. Esc: vuelve al inicio.
+     El cursor y los botones se esconden solos. "Guardar sin internet" deja el video en el navegador (46 MB), aparte de
+     lo que guarda la presentación. El video se publica solo en el sitio (rama gh-pages), no en la rama de trabajo. -->
+<style>
+@font-face { font-family: "Instrument Sans"; font-weight: 500; src: local("Instrument Sans Medium"), local("InstrumentSans-Medium"), url("fuentes/InstrumentSans-Medium.ttf") format("truetype"); }
+:root { --tinta: #141312; --gris: #6E6964; --verde-o: #4E9A2E; --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --f: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+html, body { margin: 0; height: 100%; background: #FDFCFB; overflow: hidden; }
+body { font-family: var(--f); color: var(--tinta); -webkit-font-smoothing: antialiased; }
+video { position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: contain; background: #FDFCFB; }
+body.quieto { cursor: none; }
+
+.ui { position: fixed; left: 0; right: 0; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px;
+  padding: calc(16px + env(safe-area-inset-top)) 18px 16px; pointer-events: none; transition: opacity 500ms ease; }
+body.quieto .ui { opacity: 0; }
+.ui .espacio { flex: 1; }
+.ui a, .ui button { pointer-events: auto; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px;
+  border: 0; border-radius: 20px; font: 500 15px/1 var(--f); color: var(--tinta); text-decoration: none; cursor: pointer;
+  background: rgba(255,255,255,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: 0 0 0 1px rgba(20,19,18,.07), 0 8px 24px -14px rgba(20,19,18,.3); transition: transform 160ms var(--ease-out); }
+.ui a:active, .ui button:active { transform: scale(0.97); }
+.ui svg { width: 17px; height: 17px; flex: none; }
+.ui button:disabled { cursor: default; }
+.ui button[data-e="listo"] { color: var(--verde-o); }
+.ui kbd { font: inherit; color: var(--gris); }
+
+.aviso { position: fixed; inset: 0; display: none; place-items: center; text-align: center; padding: 24px; font-size: 19px; line-height: 1.5; color: var(--gris); }
+body.sin-video .aviso { display: grid; }
+body.sin-video video { visibility: hidden; }
+@media (max-width: 600px) { .ui kbd { display: none; } }
+@media (prefers-reduced-motion: reduce) { .ui, .ui a, .ui button { transition: none; } }
+</style>
+</head>
+<body>
+<video id="a" src="videos/relevo-visuales-loop.mp4" muted playsinline preload="auto" aria-label="Visuales de Relevo, en loop"></video>
+<video id="b" src="videos/relevo-visuales-loop.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+<p class="aviso">El video en loop está solo en el sitio publicado.<br>Ábrelo desde el inicio, con internet.</p>
+<div class="ui">
+  <a href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Inicio</a>
+  <span class="espacio"></span>
+  <button type="button" id="guardar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg><span>Guardar sin internet</span></button>
+  <button type="button" id="completa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>Pantalla completa <kbd>F</kbd></button>
+</div>
+<script>
+const URL_VIDEO = new URL("videos/relevo-visuales-loop.mp4", location.href).href;
+const CACHE_VIDEO = "relevo-video-loop";
+const v = [document.getElementById("a"), document.getElementById("b")];
+let i = 0, listo = false, pausado = false;
+
+/* Loop sin corte: cuando a la copia que se ve le quedan dos segundos, la otra vuelve al inicio; al terminar se turnan */
+v[0].style.zIndex = 2;
+v[0].play().catch(() => {});
+(function turno() {
+  requestAnimationFrame(turno);
+  const x = v[i], y = v[1 - i];
+  if (!x.duration || pausado) return;
+  if (!listo && x.currentTime > x.duration - 2) { listo = true; y.currentTime = 0; }
+  if (x.ended || x.currentTime >= x.duration - 0.012) {
+    y.play().catch(() => {}); y.style.zIndex = 2; x.style.zIndex = 1; i = 1 - i; listo = false;
+    setTimeout(() => { x.pause(); x.currentTime = 0; }, 200);
+  }
+})();
+const sinVideo = () => document.body.classList.add("sin-video");
+v[0].addEventListener("error", sinVideo);
+if (v[0].error) sinVideo();
+
+/* Pantalla completa, pausa y salida */
+const completa = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {});
+document.getElementById("completa").addEventListener("click", completa);
+addEventListener("dblclick", (e) => { if (!e.target.closest(".ui")) completa(); });
+addEventListener("keydown", (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "f" || e.key === "F") completa();
+  else if (e.key === " ") { e.preventDefault(); pausado = !pausado; pausado ? v[i].pause() : v[i].play().catch(() => {}); }
+  else if (e.key === "Escape" && !document.fullscreenElement) location.href = "./";
+});
+
+/* El cursor y los botones se esconden a los 1,5 s sin mover el mouse */
+let tq = null;
+const mover = () => { document.body.classList.remove("quieto"); clearTimeout(tq); tq = setTimeout(() => document.body.classList.add("quieto"), 1500); };
+addEventListener("pointermove", mover); addEventListener("pointerdown", mover); mover();
+
+/* La pantalla no se apaga mientras corre el video */
+let candado = null;
+const despierta = () => { if (navigator.wakeLock && document.visibilityState === "visible" && !candado) navigator.wakeLock.request("screen").then((c) => { candado = c; c.addEventListener("release", () => { candado = null; }); }).catch(() => {}); };
+document.addEventListener("visibilitychange", despierta); despierta();
+
+/* Guardar sin internet: baja el video completo una vez y lo deja en el navegador. El service worker lo sirve desde ahí */
+const boton = document.getElementById("guardar"), rotulo = boton.querySelector("span");
+const marcar = (texto, estado) => { rotulo.textContent = texto; if (estado) boton.dataset.e = estado; else delete boton.dataset.e; };
+async function revisar() {
+  if (!("caches" in window)) { boton.hidden = true; return; }
+  try { if (await (await caches.open(CACHE_VIDEO)).match(URL_VIDEO)) { marcar("Guardado sin internet", "listo"); boton.disabled = true; } } catch (e) {}
+}
+boton.addEventListener("click", async () => {
+  if (boton.disabled) return;
+  boton.disabled = true; marcar("Guardando");
+  try {
+    const r = await fetch(URL_VIDEO, { cache: "no-store" });
+    if (!r.ok || !r.body) throw new Error(String(r.status));
+    const total = +r.headers.get("content-length") || 0, lector = r.body.getReader(), partes = [];
+    let n = 0;
+    for (;;) {
+      const { done, value } = await lector.read();
+      if (done) break;
+      partes.push(value); n += value.length;
+      if (total) marcar("Guardando " + Math.min(99, Math.floor(n * 100 / total)) + " %");
+    }
+    const blob = new Blob(partes, { type: "video/mp4" });
+    await (await caches.open(CACHE_VIDEO)).put(URL_VIDEO, new Response(blob, { headers: { "Content-Type": "video/mp4", "Content-Length": String(blob.size) } }));
+    marcar("Guardado sin internet", "listo");
+  } catch (e) {
+    boton.disabled = false; marcar("No se pudo guardar. Reintentar");
+  }
+});
+revisar();
+
+if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+</script>
+</body>
+</html>

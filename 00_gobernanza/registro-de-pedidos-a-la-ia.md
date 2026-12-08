@@ -458,6 +458,8 @@
 | 7 dic. | Pedido | Pidió perfeccionar el diseño y los métodos de Repaso Relevo, porque algunos no ayudaban a aprender haciendo. | Tarjetas, preguntas y lecciones se responden escribiendo o dictando, y la app marca qué ideas clave faltaron. Completar se escribe y las cifras se dicen antes de ver opciones. Se sumaron Explícalo y Arma tu respuesta, y Practicar se ordenó por lo que más enseña. Se verificaron ocho estudios más sobre aprender produciendo la respuesta. | — |
 | 8 dic. | Pedido | Pidió perfeccionar la presentación del examen, que sea completa, bien diseñada y fácil de entender, tenerla en la nube para abrirla el día del examen (preguntó por Vercel o Netlify) y poder cambiar textos con los cambios guardados para todos los equipos. | Se publicó en GitHub Pages del mismo repositorio, como joan, sin crear otra cuenta, y funciona sin internet después de abrirla una vez. Se sumó una barra de controles y un modo para cambiar textos y guion, que guarda en el Supabase de Repaso Relevo con historial de versiones. Se ordenaron los rótulos de la lámina 7 y se rehízo el PDF. | — |
 | 8 dic. | Pedido | Aclaró que el día del examen habrá internet y pidió controlar las diapositivas desde el teléfono. | La tecla T, o el botón Teléfono, muestra un código QR. El teléfono lo escanea y queda como control remoto por internet, con la lámina en pantalla, el guion, el cronómetro, la lista de láminas, la pantalla negra y el respaldo. Usa Realtime de Supabase en el mismo proyecto, sin guardar nada. Se probó en dos pestañas y con el lector de QR de macOS; falta probarlo con su teléfono. Ver [documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md). |
+| 8 dic. | Pedido | Pidió que la presentación quedara perfectamente planeada y planteada: el orden, los textos, las animaciones y las microanimaciones. Aclaró que no hace falta un código QR: basta que el sitio, que solo él conoce, tenga un inicio con el editor, la presentación, el video en loop y el control. | La presentación se replanteó en 29 láminas, con una figura por idea, y lo de cada lámina aparece cuando el guion lo nombra. El sitio abre un inicio con cuatro entradas y el control usa siempre el mismo canal, sin código QR. [Documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md) | — |
+| 8 dic. | Corrección y consulta | Pidió que las animaciones partan antes, sin abusar del desenfoque y sin el subrayado amarillo, con degradados sutiles en vez de colores planos y colores con una asociación real, como en los supuestos y objetivos de “Qué respondió el proyecto”. Pidió quitar palabras y frases que no aportan, ordenar todo de forma natural y que no haya errores en el diseño, los textos ni el panel del día de la presentación. Preguntó si un proyector genérico HY300 puede conectarse a internet para proyectar el loop. | Lo de cada lámina parte apenas llega, en medio segundo y sin desenfoque, y no quedan subrayados. Cada color significa lo mismo en toda la presentación y lo demás es neutro, con degradados suaves. El objeto pasó después de la app y “Qué respondió el proyecto” se rehízo con “Se cumplió” y “En parte”. El editor y el control pasaron sus pruebas automáticas. Sobre el proyector, se recomendó reproducir el video desde un pendrive en loop, sin depender de internet, y confirmar el modelo exacto, porque con ese nombre se venden equipos distintos. | — |
 
 ## Lo que muestra el registro
 
@@ -468,6 +470,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Presentación replanteada y rediseñada
+
+- **Qué cambió:** se suman el pedido de replantear la presentación con un inicio sin código QR y el de hacerla más rápida, sin destacador ni desenfoque y con color que significa algo, con la consulta sobre el proyector.
+- **Cómo estaba antes:** el registro llegaba hasta el control desde el teléfono.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-02 — Correcciones finales
 
