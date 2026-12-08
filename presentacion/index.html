@@ -7,7 +7,8 @@
 <meta name="robots" content="noindex, nofollow">
 <!-- Presentación oficial del examen de título (14 y 15 de diciembre de 2026).
      Se abre con doble clic en Chrome. Teclas: → o espacio avanza, ← retrocede, F pantalla completa,
-     P abre la vista del presentador (guion, cronómetro y la lámina siguiente), R va al respaldo, G muestra todas las láminas.
+     P abre la vista del presentador (guion, cronómetro y la lámina siguiente), T muestra el código para controlarla
+     desde el teléfono (por internet), R va al respaldo, G muestra todas las láminas.
      El PDF de respaldo se genera con ?pdf (ver README.md). Todo funciona sin internet. -->
 <style>
 @font-face { font-family: "Instrument Sans"; font-weight: 400; font-style: normal; src: local("Instrument Sans Regular"), local("InstrumentSans-Regular"), url("fuentes/InstrumentSans-Regular.ttf") format("truetype"); }
@@ -291,6 +292,35 @@ body.editando #lienzo { cursor: default; }
 #versiones button:hover { background: rgba(255,255,255,.2); }
 #versiones .todo { margin-top: 10px; width: 100%; background: transparent; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
 body.pdf #controles, body.pdf #versiones, body.rejilla #controles .ed { display: none !important; }
+/* Teléfono como control remoto: el panel con el código QR, en el computador */
+#controles button.tel-ok::after { content: ""; width: 7px; height: 7px; margin-left: -2px; border-radius: 50%; background: #B3E788; flex: none; }
+#emparejar { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: rgba(14,13,12,.5); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); animation: em-fondo 200ms var(--ease-out); }
+#emparejar[hidden] { display: none; }
+#emparejar .em-caja { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 40px; align-items: center; width: min(900px, calc(100vw - 48px)); padding: 36px 40px 36px 36px; border-radius: 26px; background: #fff; color: #141312; font: 400 17px/1.45 var(--f); box-shadow: 0 40px 90px -30px rgba(0,0,0,.6); animation: em-entra 260ms var(--ease-out); }
+@keyframes em-fondo { from { opacity: 0; } }
+@keyframes em-entra { from { opacity: 0; transform: translateY(10px) scale(.98); } }
+#em-qr { width: 300px; height: 300px; border-radius: 18px; overflow: hidden; box-shadow: 0 0 0 1px #E4DED6; }
+#em-qr svg { display: block; width: 100%; height: 100%; }
+#emparejar h2 { margin: 0 0 20px; font: 600 30px/1.12 var(--f); letter-spacing: -.012em; }
+#emparejar ol { margin: 0 0 18px; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: 10px; }
+#emparejar li { counter-increment: paso; display: flex; gap: 12px; align-items: flex-start; }
+#emparejar li::before { content: counter(paso); flex: none; width: 26px; height: 26px; margin-top: -1px; border-radius: 50%; display: grid; place-items: center; background: #FFD54A; font: 600 14px/1 var(--f); }
+#em-enlace { margin: 0 0 20px; font: 500 13px/1.4 var(--f); color: #A39D96; word-break: break-all; }
+#em-estado { display: flex; align-items: center; gap: 10px; margin: 0 0 22px; font: 500 17px var(--f); }
+#em-estado::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: #C99A00; animation: em-late 1.4s ease-in-out infinite; }
+#em-estado[data-e="ok"]::before { background: #4E9A2E; animation: none; }
+#em-estado[data-e="error"]::before { background: #C9558E; animation: none; }
+@keyframes em-late { 50% { opacity: .3; } }
+#emparejar .em-botones { display: flex; gap: 10px; }
+#emparejar button { height: 46px; padding: 0 20px; border: 0; border-radius: 14px; background: #F7F4F0; color: #141312; font: 600 15px var(--f); cursor: pointer; transition: transform 140ms var(--ease-out), background-color 160ms ease; }
+#emparejar button:hover { background: #EFEAE3; }
+#emparejar button.prim { background: #141312; color: #fff; }
+#emparejar button:active { transform: scale(.97); }
+#aviso-tel { position: fixed; left: 50%; top: 22px; z-index: 50; display: flex; align-items: center; gap: 8px; padding: 10px 16px 10px 14px; border-radius: 999px; background: rgba(24,23,22,.9); color: #F3EFEA; font: 500 15px var(--f); opacity: 0; transform: translate(-50%, -8px); pointer-events: none; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
+#aviso-tel::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #B3E788; }
+#aviso-tel.ver { opacity: 1; transform: translate(-50%, 0); }
+body.pdf #emparejar, body.pdf #aviso-tel { display: none !important; }
+@media (max-width: 760px) { #emparejar .em-caja { grid-template-columns: 1fr; justify-items: center; gap: 22px; padding: 26px; } #em-qr { width: 240px; height: 240px; } }
 @media (max-width: 1180px) { #controles .lbl { display: none; } #controles button:not(.solo) { width: 36px; padding: 0; justify-content: center; } #controles .estado { min-width: 0; max-width: 46vw; } }
 @media (prefers-reduced-motion: reduce) { #controles { transition: opacity 150ms linear; transform: translate(-50%, 0); } }
 </style>
@@ -1128,7 +1158,7 @@ body.pdf #controles, body.pdf #versiones, body.rejilla #controles .ed { display:
 
 </div></div>
 <div id="barra"></div>
-<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · G todas · R respaldo · E editar · B pantalla negra</div>
+<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · T teléfono · G todas · R respaldo · E editar · B pantalla negra</div>
 <nav id="controles" aria-label="Controles de la presentación">
   <button class="solo" data-a="ant" title="Lámina anterior (←)" aria-label="Lámina anterior"><i data-ic="chevron-left"></i></button>
   <span class="pos" id="c-pos">1 / 28</span>
@@ -1136,6 +1166,7 @@ body.pdf #controles, body.pdf #versiones, body.rejilla #controles .ed { display:
   <span class="sep"></span>
   <button class="no-ed" data-a="grilla" title="Todas las láminas (G)"><i data-ic="layout-grid"></i><span class="lbl">Todas</span></button>
   <button class="no-ed" data-a="presentador" title="Vista del presentador, con el guion (P)"><i data-ic="presentation"></i><span class="lbl">Presentador</span></button>
+  <button class="no-ed" data-a="telefono" title="Controlar desde el teléfono (T)"><i data-ic="smartphone"></i><span class="lbl">Teléfono</span></button>
   <button class="no-ed" data-a="completa" title="Pantalla completa (F)"><i data-ic="maximize"></i><span class="lbl">Pantalla completa</span></button>
   <button class="no-ed" data-a="pdf" title="Guardar en PDF, con los cambios"><i data-ic="file-down"></i><span class="lbl">PDF</span></button>
   <button class="no-ed" data-a="editar" title="Cambiar los textos (E)"><i data-ic="pencil"></i><span class="lbl">Editar</span></button>
@@ -1145,8 +1176,25 @@ body.pdf #controles, body.pdf #versiones, body.rejilla #controles .ed { display:
   <button class="ed activo" data-a="listo" title="Terminar de editar (E o Esc)"><i data-ic="check"></i><span class="lbl">Listo</span></button>
 </nav>
 <div id="versiones" hidden></div>
+<div id="emparejar" hidden role="dialog" aria-modal="true" aria-labelledby="em-tit">
+  <div class="em-caja">
+    <div id="em-qr"></div>
+    <div>
+      <h2 id="em-tit">Controla la presentación con el teléfono</h2>
+      <ol>
+        <li>Abre la cámara del teléfono y apunta a este código.</li>
+        <li>Toca el enlace que aparece.</li>
+        <li>Avanza con Siguiente. El guion se lee en el teléfono.</li>
+      </ol>
+      <p id="em-enlace"></p>
+      <p id="em-estado" data-e="">Conectando…</p>
+      <div class="em-botones"><button type="button" class="prim" data-em="cerrar">Listo</button><button type="button" data-em="nuevo" title="Hace un código nuevo. El teléfono que estaba conectado deja de controlar.">Cambiar código</button></div>
+    </div>
+  </div>
+</div>
+<div id="aviso-tel" role="status">Teléfono conectado</div>
 <script>
-const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5V3\" /> <path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\" />", "arrow-right-left": "<path d=\"m16 3 4 4-4 4\" /> <path d=\"M20 7H4\" /> <path d=\"m8 21-4-4 4-4\" /> <path d=\"M4 17h16\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bluetooth": "<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />", "book-open": "<path d=\"M12 5v16\" /> <path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\" />", "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />", "cloud-upload": "<path d=\"M12 13v8\" /> <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"m8 17 4-4 4 4\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" />", "flag": "<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />", "guitar": "<path d=\"m11.9 12.1 4.514-4.514\" /> <path d=\"M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z\" /> <path d=\"m6 16 2 2\" /> <path d=\"M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\" />", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "hourglass": "<path d=\"M5 22h14\" /> <path d=\"M5 2h14\" /> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />", "house": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "lock": "<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /> <path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "pencil": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "pencil-line": "<path d=\"M13 21h8\" /> <path d=\"m15 5 4 4\" /> <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />", "rotate-cw": "<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\" /> <path d=\"M21 3v5h-5\" />", "route": "<circle cx=\"6\" cy=\"19\" r=\"3\" /> <path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /> <circle cx=\"18\" cy=\"5\" r=\"3\" />", "smartphone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "speaker": "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <path d=\"M12 6h.01\" /> <circle cx=\"12\" cy=\"14\" r=\"4\" /> <path d=\"M12 14h.01\" />", "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "volume-2": "<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "notebook-pen": "<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\" /> <path d=\"M2 6h4\" /> <path d=\"M2 10h4\" /> <path d=\"M2 14h4\" /> <path d=\"M2 18h4\" /> <path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />", "chart-no-axes-column": "<path d=\"M5 21v-6\" /> <path d=\"M12 21V3\" /> <path d=\"M19 21V9\" />", "headphones": "<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />", "shield-check": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "circle-play": "<path d=\"M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" />", "arrow-right": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />", "sliders-horizontal": "<path d=\"M10 5H3\" /> <path d=\"M12 19H3\" /> <path d=\"M14 3v4\" /> <path d=\"M16 17v4\" /> <path d=\"M21 12h-9\" /> <path d=\"M21 19h-5\" /> <path d=\"M21 5h-7\" /> <path d=\"M8 10v4\" /> <path d=\"M8 12H3\" />", "door-open": "<path d=\"M10 21H2\" /> <path d=\"M10 3H7a2 2 0 00-2 2v16\" /> <path d=\"M14 12h.01\" /> <path d=\"M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z\" /> <path d=\"M22 21h-3\" />", "clapperboard": "<path d=\"m12.296 3.464 3.02 3.956\" /> <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> <path d=\"m6.18 5.276 3.1 3.899\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "footprints": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /> <path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /> <path d=\"M16 17h4\" /> <path d=\"M4 13h4\" />", "circle-x": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m15 9-6 6\" /> <path d=\"m9 9 6 6\" />", "message-square": "<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" />", "infinity": "<path d=\"M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "monitor": "<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/>", "tag": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/><path d=\"M12 6h.01\"/>", "chevron-left": "<path d=\"m15 18-6-6 6-6\"/>", "chevron-right": "<path d=\"m9 18 6-6-6-6\"/>", "layout-grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>", "presentation": "<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>", "maximize": "<path d=\"M8 3H5a2 2 0 0 0-2 2v3\"/><path d=\"M21 8V5a2 2 0 0 0-2-2h-3\"/><path d=\"M3 16v3a2 2 0 0 0 2 2h3\"/><path d=\"M16 21h3a2 2 0 0 0 2-2v-3\"/>", "file-down": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/>", "rotate-ccw": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>"};
+const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5V3\" /> <path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\" />", "arrow-right-left": "<path d=\"m16 3 4 4-4 4\" /> <path d=\"M20 7H4\" /> <path d=\"m8 21-4-4 4-4\" /> <path d=\"M4 17h16\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bluetooth": "<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />", "book-open": "<path d=\"M12 5v16\" /> <path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\" />", "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />", "cloud-upload": "<path d=\"M12 13v8\" /> <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"m8 17 4-4 4 4\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" />", "flag": "<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />", "guitar": "<path d=\"m11.9 12.1 4.514-4.514\" /> <path d=\"M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z\" /> <path d=\"m6 16 2 2\" /> <path d=\"M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\" />", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "hourglass": "<path d=\"M5 22h14\" /> <path d=\"M5 2h14\" /> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />", "house": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "lock": "<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /> <path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "pencil": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "pencil-line": "<path d=\"M13 21h8\" /> <path d=\"m15 5 4 4\" /> <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />", "rotate-cw": "<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\" /> <path d=\"M21 3v5h-5\" />", "route": "<circle cx=\"6\" cy=\"19\" r=\"3\" /> <path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /> <circle cx=\"18\" cy=\"5\" r=\"3\" />", "smartphone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "speaker": "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <path d=\"M12 6h.01\" /> <circle cx=\"12\" cy=\"14\" r=\"4\" /> <path d=\"M12 14h.01\" />", "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "volume-2": "<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "notebook-pen": "<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\" /> <path d=\"M2 6h4\" /> <path d=\"M2 10h4\" /> <path d=\"M2 14h4\" /> <path d=\"M2 18h4\" /> <path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />", "chart-no-axes-column": "<path d=\"M5 21v-6\" /> <path d=\"M12 21V3\" /> <path d=\"M19 21V9\" />", "headphones": "<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />", "shield-check": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "circle-play": "<path d=\"M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" />", "arrow-right": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />", "sliders-horizontal": "<path d=\"M10 5H3\" /> <path d=\"M12 19H3\" /> <path d=\"M14 3v4\" /> <path d=\"M16 17v4\" /> <path d=\"M21 12h-9\" /> <path d=\"M21 19h-5\" /> <path d=\"M21 5h-7\" /> <path d=\"M8 10v4\" /> <path d=\"M8 12H3\" />", "door-open": "<path d=\"M10 21H2\" /> <path d=\"M10 3H7a2 2 0 00-2 2v16\" /> <path d=\"M14 12h.01\" /> <path d=\"M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z\" /> <path d=\"M22 21h-3\" />", "clapperboard": "<path d=\"m12.296 3.464 3.02 3.956\" /> <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> <path d=\"m6.18 5.276 3.1 3.899\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "footprints": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /> <path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /> <path d=\"M16 17h4\" /> <path d=\"M4 13h4\" />", "circle-x": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m15 9-6 6\" /> <path d=\"m9 9 6 6\" />", "message-square": "<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" />", "infinity": "<path d=\"M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "monitor": "<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/>", "tag": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/><path d=\"M12 6h.01\"/>", "chevron-left": "<path d=\"m15 18-6-6 6-6\"/>", "chevron-right": "<path d=\"m9 18 6-6-6-6\"/>", "layout-grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>", "presentation": "<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>", "maximize": "<path d=\"M8 3H5a2 2 0 0 0-2 2v3\"/><path d=\"M21 8V5a2 2 0 0 0-2-2h-3\"/><path d=\"M3 16v3a2 2 0 0 0 2 2h3\"/><path d=\"M16 21h3a2 2 0 0 0 2-2v-3\"/>", "file-down": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/>", "rotate-ccw": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>", "monitor-off": "<path d=\"M17 17H4a2 2 0 0 1-2-2V5c0-1.5 1-2 1-2\"/><path d=\"M22 15V5a2 2 0 0 0-2-2H9\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/><path d=\"m2 2 20 20\"/>", "archive": "<rect width=\"20\" height=\"5\" x=\"2\" y=\"3\" rx=\"1\"/><path d=\"M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8\"/><path d=\"M10 12h4\"/>"};
 /* ------------------------------------------------------------------ Guion: lo que se dice en cada lámina.
    Español hablado, simple y directo. Se lee en la vista del presentador (tecla P). */
 const NOTAS = {
@@ -1220,6 +1268,7 @@ const CONDICION = { A: ["Objeto junto al primer paso", "#B3E788"], B: ["El mismo
 /* ------------------------------------------------------------------ Armado */
 const Q = new URLSearchParams(location.search);
 const PDF = Q.has("pdf"), PRESENTADOR = Q.has("presentador"), VISTA = Q.has("vista");
+const CONTROL = /^[A-Z0-9]{6}$/.test((Q.get("control") || "").trim().toUpperCase()) ? Q.get("control").trim().toUpperCase() : null;
 const lienzo = document.getElementById("lienzo");
 
 function ponerIconos(raiz) {
@@ -1340,6 +1389,7 @@ function ir(n, p, modo) {
   if (!VISTA) { history.replaceState(null, "", "#" + (i + 1) + (paso ? "." + paso : "")); avisar(); }
   document.getElementById("barra").style.width = (100 * (Math.min(i, principales.length - 1) + 1) / principales.length) + "%";
   pintarPosicion();
+  avisarControl();
   medios();
 }
 const enRespaldo = () => i >= principales.length;
@@ -1401,6 +1451,7 @@ function teclas(e) {
   }
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key;
+  if (!document.getElementById("emparejar").hidden) { if (["Escape", "Enter", "t", "T"].includes(k)) { e.preventDefault(); cerrarEmparejar(); } return; }
   if (editando && k === "Escape") { editar(false); return; }
   if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(k)) { e.preventDefault(); siguiente(); }
   else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); anterior(); }
@@ -1409,9 +1460,10 @@ function teclas(e) {
   else if (k === "f" || k === "F") pantallaCompleta();
   else if (k === "p" || k === "P") abrirPresentador();
   else if (k === "e" || k === "E") editar();
+  else if (k === "t" || k === "T") abrirEmparejar();
   else if (k === "r" || k === "R") alRespaldo();
   else if (k === "Escape" && enRespaldo()) volverDelRespaldo();
-  else if (k === "b" || k === "B" || k === ".") document.body.classList.toggle("negro");
+  else if (k === "b" || k === "B" || k === ".") { document.body.classList.toggle("negro"); avisarControl(); }
   else if (k === "g" || k === "G") rejilla();
   else if (k === "h" || k === "?") { document.body.classList.add("muestra-ayuda"); setTimeout(() => document.body.classList.remove("muestra-ayuda"), 3000); }
 }
@@ -1546,7 +1598,7 @@ function sincronizar(soloTraer) {
       const unido = unir(CAMBIOS, remoto);
       const trajo = !igual(unido, CAMBIOS);
       CAMBIOS = unido;
-      if (trajo) { guardarLocal(); aplicarCambios(); if (PRESENTADOR && window.pintarNotas) window.pintarNotas(); }
+      if (trajo) { guardarLocal(); aplicarCambios(); if (window.pintarNotas) window.pintarNotas(); }
       if (!igual(unido, remoto)) await rpc("presentacion_guardar", { clave: CLAVE_FIJA, datos: CAMBIOS });
       nube.estado = "ok"; nube.hora = Date.now();
     } catch (e) {
@@ -1649,7 +1701,7 @@ async function volverAVersion(id) {
     llaves.forEach((k) => { const v = datos[sec][k]; nuevo[sec][k] = { h: v && typeof v.h === "string" ? v.h : null, t: ahora }; });
   }
   CAMBIOS = nuevo; guardarLocal(); aplicarCambios(); programarSubida(); cerrarVersiones();
-  if (PRESENTADOR && window.pintarNotas) window.pintarNotas();
+  if (window.pintarNotas) window.pintarNotas();
 }
 
 /* Barra de controles: aparece al mover el mouse y se esconde sola */
@@ -1658,6 +1710,7 @@ function accion(a) {
   else if (a === "sig") siguiente();
   else if (a === "grilla") rejilla();
   else if (a === "presentador") abrirPresentador();
+  else if (a === "telefono") abrirEmparejar();
   else if (a === "completa") pantallaCompleta();
   else if (a === "pdf") window.open(location.href.split("#")[0].split("?")[0] + "?pdf&imprimir" + (SIN_CAMBIOS ? "&original" : ""), "_blank");
   else if (a === "editar" || a === "listo") editar();
@@ -1677,6 +1730,441 @@ function mostrarControles() {
 }
 addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) return; leerLocal(); aplicarCambios(); if (window.pintarNotas) window.pintarNotas(); });
 
+/* ------------------------------------------------------------------ Control desde el teléfono
+   T, o el botón Teléfono de la barra, muestra un código QR. El teléfono lo escanea y abre esta misma página con
+   ?control=CÓDIGO: ahí se ve la lámina que está en pantalla, el guion, el cronómetro y los botones para avanzar.
+   Los dos se hablan por internet con Realtime de Supabase (el mismo proyecto de los cambios de texto), en un canal
+   que lleva el código. El teléfono manda órdenes y la presentación responde dónde quedó. El código queda guardado en
+   este computador, así que el enlace del teléfono sirve otra vez. Las teclas y el control de diapositivas siguen igual. */
+const LS_CODIGO = "relevo-control-codigo", LS_RELOJ = "relevo-control-reloj";
+const LETRAS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+function nuevoCodigo() { const a = new Uint8Array(6); crypto.getRandomValues(a); return [...a].map((b) => LETRAS[b % LETRAS.length]).join(""); }
+const DIRECCION_PUBLICA = "https://joan1542003-byte.github.io/proyecto-titulo/presentacion/";
+/* Abierta con doble clic (file://), el teléfono no puede llegar al archivo: el código lleva a la dirección de internet. */
+function enlaceControl(c) { return (location.protocol === "file:" ? DIRECCION_PUBLICA : location.href.split("#")[0].split("?")[0]) + "?control=" + c; }
+
+/* Canal de Realtime (protocolo Phoenix sobre WebSocket). Se reconecta solo. */
+function canalRT(codigo, alMensaje, alEstado) {
+  const topic = "realtime:relevo-control-" + codigo;
+  const url = SERVIDOR.url.replace(/^http/, "ws") + "/realtime/v1/websocket?apikey=" + encodeURIComponent(SERVIDOR.publica) + "&vsn=1.0.0";
+  let ws = null, ref = 0, unido = false, cerrado = false, latido = null, sinRespuesta = 0, tReabrir = null, espera = 800;
+  const crudo = (o) => { if (ws && ws.readyState === 1) { try { ws.send(JSON.stringify(o)); return true; } catch (e) {} } return false; };
+  function soltar() { clearInterval(latido); if (ws) { ws.onopen = ws.onmessage = ws.onclose = ws.onerror = null; try { ws.close(); } catch (e) {} } ws = null; if (unido) { unido = false; alEstado("conectando"); } }
+  function reintentar() { soltar(); if (cerrado) return; clearTimeout(tReabrir); alEstado(navigator.onLine === false ? "offline" : "conectando"); tReabrir = setTimeout(abrir, espera); espera = Math.min(espera * 2, 8000); }
+  function abrir() {
+    if (cerrado) return;
+    soltar(); ref = 0; sinRespuesta = 0;
+    try { ws = new WebSocket(url); } catch (e) { return reintentar(); }
+    ws.onopen = () => {
+      crudo({ topic, event: "phx_join", payload: { config: { broadcast: { self: false, ack: false }, presence: { key: "" }, postgres_changes: [], private: false } }, ref: String(++ref), join_ref: "1" });
+      latido = setInterval(() => { if (sinRespuesta >= 2) return reintentar(); sinRespuesta++; crudo({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) }); }, 12000);
+    };
+    ws.onmessage = (e) => {
+      let m; try { m = JSON.parse(e.data); } catch (x) { return; }
+      sinRespuesta = 0;
+      if (m.topic !== topic) return;
+      if (m.event === "phx_reply" && m.ref === "1") { if (m.payload && m.payload.status === "ok") { unido = true; espera = 800; alEstado("unido"); } else reintentar(); }
+      else if (m.event === "broadcast" && m.payload) alMensaje(m.payload.event, m.payload.payload || {});
+      else if (m.event === "phx_error" || m.event === "phx_close") reintentar();
+    };
+    ws.onclose = () => reintentar();
+    ws.onerror = () => {};
+  }
+  const despertar = () => { if (!cerrado && (!ws || ws.readyState > 1 || !unido)) { espera = 800; clearTimeout(tReabrir); abrir(); } };
+  addEventListener("online", despertar);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") despertar(); });
+  abrir();
+  return {
+    codigo,
+    get unido() { return unido; },
+    enviar: (evento, datos) => unido && crudo({ topic, event: "broadcast", payload: { type: "broadcast", event: evento, payload: datos }, ref: String(++ref), join_ref: "1" }),
+    despertar,
+    cerrar() { cerrado = true; clearTimeout(tReabrir); soltar(); }
+  };
+}
+
+/* Código QR (modo byte, corrección M, versiones 1 a 10), dibujado en SVG. Probado con el lector de QR de macOS. */
+function hacerQR(texto) {
+  const datos = [...new TextEncoder().encode(texto)];
+  const ECC = [0, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26], BLOQ = [0, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5];
+  const crudos = (v) => { let r = (16 * v + 128) * v + 64; if (v >= 2) { const n = Math.floor(v / 7) + 2; r -= (25 * n - 10) * n - 55; if (v >= 7) r -= 36; } return r; };
+  const capacidad = (v) => Math.floor(crudos(v) / 8) - ECC[v] * BLOQ[v];
+  let v = 1; while (v <= 10 && 4 + (v < 10 ? 8 : 16) + datos.length * 8 > capacidad(v) * 8) v++;
+  if (v > 10) throw new Error("Texto muy largo para el código QR");
+  const bits = [], poner = (val, n) => { for (let k = n - 1; k >= 0; k--) bits.push((val >>> k) & 1); };
+  poner(4, 4); poner(datos.length, v < 10 ? 8 : 16); datos.forEach((b) => poner(b, 8));
+  const cap = capacidad(v) * 8;
+  poner(0, Math.min(4, cap - bits.length)); poner(0, (8 - bits.length % 8) % 8);
+  for (let p = 0xEC; bits.length < cap; p ^= 0xEC ^ 0x11) poner(p, 8);
+  const cw = []; for (let k = 0; k < bits.length; k += 8) { let b = 0; for (let j = 0; j < 8; j++) b = (b << 1) | bits[k + j]; cw.push(b); }
+  const mul = (x, y) => { let z = 0; for (let k = 7; k >= 0; k--) { z = (z << 1) ^ ((z >>> 7) * 0x11D); z ^= ((y >>> k) & 1) * x; } return z; };
+  const grado = ECC[v], div = new Array(grado).fill(0); div[grado - 1] = 1;
+  for (let k = 0, raiz = 1; k < grado; k++) { for (let j = 0; j < grado; j++) { div[j] = mul(div[j], raiz); if (j + 1 < grado) div[j] ^= div[j + 1]; } raiz = mul(raiz, 2); }
+  const resto = (d) => { const r = new Array(grado).fill(0); d.forEach((b) => { const f = b ^ r.shift(); r.push(0); div.forEach((c, j) => { r[j] ^= mul(c, f); }); }); return r; };
+  const nb = BLOQ[v], total = Math.floor(crudos(v) / 8), cortos = nb - total % nb, largoCorto = Math.floor(total / nb);
+  const bloques = []; for (let k = 0, o = 0; k < nb; k++) { const d = cw.slice(o, o += largoCorto - grado + (k < cortos ? 0 : 1)); const e = resto(d); if (k < cortos) d.push(0); bloques.push(d.concat(e)); }
+  const final = []; for (let k = 0; k < bloques[0].length; k++) bloques.forEach((b, j) => { if (k !== largoCorto - grado || j >= cortos) final.push(b[k]); });
+  const n = v * 4 + 17, m = [...Array(n)].map(() => new Array(n).fill(false)), fn = [...Array(n)].map(() => new Array(n).fill(false));
+  const fijar = (x, y, on) => { m[y][x] = on; fn[y][x] = true; };
+  for (let k = 0; k < n; k++) { fijar(6, k, k % 2 === 0); fijar(k, 6, k % 2 === 0); }
+  const buscador = (cx, cy) => { for (let dy = -4; dy <= 4; dy++) for (let dx = -4; dx <= 4; dx++) { const d = Math.max(Math.abs(dx), Math.abs(dy)), x = cx + dx, y = cy + dy; if (x >= 0 && x < n && y >= 0 && y < n) fijar(x, y, d !== 2 && d !== 4); } };
+  buscador(3, 3); buscador(n - 4, 3); buscador(3, n - 4);
+  if (v >= 2) {
+    const na = Math.floor(v / 7) + 2, paso = Math.ceil((v * 4 + 4) / (na * 2 - 2)) * 2, pos = [6];
+    for (let k = na - 1, p = n - 7; k >= 1; k--, p -= paso) pos[k] = p;
+    pos.forEach((a, ia) => pos.forEach((b, ib) => { if ((ia === 0 && ib === 0) || (ia === 0 && ib === na - 1) || (ia === na - 1 && ib === 0)) return; for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) fijar(a + dx, b + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1); }));
+  }
+  const formato = (masc) => {
+    const d = masc; let r = d; for (let k = 0; k < 10; k++) r = (r << 1) ^ ((r >>> 9) * 0x537);
+    const b = ((d << 10) | r) ^ 0x5412, bit = (k) => ((b >>> k) & 1) === 1;
+    for (let k = 0; k <= 5; k++) fijar(8, k, bit(k));
+    fijar(8, 7, bit(6)); fijar(8, 8, bit(7)); fijar(7, 8, bit(8));
+    for (let k = 9; k < 15; k++) fijar(14 - k, 8, bit(k));
+    for (let k = 0; k < 8; k++) fijar(n - 1 - k, 8, bit(k));
+    for (let k = 8; k < 15; k++) fijar(8, n - 15 + k, bit(k));
+    fijar(8, n - 8, true);
+  };
+  formato(0);
+  if (v >= 7) { let r = v; for (let k = 0; k < 12; k++) r = (r << 1) ^ ((r >>> 11) * 0x1F25); const b = (v << 12) | r; for (let k = 0; k < 18; k++) { const on = ((b >>> k) & 1) === 1, a = n - 11 + k % 3, c = Math.floor(k / 3); fijar(a, c, on); fijar(c, a, on); } }
+  let k = 0;
+  for (let der = n - 1; der >= 1; der -= 2) { if (der === 6) der = 5; for (let vert = 0; vert < n; vert++) for (let j = 0; j < 2; j++) { const x = der - j, sube = ((der + 1) & 2) === 0, y = sube ? n - 1 - vert : vert; if (!fn[y][x] && k < final.length * 8) { m[y][x] = ((final[k >>> 3] >>> (7 - (k & 7))) & 1) === 1; k++; } } }
+  const mascaras = [(x, y) => (x + y) % 2 === 0, (x, y) => y % 2 === 0, (x) => x % 3 === 0, (x, y) => (x + y) % 3 === 0, (x, y) => (Math.floor(x / 3) + Math.floor(y / 2)) % 2 === 0, (x, y) => x * y % 2 + x * y % 3 === 0, (x, y) => (x * y % 2 + x * y % 3) % 2 === 0, (x, y) => ((x + y) % 2 + x * y % 3) % 2 === 0];
+  const aplicarM = (q) => { for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (!fn[y][x] && mascaras[q](x, y)) m[y][x] = !m[y][x]; };
+  const castigo = () => {
+    let s = 0, oscuros = 0;
+    for (let y = 0; y < n; y++) for (let eje = 0; eje < 2; eje++) { let run = 1; for (let x = 1; x <= n; x++) { const a = eje ? m[x - 1][y] : m[y][x - 1], b = x < n ? (eje ? m[x][y] : m[y][x]) : null; if (b === a) run++; else { if (run >= 5) s += run - 2; run = 1; } } }
+    for (let y = 0; y < n - 1; y++) for (let x = 0; x < n - 1; x++) { const c = m[y][x]; if (c === m[y][x + 1] && c === m[y + 1][x] && c === m[y + 1][x + 1]) s += 3; }
+    m.forEach((f) => f.forEach((c) => { if (c) oscuros++; }));
+    return s + Math.floor(Math.abs(oscuros * 20 - n * n * 10) / (n * n)) * 10;
+  };
+  let mejor = 0, menor = Infinity;
+  for (let q = 0; q < 8; q++) { aplicarM(q); formato(q); const c = castigo(); if (c < menor) { menor = c; mejor = q; } aplicarM(q); }
+  aplicarM(mejor); formato(mejor);
+  return m;
+}
+function qrSVG(texto) {
+  const m = hacerQR(texto), n = m.length, b = 3; let d = "";
+  m.forEach((f, y) => f.forEach((c, x) => { if (c) d += "M" + (x + b) + " " + (y + b) + "h1v1h-1z"; }));
+  return '<svg viewBox="0 0 ' + (n + 2 * b) + " " + (n + 2 * b) + '" shape-rendering="crispEdges" role="img" aria-label="Código QR para abrir el control en el teléfono"><rect width="100%" height="100%" fill="#fff"/><path d="' + d + '" fill="#141312"/></svg>';
+}
+
+/* En el computador: escucha al teléfono y le cuenta dónde está la presentación */
+let canal = null, canalEstado = "", telUltimo = 0, tEstadoCtl = null;
+const telVivo = () => Date.now() - telUltimo < 25000;
+function codigoGuardado() { try { const c = localStorage.getItem(LS_CODIGO); return /^[A-Z0-9]{6}$/.test(c || "") ? c : null; } catch (e) { return null; } }
+function conectarControl(c) {
+  if (canal) canal.cerrar();
+  canal = canalRT(c, alOrden, (e) => { canalEstado = e; pintarEmparejar(); if (e === "unido") avisarControl(); });
+}
+function avisarControl() {
+  if (!canal) return;
+  clearTimeout(tEstadoCtl);
+  tEstadoCtl = setTimeout(() => canal.enviar("estado", { i, paso, total: lams.length, negro: document.body.classList.contains("negro") }), 30);
+}
+function alOrden(ev, d) {
+  if (ev === "hola") { telVisto(); avisarControl(); return; }
+  if (ev !== "orden" || !d || typeof d.a !== "string") return;
+  telVisto();
+  if (document.body.classList.contains("rejilla")) rejilla();
+  const desdeAqui = Array.isArray(d.desde) && d.desde[0] === i && d.desde[1] === paso;
+  if (d.a === "sig") { if (desdeAqui) siguiente(); }
+  else if (d.a === "ant") { if (desdeAqui) anterior(); }
+  else if (d.a === "ir" && Number.isInteger(d.i) && d.i >= 0 && d.i < lams.length) {
+    if (d.i >= principales.length) { if (!enRespaldo()) antesDelRespaldo = [i, paso]; } else antesDelRespaldo = null;
+    ir(d.i, Number.isInteger(d.paso) ? d.paso : 0, d.i === i ? "paso" : "salto");
+  }
+  else if (d.a === "volver") { if (enRespaldo()) volverDelRespaldo(); }
+  else if (d.a === "negro") document.body.classList.toggle("negro", !!d.on);
+  avisarControl();
+}
+function telVisto() {
+  const antes = telVivo(); telUltimo = Date.now();
+  if (antes) return;
+  pintarTelefono(); pintarEmparejar();
+  if (!document.getElementById("emparejar").hidden) setTimeout(cerrarEmparejar, 1500);
+  else if (i === 0 && paso === 0) { const a = document.getElementById("aviso-tel"); a.classList.add("ver"); setTimeout(() => a.classList.remove("ver"), 2400); }
+}
+function pintarTelefono() { const b = document.querySelector('#controles [data-a="telefono"]'); if (b) b.classList.toggle("tel-ok", telVivo()); }
+function abrirEmparejar(otro) {
+  let c = otro ? null : codigoGuardado();
+  if (!c) { c = nuevoCodigo(); try { localStorage.setItem(LS_CODIGO, c); } catch (e) {} }
+  if (!canal || canal.codigo !== c) { telUltimo = 0; pintarTelefono(); conectarControl(c); }
+  const url = enlaceControl(c);
+  document.getElementById("em-qr").innerHTML = qrSVG(url);
+  document.getElementById("em-enlace").textContent = url.replace(/^https?:\/\//, "");
+  document.getElementById("emparejar").hidden = false;
+  pintarEmparejar();
+}
+function cerrarEmparejar() { document.getElementById("emparejar").hidden = true; }
+function pintarEmparejar() {
+  const e = document.getElementById("em-estado"); if (!e || document.getElementById("emparejar").hidden) return;
+  let t = "Esperando el teléfono…", k = "";
+  if (telVivo()) { t = "Teléfono conectado"; k = "ok"; }
+  else if (navigator.onLine === false || canalEstado === "offline") { t = "Este computador no tiene internet"; k = "error"; }
+  else if (canalEstado !== "unido") t = "Conectando…";
+  e.textContent = t; e.dataset.e = k;
+}
+
+/* En el teléfono: el control remoto */
+function controlRemoto() {
+  document.title = "Control · Relevo";
+  const vp = document.querySelector('meta[name="viewport"]'); if (vp) vp.content = "width=device-width, initial-scale=1, viewport-fit=cover";
+  const tc = document.createElement("meta"); tc.name = "theme-color"; tc.content = "#F7F4F0"; document.head.appendChild(tc);
+  document.querySelectorAll("video").forEach((v) => { v.removeAttribute("src"); try { v.load(); } catch (e) {} });
+  document.body.className = "remoto";
+  document.body.innerHTML =
+    '<main id="rm">' +
+      '<header class="rm-cab"><p id="rm-estado" data-e="">Conectando…</p><button type="button" id="rm-reloj" aria-label="Cronómetro: toca para pausar o seguir">00:00</button></header>' +
+      '<section class="rm-vista" id="rm-vista"><iframe id="rm-f" title="Lámina en pantalla" tabindex="-1" aria-hidden="true"></iframe><div class="rm-velo">Pantalla en negro</div></section>' +
+      '<div class="rm-pos"><p id="rm-num"></p><p id="rm-sigue"></p></div>' +
+      '<article id="rm-guion"></article>' +
+      '<nav class="rm-herr" aria-label="Más acciones">' +
+        '<button type="button" id="rm-lam"><i data-ic="layout-grid"></i><span>Láminas</span></button>' +
+        '<button type="button" id="rm-negro" aria-pressed="false"><i data-ic="monitor-off"></i><span>Negro</span></button>' +
+        '<button type="button" id="rm-resp"><i data-ic="archive"></i><span>Respaldo</span></button>' +
+      '</nav>' +
+      '<div class="rm-mando"><button type="button" id="rm-ant" aria-label="Anterior"><i data-ic="chevron-left"></i></button><button type="button" id="rm-sig" class="prim"><span>Siguiente</span><i data-ic="chevron-right"></i></button></div>' +
+    '</main>' +
+    '<div id="rm-hoja" hidden><div class="rm-fondo" data-cerrar></div><section class="rm-panel" role="dialog" aria-label="Láminas">' +
+      '<header><h2>Ir a una lámina</h2><button type="button" data-cerrar aria-label="Cerrar"><i data-ic="x"></i></button></header>' +
+      '<ol id="rm-lista"></ol>' +
+      '<footer><button type="button" id="rm-cero"><i data-ic="rotate-ccw"></i>Reiniciar cronómetro</button></footer>' +
+    '</section></div>' +
+    '<p id="rm-aviso" role="status"></p>';
+  const st = document.createElement("style");
+  st.textContent = `
+html, body.remoto { background: #F7F4F0; overflow: hidden; height: 100%; overscroll-behavior: none; }
+body.remoto { color: #141312; -webkit-text-size-adjust: 100%; }
+#rm { height: 100dvh; display: flex; flex-direction: column; gap: 12px; padding: max(10px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left)); }
+.rm-cab { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 38px; }
+#rm-estado { margin: 0; display: flex; align-items: center; gap: 8px; font: 500 15px var(--f); color: #6E6964; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#rm-estado::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: #C99A00; animation: rm-late 1.4s ease-in-out infinite; }
+#rm-estado[data-e="ok"]::before { background: #4E9A2E; animation: none; }
+#rm-estado[data-e="error"]::before { background: #C9558E; animation: none; }
+@keyframes rm-late { 50% { opacity: .3; } }
+#rm-reloj { flex: none; height: 38px; padding: 0 14px; border: 0; border-radius: 999px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 600 19px var(--f); font-variant-numeric: tabular-nums; }
+#rm-reloj.pausa { color: #A39D96; }
+#rm-reloj.alerta { background: #F6A3CB; box-shadow: none; }
+.rm-vista { position: relative; flex: none; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #EFEAE3; box-shadow: 0 1px 2px rgba(20,19,18,.06), 0 12px 28px -16px rgba(20,19,18,.3); touch-action: pan-y; }
+#rm-f { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; opacity: 0; transition: opacity 300ms ease; }
+#rm-f.listo { opacity: 1; }
+.rm-velo { position: absolute; inset: 0; display: grid; place-items: center; background: #141312; color: #A39D96; font: 500 15px var(--f); opacity: 0; transition: opacity 200ms ease; pointer-events: none; }
+body.rm-negro .rm-velo { opacity: 1; }
+.rm-pos { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: -2px; }
+.rm-pos p { margin: 0; font: 500 14px var(--f); color: #6E6964; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#rm-num { flex: none; color: #141312; font-weight: 600; font-variant-numeric: tabular-nums; }
+#rm-guion { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; margin: 0; padding: 14px 18px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; font: 400 19px/1.5 var(--f); white-space: pre-wrap; }
+#rm-guion.ayuda { color: #6E6964; font-size: 17px; }
+.rm-herr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.rm-herr button { height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 500 15px var(--f); }
+.rm-herr button.activo { background: #141312; color: #fff; box-shadow: none; }
+.rm-mando { display: grid; grid-template-columns: 86px 1fr; gap: 10px; }
+.rm-mando button { height: 86px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 600 22px var(--f); }
+.rm-mando .prim { background: #141312; color: #fff; box-shadow: 0 10px 24px -14px rgba(20,19,18,.6); }
+#rm button:disabled { opacity: .35; }
+#rm button, #rm-hoja button { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; transition: transform 120ms var(--ease-out), background-color 160ms ease, opacity 160ms ease; }
+#rm button:active:not(:disabled), #rm-hoja button:active { transform: scale(.97); }
+#rm i.icono, #rm-hoja i.icono { display: inline-flex; }
+#rm i.icono svg, #rm-hoja i.icono svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rm-mando i.icono svg { width: 30px; height: 30px; stroke-width: 2.2; }
+#rm-hoja { position: fixed; inset: 0; z-index: 10; }
+#rm-hoja[hidden] { display: none; }
+.rm-fondo { position: absolute; inset: 0; background: rgba(20,19,18,.32); animation: rm-aparece 200ms ease-out; }
+.rm-panel { position: absolute; left: 0; right: 0; bottom: 0; max-height: 84dvh; display: flex; flex-direction: column; background: #fff; border-radius: 22px 22px 0 0; padding-bottom: env(safe-area-inset-bottom); box-shadow: 0 -12px 40px -20px rgba(0,0,0,.4); animation: rm-sube 300ms cubic-bezier(.32,.72,0,1); }
+@keyframes rm-sube { from { transform: translateY(100%); } }
+@keyframes rm-aparece { from { opacity: 0; } }
+.rm-panel header { display: flex; align-items: center; justify-content: space-between; padding: 16px 14px 6px 20px; }
+.rm-panel h2 { margin: 0; font: 600 19px var(--f); }
+.rm-panel header button { width: 38px; height: 38px; border: 0; border-radius: 50%; background: #F7F4F0; color: #141312; display: grid; place-items: center; }
+#rm-lista { list-style: none; margin: 0; padding: 4px 10px 10px; overflow: auto; overscroll-behavior: contain; }
+#rm-lista button { width: 100%; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; align-items: center; padding: 9px 10px; border: 0; border-radius: 14px; background: none; color: #141312; text-align: left; font: 400 15px/1.3 var(--f); }
+#rm-lista .n { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #F7F4F0; font: 600 14px var(--f); font-variant-numeric: tabular-nums; }
+#rm-lista b { display: block; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#rm-lista small { display: block; margin-top: 1px; color: #6E6964; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#rm-lista .actual button { background: #FFF5D1; }
+#rm-lista .actual .n { background: #FFD54A; }
+#rm-lista .grupo { padding: 16px 10px 6px; font: 600 12px var(--f); color: #A39D96; text-transform: uppercase; letter-spacing: .06em; }
+.rm-panel footer { padding: 10px 14px 14px; border-top: 1px solid #EFEAE3; }
+.rm-panel footer button { width: 100%; height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; background: #F7F4F0; color: #141312; font: 500 15px var(--f); }
+#rm-aviso { position: fixed; left: 50%; top: max(10px, env(safe-area-inset-top)); z-index: 20; width: max-content; max-width: calc(100vw - 28px); margin: 0; padding: 10px 16px; border-radius: 14px; background: #141312; color: #fff; font: 500 15px/1.35 var(--f); text-align: center; opacity: 0; transform: translate(-50%, -8px); pointer-events: none; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
+#rm-aviso.ver { opacity: 1; transform: translate(-50%, 0); }
+@media (max-height: 640px) and (orientation: portrait) { #rm { gap: 9px; } .rm-mando button { height: 70px; } .rm-mando { grid-template-columns: 72px 1fr; } .rm-herr button { height: 42px; } #rm-guion { font-size: 17px; } }
+@media (orientation: landscape) and (max-height: 560px) {
+  #rm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); grid-template-rows: auto minmax(0, 1fr) auto auto auto; grid-template-areas: "cab cab" "vista guion" "pos guion" "herr guion" "mando guion"; gap: 8px 16px; }
+  .rm-cab { grid-area: cab; min-height: 32px; } .rm-vista { grid-area: vista; aspect-ratio: auto; min-height: 0; } .rm-pos { grid-area: pos; } .rm-herr { grid-area: herr; } .rm-mando { grid-area: mando; } #rm-guion { grid-area: guion; }
+  .rm-herr button { height: 38px; } .rm-mando button { height: 60px; border-radius: 18px; } .rm-mando { grid-template-columns: 64px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .rm-panel, .rm-fondo { animation: none; } #rm-aviso { transform: translate(-50%, 0); } }
+`;
+  document.head.appendChild(st);
+  ponerIconos(document);
+
+  const $ = (s) => document.getElementById(s);
+  let cn = null;
+  const ids = lams.map((l) => l.id), pasosL = lams.map(pasosDe), N = principales.length, T = lams.length;
+  const nombre = (k) => (k < N ? String(k + 1) : "R" + (k - N + 1));
+  const titulo = (k) => { const h = lams[k].querySelector("h1"); return (h && h.textContent.replace(/\s+/g, " ").trim()) || lams[k].dataset.tema || { portada: "Portada", gracias: "Gracias" }[ids[k]] || ""; };
+  const predSig = ([a, b]) => (b < pasosL[a] ? [a, b + 1] : (a >= N ? a < T - 1 : a < N - 1) ? [a + 1, 0] : null);
+  const predAnt = ([a, b]) => (b > 0 ? [a, b - 1] : a === N ? "?" : a > 0 ? [a - 1, pasosL[a - 1]] : null);
+  let pos = null, pend = [], tPend = null, negro = false, ultimo = 0, tAviso = null, avisoVersion = false;
+  const actual = () => (pend.length ? pend[pend.length - 1] : pos);
+  const vivo = () => pos && Date.now() - ultimo < 25000;
+  function aviso(t) { const a = $("rm-aviso"); a.textContent = t; a.classList.add("ver"); clearTimeout(tAviso); tAviso = setTimeout(() => a.classList.remove("ver"), 2800); }
+  const vibrar = () => { try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) {} };
+
+  /* La lámina en pantalla, en chico: la misma página en modo vista, sin grabaciones */
+  const f = $("rm-f"); let fPos = null;
+  function moverVista(p) {
+    if (fPos && fPos[0] === p[0] && fPos[1] === p[1]) return;
+    if (!f.getAttribute("src")) {
+      f.onload = () => { f.classList.add("listo"); if (fPos) f.contentWindow.postMessage({ tipo: "ir", i: fPos[0], paso: fPos[1] }, "*"); };
+      f.src = location.href.split("#")[0].split("?")[0] + "?vista&quieto&mini" + (SIN_CAMBIOS ? "&original" : "") + "#" + (p[0] + 1) + (p[1] ? "." + p[1] : "");
+    } else { try { f.contentWindow.postMessage({ tipo: "ir", i: p[0], paso: p[1] }, "*"); } catch (e) {} }
+    fPos = p;
+  }
+
+  /* Lista de láminas */
+  const lista = $("rm-lista");
+  lams.forEach((l, k) => {
+    if (k === 0 || k === N) { const g = document.createElement("li"); g.className = "grupo"; g.textContent = k === 0 ? "Presentación" : "Respaldo, para las preguntas"; lista.appendChild(g); }
+    const li = document.createElement("li"); li.dataset.k = k;
+    li.innerHTML = '<button type="button"><span class="n"></span><span><b></b><small></small></span></button>';
+    li.querySelector(".n").textContent = nombre(k);
+    lista.appendChild(li);
+  });
+  function pintarLista() {
+    const p = actual();
+    lista.querySelectorAll("li[data-k]").forEach((li) => {
+      const k = +li.dataset.k, nota = notaDe(ids[k], 0).texto;
+      li.querySelector("b").textContent = titulo(k);
+      li.querySelector("small").textContent = nota.replace(/\s+/g, " ").slice(0, 90);
+      li.classList.toggle("actual", !!p && p[0] === k);
+    });
+  }
+  function abrirLista() { pintarLista(); $("rm-hoja").hidden = false; const a = lista.querySelector(".actual"); if (a) a.scrollIntoView({ block: "center" }); }
+  const cerrarLista = () => { $("rm-hoja").hidden = true; };
+
+  /* Lo que se ve */
+  function pintar() {
+    const p = actual();
+    document.body.classList.toggle("rm-negro", negro);
+    $("rm-negro").classList.toggle("activo", negro); $("rm-negro").setAttribute("aria-pressed", String(negro));
+    const g = $("rm-guion");
+    ["rm-sig", "rm-ant", "rm-negro", "rm-resp", "rm-lam"].forEach((b) => { $(b).disabled = !p; });
+    if (!p) {
+      $("rm-num").textContent = ""; $("rm-sigue").textContent = "";
+      g.className = "ayuda"; g.dataset.llave = "";
+      g.textContent = "Abre la presentación en el computador. El teléfono la encuentra solo en unos segundos.\n\nSi no aparece, aprieta T en el computador y escanea el código otra vez.";
+      return;
+    }
+    moverVista(p);
+    const [a, b] = p, enResp = a >= N;
+    $("rm-num").textContent = (enResp ? "Respaldo " + (a - N + 1) + " de " + (T - N) : (a + 1) + " de " + N) + (pasosL[a] ? " · parte " + (b + 1) + " de " + (pasosL[a] + 1) : "");
+    const s = predSig(p);
+    $("rm-sigue").textContent = s ? (s[0] === a ? "Sigue la parte " + (s[1] + 1) : "Sigue " + nombre(s[0]) + " · " + titulo(s[0])) : enResp ? "Fin del respaldo" : "Última lámina";
+    const nota = notaDe(ids[a], b);
+    if (g.dataset.llave !== nota.llave || g.className) { g.className = ""; g.dataset.llave = nota.llave; g.textContent = nota.texto || "Esta lámina no tiene guion."; g.scrollTop = 0; }
+    else if (g.textContent !== (nota.texto || "Esta lámina no tiene guion.")) g.textContent = nota.texto || "Esta lámina no tiene guion.";
+    $("rm-sig").disabled = !s;
+    $("rm-ant").disabled = !predAnt(p);
+    $("rm-resp").classList.toggle("activo", enResp);
+    $("rm-resp").querySelector("span").textContent = enResp ? "Volver" : "Respaldo";
+    if (!$("rm-hoja").hidden) pintarLista();
+  }
+  function pintarEstado() {
+    const e = $("rm-estado");
+    let t = "Conectado", k = "ok";
+    if (navigator.onLine === false) { t = "El teléfono no tiene internet"; k = "error"; }
+    else if (!cn || !cn.unido) { t = "Conectando…"; k = ""; }
+    else if (!vivo()) { t = pos ? "Se perdió la presentación…" : "Buscando la presentación…"; k = pos ? "error" : ""; }
+    e.textContent = t; e.dataset.e = k;
+  }
+
+  /* Órdenes al computador. Cada una dice desde dónde se manda: si el computador ya está en otra parte, no se mueve. */
+  function mandar(a, extra, esperado) {
+    if (!pos) return;
+    if (!cn.enviar("orden", Object.assign({ a, desde: actual() }, extra))) { aviso("Sin conexión. Reintentando…"); cn.despertar(); return; }
+    vibrar();
+    if (esperado) pend.push(esperado);
+    pintar();
+    clearTimeout(tPend);
+    tPend = setTimeout(() => { if (!pend.length) return; pend = []; pintar(); aviso("La presentación no respondió. Toca otra vez."); }, 3500);
+  }
+  const sig = () => { const p = actual(); const s = p && predSig(p); if (s) mandar("sig", {}, s); };
+  const ant = () => { const p = actual(); const s = p && predAnt(p); if (s) mandar("ant", {}, s === "?" ? null : s); };
+  function alMensaje(ev, d) {
+    if (ev !== "estado" || !Number.isInteger(d.i)) return;
+    if (d.total !== T && !avisoVersion) { avisoVersion = true; aviso("El computador tiene otra versión. Recarga la presentación."); }
+    ultimo = Date.now();
+    pos = [d.i, d.paso | 0]; negro = !!d.negro;
+    const k = pend.findIndex((p) => p[0] === pos[0] && p[1] === pos[1]);
+    pend = k >= 0 ? pend.slice(k + 1) : [];
+    if (!pend.length) clearTimeout(tPend);
+    if (pos[0] || pos[1]) arrancarReloj();
+    pintar(); pintarEstado();
+  }
+  const saludar = () => cn && cn.enviar("hola", {});
+  cn = canalRT(CONTROL, alMensaje, (e) => { pintarEstado(); if (e === "unido") saludar(); });
+  setInterval(() => { if (cn && cn.unido) saludar(); }, 10000);
+  setInterval(pintarEstado, 1000);
+
+  /* Cronómetro: parte solo al primer avance; tocarlo lo pausa o lo sigue. Se guarda en el teléfono. */
+  let reloj = {};
+  try { reloj = JSON.parse(localStorage.getItem(LS_RELOJ)) || {}; } catch (e) {}
+  if (reloj.t0 && Date.now() - reloj.t0 > 3 * 3600 * 1000) reloj = {};
+  const guardarReloj = () => { try { localStorage.setItem(LS_RELOJ, JSON.stringify(reloj)); } catch (e) {} tic(); };
+  function arrancarReloj() { if (!reloj.t0 && reloj.pausa == null) { reloj = { t0: Date.now() }; guardarReloj(); } }
+  function tic() {
+    const ms = reloj.pausa != null ? reloj.pausa : reloj.t0 ? Date.now() - reloj.t0 : 0, s = Math.floor(ms / 1000);
+    const r = $("rm-reloj");
+    r.textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+    r.classList.toggle("pausa", reloj.pausa != null); r.classList.toggle("alerta", s >= 14 * 60);
+  }
+  $("rm-reloj").onclick = () => {
+    if (reloj.pausa != null) { reloj = { t0: Date.now() - reloj.pausa }; aviso("Cronómetro en marcha"); }
+    else if (reloj.t0) { reloj = { pausa: Date.now() - reloj.t0 }; aviso("Cronómetro en pausa"); }
+    else { reloj = { t0: Date.now() }; aviso("Cronómetro en marcha"); }
+    guardarReloj();
+  };
+  $("rm-cero").onclick = () => { reloj = {}; guardarReloj(); cerrarLista(); aviso("Cronómetro en cero. Parte con el próximo avance."); };
+  setInterval(tic, 500); tic();
+
+  /* Botones y gestos */
+  $("rm-sig").onclick = sig;
+  $("rm-ant").onclick = ant;
+  $("rm-negro").onclick = () => { negro = !negro; mandar("negro", { on: negro }); };
+  $("rm-resp").onclick = () => { const p = actual(); if (!p) return; if (p[0] >= N) mandar("volver", {}); else mandar("ir", { i: N, paso: 0 }, [N, 0]); };
+  $("rm-lam").onclick = abrirLista;
+  $("rm-hoja").addEventListener("click", (e) => {
+    if (e.target.closest("[data-cerrar]")) return cerrarLista();
+    const li = e.target.closest("li[data-k]"); if (!li) return;
+    const k = +li.dataset.k; cerrarLista(); mandar("ir", { i: k, paso: 0 }, [k, 0]);
+  });
+  let x0 = null, y0 = 0;
+  $("rm-vista").addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  $("rm-vista").addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) (dx < 0 ? sig : ant)(); });
+  addEventListener("keydown", (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "Escape" && !$("rm-hoja").hidden) return cerrarLista();
+    if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); sig(); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); ant(); }
+  });
+
+  /* La pantalla del teléfono no se apaga mientras está abierto */
+  let candado = null;
+  async function noDormir() { try { if (!candado && "wakeLock" in navigator && document.visibilityState === "visible") { candado = await navigator.wakeLock.request("screen"); candado.addEventListener("release", () => { candado = null; }); } } catch (e) {} }
+  document.addEventListener("pointerdown", noDormir);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { noDormir(); saludar(); } });
+  addEventListener("online", pintarEstado); addEventListener("offline", pintarEstado);
+  noDormir();
+
+  /* El guion trae los cambios guardados en la nube */
+  window.pintarNotas = () => { const g = $("rm-guion"); g.dataset.llave = ""; pintar(); };
+  sincronizar(true);
+  setInterval(() => { if (document.visibilityState === "visible") sincronizar(true); }, 90000);
+  pintar(); pintarEstado();
+}
+
 /* ------------------------------------------------------------------ Inicio */
 ponerIconos(document);
 document.querySelectorAll("svg.puntos[data-total]").forEach(hacerPuntos);
@@ -1685,7 +2173,7 @@ cabeceras();
 medirTrazas(document);
 marcarEditables();
 if (!SIN_CAMBIOS) { leerLocal(); aplicarCambios(); }
-if ("serviceWorker" in navigator && location.protocol === "https:" && !PDF) addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+if ("serviceWorker" in navigator && location.protocol === "https:" && !PDF && !CONTROL && !Q.has("mini")) addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
 
 if (PDF) {
   document.body.classList.add("pdf");
@@ -1701,13 +2189,16 @@ if (PDF) {
     }
   }
   if (Q.has("imprimir")) addEventListener("load", () => setTimeout(() => window.print(), 600));
+} else if (CONTROL) {
+  controlRemoto();
 } else if (PRESENTADOR) {
   presentador();
 } else {
-  document.body.classList.add("muestra-ayuda"); setTimeout(() => document.body.classList.remove("muestra-ayuda"), 3500);
+  if (!VISTA) { document.body.classList.add("muestra-ayuda"); setTimeout(() => document.body.classList.remove("muestra-ayuda"), 3500); }
   const [n, p] = desdeHash(); i = n; ir(n, p, "inicio");
   if (VISTA) {
     document.getElementById("barra").style.display = "none";
+    if (Q.has("mini")) { document.querySelectorAll("video").forEach((v) => { v.removeAttribute("src"); v.preload = "none"; try { v.load(); } catch (e) {} }); document.documentElement.style.background = document.body.style.background = "#EFEAE3"; }
     addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "ir") ir(m.i, m.paso || 0, m.i === i ? "paso" : (m.i === i + 1 && !m.paso ? "adelante" : "salto")); });
   } else {
     addEventListener("keydown", teclas);
@@ -1719,11 +2210,15 @@ if (PDF) {
       if (e.clientX < innerWidth * 0.25) anterior(); else siguiente();
     });
     addEventListener("touchstart", (e) => { x0 = editando ? null : e.touches[0].clientX; mostrarControles(); }, { passive: true });
-    addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) (dx < 0 ? siguiente : anterior)(); x0 = null; });
+    addEventListener("touchend", (e) => { if (x0 === null || !document.getElementById("emparejar").hidden) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) (dx < 0 ? siguiente : anterior)(); x0 = null; });
     addEventListener("mousemove", mostrarControles);
     document.getElementById("controles").addEventListener("click", (e) => { const b = e.target.closest("button[data-a]"); if (b && !b.disabled) { e.stopPropagation(); accion(b.dataset.a); } });
     document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"]')) e.preventDefault(); });
     document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
+    document.getElementById("emparejar").addEventListener("click", (e) => { const b = e.target.closest("button[data-em]"); if (b) { if (b.dataset.em === "nuevo") abrirEmparejar(true); else cerrarEmparejar(); } else if (e.target.id === "emparejar") cerrarEmparejar(); });
+    if (codigoGuardado()) conectarControl(codigoGuardado());
+    setInterval(() => { pintarTelefono(); pintarEmparejar(); }, 3000);
+    addEventListener("online", pintarEmparejar); addEventListener("offline", pintarEmparejar);
     document.addEventListener("input", (e) => { const el = e.target; if (editando && el && el.dataset && el.dataset.ed) alEscribir(el); });
     document.addEventListener("keydown", (e) => {
       const el = e.target; if (!editando || !escribiendo(el) || el.tagName === "INPUT") return;
