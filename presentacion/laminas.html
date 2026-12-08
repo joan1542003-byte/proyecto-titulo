@@ -9,7 +9,7 @@
      (index.html), donde también están el control para el celular, el editor y el video en loop.
      Teclas: → o espacio avanza, ← retrocede, F pantalla completa, P abre la vista del presentador (guion, cronómetro y
      la lámina siguiente), R va al respaldo, G muestra todas las láminas, E cambia los textos, B deja la pantalla en negro.
-     Lo de adentro de cada lámina aparece solo, cuando el guion lo nombra (ver ANCLAS). El PDF se genera con ?pdf
+     Lo de adentro de cada lámina aparece solo, en una cascada breve. El PDF se genera con ?pdf
      (ver README.md). Funciona sin internet una vez abierta. -->
 <style>
 @font-face { font-family: "Instrument Sans"; font-weight: 400; font-style: normal; src: local("Instrument Sans Regular"), local("InstrumentSans-Regular"), url("fuentes/InstrumentSans-Regular.ttf") format("truetype"); }
@@ -19,7 +19,7 @@
 @font-face { font-family: "Instrument Sans"; font-weight: 600; font-style: italic; src: local("Instrument Sans SemiBold Italic"), local("InstrumentSans-SemiBoldItalic"), url("fuentes/InstrumentSans-SemiBoldItalic.ttf") format("truetype"); }
 
 :root {
-  --papel: #F7F4F0; --papel2: #EFEAE3; --blanco: #FFFFFF; --tinta: #141312; --gris: #6E6964; --gris2: #A39D96; --linea: #E4DED6; --linea2: #D3CCC2;
+  --papel: #F7F4F0; --papel2: #EFEAE3; --blanco: #FFFFFF; --tinta: #141312; --gris: #5E5954; --gris2: #7A746E; --linea: #E4DED6; --linea2: #D3CCC2;
   --amarillo: #FFD54A; --celeste: #9DD6F4; --verde: #B3E788; --rosa: #F6A3CB; --lila: #C5B2F6; --durazno: #F3B38E;
   --amarillo-o: #C99A00; --celeste-o: #3E8FBF; --verde-o: #4E9A2E; --rosa-o: #C9558E;
   /* Degradados suaves: ningún color va plano. Amarillo es el tiempo, celeste el primer paso, verde el lugar y la señal,
@@ -104,15 +104,15 @@ i.icono { display: inline-block; width: 1em; height: 1em; vertical-align: -0.12e
 .lam [data-p].zoom { transform: scale(0.97); }
 .lam [data-p].zoom.ver { transform: none; }
 /* Líneas que se dibujan */
-.traza { stroke-dasharray: var(--largo, 2000); stroke-dashoffset: var(--largo, 2000); transition: stroke-dashoffset 1000ms var(--salida); transition-delay: calc(var(--d, 0ms) * .5); }
+.traza { stroke-dasharray: var(--largo, 2000); stroke-dashoffset: var(--largo, 2000); transition: stroke-dashoffset 800ms var(--salida); transition-delay: calc(var(--d, 0ms) * .5); }
 .ver .traza, .traza.ver { stroke-dashoffset: 0; }
 /* Puntos que se llenan uno a uno */
-.puntos .pt { opacity: 0; transform: scale(.6); transform-box: fill-box; transform-origin: center; transition: opacity 320ms var(--ease-out), transform 480ms var(--ease-out); transition-delay: calc(var(--d, 0ms) * .5 + var(--i, 0) * 16ms); }
+.puntos .pt { opacity: 0; transform: scale(.6); transform-box: fill-box; transform-origin: center; transition: opacity 320ms var(--ease-out), transform 480ms var(--ease-out); transition-delay: calc(var(--d, 0ms) * .5 + var(--i, 0) * 12ms); }
 .ver .puntos .pt, .puntos.ver .pt { opacity: 1; transform: none; }
 /* Barras que crecen */
-.crece { transform-origin: left center; transform: scaleX(0); transition: transform 900ms var(--salida); transition-delay: calc(var(--d, 0ms) * .5); }
+.crece { transform-origin: left center; transform: scaleX(0); transition: transform 800ms var(--salida); transition-delay: calc(var(--d, 0ms) * .5); }
 .ver .crece, .crece.ver { transform: none; }
-.crece-v { transform-origin: center bottom; transform: scaleY(0); transition: transform 900ms var(--salida); transition-delay: calc(var(--d, 0ms) * .5); }
+.crece-v { transform-origin: center bottom; transform: scaleY(0); transition: transform 800ms var(--salida); transition-delay: calc(var(--d, 0ms) * .5); }
 .ver .crece-v { transform: none; }
 
 /* Aura de marca, para la portada, el cierre y las aperturas */
@@ -158,7 +158,7 @@ body.pdf .aura::before { background-repeat: no-repeat !important; background-siz
 /* ---------------------------------------------------------------- Estilos propios de algunas láminas
    Colores con significado, los mismos del logo: amarillo es el tiempo, celeste el primer paso (lo que la persona
    quiere hacer), verde el lugar y la señal (el Tag), rosa la decisión. El teléfono y los datos neutros van en tinta.
-   Todo color lleva un degradado suave (--g-…). El movimiento es breve: nada entra borroso ni se subraya. */
+   Todo color lleva un degradado suave (--g-…). El movimiento es breve: nada entra borroso, se subraya ni se apaga. */
 
 /* Definiciones: una rueda que se desliza, como el selector del iPhone */
 #definiciones .riel { position: absolute; left: 96px; top: 455px; width: 820px; height: 170px; border-radius: 85px; background: var(--g-blanco); box-shadow: var(--sombra); }
@@ -177,10 +177,6 @@ body.pdf .aura::before { background-repeat: no-repeat !important; background-siz
   transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 #definiciones[data-paso="0"] .def.d0, #definiciones[data-paso="1"] .def.d1, #definiciones[data-paso="2"] .def.d2 { opacity: 1; transform: none;
   transition: opacity 480ms var(--ease-out) 140ms, transform 640ms var(--ease-out) 140ms; }
-#definiciones .foto-phy { position: absolute; right: 96px; bottom: 96px; width: 300px; height: 400px; border-radius: 28px; overflow: hidden; box-shadow: var(--sombra);
-  opacity: 0; transform: translateY(20px) rotate(3deg); transition: opacity 300ms var(--ease-out), transform 300ms var(--ease-out); }
-#definiciones[data-paso="2"] .foto-phy { opacity: 1; transform: rotate(3deg); transition: opacity 500ms var(--ease-out), transform 700ms var(--ease-out); transition-delay: var(--a1, 600ms); }
-#definiciones .foto-phy img { width: 100%; height: 100%; object-fit: cover; }
 
 /* Una intención que vuelve tarde: la barra celeste (lo que quería hacer) y un cursor que marca el momento */
 #ejemplo .barra-int { position: absolute; left: 96px; top: 470px; width: 1728px; height: 30px; }
@@ -190,11 +186,11 @@ body.pdf .aura::before { background-repeat: no-repeat !important; background-siz
 #ejemplo .barra-int::after { content: ""; position: absolute; left: 1498px; top: 0; width: 230px; height: 30px; border-radius: 0 15px 15px 0; background: var(--g-celeste);
   clip-path: inset(0 100% 0 0); transition: clip-path 700ms var(--suave); }
 #ejemplo[data-k~="1"] .barra-int::before { clip-path: inset(0 54% 0 0); }
-#ejemplo[data-k~="2"] .barra-int::before { clip-path: inset(0 0 0 0); transition-duration: 1300ms; }
-#ejemplo[data-k~="3"] .barra-int::after { clip-path: inset(0 0 0 0); transition-delay: 600ms; }
+#ejemplo[data-k~="2"] .barra-int::before { clip-path: inset(0 0 0 0); transition-duration: 1000ms; }
+#ejemplo[data-k~="3"] .barra-int::after { clip-path: inset(0 0 0 0); transition-delay: 300ms; }
 #ejemplo .hito-e { width: 20px; height: 20px; border-radius: 50%; background: var(--papel); box-shadow: inset 0 0 0 3px var(--tinta); }
 #ejemplo .ahora { position: absolute; left: 325px; top: 452px; width: 2px; height: 138px; border-radius: 1px; background: var(--tinta); opacity: 0;
-  transition: transform 1000ms var(--suave), opacity 400ms var(--ease-out); }
+  transition: transform 800ms var(--suave), opacity 400ms var(--ease-out); }
 #ejemplo .ahora span { position: absolute; left: -5px; top: -12px; width: 12px; height: 12px; border-radius: 50%; background: var(--tinta); }
 #ejemplo[data-k~="1"] .ahora { opacity: 1; }
 #ejemplo[data-k~="2"] .ahora { transform: translateX(634px); }
@@ -208,23 +204,20 @@ body.pdf .aura::before { background-repeat: no-repeat !important; background-siz
 #referentes .relevo-mapa.ver svg { animation: latido 900ms var(--suave) 350ms 1; }
 @keyframes latido { 0%, 100% { transform: none; } 40% { transform: scale(1.16); } }
 
-/* Pregunta: primero sola y al centro; con la hipótesis, sube a su lugar */
-#pregunta .preg { transform: translateY(212px) scale(1.035); }
-#pregunta .preg.ver { transform: translateY(198px) scale(1.035); }
-#pregunta .preg.ver.on { transform: none; transition: opacity 520ms var(--ease-out), transform 900ms var(--suave); transition-delay: 0ms; }
+/* Pregunta: la línea de los supuestos se dibuja de izquierda a derecha */
 #pregunta .linea-sup { transform: scaleX(0); transform-origin: left center; }
-#pregunta .linea-sup.ver { transform: none; transition: opacity 300ms var(--ease-out), transform 800ms var(--suave); }
+#pregunta .linea-sup.ver { transform: none; transition: opacity 300ms var(--ease-out), transform 700ms var(--suave); }
 
 /* Objetivos y método */
 #objetivos .obj { padding-top: 22px; border-top: 2px solid var(--linea2); }
 #objetivos .paso-m { position: absolute; top: 30px; width: 190px; margin-left: -95px; height: 154px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center;
   opacity: 0; transform: translateY(8px); transition: opacity 420ms var(--ease-out), transform 560ms var(--ease-out); }
 #objetivos .paso-m b { order: 1; font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
-#objetivos .paso-m small { order: 2; margin-top: 4px; font-size: 17px; line-height: 1.3; color: var(--gris); text-wrap: balance; }
+#objetivos .paso-m small { order: 2; margin-top: 4px; font-size: 19px; line-height: 1.28; color: var(--gris); text-wrap: balance; }
 #objetivos .paso-m span { order: 3; flex: none; width: 24px; height: 24px; margin-top: 16px; border-radius: 50%; background: var(--g-tinta); box-shadow: 0 0 0 6px #fff; }
-#objetivos .metodo.ver .paso-m { opacity: 1; transform: none; transition-delay: calc(120ms + var(--i) * 110ms); }
+#objetivos .metodo.ver .paso-m { opacity: 1; transform: none; transition-delay: calc(60ms + var(--i) * 70ms); }
 #objetivos .iterar { transform: translateX(-50%); opacity: 0; transition: opacity 400ms var(--ease-out); }
-#objetivos .metodo.ver .iterar { opacity: 1; transition-delay: 1250ms; }
+#objetivos .metodo.ver .iterar { opacity: 1; transition-delay: 700ms; }
 .aparece { opacity: 0; transition: opacity 300ms var(--ease-out); }
 .ver .aparece { opacity: 1; transition-delay: calc(var(--d, 0ms) * .5); }
 
@@ -270,24 +263,24 @@ body.pdf .aura::before { background-repeat: no-repeat !important; background-siz
   transition: opacity 480ms var(--ease-out) 200ms, transform 640ms var(--ease-out) 200ms; }
 #como .linea-paso { position: absolute; left: 96px; top: 252px; height: 3px; width: 1728px; background: var(--linea); border-radius: 2px; opacity: 0; transition: opacity 400ms var(--ease-out); }
 #como:not([data-paso="0"]) .linea-paso { opacity: 1; }
-/* Seguir en el celular: los tramos de uso crecen cuando se nombra el ejemplo */
+/* Seguir en el celular: los tramos de uso crecen uno tras otro y después aparece el total */
 #como .tramo { transform-origin: left center; transform: scaleX(0); transition: transform 300ms var(--ease-out); }
-#como[data-paso="2"] .tramo { transform: none; transition: transform 700ms var(--salida); }
-#como[data-paso="2"] .t-a { transition-delay: var(--a1, 1200ms); }
-#como[data-paso="2"] .t-b { transition-delay: calc(var(--a1, 1200ms) + 350ms); }
-#como[data-paso="2"] .t-c { transition-delay: calc(var(--a1, 1200ms) + 700ms); }
+#como[data-paso="2"] .tramo { transform: none; transition: transform 600ms var(--salida); }
+#como[data-paso="2"] .t-a { transition-delay: var(--a1, 300ms); }
+#como[data-paso="2"] .t-b { transition-delay: calc(var(--a1, 300ms) + 150ms); }
+#como[data-paso="2"] .t-c { transition-delay: calc(var(--a1, 300ms) + 300ms); }
 #como .total-uso { opacity: 0; transform: translateY(8px); transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
-#como[data-paso="2"] .total-uso { opacity: 1; transform: none; transition: opacity 480ms var(--ease-out), transform 640ms var(--ease-out); transition-delay: var(--a2, 2600ms); }
+#como[data-paso="2"] .total-uso { opacity: 1; transform: none; transition: opacity 480ms var(--ease-out), transform 640ms var(--ease-out); transition-delay: var(--a2, 900ms); }
 /* Ondas del sonido */
 .ondas circle { fill: none; stroke: var(--verde-o); stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
-#como[data-paso="3"] .ondas circle { animation: onda 2400ms var(--suave) infinite; animation-delay: calc(var(--a1, 800ms) + var(--i) * 800ms); }
+#como[data-paso="3"] .ondas circle { animation: onda 2400ms var(--suave) infinite; animation-delay: calc(var(--a1, 300ms) + var(--i) * 800ms); }
 @keyframes onda { 0% { opacity: .9; transform: scale(.35); } 100% { opacity: 0; transform: scale(1); } }
 
 /* Grabaciones de la app 4.8.2, a 1,2 veces su velocidad */
 .fono img, .fono video { aspect-ratio: 540 / 1200; background: #F3F1EE; }
 /* Preparar: las seis preguntas se marcan al ritmo de la grabación */
 .pasos-app { margin: 0; padding: 0; list-style: none; display: grid; gap: 16px; }
-.pasos-app li { display: grid; grid-template-columns: 52px 440px 1fr; column-gap: 18px; align-items: center; min-height: 52px; opacity: .34; transition: opacity 320ms var(--ease-out); }
+.pasos-app li { display: grid; grid-template-columns: 52px 440px 1fr; column-gap: 18px; align-items: center; min-height: 52px; opacity: .55; transition: opacity 320ms var(--ease-out); }
 .pasos-app li.ahora { opacity: 1; }
 .pasos-app .n { position: relative; isolation: isolate; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; font-weight: 600; background: var(--linea); }
 .pasos-app .n::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: var(--g-celeste); opacity: 0; transition: opacity 320ms var(--ease-out); }
@@ -301,9 +294,9 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 #como .opcion { display: flex; align-items: center; gap: 20px; height: 96px; padding: 0 30px; border-radius: 24px; background: var(--g-blanco); box-shadow: var(--sombra); font-size: 30px; font-weight: 600;
   opacity: 0; transform: translateY(12px); transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 #como .opcion i { width: 36px; height: 36px; flex: none; }
-#como[data-paso="4"] .opcion { opacity: 1; transform: none; transition: opacity 480ms var(--ease-out), transform 640ms var(--ease-out); transition-delay: calc(var(--a1, 1000ms) + var(--i) * 90ms); }
+#como[data-paso="4"] .opcion { opacity: 1; transform: none; transition: opacity 480ms var(--ease-out), transform 640ms var(--ease-out); transition-delay: calc(var(--a1, 250ms) + var(--i) * 90ms); }
 #como .iguales { opacity: 0; transition: opacity 200ms var(--ease-out); }
-#como[data-paso="4"] .iguales { opacity: 1; transition: opacity 500ms var(--ease-out); transition-delay: var(--a2, 2000ms); }
+#como[data-paso="4"] .iguales { opacity: 1; transition: opacity 500ms var(--ease-out); transition-delay: var(--a2, 650ms); }
 
 /* La aplicación: cuatro recorridos grabados */
 #app .muro { position: absolute; left: 176px; top: 236px; width: 1568px; display: grid; grid-template-columns: repeat(4, 290px); justify-content: space-between; }
@@ -319,33 +312,31 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 /* Criterios: cada línea termina en un punto que late una vez sobre la pantalla */
 #criterios .toque { stroke: #141312; stroke-opacity: 0; stroke-width: 0; opacity: 0; transform-box: fill-box; transform-origin: center; transform: scale(.4);
   transition: opacity 300ms var(--ease-out), transform 500ms var(--ease-out); }
-#criterios .ver .toque { opacity: 1; transform: none; transition-delay: calc(var(--d, 0ms) * .5 + 480ms); animation: toque 1300ms var(--suave) calc(var(--d, 0ms) * .5 + 600ms) 1; }
+#criterios .ver .toque { opacity: 1; transform: none; transition-delay: calc(var(--d, 0ms) * .5 + 320ms); animation: toque 1000ms var(--suave) calc(var(--d, 0ms) * .5 + 420ms) 1; }
 @keyframes toque { 0% { stroke-width: 0; stroke-opacity: .45; } 100% { stroke-width: 26; stroke-opacity: 0; } }
 
-/* Tabla de decisiones: al nombrar una fila, las demás pasan a segundo plano */
+/* Tabla de decisiones */
 .tabla { position: absolute; border-collapse: collapse; font-size: 23px; line-height: 1.3; }
 .tabla th { text-align: left; font-weight: 600; font-size: 21px; color: var(--gris); padding: 0 24px 14px 0; border-bottom: 2px solid var(--tinta); }
 .tabla td { padding: 12px 24px 12px 0; border-bottom: 1px solid var(--linea2); vertical-align: top; }
 .tabla td:first-child { font-weight: 600; white-space: nowrap; }
 .tabla td.desc { color: var(--gris); }
+/* Decisiones: la tabla más grande, cada fila en una línea */
+#decisiones .tabla { font-size: 24px; }
+#decisiones .tabla th { font-size: 22px; padding-right: 18px; }
+#decisiones .tabla td { padding: 14px 18px 14px 0; }
 .tabla tr { transition: opacity 420ms var(--ease-out), transform 560ms var(--ease-out); }
-#decisiones .tabla.on tbody tr[data-p].ver { opacity: .24; transition-delay: 0ms; }
-#decisiones .tabla.on tbody tr[data-p].ver.on { opacity: 1; }
-body.estatico #decisiones .tabla.on tbody tr[data-p].ver { opacity: 1; }
 
-/* El objeto: toda la cara es el botón */
+/* El objeto: los modelos 3D se funden con el papel (su fondo es blanco puro); toda la cara es el botón */
+#objeto .zoom { mix-blend-mode: multiply; }
 #objeto .cara { transform-origin: 50% 55%; }
 #objeto .cara.on { animation: presion 1000ms var(--suave) 200ms 1; }
 @keyframes presion { 0%, 100% { transform: none; } 30% { transform: scale(.955); } 60% { transform: scale(1.01); } }
 
-/* Identidad: el logo entero; los círculos se pasan el turno y después cada uno se nombra */
+/* Identidad: el logo entero; cada círculo late cuando aparece su nombre */
 #identidad .logo-turno path { transform-box: fill-box; transform-origin: center; }
-#identidad .logo-turno.on path { animation: pieza 800ms var(--suave) both; animation-delay: calc(80ms + var(--i) * 190ms); }
+#identidad .logo-turno.on path { animation: pieza 800ms var(--suave) both; animation-delay: calc(var(--i) * 150ms); }
 @keyframes pieza { 0%, 100% { transform: none; } 40% { transform: scale(1.07); } }
-#identidad .foco-logo path { transition: opacity 420ms var(--ease-out); }
-#identidad .foco-logo.on path { opacity: .16; }
-#identidad .foco-logo.on path.on { opacity: 1; }
-body.estatico #identidad .foco-logo.on path { opacity: 1; }
 
 /* Resultados: leyendas con el mismo degradado de los puntos */
 .leyenda { display: flex; flex-wrap: wrap; gap: 10px 30px; }
@@ -397,14 +388,9 @@ body.estatico #identidad .foco-logo.on path { opacity: 1; }
 </style>
 <style id="estilos-motor">
 /* ---------------------------------------------------------------- Coreografía: lo que cambia mientras se habla
-   data-p="n": aparece en el paso n y se queda. data-e="n": se activa (clase .on) desde el paso n;
-   data-e="n-m": solo entre los pasos n y m. El motor pone en cada lámina data-k con los pasos ya dados ("0 1 2"),
-   y en las láminas con estados, las variables --a1, --a2… con el momento en que el guion nombra cada cosa.
-   Todo es breve: lo que entra aparece en medio segundo, sin desenfoque. */
-
-/* Lo que pasa a segundo plano */
-.lam .atenua:not([data-p]) { transition: opacity 500ms var(--ease-out); }
-.lam .atenua.on, .lam [data-p].atenua.on.ver { opacity: .26; }
+   data-p="n": aparece en el paso n y se queda. data-e="n": se activa (clase .on) desde el paso n. El motor pone en cada
+   lámina data-k con los pasos ya dados ("0 1 2"). Los pasos llegan en una cascada breve, en el orden en que se lee:
+   en menos de dos segundos la lámina está completa. Cada cosa aparece en medio segundo, sin desenfoque. */
 
 /* Un punto que recorre una línea: lo que viaja de una parte a otra */
 .viajero { position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; pointer-events: none; opacity: 0;
@@ -428,10 +414,9 @@ body.estatico #identidad .foco-logo.on path { opacity: 1; }
 .aura::before { will-change: transform; animation: respira 28s var(--suave) infinite alternate; }
 @keyframes respira { 0% { transform: scale(1.04); } 50% { transform: scale(1.1) translate(-1.2%, .8%); } 100% { transform: scale(1.06) translate(1%, -1%); } }
 
-/* Lámina fija (PDF y editor): todo visible, nada se mueve, nada queda atenuado */
+/* Lámina fija (PDF y editor): todo visible y quieto */
 body.estatico .lam *, body.estatico .lam *::before, body.estatico .lam *::after, body.estatico .lam::before { transition: none !important; animation: none !important; }
 body.estatico .lam [data-p] { opacity: 1; transform: none; }
-body.estatico .lam .atenua.on, body.estatico .lam [data-p].atenua.on.ver { opacity: 1; }
 body.estatico .viajero, body.estatico #ejemplo .ahora { display: none; }
 body.estatico .aura::before { transform: scale(1.04); }
 
@@ -546,17 +531,17 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   </div></div>
   <div class="def d0">
     <p class="t2" style="font-weight:500; font-size:44px; line-height:1.26;">Actividades que una persona realiza con dispositivos digitales en su <b>tiempo disponible</b> para descansar, entretenerse, satisfacer su curiosidad o vincularse con otros.</p>
-    <p class="c2" style="margin-top:34px;">Su valor depende del motivo y del tipo de uso, no solo de la duración (Lukoff et al., 2018).</p>
+    <p class="c2" style="margin-top:34px;">Su valor depende del motivo y del tipo de uso, no solo de la duración.</p>
+    <p class="fuente" style="margin-top:18px;">Lukoff et al. (2018)</p>
   </div>
   <div class="def d1">
     <p class="t2" style="font-weight:500; font-size:44px; line-height:1.26;">Lo que la persona <b>se propone hacer</b>, como leer o dibujar, y quiere mantener presente mientras dura una sesión de ocio digital.</p>
   </div>
   <div class="def d2">
-    <p class="t2" style="font-weight:500; font-size:44px; line-height:1.26;">Experiencias que integran <b>lo físico y lo digital</b>.</p>
-    <p class="c1" style="margin-top:30px; width:440px;">En Relevo, una aplicación para Android y un objeto.</p>
+    <p class="t2" style="font-weight:500; font-size:44px; line-height:1.26;">Experiencias que integran<br><b>lo físico y lo digital</b>.</p>
+    <p class="c2" style="margin-top:34px;">En Relevo, una aplicación para Android y un objeto.</p>
     <p class="fuente" style="margin-top:18px;">Waggoner et al. (2026)</p>
   </div>
-  <div class="foto-phy"><img src="imagenes/tag-relevo-preparado.jpg" alt="La aplicación Relevo en un celular y el Tag en la mano"></div>
 </section>
 
 <!-- =========================================================== PARTE 1 · EL PROBLEMA -->
@@ -586,14 +571,14 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <path class="traza" d="M10 500 C 170 500, 190 300, 330 300" stroke="#141312" stroke-width="3" style="--d:160ms"/>
     <circle cx="336" cy="300" r="10" fill="#141312"/>
   </svg>
-  <div class="abs" data-p="3" style="left:1150px; top:330px; width:674px; --d:1200ms;">
+  <div class="abs" data-p="3" style="left:1150px; top:451px; width:674px; --d:800ms;">
     <p class="c2" style="color:var(--tinta); font-weight:600;">El problema</p>
     <p class="t2" style="margin-top:18px; font-size:42px;">Durante algunas sesiones de ocio digital, una actividad que la persona también quería realizar deja de estar presente y vuelve cuando la oportunidad ya pasó.</p>
   </div>
-  <p class="abs c1" data-p="4" style="left:1150px; top:800px; width:674px; color:var(--tinta);">No se trata de cuánto se usa el teléfono, sino de <b>lo que se deja de hacer</b>.</p>
+  <p class="abs c1" data-p="4" style="left:1150px; top:838px; width:674px; color:var(--tinta);">No se trata de cuánto se usa el teléfono, sino de <b>lo que se deja de hacer</b>.</p>
 </section>
 
-<section class="lam" id="ejemplo" data-cab="Parte 1 · El problema" data-tema="Problema">
+<section class="lam" id="ejemplo" data-ritmo="280" data-cab="Parte 1 · El problema" data-tema="Problema">
   <h1 class="t">Una intención que vuelve tarde</h1>
   <p class="abs c3 et" data-p="1" style="left:120px; top:394px; color:var(--tinta); font-weight:600; font-size:24px;">La intención está presente</p>
   <p class="abs c3 et" data-p="2" style="left:826px; top:394px; color:var(--gris); font-weight:600; font-size:24px;">deja de estar presente</p>
@@ -602,9 +587,9 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <svg class="abs" style="left:96px; top:560px;" width="1728" height="60" viewBox="0 0 1728 60" fill="none">
     <path class="traza" data-p="0" d="M0 30 H1728" stroke="#141312" stroke-width="3" style="--largo:1728"/>
   </svg>
-  <div class="abs hito-e" data-p="0" style="left:316px; top:580px; --d:300ms"></div>
-  <div class="abs hito-e" data-p="0" style="left:950px; top:580px; --d:450ms"></div>
-  <div class="abs hito-e" data-p="0" style="left:1584px; top:580px; --d:600ms"></div>
+  <div class="abs hito-e" data-p="0" style="left:316px; top:580px; --d:200ms"></div>
+  <div class="abs hito-e" data-p="0" style="left:950px; top:580px; --d:300ms"></div>
+  <div class="abs hito-e" data-p="0" style="left:1584px; top:580px; --d:400ms"></div>
   <div class="ahora"><span></span></div>
   <div class="abs" data-p="1" style="left:146px; top:660px; width:420px;"><p class="t3">Antes</p><p class="c1" style="margin-top:10px;">Quiere dibujar en la tarde.</p></div>
   <div class="abs" data-p="2" style="left:780px; top:660px; width:420px;"><p class="t3">Durante</p><p class="c1" style="margin-top:10px;">Abre una aplicación para descansar.</p></div>
@@ -645,10 +630,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <svg class="abs" style="left:96px; top:330px;" width="820" height="470" viewBox="0 0 820 470" fill="none">
     <path class="traza" data-p="2" d="M60 90 C 300 90, 420 380, 720 380" stroke="#141312" stroke-width="3" style="--largo:760"/>
     <circle data-p="1" cx="60" cy="90" r="18" fill="url(#gp-tinta)" stroke="#141312" stroke-width="3"/>
-    <circle data-p="2" cx="720" cy="380" r="18" fill="#F7F4F0" stroke="#141312" stroke-width="3" style="--d:1700ms"/>
+    <circle data-p="2" cx="720" cy="380" r="18" fill="#F7F4F0" stroke="#141312" stroke-width="3" style="--d:1100ms"/>
   </svg>
   <div class="abs" data-p="1" style="left:138px; top:334px; width:820px;"><p class="t2">Una aplicación se abre a propósito</p></div>
-  <div class="abs" data-p="2" style="left:194px; top:750px; width:640px; text-align:right; --d:1400ms;"><p class="t2" style="color:var(--gris);">pero sigue por costumbre</p></div>
+  <div class="abs" data-p="2" style="left:194px; top:750px; width:640px; text-align:right; --d:900ms;"><p class="t2" style="color:var(--gris);">pero sigue por costumbre</p></div>
   <div class="abs tarjeta" data-p="3" style="left:1040px; top:300px; width:784px; height:500px; padding:44px 48px;">
     <p class="t3">¿Usaban la aplicación para algo concreto?</p>
     <p class="c2" style="margin-top:8px; font-size:23px;">45 personas respondieron cada vez que usaban el teléfono.</p>
@@ -702,36 +687,36 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="c2" style="margin-top:18px; color:var(--tinta);">La intención vuelve</p>
   </div>
   <svg class="abs" style="left:330px; top:360px;" width="1260" height="520" viewBox="0 0 1260 520" fill="none">
-    <path class="traza atenua" data-p="2" data-e="4" d="M40 230 C 150 70, 300 80, 420 130 C 530 175, 580 80, 700 90 C 830 100, 880 175, 1000 140 C 1100 110, 1180 160, 1230 230" stroke="#A39D96" stroke-width="4" stroke-linecap="round" style="--largo:1700"/>
+    <path class="traza" data-p="2" d="M40 230 C 150 70, 300 80, 420 130 C 530 175, 580 80, 700 90 C 830 100, 880 175, 1000 140 C 1100 110, 1180 160, 1230 230" stroke="#A39D96" stroke-width="4" stroke-linecap="round" style="--largo:1700"/>
     <path class="traza" data-p="3" d="M40 250 C 400 470, 860 470, 1230 250" stroke="#141312" stroke-width="5" stroke-linecap="round" style="--largo:1400"/>
   </svg>
-  <div class="abs atenua" data-p="2" data-e="4" style="left:650px; top:262px; width:620px; text-align:center; --d:400ms;"><p class="t3" style="color:var(--gris);">Vigilar</p><p class="c2" style="margin-top:6px;">Exige atención constante y se vuelve difícil si otra actividad la absorbe.</p></div>
-  <div class="abs" style="left:330px; top:360px; width:1260px; height:520px;"><div class="viajero" data-e="3" style="offset-path: path('M40 250 C 400 470, 860 470, 1230 250'); --dur:1800ms; --retraso:650ms; background:var(--g-senal);"></div></div>
-  <div class="abs circ pulso" data-p="3" data-e="3" style="left:912px; top:727px; width:96px; height:96px; background:var(--g-verde); color:var(--verde-o); --d:500ms; --retraso-pulso:1400ms;"><i class="icono" data-ic="volume-2" style="width:44px;height:44px; color:var(--tinta)"></i></div>
-  <div class="abs" data-p="3" style="left:560px; top:840px; width:800px; text-align:center; --d:700ms;"><p class="t3">Una señal del entorno</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Puede funcionar aunque la atención esté en otra parte.<br><b>Relevo usa este camino.</b></p></div>
+  <div class="abs" data-p="2" style="left:460px; top:296px; width:1000px; text-align:center; --d:400ms;"><p class="t3" style="color:var(--gris);">Vigilar</p><p class="c2" style="margin-top:6px;">Exige atención constante y se vuelve difícil si otra actividad la absorbe.</p></div>
+  <div class="abs" style="left:330px; top:360px; width:1260px; height:520px;"><div class="viajero" data-e="3" style="offset-path: path('M40 250 C 400 470, 860 470, 1230 250'); --dur:1500ms; --retraso:400ms; background:var(--g-senal);"></div></div>
+  <div class="abs circ pulso" data-p="3" data-e="3" style="left:912px; top:727px; width:96px; height:96px; background:var(--g-verde); color:var(--verde-o); --d:300ms; --retraso-pulso:900ms;"><i class="icono" data-ic="volume-2" style="width:44px;height:44px; color:var(--tinta)"></i></div>
+  <div class="abs" data-p="3" style="left:560px; top:840px; width:800px; text-align:center; --d:500ms;"><p class="t3">Una señal del entorno</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Puede funcionar aunque la atención esté en otra parte.<br><b>Relevo usa este camino.</b></p></div>
 </section>
 
 <section class="lam" id="encuesta" data-cab="Parte 2 · Lo que investigué" data-tema="Personas">
   <h1 class="t">Seguir más de lo que se quería es frecuente y pasa en casa</h1>
   <p class="b" style="top:200px;">Encuesta a 53 personas de 19 a 30 años, después de 8 entrevistas. Cada total es de quienes respondieron.</p>
-  <div class="abs atenua" data-p="1" data-e="4" style="left:96px; top:310px; width:400px;">
+  <div class="abs" data-p="1" style="left:96px; top:310px; width:400px;">
     <svg class="puntos" data-total="45" data-llenos="39" data-cols="10" width="400" height="240"></svg>
     <p class="grande" style="margin-top:28px; font-size:104px;"><span class="cuenta">39</span><small>de 45</small></p>
     <p class="c1" style="margin-top:14px;">siguieron en una aplicación más de lo que querían</p>
   </div>
-  <div class="abs atenua" data-p="2" data-e="4" style="left:540px; top:310px; width:400px;">
+  <div class="abs" data-p="2" style="left:540px; top:310px; width:400px;">
     <svg class="puntos" data-total="47" data-llenos="43" data-cols="10" width="400" height="240"></svg>
     <p class="grande" style="margin-top:28px; font-size:104px;"><span class="cuenta">43</span><small>de 47</small></p>
     <p class="c1" style="margin-top:14px;">querían hacer otra cosa en ese tiempo</p>
   </div>
-  <div class="abs atenua" data-p="3" data-e="4" style="left:984px; top:310px; width:400px;">
+  <div class="abs" data-p="3" style="left:984px; top:310px; width:400px;">
     <svg class="puntos" data-total="47" data-llenos="44" data-cols="10" width="400" height="240"></svg>
     <p class="grande" style="margin-top:28px; font-size:104px;"><span class="cuenta">44</span><small>de 47</small></p>
     <p class="c1" style="margin-top:14px;">estaban en casa</p>
   </div>
   <div class="abs" data-p="4" style="left:1428px; top:310px; width:400px;">
     <svg class="puntos" data-total="43" data-llenos="42" data-cols="10" data-color="gp-celeste" width="400" height="240"></svg>
-    <p class="grande" style="margin-top:28px; font-size:104px; color:#3E8FBF;"><span class="cuenta">42</span><small>de 43</small></p>
+    <p class="grande" style="margin-top:28px; font-size:104px; color:#2F7BAA;"><span class="cuenta">42</span><small>de 43</small></p>
     <p class="c1" style="margin-top:14px;">sabían cuál habría sido su <b>primer paso</b></p>
   </div>
   <p class="abs c1" data-p="5" style="left:96px; top:900px; width:1600px;"><b>Primer paso:</b> la acción breve con que empieza una actividad, como abrir un libro. Es lo que Relevo recuerda.</p>
@@ -764,18 +749,18 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <path class="traza" data-p="0" d="M864 0 V660" stroke="#141312" stroke-width="2" style="--largo:660; --d:200ms"/>
     </svg>
     <p class="abs c3" data-p="1" style="left:8px; top:296px; color:var(--tinta); font-weight:600;">Limita el uso del teléfono</p>
-    <p class="abs c3" data-p="1" style="right:8px; top:296px; color:var(--tinta); font-weight:600; text-align:right; --d:250ms;">Recuerda lo que la persona quería hacer</p>
+    <p class="abs c3" data-p="1" style="right:8px; top:296px; color:var(--tinta); font-weight:600; text-align:right; --d:120ms;">Recuerda lo que la persona quería hacer</p>
     <p class="abs c3" data-p="2" style="left:880px; top:8px; color:var(--tinta); font-weight:600;">Fuera de la pantalla</p>
-    <p class="abs c3" data-p="2" style="left:880px; top:626px; color:var(--tinta); font-weight:600; --d:250ms;">En la pantalla</p>
+    <p class="abs c3" data-p="2" style="left:880px; top:626px; color:var(--tinta); font-weight:600; --d:120ms;">En la pantalla</p>
     <div class="punto" data-p="3" style="left:190px; top:70px; --d:0ms;">kSafe y dejar el teléfono lejos</div>
-    <div class="punto" data-p="3" style="left:120px; top:150px; --d:60ms;">Brick y Unpluq</div>
-    <div class="punto" data-p="3" style="left:520px; top:210px; --d:120ms;">Focusaur</div>
-    <div class="punto" data-p="3" style="left:150px; top:480px; --d:180ms;">Screen Time y Bienestar digital</div>
-    <div class="punto" data-p="3" style="left:430px; top:400px; --d:240ms;">one sec y Pause Point</div>
-    <div class="punto" data-p="3" style="left:1000px; top:430px; --d:300ms;">MindPhone</div>
-    <div class="punto" data-p="3" style="left:1240px; top:380px; --d:360ms;">Place-Its</div>
-    <div class="punto" data-p="4" style="left:1060px; top:190px; --d:300ms;">The Tangible Reminder</div>
-    <div class="punto" data-p="4" style="left:1410px; top:140px; --d:420ms;">Wobble</div>
+    <div class="punto" data-p="3" style="left:120px; top:150px; --d:40ms;">Brick y Unpluq</div>
+    <div class="punto" data-p="3" style="left:520px; top:210px; --d:80ms;">Focusaur</div>
+    <div class="punto" data-p="3" style="left:150px; top:480px; --d:120ms;">Screen Time y Bienestar digital</div>
+    <div class="punto" data-p="3" style="left:430px; top:400px; --d:160ms;">one sec y Pause Point</div>
+    <div class="punto" data-p="3" style="left:1000px; top:430px; --d:200ms;">MindPhone</div>
+    <div class="punto" data-p="3" style="left:1240px; top:380px; --d:240ms;">Place-Its</div>
+    <div class="punto" data-p="4" style="left:1060px; top:190px; --d:60ms;">The Tangible Reminder</div>
+    <div class="punto" data-p="4" style="left:1410px; top:140px; --d:120ms;">Wobble</div>
     <div class="abs relevo-mapa" data-p="5" style="left:1440px; top:56px; display:flex; align-items:center; gap:12px; font-size:30px; font-weight:600;">
       <svg viewBox="0 0 100 100" width="34" height="34"><path fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/><path fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/><path fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/><path fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/></svg>Relevo</div>
   </div>
@@ -785,13 +770,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <!-- =========================================================== PARTE 3 · LA PROPUESTA -->
 <section class="lam" id="pregunta" data-cab="Parte 3 · La propuesta" data-tema="Formulación">
   <h1 class="t">Pregunta e hipótesis</h1>
-  <div class="abs preg" data-p="0" data-e="2" style="left:96px; top:236px; width:1728px; padding:40px 48px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
+  <div class="abs preg" data-p="0" style="left:96px; top:236px; width:1728px; padding:40px 48px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
     <p class="t3">Pregunta</p>
     <p class="t2" style="margin-top:12px; font-size:40px;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
-    <p class="c2 def-ro" data-p="1" style="margin-top:22px; padding-top:20px; border-top:1px solid var(--linea2); --d:400ms;"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla.</p>
+    <p class="c2 def-ro" data-p="1" style="margin-top:22px; padding-top:20px; border-top:1px solid var(--linea2); --d:200ms;"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla.</p>
   </div>
-  <p class="abs t3" data-p="2" style="left:96px; top:584px; --d:500ms;">Hipótesis</p>
-  <div class="abs" data-p="2" style="left:96px; top:634px; width:540px; --d:650ms;">
+  <p class="abs t3" data-p="2" style="left:96px; top:584px;">Hipótesis</p>
+  <div class="abs" data-p="2" style="left:96px; top:634px; width:540px; --d:150ms;">
     <p class="t2">Si</p>
     <p class="c1" style="margin-top:10px;">se diseña un sistema <em>phygital</em> que vincula una actividad que la persona quiere hacer con el lugar donde comienza,</p>
   </div>
@@ -826,8 +811,8 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="abs c2" style="left:48px; top:132px; width:420px; font-size:24px;">Diseñar la aplicación y el objeto fue también una forma de investigar (Zimmerman et al., 2007).</p>
     <svg class="abs" style="left:520px; top:0;" width="1180" height="350" viewBox="0 0 1180 350" fill="none">
       <path class="traza" d="M70 170 H1130" stroke="#D3CCC2" stroke-width="3" style="--largo:1060; --d:200ms"/>
-      <path class="traza" d="M1110 200 C 1110 292, 1050 300, 900 300 H 470 C 370 300, 330 284, 330 206" stroke="#141312" stroke-width="2.5" stroke-linecap="round" style="--largo:1100; --d:1100ms"/>
-      <path d="M318 218 L330 202 L342 218" stroke="#141312" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="aparece" style="--d:3100ms"/>
+      <path class="traza" d="M1110 200 C 1110 292, 1050 300, 900 300 H 470 C 370 300, 330 284, 330 206" stroke="#141312" stroke-width="2.5" stroke-linecap="round" style="--largo:1100; --d:600ms"/>
+      <path d="M318 218 L330 202 L342 218" stroke="#141312" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="aparece" style="--d:2200ms"/>
     </svg>
     <div class="abs ciclo" style="left:520px; top:0; width:1180px; height:350px;">
       <div class="paso-m" style="left:70px; --i:0;"><span></span><b>Fuentes</b><small>Estudios, 8 entrevistas, encuesta y estado del arte</small></div>
@@ -992,9 +977,9 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <p class="abs c3" style="left:1730px; top:624px; color:var(--gris);">no se ve</p>
   <div class="abs" data-p="1" style="left:96px; top:268px; width:560px;"><p class="t3">La persona</p><p class="c2" style="margin-top:8px; font-size:24px;">Prepara el relevo y, cuando suena, decide qué hacer.</p></div>
   <div class="abs circ" data-p="1" style="left:96px; top:410px; width:120px; height:120px; background:var(--g-blanco); box-shadow:var(--sombra);"><i class="icono" data-ic="user" style="width:52px;height:52px"></i></div>
-  <div class="abs" data-p="1" style="left:760px; top:268px; width:600px; --d:250ms;"><p class="t3">La aplicación</p><p class="c2" style="margin-top:8px; font-size:24px;">Cuenta el tiempo de uso con un permiso de Android y, al cumplirse, hace sonar el Tag.</p></div>
-  <div class="abs circ oscuro" data-p="1" style="left:760px; top:410px; width:120px; height:120px; background:var(--g-tinta); --d:250ms;"><i class="icono" data-ic="smartphone" style="width:52px;height:52px"></i></div>
-  <p class="abs c3" data-p="1" style="left:460px; top:432px; color:var(--tinta); --d:500ms;">usa</p>
+  <div class="abs" data-p="1" style="left:760px; top:268px; width:600px; --d:150ms;"><p class="t3">La aplicación</p><p class="c2" style="margin-top:8px; font-size:24px;">Cuenta el tiempo de uso con un permiso de Android y, al cumplirse, hace sonar el Tag.</p></div>
+  <div class="abs circ oscuro" data-p="1" style="left:760px; top:410px; width:120px; height:120px; background:var(--g-tinta); --d:150ms;"><i class="icono" data-ic="smartphone" style="width:52px;height:52px"></i></div>
+  <p class="abs c3" data-p="1" style="left:460px; top:432px; color:var(--tinta); --d:300ms;">usa</p>
   <div class="abs" data-p="2" style="left:1500px; top:268px; width:324px;"><p class="t3">El Tag</p><p class="c2" style="margin-top:8px; font-size:24px;">Suena junto al primer paso. Solo entiende dos órdenes.</p></div>
   <div class="abs circ" data-p="2" style="left:1500px; top:410px; width:120px; height:120px; background:var(--g-verde);"><i class="icono" data-ic="tag" style="width:52px;height:52px"></i></div>
   <p class="abs c3" data-p="2" style="left:1130px; top:408px; width:300px; color:var(--tinta); --d:300ms;">Bluetooth · <span style="color:var(--gris)">sonar y callar</span></p>
@@ -1015,25 +1000,25 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <p class="b" style="top:200px;">Ocho criterios, salidos de lo investigado (Kolko, 2011, p. 40).</p>
   <div class="fono" style="left:780px; top:300px; width:340px;"><img src="imagenes/app-todo-listo.jpg" alt="Todo listo: el resumen del relevo"></div>
   <svg class="abs" style="left:0; top:0;" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
-    <g data-p="5" style="--d:300ms"><path class="traza" d="M708 403 H 794" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="796" cy="403" r="5" fill="#141312"/></g>
-    <g data-p="1"><path class="traza" d="M708 456 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="456" r="5" fill="#141312"/></g>
-    <g data-p="2"><path class="traza" d="M708 506 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="506" r="5" fill="#141312"/></g>
+    <g data-p="1"><path class="traza" d="M708 403 H 794" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="796" cy="403" r="5" fill="#141312"/></g>
+    <g data-p="1" style="--d:120ms"><path class="traza" d="M708 456 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="456" r="5" fill="#141312"/></g>
+    <g data-p="1" style="--d:240ms"><path class="traza" d="M708 506 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="506" r="5" fill="#141312"/></g>
     <g data-p="3"><path class="traza" d="M1214 602 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="602" r="5" fill="#141312"/></g>
-    <g data-p="4"><path class="traza" d="M1214 650 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="650" r="5" fill="#141312"/></g>
+    <g data-p="3" style="--d:120ms"><path class="traza" d="M1214 650 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="650" r="5" fill="#141312"/></g>
   </svg>
-  <p class="abs c1" data-p="5" style="left:96px; top:384px; width:600px; text-align:right; font-size:26px; --d:300ms;"><b>6 · Prepararlo toma poco esfuerzo.</b></p>
-  <p class="abs c1" data-p="1" style="left:96px; top:437px; width:600px; text-align:right; font-size:26px;"><b>1 · La persona elige qué quiere hacer.</b></p>
-  <p class="abs c1" data-p="2" style="left:96px; top:487px; width:600px; text-align:right; font-size:26px;"><b>2 · Cada actividad empieza con un paso concreto.</b></p>
+  <p class="abs c1" data-p="1" style="left:96px; top:384px; width:600px; text-align:right; font-size:26px;"><b>6 · Prepararlo toma poco esfuerzo.</b></p>
+  <p class="abs c1" data-p="1" style="left:96px; top:437px; width:600px; text-align:right; font-size:26px; --d:120ms;"><b>1 · La persona elige qué quiere hacer.</b></p>
+  <p class="abs c1" data-p="1" style="left:96px; top:487px; width:600px; text-align:right; font-size:26px; --d:240ms;"><b>2 · Cada actividad empieza con un paso concreto.</b></p>
   <p class="abs c1" data-p="3" style="left:1226px; top:583px; width:600px; font-size:26px;"><b>3 · La persona decide cuándo suena.</b></p>
-  <p class="abs c1" data-p="4" style="left:1226px; top:631px; width:600px; font-size:26px;"><b>8 · El objeto suma algo que el teléfono no da.</b></p>
-  <div class="abs" data-p="5" style="left:96px; top:640px; width:600px; text-align:right; --d:500ms;"><p class="c1" style="font-size:26px;"><b>7 · Lo que la persona escribe es privado.</b></p><p class="c2" style="font-size:24px; margin-top:6px;">Se guarda con un código en lugar del nombre. Al Tag solo llegan dos órdenes.</p></div>
-  <div class="abs" data-p="5" style="left:1226px; top:760px; width:600px; --d:700ms;"><p class="c1" style="font-size:26px;"><b>4 · La persona decide qué hacer cuando suena.</b></p><p class="c1" style="font-size:26px; margin-top:8px;"><b>5 · El sistema interviene solo cuando hace falta:</b> suena solo si hay un relevo preparado.</p></div>
-  <p class="nota" data-p="5" style="--d:900ms; width:640px;">Tres ideas: partir de la persona (1 y 2), dejarle las decisiones (3 a 5) y justificar el esfuerzo (6 a 8).</p>
+  <p class="abs c1" data-p="3" style="left:1226px; top:631px; width:600px; font-size:26px; --d:120ms;"><b>8 · El objeto suma algo que el teléfono no da.</b></p>
+  <div class="abs" data-p="2" style="left:96px; top:640px; width:600px; text-align:right;"><p class="c1" style="font-size:26px;"><b>7 · Lo que la persona escribe es privado.</b></p><p class="c2" style="font-size:24px; margin-top:6px;">Se guarda con un código en lugar del nombre. Al Tag solo llegan dos órdenes.</p></div>
+  <div class="abs" data-p="4" style="left:1226px; top:760px; width:600px;"><p class="c1" style="font-size:26px;"><b>4 · La persona decide qué hacer cuando suena.</b></p><p class="c1" style="font-size:26px; margin-top:8px;"><b>5 · El sistema interviene solo cuando hace falta:</b> suena solo si hay un relevo preparado.</p></div>
+  <p class="nota" data-p="5" style="width:640px;">Tres ideas: partir de la persona (1 y 2), dejarle las decisiones (3 a 5) y justificar el esfuerzo (6 a 8).</p>
 </section>
 
 <section class="lam" id="decisiones" data-cab="Parte 3 · La propuesta" data-tema="Criterios">
   <h1 class="t">Por qué cada decisión</h1>
-  <table class="tabla foco" data-e="1" style="left:96px; top:236px; width:1728px;">
+  <table class="tabla" style="left:96px; top:236px; width:1728px;">
     <thead><tr><th style="width:328px;">Ámbito</th><th style="width:444px;">Decisión</th><th style="width:462px;">Fundamento</th><th>Opciones descartadas</th></tr></thead>
     <tbody>
       <tr data-p="0" style="--d:0ms"><td>Funcionamiento</td><td>Aplicación, objeto y lugar.</td><td>La señal llega desde fuera de la pantalla.</td><td class="desc">Bloquear o pausar; solo notificar.</td></tr>
@@ -1044,8 +1029,8 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <tr data-p="0" style="--d:250ms"><td>Tono de comunicación</td><td>De tú, con preguntas cotidianas.</td><td>Una orden presiona; una pregunta, no.</td><td class="desc">Rachas, puntos y apuros.</td></tr>
       <tr data-p="0" style="--d:300ms"><td>Identidad</td><td>Seis colores pastel de igual peso.</td><td>Ningún momento se impone a otro.</td><td class="desc">Colores por emoción.</td></tr>
       <tr data-p="0" style="--d:350ms"><td>Objeto</td><td>Un Tag comercial.</td><td>Probar señal y lugar antes de fabricar.</td><td class="desc">Localizadores de ecosistema cerrado.</td></tr>
-      <tr data-p="0" data-e="1-1" style="--d:400ms"><td>Señal</td><td>Sonido de unos 30 s que termina solo.</td><td>Alcanza a quien mira una pantalla.</td><td class="desc">Vibración o una alarma que insiste.</td></tr>
-      <tr data-p="0" data-e="2" style="--d:450ms"><td>Privacidad y datos</td><td>Código en vez de nombre.</td><td>Lo que la persona escribe es privado.</td><td class="desc">Registrar datos innecesarios y personales.</td></tr>
+      <tr data-p="0" style="--d:400ms"><td>Señal</td><td>Sonido de unos 30 s que termina solo.</td><td>Alcanza a quien mira una pantalla.</td><td class="desc">Vibración o una alarma que insiste.</td></tr>
+      <tr data-p="0" style="--d:450ms"><td>Privacidad y datos</td><td>Código en vez de nombre.</td><td>Lo que la persona escribe es privado.</td><td class="desc">Registrar datos innecesarios y personales.</td></tr>
     </tbody>
   </table>
   <p class="nota">Tabla 1 de la memoria.</p>
@@ -1054,16 +1039,16 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <section class="lam" id="identidad" data-cab="Parte 3 · La propuesta" data-tema="Identidad">
   <h1 class="t">Identidad</h1>
   <p class="b" style="top:200px;">Un relevo es el momento en que algo pasa de una mano a otra: de la pantalla a la actividad.</p>
-  <div class="abs zoom logo-turno" data-p="0" data-e="1-1" style="left:300px; top:330px; width:520px; height:520px;">
-    <svg class="foco-logo" data-e="2-5" viewBox="0 0 100 100" width="520" height="520">
-      <path data-e="2-2" style="--i:0" fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/>
-      <path data-e="3-3" style="--i:1" fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/>
-      <path data-e="4-4" style="--i:2" fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/>
-      <path data-e="5-5" style="--i:3" fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/>
+  <div class="abs zoom logo-turno" data-p="0" data-e="1" style="left:300px; top:330px; width:520px; height:520px;">
+    <svg viewBox="0 0 100 100" width="520" height="520">
+      <path style="--i:0" fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/>
+      <path style="--i:1" fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/>
+      <path style="--i:2" fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/>
+      <path style="--i:3" fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/>
     </svg>
   </div>
   <p class="abs t3" data-p="2" style="left:330px; top:286px;">El tiempo</p>
-  <p class="abs t3" data-p="3" style="left:840px; top:520px;">El primer paso</p>
+  <p class="abs t3" data-p="3" style="left:862px; top:520px;">El primer paso</p>
   <p class="abs t3" data-p="4" style="left:520px; top:870px;">El lugar</p>
   <p class="abs t3" data-p="5" style="left:96px; top:640px;">La decisión</p>
   <div class="abs" data-p="6" style="left:1220px; top:330px; width:604px;">
@@ -1084,10 +1069,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <p class="b" style="top:200px;">Tres personas, cinco semanas, en sus casas.</p>
   <div class="abs" data-p="1" style="left:96px; top:310px; width:1728px; height:150px;">
     <div class="abs crece" style="left:0; top:56px; width:1728px; height:40px; border-radius:20px; background:var(--g-papel2);"></div>
-    <div class="abs crece" style="left:0; top:56px; width:64px; height:40px; border-radius:20px 0 0 20px; background:var(--g-linea); --d:200ms"></div>
-    <div class="abs crece" style="left:64px; top:56px; width:560px; height:40px; background:var(--g-verde); --d:400ms"></div>
-    <div class="abs crece" style="left:690px; top:56px; width:900px; height:40px; background:var(--g-tinta); --d:900ms"></div>
-    <div class="abs crece" style="left:1650px; top:56px; width:78px; height:40px; border-radius:0 20px 20px 0; background:var(--g-linea); --d:1300ms"></div>
+    <div class="abs crece" style="left:0; top:56px; width:64px; height:40px; border-radius:20px 0 0 20px; background:var(--g-linea); --d:100ms"></div>
+    <div class="abs crece" style="left:64px; top:56px; width:560px; height:40px; background:var(--g-verde); --d:200ms"></div>
+    <div class="abs crece" style="left:690px; top:56px; width:900px; height:40px; background:var(--g-tinta); --d:350ms"></div>
+    <div class="abs crece" style="left:1650px; top:56px; width:78px; height:40px; border-radius:0 20px 20px 0; background:var(--g-linea); --d:500ms"></div>
     <p class="abs c3" style="left:0; top:6px; color:var(--tinta);"><b>7 oct.</b> Inicio</p>
     <p class="abs c3" style="left:120px; top:110px; color:var(--tinta);"><b>8 al 19 oct.</b> Con el Tag</p>
     <p class="abs c3" style="left:740px; top:110px; color:var(--tinta);"><b>21 oct. al 8 nov.</b> Solo con el teléfono</p>
@@ -1413,7 +1398,7 @@ const NOTAS = {
   definiciones: [
     "La primera es ocio digital. Es lo que hacemos con el celular en el tiempo libre, para descansar, entretenernos, buscar algo por curiosidad o hablar con otros. Su valor depende de para qué lo usamos y no solo de cuánto dura.",
     "La segunda es intenciones personales. Es lo que uno se propone hacer, como leer o dibujar, y quiere tener presente mientras descansa con el celular.",
-    "Y la tercera es phygital, que junta lo físico y lo digital. En Relevo es una aplicación para Android y un objeto, como los de la foto."
+    "Y la tercera es phygital, que junta lo físico y lo digital. En Relevo es una aplicación para Android y un objeto."
   ],
   origen: "¿De dónde nace el problema? De mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile casi todos los hogares conectados tienen celular. A la derecha, el problema. Una actividad que la persona también quería hacer deja de estar presente y vuelve cuando la oportunidad ya pasó. O sea, no importa cuánto se usa el celular, sino lo que se deja de hacer.",
   ejemplo: "Les doy un ejemplo. Antes, alguien quiere dibujar en la tarde. Es la barra celeste. Durante, abre una aplicación para descansar y la intención se va apagando. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
@@ -1459,44 +1444,13 @@ const NOTAS = {
   "r-dentro": "Respaldo: qué hace cada parte del sistema en cada momento."
 };
 
-/* ------------------------------------------------------------------ Coreografía: cuándo aparece cada cosa
-   Para cada lámina, las primeras palabras de la frase del guion que nombra cada paso (el paso 0 entra al llegar).
-   El momento sale de las palabras que van antes, a VEL palabras por segundo: un poco más rápido que el habla
-   (2,7), para que lo visual llegue justo antes de nombrarlo. "id.n" son los estados de las láminas que cambian con la
-   tecla: sus variables --a1, --a2… marcan cuándo se nombra cada cosa en ese estado. */
+/* ------------------------------------------------------------------ La grabación de Preparar sigue al guion
+   Las primeras palabras de la frase del guion que nombra cada pregunta de Preparar (estado 1 de Cómo funciona Relevo).
+   El momento sale de las palabras que van antes, a VEL palabras por segundo, un poco más rápido que el habla (2,7),
+   para que la grabación llegue justo antes de nombrarla. Todo lo demás entra en una cascada breve (ver cascada). */
 const VEL = 3.0, RITMO = 1200;
 const ANCLAS = {
-  "definiciones.2": ["En Relevo es"],
-  origen: ["De otras personas", "Y del contexto", "A la derecha, el problema", "O sea, no importa"],
-  ejemplo: ["Antes, alguien", "Durante, abre", "Después, una hora", "Nunca decidió"],
-  causas: ["La atención ocupada", "La continuidad sin final", "Y el ocio juzgado", "De ahí sale"],
-  ambito1: ["Una aplicación se abre", "pero sigue por costumbre", "A la derecha, un estudio", "Al abrir una aplicación", "Y mientras la usaban"],
-  ambito2: ["Cuando una ayuda da órdenes", "Cuando deja elegir", "A la derecha, dos herramientas", "Y un plan", "Por eso la ayuda"],
-  ambito3: ["Una intención puede volver", "Arriba, vigilarla", "Abajo, que una señal", "Relevo usa este segundo"],
-  encuesta: ["39 de 45", "43 de 47", "Y 44 de 47", "Pero lo más importante", "o sea, la acción breve"],
-  situaciones: ["A la izquierda", "A la derecha", "Una misma persona"],
-  referentes: ["En este mapa", "Arriba, lo que funciona", "Casi todo queda", "Arriba a la derecha", "y ahí se ubica"],
-  pregunta: ["Recuerdo oportuno quiere", "La hipótesis dice", "la persona la recordará", "porque una intención", "Asociación, que", "Decisión, que", "Y soporte"],
-  objetivos: ["El objetivo general", "Entender cuándo", "Diseñar una aplicación", "Comparar el sonido", "Y probar en hogares", "Abajo, el método"],
-  proceso: ["Después de las entrevistas", "En septiembre", "y en octubre"],
-  como: ["Preparar", "seguir en el celular", "oír la señal", "y decidir"],
-  "como.1": ["Qué quiere hacer", "Cómo empieza", "En qué lugar", "Cuánto tiempo", "dónde suena", "Al final deja"],
-  "como.2": ["A la derecha, un ejemplo", "solo cuenta lo amarillo"],
-  "como.3": ["el objeto suena"],
-  "como.4": ["Al final elige", "Las tres tienen"],
-  app: ["la primera vez", "Las actividades", "La ayuda", "Y los ajustes"],
-  objeto: ["La propuesta es Relevo", "y Relevo Go", "En los dos, toda la cara", "Es más grande", "Está modelado"],
-  sistema: ["Arriba, lo que se ve", "hace sonar el Tag", "Abajo, lo que no se ve", "y yo los revisaba", "A la izquierda, la privacidad"],
-  criterios: ["La persona elige", "Cada actividad empieza", "La persona decide cuándo", "Y el objeto suma", "Los demás cuidan"],
-  decisiones: ["Por ejemplo, un sonido", "Y un código"],
-  identidad: ["Por eso el logo", "Amarillo, el tiempo", "Celeste, el primer paso", "Verde, el lugar", "Y rosa, la decisión", "A la derecha"],
-  prueba: ["Arriba, las etapas", "La primera quería", "La segunda", "La tercera", "Después de cada señal"],
-  "resultados-tag": ["En 19 de 21", "En las 21", "Y en 10", "A la derecha", "Y el Tag sonó"],
-  "resultados-telefono": ["A la izquierda, los segundos", "La segunda y la tercera", "A la derecha, en 10", "Una persona lo dijo"],
-  respuesta: ["Casi siempre recordaron", "Pero no puedo atribuirlo", "Por eso la hipótesis", "De los supuestos", "Y de los objetivos"],
-  hallazgos: ["A la izquierda, la señal", "El único relevo", "A la derecha, recordar", "Relevo actúa sobre"],
-  sigue: ["A la izquierda, la próxima", "A la derecha, la factibilidad", "El prototipo", "Un piloto", "Y el producto", "Cada etapa parte"],
-  aporte: ["Qué se recuerda", "cuándo", "dónde", "con qué opciones", "Sin reducirlo"]
+  "como.1": ["Qué quiere hacer", "Cómo empieza", "En qué lugar", "Cuánto tiempo", "dónde suena", "Al final deja"]
 };
 
 /* ------------------------------------------------------------------ Datos de los dibujos */
@@ -1562,10 +1516,10 @@ function armarSegundos() {
   const escala = 760 / 70;
   let html = "";
   SEGUNDOS.forEach(([quien, tag, tel], k) => {
-    const d = 200 + k * 200, at = k === 0 ? ' class="atenua" data-e="2"' : "";
-    html += '<p class="c1' + (k === 0 ? ' atenua" data-e="2' : "") + '" style="grid-row: span 2;">' + quien + "</p>";
-    html += '<div' + at + ' style="display:flex; align-items:center; gap:14px;"><div class="crece" style="height:30px; width:' + Math.max(8, tag * escala) + 'px; background:var(--g-verde); border-radius:6px; --d:' + d + 'ms"></div><span class="c2 num" style="color:var(--tinta)">' + tag + " s</span></div>";
-    html += '<div' + at + ' style="display:flex; align-items:center; gap:14px; margin-bottom:18px;"><div class="crece" style="height:30px; width:' + Math.max(8, tel * escala) + 'px; background:var(--g-tinta); border-radius:6px; --d:' + (d + 100) + 'ms"></div><span class="c2 num" style="color:var(--tinta)">' + tel + " s</span></div>";
+    const d = 200 + k * 200;
+    html += '<p class="c1" style="grid-row: span 2;">' + quien + "</p>";
+    html += '<div style="display:flex; align-items:center; gap:14px;"><div class="crece" style="height:30px; width:' + Math.max(8, tag * escala) + 'px; background:var(--g-verde); border-radius:6px; --d:' + d + 'ms"></div><span class="c2 num" style="color:var(--tinta)">' + tag + " s</span></div>";
+    html += '<div style="display:flex; align-items:center; gap:14px; margin-bottom:18px;"><div class="crece" style="height:30px; width:' + Math.max(8, tel * escala) + 'px; background:var(--g-tinta); border-radius:6px; --d:' + (d + 100) + 'ms"></div><span class="c2 num" style="color:var(--tinta)">' + tel + " s</span></div>";
   });
   cont.innerHTML = html;
 }
@@ -1607,8 +1561,9 @@ function cabeceras() {
 }
 
 /* ------------------------------------------------------------------ Navegación
-   La tecla cambia de lámina. Lo de adentro entra solo, cuando el guion lo nombra (ver ANCLAS). Solo la rueda de las tres
-   palabras y los cuatro momentos de Relevo cambian con la tecla, porque cada estado es como una lámina.
+   La tecla cambia de lámina. Lo de adentro entra solo, en una cascada breve y en el orden en que se lee: en menos de dos
+   segundos la lámina está completa. Solo la rueda de las tres palabras y los cuatro momentos de Relevo cambian con la
+   tecla, porque cada estado es como una lámina.
    La presentación se detiene en “Gracias”: el respaldo se abre con R y se vuelve con R o Esc. */
 let i = 0, paso = 0, antesDelRespaldo = null;
 const QUIETO = Q.has("quieto");
@@ -1623,8 +1578,19 @@ function ultimoPaso(l) {
 let relojes = [];
 function pararRelojes() { relojes.forEach(clearTimeout); relojes = []; }
 
-/* Momento de cada paso: las palabras del guion que van antes de su frase, a VEL palabras por segundo.
-   Primero se busca en el guion editado y, si la frase ya no está, en el original. Si tampoco, un ritmo fijo. */
+/* Entrada: cada paso llega poco después del anterior, a un ritmo que depende de cuántos pasos tiene la lámina (o al de
+   data-ritmo, en ms), y espera un poco lo que el paso anterior retrasa a propósito (--d), para que nada se adelante. */
+function cascada(l, n) {
+  const ritmo = +l.dataset.ritmo || Math.round(Math.max(120, Math.min(180, 800 / n)));
+  const espera = Array(n).fill(0);
+  l.querySelectorAll("[data-p]").forEach((e) => { const p = +e.dataset.p; if (p < n) espera[p] = Math.max(espera[p], Math.min(200, retrasoDe(e))); });
+  const r = []; let t = 60;
+  for (let k = 0; k < n; k++) { t += ritmo + espera[k]; r.push(Math.round(t)); }
+  return r;
+}
+
+/* La grabación de Preparar salta a cada pregunta cuando el guion la nombra: las palabras que van antes de su frase, a VEL
+   palabras por segundo. Primero se busca en el guion editado y, si la frase ya no está, en el original. Si tampoco, un ritmo fijo. */
 const normalizar = (s) => " " + String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim() + " ";
 const palabrasEn = (s) => { const t = s.trim(); return t ? t.split(" ").length : 0; };
 function momentos(id, estado, n) {
@@ -1689,20 +1655,20 @@ function construir(l, k, animar) {
 }
 function animarEntrada(l) {
   const max = ultimoPaso(l);
-  relojes.push(setTimeout(() => construir(l, 0, true), 90));
+  relojes.push(setTimeout(() => construir(l, 0, true), 60));
   if (max < 1) return;
-  momentos(l.id, null, max).forEach((ms, k) => relojes.push(setTimeout(() => construir(l, k + 1, true), ms)));
+  cascada(l, max).forEach((ms, k) => relojes.push(setTimeout(() => construir(l, k + 1, true), ms)));
 }
-/* Estados (rueda y cuatro momentos): cada estado recibe --a1, --a2… con el momento en que su guion nombra cada cosa,
-   y la grabación de Preparar salta a cada pregunta cuando se dice. Al volver atrás, todo aparece de inmediato. */
+/* Estados (rueda y cuatro momentos): lo de cada estado entra con retrasos breves, fijados en el CSS (--a1, --a2…). Al
+   volver atrás, todo aparece de inmediato. La grabación de Preparar salta a cada pregunta cuando el guion la nombra. */
 function aplicar(l, p, inmediato) {
-  for (let k = 1; k <= 8; k++) l.style.removeProperty("--a" + k);
+  const fija = document.body.classList.contains("estatico");
+  for (let k = 1; k <= 4; k++) { if (inmediato && !fija) l.style.setProperty("--a" + k, "0ms"); else l.style.removeProperty("--a" + k); }
   const lista = ANCLAS[l.id + "." + p];
-  if (lista && !document.body.classList.contains("estatico")) {
-    const t = inmediato ? lista.map(() => 0) : momentos(l.id, p, lista.length);
-    t.forEach((ms, k) => l.style.setProperty("--a" + (k + 1), ms + "ms"));
-    const ol = !inmediato && l.querySelector(".panel.p" + p + " .pasos-app[data-clip]"), v = ol && document.getElementById(ol.dataset.clip);
-    if (v) [...ol.querySelectorAll("li[data-t]")].forEach((li, k) => {
+  const ol = lista && !inmediato && !fija && l.querySelector(".panel.p" + p + " .pasos-app[data-clip]"), v = ol && document.getElementById(ol.dataset.clip);
+  if (v) {
+    const t = momentos(l.id, p, lista.length);
+    [...ol.querySelectorAll("li[data-t]")].forEach((li, k) => {
       if (k && t[k] !== undefined) relojes.push(setTimeout(() => { const meta = +li.dataset.t; if (!v.paused && v.currentTime < meta - 0.3) { try { v.currentTime = meta; } catch (e) {} } }, t[k]));
     });
   }
