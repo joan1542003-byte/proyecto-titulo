@@ -4,27 +4,27 @@
 
 La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_presentacion-oficial-examen/README.md) y en internet, en https://joan1542003-byte.github.io/proyecto-titulo/presentacion/. Esa dirección abre un inicio con cuatro entradas:
 
-- **Presentación** ([`laminas.html`](53_presentacion-oficial-examen/laminas.html)): 29 láminas animadas para proyectar desde Chrome, con una vista del presentador (tecla P) que tiene el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo de cada lámina aparece solo y queda completo en menos de dos segundos; la tecla solo cambia de lámina.
+- **Presentación** ([`laminas.html`](53_presentacion-oficial-examen/laminas.html)): 29 láminas animadas para proyectar desde Chrome, con una vista del presentador (tecla P) que tiene el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina y solo se mueven las figuras que explican algo, con calma; cada lámina queda completa en menos de cuatro segundos y la tecla solo cambia de lámina.
 - **Control:** el celular avanza la presentación por internet y muestra el guion y el tiempo. No hay código QR: el celular y la presentación usan siempre el mismo canal.
 - **Editor:** todas las láminas con su guion al lado, para cambiar textos. Los cambios se guardan en la nube y llegan al computador del examen.
 - **Video en loop** ([`video.html`](53_presentacion-oficial-examen/video.html)): las visuales del proyecto a pantalla completa, sin fin.
 
-Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,1 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 9 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
+Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,4 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 9 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
 
 El guion dura unos **13 min 18 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md).
 
 ## Cómo se planteó
 
-El 8 de diciembre el autor pidió que la presentación quedara perfectamente planeada: el orden, los textos, las animaciones y las microanimaciones. Ese mismo día, al verla, pidió además que lo de cada lámina partiera antes, sin desenfoque ni subrayado amarillo, con degradados sutiles en vez de colores planos, con colores que de verdad signifiquen algo, sin palabras de más y con un orden que se sienta natural. Más tarde pidió que todo apareciera casi a la vez, sin esperar entre una cosa y otra, que el diseño se leyera mejor y que se quitara la foto de la lámina de las tres palabras. Quedaron ocho reglas.
+El 8 de diciembre el autor pidió que la presentación quedara perfectamente planeada: el orden, los textos, las animaciones y las microanimaciones. Ese mismo día, al verla, pidió además que lo de cada lámina partiera antes, sin desenfoque ni subrayado amarillo, con degradados sutiles en vez de colores planos, con colores que de verdad signifiquen algo, sin palabras de más y con un orden que se sienta natural. Más tarde pidió que todo apareciera casi a la vez, sin esperar entre una cosa y otra, que el diseño se leyera mejor y que se quitara la foto de la lámina de las tres palabras. En la noche pidió que no todo tuviera animación, que nada fuera demasiado rápido y que la presentación fuera lo más visual posible, con figuras y diagramas que expliquen. Quedaron ocho reglas.
 
 1. **Un solo hilo.** Cada parte responde la pregunta que deja la anterior. El guion lo dice en voz alta: “¿Y por qué pasa esto?”, “Para entenderlo revisé tres ámbitos”, “Con todo esto formulé la pregunta”, “Entonces, ¿cómo funciona Relevo?”, “Así se conecta todo”, “¿Qué pasó con el Tag?”, “Entonces, ¿qué respondió el proyecto?”, “¿Qué sigue?” y “Para cerrar”. En la propuesta, primero se ve Relevo funcionando, después la app y el objeto, y al final el sistema que los une y los criterios que lo justifican.
-2. **Una idea por lámina y una figura por idea.** Cada lámina tiene su propio dibujo: una rueda, líneas que convergen, una línea de tiempo con un cabezal, ramas, dos caminos, matrices de puntos, un mapa en dos ejes, un ciclo, cuatro momentos, un sistema, una pantalla con llamadas, una tabla, una casa con sus puntos y una matriz.
-3. **Todo a la vista en menos de dos segundos.** Lo de cada lámina entra solo, en una cascada breve que sigue el orden de lectura: de arriba abajo y de izquierda a derecha. Cada parte llega una fracción de segundo después de la anterior. Así la comisión ve todo mientras el autor habla y nadie espera. Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando el autor la nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
+2. **Una idea por lámina y una figura por idea.** Cada lámina tiene su propio dibujo: una rueda, líneas que convergen, una línea de tiempo con un cabezal, una figura para cada causa, ramas, dos caminos, matrices de puntos, dos líneas de tiempo para las situaciones de uso, un mapa en dos ejes, un ícono para cada objetivo, un ciclo, cuatro momentos, un sistema, una pantalla con llamadas, una tabla, una casa con sus puntos, una matriz, tres etapas unidas por una línea y cuatro círculos para el aporte. Las figuras explican: el teléfono que tapa la intención, la intención que se pierde y vuelve con la señal, la condición para pasar de una etapa a otra.
+3. **Lo que se lee llega con la lámina; solo se mueven las figuras.** Títulos, textos, cifras, tarjetas, fotos y tablas aparecen junto con la lámina y no se animan. Solo se mueve lo que explica algo: una línea que se dibuja, una barra que crece, puntos que se llenan, una señal que late. La primera figura parte a los 0,35 segundos; si hay más, siguen una tras otra cada 0,65 segundos, en el orden de lectura. Cada una dura cerca de un segundo, así que nada pasa demasiado rápido y cada lámina queda completa en menos de cuatro segundos. Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando el autor la nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
 4. **El color significa lo mismo en toda la presentación.** Son los cuatro momentos del logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y todo lo demás es neutro. Por eso la intención de la lámina 4 es celeste, solo el primer paso es celeste en la 9, el tiempo que cuenta es amarillo en la 15, el Tag es verde en las 18, 22, 24 y 26, y las cuatro decisiones del aporte llevan el color de su momento.
 5. **Degradados sutiles, nada plano.** Cada superficie de color tiene un degradado suave, y los círculos y los puntos de las matrices tienen un brillo arriba a la izquierda. Las leyendas usan el mismo degradado que los puntos que explican. Solo el logo mantiene sus colores planos.
 6. **Microanimaciones con un fin.** Ninguna es adorno:
-   - *Trazos que se dibujan:* muestran una relación, un recorrido o un orden (láminas 3, 4, 6, 7, 8, 11, 12, 13, 14, 18 y 19).
-   - *Cifras que cuentan hasta su valor:* hacen sentir la magnitud (láminas 6, 9, 15, 23 y 24).
+   - *Trazos que se dibujan:* muestran una relación, un recorrido o un orden (láminas 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, 18 y 19).
+   - *Barras que crecen y puntos que se llenan:* muestran una proporción o un tiempo (láminas 6, 9, 15, 22, 23, 24 y 26).
    - *Un punto que recorre un camino:* la intención que vuelve (lámina 8) y las órdenes que viajan al Tag y a internet (lámina 18).
    - *Un anillo que late o se abre:* la señal (lámina 8), los tres hitos del giro (lámina 14) y los criterios sobre la pantalla (lámina 19).
    - *Un latido:* Relevo en el mapa (lámina 11), cada momento en su turno (lámina 15), los círculos del logo (lámina 21) y lo que quedó fuera de casa (lámina 26).
@@ -32,8 +32,8 @@ El 8 de diciembre el autor pidió que la presentación quedara perfectamente pla
    - *Un cabezal que avanza:* el tiempo de una tarde (lámina 4).
    - *La cara que se hunde:* toda la cara de Relevo Home es el botón (lámina 17).
    - *La grabación que salta a cada pregunta:* en Preparar, la app va a la pregunta que el guion nombra (lámina 15).
-7. **Rápido y suave.** La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro. Lo de adentro sube 14 píxeles y aparece en medio segundo, con una curva que frena al final y sin desenfoque. Solo se repiten las grabaciones de la app y el fondo de color de la portada, que respira en 28 segundos. Al volver con ←, la lámina aparece completa y quieta.
-8. **Lo que no se hace.** No hay subrayados de destacador, desenfoques, partes atenuadas, colores planos, palabras de más, subtítulos que repiten el título, modo oscuro ni figuras de palitos. Lo importante va en negrita. El logo nunca se arma pieza por pieza. Después de “Gracias” no viene nada; el respaldo se abre con R. En el PDF y en el editor todo se ve completo y sin movimiento.
+7. **Tranquilo y suave.** La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro. Las líneas se dibujan en un poco más de un segundo y las barras crecen en uno, con curvas que parten y frenan suave. Solo se repiten las grabaciones de la app, las ondas del Tag en Oír la señal y el fondo de color de la portada, que respira en 28 segundos. Al volver con ←, la lámina aparece completa y quieta.
+8. **Lo que no se hace.** No hay textos que entren animados, cifras que cuenten, subrayados de destacador, desenfoques, partes atenuadas, colores planos, palabras de más, subtítulos que repiten el título, modo oscuro ni figuras de palitos. Lo importante va en negrita. El logo nunca se arma pieza por pieza. Después de “Gracias” no viene nada; el respaldo se abre con R. En el PDF y en el editor todo se ve completo y sin movimiento.
 
 ## Qué se hizo con el feedback del Pase
 
@@ -41,7 +41,7 @@ Los puntos son los de la [tarea 18, B](../00_gobernanza/por-hacer.md#b-presentac
 
 | Feedback | Cómo quedó |
 | --- | --- |
-| Era monótona: casi todas las láminas tenían el mismo formato. Variar la diagramación y animar. | Cada lámina tiene su propia figura, que entra sola en menos de dos segundos. Nada se mueve de adorno. |
+| Era monótona: casi todas las láminas tenían el mismo formato. Variar la diagramación y animar. | Cada lámina tiene su propia figura. Lo que se lee llega con la lámina y solo se mueven las figuras que explican algo, con calma. Nada se mueve de adorno. |
 | Presentar las tres definiciones con el gesto del deslizador. | Lámina 2: una rueda que se desliza de ocio digital a intenciones personales y a *phygital*, con su definición al lado. |
 | Condensar la primera parte y dar más espacio a cómo funciona Relevo. | La parte 1 dura 1 min 21 s. “Cómo funciona Relevo” (lámina 15) tiene cinco estados y 1 min 34 s, con la app funcionando, y la lámina 16 muestra cuatro recorridos más de la app. |
 | Mostrar Relevo desde el comienzo. | Relevo aparece en la portada y se nombra en la definición de *phygital* (lámina 2, antes del minuto 1). La foto de la app y el Tag de esa lámina se quitó el 8 de diciembre, por pedido del autor; la app y el Tag se ven en las láminas 15 y 16. No hay una lámina de “Relevo en corto”, por pedido del autor del 25 de noviembre. |
@@ -49,12 +49,12 @@ Los puntos son los de la [tarea 18, B](../00_gobernanza/por-hacer.md#b-presentac
 | Una línea de tiempo corta, del objeto del Seminario a Relevo. | Lámina 14: once hitos, de marzo a noviembre, con los tres del giro marcados. |
 | Una lámina de respaldo “Del Seminario a hoy”. | R1: cada observación de la comisión del 20 de julio y dónde se responde. El respaldo va después de “Gracias” solo si se abre con R, y en un PDF aparte. |
 | Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 13 min 18 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
-| El PDF de menos de 15 MB es el respaldo oficial. | 35 páginas, 6,1 MB, y el respaldo para preguntas en otro PDF. |
+| El PDF de menos de 15 MB es el respaldo oficial. | 35 páginas, 6,4 MB, y el respaldo para preguntas en otro PDF. |
 
 El 26 de noviembre el autor sumó otros pedidos:
 
 - **Los GIF de la app, a 1,2 veces su velocidad, y ver más de la app.** Hay ocho grabaciones de la app 4.8.2, aceleradas en el mismo archivo: una en cada momento de la lámina 15 y cuatro en la lámina 16 (la primera vez, actividades, ayuda y ajustes). El detalle de cada tramo está en el [README de la carpeta](53_presentacion-oficial-examen/README.md#las-grabaciones-de-la-app).
-- **Animaciones que se reproduzcan solas.** Lo de cada lámina entra solo y la tecla solo cambia de lámina. La rueda de las tres palabras y los cuatro momentos de Relevo siguen con la tecla, porque cada estado funciona como una lámina.
+- **Animaciones que se reproduzcan solas.** Las figuras se mueven solas y la tecla solo cambia de lámina. La rueda de las tres palabras y los cuatro momentos de Relevo siguen con la tecla, porque cada estado funciona como una lámina.
 - **Qué era lo que venía después de “Gracias”.** Era el respaldo para las preguntas. Ahora la presentación se detiene en “Gracias”, el respaldo se abre con R y va en un PDF aparte.
 - **Un diseño a nivel de Apple.** Títulos de 64 px con el espaciado de letras ajustado al tamaño, teléfonos con el marco de un equipo real, sombras en capas, más aire, nada de indicadores ni cápsulas, y movimiento continuo y sin sobresaltos.
 
@@ -97,68 +97,68 @@ Cuatro partes, como pidió el autor el 25 de noviembre: el problema, lo que inve
 
 ## Coreografía por lámina
 
-Qué se ve al llegar y en qué orden entra lo demás. Todo entra solo, en una cascada breve que sigue el orden de lectura, y cada lámina queda completa en menos de dos segundos. En las láminas 2 y 15, cada pulsación pasa al estado siguiente.
+Qué se ve al llegar y qué se mueve. Lo que se lee está desde el inicio. Las figuras parten a los 0,35 segundos y, si hay varias, siguen una tras otra cada 0,65 segundos (0,45 en la encuesta, 0,5 en el proceso y en los resultados con el Tag, y 0,7 en la tarde de la lámina 4). En las láminas 2 y 15, cada pulsación pasa al estado siguiente.
 
-**1. Portada.** El logo entero con un leve acercamiento, el título y los datos del examen, sobre el fondo de color que respira.
+**1. Portada.** El logo entero, el título y los datos del examen, sobre el fondo de color que respira. Nada más se mueve.
 
 **2. Tres palabras.** Una rueda vertical con las tres palabras: la activa queda en una cápsula blanca y las otras quedan en gris, arriba y abajo. A la derecha va su definición, con lo esencial en negrita. Ocio digital y *phygital* llevan además una nota en gris y su fuente. Cada pulsación gira la rueda.
 
-**3. Dónde nace el problema.** Mi experiencia, otras personas y el contexto, uno tras otro. Después, las tres líneas se dibujan hasta un punto y aparece el problema. Al final, la frase de abajo, con *lo que se deja de hacer* en negrita.
+**3. Dónde nace el problema.** Mi experiencia, otras personas, el contexto, el problema y la frase de abajo están desde el inicio. Las tres líneas se dibujan hasta el punto del problema.
 
-**4. Una intención que vuelve tarde.** La línea de la tarde con sus tres puntos. Luego, con un ritmo algo más pausado, el cabezal pasa por Antes, Durante y Después: la barra celeste de la intención aparece, se desvanece y vuelve tarde. Al final, la frase de abajo.
+**4. Una intención que vuelve tarde.** Los textos están desde el inicio. La línea de la tarde se dibuja con sus tres puntos. Después, con calma, el cabezal pasa por Antes, Durante y Después: la barra celeste de la intención aparece, se desvanece y vuelve tarde.
 
-**5. Tres causas.** Las tres causas, cada una con su ícono. Después sube la tarjeta negra del desafío de diseño.
+**5. Tres causas.** Cada causa con su figura, sin movimiento: el teléfono negro tapa la intención celeste y una señal verde la llama; videos que siguen uno tras otro, con la cuenta regresiva del siguiente; y el descanso que se achica cuando lo juzga el reloj de arena amarillo. Abajo, la tarjeta negra del desafío de diseño.
 
-**6. La experiencia del ocio digital.** El punto negro y su frase. La línea baja dibujándose hasta un círculo vacío y aparece la segunda frase. A la derecha, la tarjeta del estudio: sus dos barras crecen y las cifras cuentan hasta 65,6 % y 51,4 %.
+**6. La experiencia del ocio digital.** Las frases y la tarjeta del estudio están desde el inicio. La línea baja dibujándose hasta un círculo vacío y, después, las barras del estudio crecen hasta 65,6 % y 51,4 %.
 
-**7. El diseño de la atención.** El círculo Una ayuda, con la rama gris hacia Una orden y la rama negra hacia Una elección. A la derecha, las dos herramientas: la fricción y el plan. Al final, la frase de abajo.
+**7. El diseño de la atención.** Los textos están desde el inicio. Desde el círculo Una ayuda se dibujan la rama gris hacia Una orden y la rama negra hacia Una elección.
 
-**8. Recordar con objetos y lugares.** Los dos extremos: el celular, donde está la atención, y el libro celeste, la intención que vuelve. Arriba, la línea gris y ondulada de vigilar. Abajo, la curva de la señal: el ícono verde del sonido late, un punto verde recorre el camino hasta el libro y aparece *Relevo usa este camino*.
+**8. Recordar con objetos y lugares.** Los dos extremos y los textos están desde el inicio: el celular, donde está la atención, y el libro celeste, la intención que vuelve. Arriba se dibuja la línea gris y ondulada de vigilar; abajo, la curva de la señal. El ícono verde del sonido late una vez y un punto verde recorre el camino hasta el libro.
 
-**9. La encuesta.** Las tres matrices de puntos, cada una con su cifra, que cuenta. Después, la matriz celeste de 42 de 43, la del primer paso, y su definición.
+**9. La encuesta.** Las cifras y sus frases están desde el inicio. Las cuatro matrices se llenan de puntos, una tras otra; la última, celeste, es la del primer paso.
 
-**10. Dos situaciones de uso.** El usuario principal, el usuario límite y la frase de abajo.
+**10. Dos situaciones de uso.** Cada tipo en su tarjeta, con una línea de tiempo que se dibuja. En el usuario principal, la intención celeste se desvanece mientras sigue la sesión; suena la señal verde y la intención vuelve a tiempo. En el usuario límite, la videollamada sigue y la señal, marcada con una x, se ignora o se detiene. Abajo, la frase de que ambas pasan en casa.
 
-**11. Estado del arte.** Los ejes se dibujan y aparecen sus rótulos. Luego, las herramientas que limitan el uso o trabajan en la pantalla. El cuadrante de arriba a la derecha se tiñe de verde suave, con Wobble y The Tangible Reminder, y al final el logo de Relevo entra en su lugar y late una vez.
+**11. Estado del arte.** Las herramientas, el cuadrante verde y el logo de Relevo están desde el inicio. Los ejes se dibujan y el logo de Relevo late una vez.
 
-**12. Pregunta e hipótesis.** La pregunta en su tarjeta y la definición de recuerdo oportuno. Después, la hipótesis: Si, la flecha y entonces, la flecha y porque. Al final, la línea se dibuja y aparecen los tres supuestos: asociación, decisión y soporte.
+**12. Pregunta e hipótesis.** Todo el texto está desde el inicio. Las dos flechas de la hipótesis se dibujan, una tras otra, y la línea de los tres supuestos se extiende.
 
-**13. Objetivos y método.** El objetivo general y los cuatro objetivos, uno tras otro. Abajo, la tarjeta del método: sus seis pasos entran en orden y la flecha de iterar vuelve de Cambios a Criterios.
+**13. Objetivos y método.** El objetivo general, los cuatro objetivos, cada uno con su ícono, y los seis pasos del método están desde el inicio. La línea del método se dibuja y la flecha de iterar vuelve de Cambios a Criterios.
 
-**14. Proceso.** La línea se dibuja y los once hitos aparecen de izquierda a derecha. Después, los tres hitos del giro se llenan y laten, uno tras otro: el examen de julio, la señal sonora con el Tag y la primera aplicación, y el comienzo de la prueba.
+**14. Proceso.** Los once hitos y sus textos están desde el inicio. La línea se dibuja y los tres hitos del giro se llenan y laten, uno tras otro: el examen de julio, la señal sonora con el Tag y la primera aplicación, y el comienzo de la prueba.
 
 **15. Cómo funciona Relevo.** Cinco estados, uno por pulsación.
-- *Los cuatro momentos.* Los cuatro círculos entran en orden, cada uno con su color, y cada uno late en su turno.
+- *Los cuatro momentos.* Los cuatro círculos, cada uno con su color, están desde el inicio y laten uno tras otro.
 - *Preparar.* Los cuatro círculos se achican arriba y queda encendido el del momento, como en los tres estados que siguen. La app funcionando a la derecha y las seis preguntas a la izquierda. La lista marca la pregunta que se ve en la grabación. Es lo único que sigue al guion: con “Qué quiere hacer”, “Cómo empieza”, “En qué lugar”, “Cuánto tiempo”, “dónde suena” y “Al final deja”, la grabación salta a esa pregunta.
-- *Seguir en el teléfono.* La app contando el tiempo. A la derecha, las barras de Chrome, Mensajes y Chrome, y el total: solo cuenta lo amarillo y a los 15 minutos suena.
+- *Seguir en el teléfono.* La app contando el tiempo. A la derecha, las barras de Chrome, Mensajes y Chrome crecen una tras otra, y el total: solo cuenta lo amarillo y a los 15 minutos suena.
 - *Oír la señal.* La foto del Tag en un hogar de la prueba y la grabación del aviso. Del Tag salen ondas verdes.
 - *Decidir.* La grabación de las preguntas breves, las tres opciones y la nota de que ninguna viene marcada.
 
-**16. La aplicación, más allá de un relevo.** Los cuatro teléfonos, uno tras otro, cada uno con su grabación: la primera vez, las actividades, la ayuda y los ajustes.
+**16. La aplicación, más allá de un relevo.** Los cuatro teléfonos, cada uno con su grabación: la primera vez, las actividades, la ayuda y los ajustes.
 
-**17. El objeto.** El Tag de la prueba, Relevo Home y Relevo Go, uno tras otro. Después, la frase del botón, y la cara de Relevo Home se hunde una vez, como al apretarla. Luego, por qué es más grande que el Tag y la nota de los modelos 3D.
+**17. El objeto.** El Tag de la prueba, Relevo Home, Relevo Go y sus textos están desde el inicio. La cara de Relevo Home se hunde una vez, como al apretarla.
 
-**18. El sistema completo.** Arriba, la persona, la línea y la aplicación. Después, la línea al Tag verde, con un punto verde que viaja por ella. Abajo, la línea a Supabase, con un punto negro, y el panel de la prueba. A la izquierda, la tarjeta de privacidad.
+**18. El sistema completo.** Las partes y sus textos están desde el inicio. Las líneas se dibujan una tras otra: de la persona a la aplicación; de la aplicación al Tag verde, con un punto verde que viaja por ella; y a Supabase, con un punto negro, y al panel de la prueba.
 
-**19. Criterios.** La pantalla “Todo listo” al centro. Los criterios entran en el orden en que se leen, cada uno con su línea y un anillo que se abre sobre la pantalla: el 6, el 1 y el 2; el 7; el 3 y el 8, y el 4 y el 5. Al final, la nota de las tres ideas.
+**19. Criterios.** La pantalla “Todo listo” y los ocho criterios están desde el inicio. Las líneas de los criterios se dibujan y un anillo se abre sobre la pantalla en cada uno: primero los de la izquierda y después los de la derecha.
 
-**20. Por qué cada decisión.** La tabla completa, de una vez.
+**20. Por qué cada decisión.** La tabla completa.
 
-**21. Identidad.** El logo entero. Sus cuatro círculos se agrandan uno tras otro y aparecen sus nombres alrededor: el tiempo, el primer paso, el lugar y la decisión. A la derecha, la tipografía, los colores y los íconos.
+**21. Identidad.** El logo entero, sus nombres alrededor y, a la derecha, la tipografía, los colores y los íconos. Los cuatro círculos del logo se agrandan uno tras otro: el tiempo, el primer paso, el lugar y la decisión.
 
-**22. Prueba en los hogares.** La barra de las cinco semanas crece: verde con el Tag y negra solo con el teléfono. Después, las tres personas, cada una en su tarjeta, y las tres preguntas de la app después de cada señal.
+**22. Prueba en los hogares.** Las tres personas y las preguntas de la app están desde el inicio. La barra de las cinco semanas crece: verde con el Tag y negra solo con el teléfono.
 
-**23. Con el Tag.** Las tres filas de puntos, cada una con su cifra, que cuenta. A la derecha, lo que decidió cada persona. Abajo, la frase de los 23 de 24 relevos.
+**23. Con el Tag.** Las cifras, la frase de los 23 de 24 relevos y lo que decidió cada persona están desde el inicio. Las tres filas de puntos se llenan una tras otra y, al final, los puntos de cada persona.
 
-**24. Con el teléfono.** Las barras de los segundos que tardaron en responder: verdes con el Tag y negras con el teléfono. A la derecha, la cifra cuenta hasta 10 de 21. Al final, la cita.
+**24. Con el teléfono.** Las cifras, la cita y la leyenda están desde el inicio. Las barras de los segundos que tardaron en responder crecen: verdes con el Tag y negras con el teléfono.
 
-**25. Qué respondió el proyecto.** La pregunta y la hipótesis, cada una en su tarjeta. Después, la primera respuesta y su límite, y que la hipótesis es compatible con los resultados, pero no está probada. Al final, los tres supuestos y los cuatro objetivos: asociación y decisión se cumplieron, y soporte, en parte; tres objetivos se cumplieron, y comparar, en parte. Lo que se cumplió en parte dice por qué en la misma fila.
+**25. Qué respondió el proyecto.** Todo junto y sin movimiento: la pregunta y la hipótesis, cada una en su tarjeta, con su respuesta; los tres supuestos y los cuatro objetivos, con “Se cumplió” o “En parte”, y su razón en la misma fila.
 
-**26. Dos límites para el diseño.** A la izquierda, la señal depende del objeto: la casa con sus puntos verdes, y el círculo de fuera de casa se oscurece y late una vez. A la derecha, recordar no obliga a empezar: la matriz, y el cuadro de la facilidad se tiñe de celeste junto a la frase final.
+**26. Dos límites para el diseño.** Los textos y la matriz están desde el inicio. La casa se llena de puntos verdes, el círculo de fuera de casa se oscurece y late una vez, y el cuadro de la facilidad se tiñe de celeste.
 
-**27. Lo que sigue.** A la izquierda, la tabla de la próxima prueba. A la derecha, la factibilidad en tres etapas: el prototipo, el piloto y el producto, una tras otra, y la regla de la evidencia.
+**27. Lo que sigue.** A la izquierda, la tabla de la próxima prueba. A la derecha, las tres etapas unidas por una línea: el prototipo, que ya existe, en negro; el piloto y el producto, por venir, en blanco. Entre una etapa y la siguiente va la condición para seguir: si hay evidencia. Sin movimiento.
 
-**28. Aporte.** La frase, con *decisiones de diseño que se pueden comprobar* en negrita. Después, las cuatro decisiones, cada una con el color de su momento, y la última frase.
+**28. Aporte.** La frase, con *decisiones de diseño que se pueden comprobar* en negrita, y las cuatro decisiones en cuatro círculos con el color de su momento: qué se recuerda (celeste), cuándo (amarillo), dónde y con qué objeto (verde) y con qué opciones (rosa). Abajo, la última frase. Sin movimiento.
 
 **29. Gracias.** Gracias y el logo. Después no viene nada.
 
@@ -319,9 +319,10 @@ Muchas gracias. Quedo atento a sus preguntas.
 ## Cómo se comprobó
 
 - **Los textos:** las láminas parten de la versión de trabajo, verificada contra la memoria v8 ([documento 48](48_presentacion-examen-2026-12.md)). El 26 de noviembre se corrigió el orden de Decidir: en la app y en la memoria, primero vienen las preguntas breves y al final la decisión.
-- **La página (8 de diciembre):** se recorrió completa en el navegador de la app. Se comprobó que lo de cada lámina entra en orden, que las cifras cuentan hasta su valor y que, al volver con ←, la lámina aparece completa y quieta. En la lámina 15, la grabación de Preparar salta a cada pregunta. En “Gracias” la tecla no avanza; R abre el respaldo y Esc vuelve.
+- **La página (8 de diciembre):** se recorrió completa en el navegador de la app. Se comprobó que lo de cada lámina entra en orden y que, al volver con ←, la lámina aparece completa y quieta. En la lámina 15, la grabación de Preparar salta a cada pregunta. En “Gracias” la tecla no avanza; R abre el respaldo y Esc vuelve.
 - **El ritmo (8 de diciembre, después del rediseño):** se midió en el navegador. Al cambiar de lámina, la nueva está al 83 % a los 0,14 segundos y completa a los 0,3, y la anterior sigue debajo hasta los 0,46, así que nunca se ve negro. Lo primero de cada lámina empieza a los 0,1 segundos y queda quieto a los 0,74. No hubo errores en la consola.
 - **Todo a la vista (8 de diciembre, en la noche):** con Chrome sin ventana, a 1920 × 1080, se midió cuánto tarda cada lámina en estar completa y quieta. Las 27 láminas sin estados quedan completas entre 0,52 segundos (Gracias) y 1,74 (el sistema completo), y quietas antes de 2,11. Los estados de la lámina 15 quedan quietos entre 0,87 y 1,57 segundos. Antes, lo último de cada lámina llegaba con su frase del guion, varios segundos después. Tampoco hubo errores en la consola.
+- **Solo las figuras se mueven (8 de diciembre, más tarde):** con Chrome sin ventana, a 1920 × 1080, se registró cada animación hasta que la lámina quedó quieta. Las láminas sin figuras que se muevan (la portada, las causas, la aplicación, la tabla, lo que respondió el proyecto, lo que sigue, el aporte y Gracias) quedan quietas apenas termina el cambio de lámina, en menos de medio segundo. Las demás quedan completas entre 1,5 segundos (Dónde nace el problema) y 3,7 (Una intención que vuelve tarde), con la primera figura a los 0,35. Los estados de la lámina 2 quedan quietos en menos de 0,8 segundos, y los de la lámina 15 en menos de 0,9, salvo Seguir en el teléfono, cuyas tres barras crecen una tras otra y terminan a los 2,4. Los fotogramas de cada entrada se revisaron a los 0,1, 0,5, 1, 1,6, 2,3, 3,1 y 4,3 segundos: el texto está desde el primero y ninguna figura se adelanta a otra.
 - **Las reglas, al armar la página:** al armar `laminas.html`, una revisión automática se detiene si queda un subrayado de destacador, un desenfoque o un fondo de color plano en las láminas. Otra prueba revisa que cada frase que hace saltar la grabación de Preparar esté en el guion.
 - **Las capturas (8 de diciembre):** las 35 páginas y las 9 del respaldo se capturaron con Chrome sin ventana y se revisaron una por una. Se corrigieron los rótulos de la lámina 6, el espacio de la hipótesis en la lámina 12, el fondo de los teléfonos mientras carga una grabación y la última fila de la lámina 25, que chocaba con el número de página.
 - **La vista del presentador:** se probó con Chrome sin ventana, abriendo la página desde el disco. La tecla P la abre en la misma lámina. Los avances desde el presentador mueven la presentación, y al revés. La lámina siguiente se ve completa y quieta. El cronómetro parte con el primer avance.
@@ -338,6 +339,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Solo se mueven las figuras, con calma, y más figuras que explican
+
+- **Qué cambió:** lo que se lee (títulos, textos, cifras, tarjetas, fotos y tablas) llega con la lámina y ya no se anima; las cifras tampoco cuentan. Solo se mueven las figuras que explican algo, una tras otra y más despacio: la primera a los 0,35 segundos, las demás cada 0,65, y cada una dura cerca de un segundo. Las láminas de puro texto tienen ahora figuras: las tres causas (lámina 5), dos líneas de tiempo en las situaciones de uso (lámina 10), un ícono para cada objetivo (lámina 13), las tres etapas de factibilidad unidas por una línea con la condición “si hay evidencia” entre una y otra (lámina 27) y cuatro círculos de color para el aporte (lámina 28). En la lámina 27 la condición reemplaza la frase “Cada etapa empieza solo si la anterior entrega evidencia”, que sigue en el guion. Se reescriben las reglas 2, 3, 6, 7 y 8, la coreografía y “Cómo se comprobó”.
+- **Cómo estaba antes:** todo entraba en una cascada breve: cada texto subía y aparecía en medio segundo, las cifras contaban hasta su valor y las líneas se dibujaban en 0,8 segundos. Las causas tenían un ícono pequeño; las situaciones de uso, los objetivos, las etapas y el aporte eran solo texto.
+- **Por qué:** el autor pidió que no todo tuviera animación, que no fueran demasiado rápidas y que la presentación fuera lo más visual posible, con figuras y diagramas que expliquen.
 
 ### 2026-12-08 — Todo a la vista en menos de dos segundos y sin la foto de las tres palabras
 

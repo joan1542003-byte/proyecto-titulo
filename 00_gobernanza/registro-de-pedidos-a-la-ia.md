@@ -461,6 +461,7 @@
 | 8 dic. | Pedido | Pidió que la presentación quedara perfectamente planeada y planteada: el orden, los textos, las animaciones y las microanimaciones. Aclaró que no hace falta un código QR: basta que el sitio, que solo él conoce, tenga un inicio con el editor, la presentación, el video en loop y el control. | La presentación se replanteó en 29 láminas, con una figura por idea, y lo de cada lámina aparece cuando el guion lo nombra. El sitio abre un inicio con cuatro entradas y el control usa siempre el mismo canal, sin código QR. [Documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md) | — |
 | 8 dic. | Corrección y consulta | Pidió que las animaciones partan antes, sin abusar del desenfoque y sin el subrayado amarillo, con degradados sutiles en vez de colores planos y colores con una asociación real, como en los supuestos y objetivos de “Qué respondió el proyecto”. Pidió quitar palabras y frases que no aportan, ordenar todo de forma natural y que no haya errores en el diseño, los textos ni el panel del día de la presentación. Preguntó si un proyector genérico HY300 puede conectarse a internet para proyectar el loop. | Lo de cada lámina parte apenas llega, en medio segundo y sin desenfoque, y no quedan subrayados. Cada color significa lo mismo en toda la presentación y lo demás es neutro, con degradados suaves. El objeto pasó después de la app y “Qué respondió el proyecto” se rehízo con “Se cumplió” y “En parte”. El editor y el control pasaron sus pruebas automáticas. Sobre el proyector, se recomendó reproducir el video desde un pendrive en loop, sin depender de internet, y confirmar el modelo exacto, porque con ese nombre se venden equipos distintos. | — |
 | 8 dic. | Corrección | Pidió que lo de cada lámina aparezca casi a la vez, sin esperar 5 o 10 segundos, como en “Dónde nace el problema”, donde los tres orígenes tardaban en estar. Pidió que las animaciones sigan suaves y bien hechas, un diseño más legible y quitar la foto de la lámina que explica *phygital*. | Lo de cada lámina entra en una cascada breve, en orden de lectura, y queda completo en menos de dos segundos; solo la grabación de Preparar sigue al guion. Ya nada se atenúa, los grises son más oscuros y los criterios entran en el orden en que se leen. Se quitó la foto, y las dos definiciones con fuente quedaron con el mismo formato. Las pruebas del editor y del control pasaron, y las 35 páginas del PDF no tienen desbordes. | — |
+| 8 dic. | Corrección | Pidió que no todo tenga animación y que las animaciones no sean demasiado rápidas. Pidió que la presentación sea lo más visual posible, con figuras y diagramas que expliquen. | Lo que se lee llega con la lámina y ya no se anima; las cifras no cuentan. Solo se mueven las figuras que explican algo, una tras otra y con calma: la primera a los 0,35 s y las demás cada 0,65 s, de cerca de un segundo cada una. Cada lámina queda completa en menos de cuatro segundos. Las láminas de puro texto tienen figuras: las tres causas, dos líneas de tiempo en las situaciones de uso, íconos en los objetivos, las etapas de factibilidad unidas por una línea con la condición entre una y otra, y cuatro círculos de color en el aporte. Las pruebas del editor, del control y de las frases de Preparar pasaron, y los PDF (35 y 9 páginas) se revisaron. | — |
 
 ## Lo que muestra el registro
 
@@ -471,6 +472,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Solo se mueven las figuras
+
+- **Qué cambió:** se suma el pedido de que no todo tenga animación, que no sean demasiado rápidas y que la presentación sea lo más visual posible.
+- **Cómo estaba antes:** el registro llegaba hasta el pedido de que todo apareciera casi a la vez.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-08 — Todo a la vista en menos de dos segundos
 

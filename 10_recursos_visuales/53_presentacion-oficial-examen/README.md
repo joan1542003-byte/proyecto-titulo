@@ -3,8 +3,8 @@
 La presentación del examen de título vive en un sitio con cuatro entradas y en dos PDF:
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cuatro entradas: la presentación, el control para el celular, el editor y el video en loop. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
-- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo de cada lámina aparece solo y queda completo en menos de dos segundos.
-- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,1 MB, bajo los 15 MB pedidos.
+- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina; solo las figuras se mueven, con calma, y cada lámina queda completa en menos de cuatro segundos.
+- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,4 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
 La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
@@ -31,7 +31,7 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 3. Pulsar **P** para abrir la vista del presentador en otra ventana. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance. A los 14 minutos el cronómetro se pone rosado.
 4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas o desde el celular.
 
-**Lo de cada lámina aparece solo.** Entra en una cascada breve, en el orden en que se lee, y en menos de dos segundos la lámina está completa. La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: las tres palabras (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 15). Ahí cada pulsación pasa a la palabra o al momento siguiente.
+**Lo que se lee llega con la lámina.** Las figuras se mueven solas, una tras otra, y en menos de cuatro segundos la lámina está completa. La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: las tres palabras (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 15). Ahí cada pulsación pasa a la palabra o al momento siguiente.
 
 **Al volver con ←**, la lámina anterior aparece completa y quieta, como quedó.
 
@@ -131,8 +131,10 @@ Los colores significan lo mismo en toda la presentación, como en el logo: amari
 ## Movimiento
 
 - La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro.
-- Lo de adentro entra solo, en una cascada breve que sigue el orden de lectura. Cada parte sube 14 píxeles y aparece en medio segundo, con una curva que frena al final y sin desenfoque, una fracción de segundo después de la anterior. En menos de dos segundos la lámina está completa. Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
-- Hay microanimaciones con un fin: las líneas se dibujan, las barras crecen, las cifras cuentan hasta su valor, un punto recorre el camino de una intención y un anillo late sobre lo importante. Nada se atenúa: todo queda a la vista. No hay subrayados ni desenfoques: lo importante va en negrita.
+- Lo que se lee (títulos, textos, cifras, tarjetas, fotos y tablas) llega con la lámina y no se anima.
+- Solo se mueven las figuras que explican algo: las líneas se dibujan, las barras crecen, los puntos se llenan, un punto recorre el camino de una intención y un anillo late sobre lo importante. La primera parte a los 0,35 segundos y las demás siguen cada 0,65, en el orden de lectura. Cada una dura cerca de un segundo y en menos de cuatro segundos la lámina está completa. Una lámina usa otro ritmo con `data-ritmo` (en milisegundos), y `data-figuras` suma pasos que se mueven solo con CSS.
+- Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
+- Nada se atenúa: todo queda a la vista. No hay subrayados ni desenfoques: lo importante va en negrita.
 - En el PDF y en el editor todo se ve completo y sin movimiento.
 - Si el computador tiene activado “Reducir movimiento”, todo aparece con un fundido simple.
 
@@ -162,6 +164,12 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Solo se mueven las figuras
+
+- **Qué cambió:** “Cómo presentar” y “Movimiento” dicen que lo que se lee llega con la lámina y que solo se mueven las figuras, una tras otra y con calma, en menos de cuatro segundos. Se explican `data-ritmo` y `data-figuras`. El PDF pesa 6,4 MB.
+- **Cómo estaba antes:** decían que todo entraba en una cascada breve, que cada parte subía 14 píxeles y que las cifras contaban hasta su valor. El PDF pesaba 6,1 MB.
+- **Por qué:** el autor pidió que no todo tuviera animación, que no fueran demasiado rápidas y que la presentación fuera lo más visual posible.
 
 ### 2026-12-08 — Todo a la vista en menos de dos segundos
 
