@@ -12,7 +12,7 @@ Esta carpeta publica [Repaso Relevo](../52_repaso-relevo.html), la herramienta d
 | `manifest.webmanifest` | El nombre, los colores y los íconos con que se instala en el teléfono. |
 | `sw.js` | Guarda la página para usarla sin internet. Con internet, trae siempre la versión más nueva. No toca el avance. |
 | `icono-180.png`, `icono-192.png`, `icono-512.png`, `icono-maskable-512.png` | El ícono de la app, hecho con el ícono oficial de Relevo ([`relevo-icono-app.svg`](../logo-relevo-2026-10-11/relevo-icono-app.svg)). |
-| `publicar.sh` | Sube la página y estos archivos a la rama `gh-pages`, que es la que muestra GitHub Pages. |
+| `publicar.sh` | Sube la página y estos archivos a la rama `gh-pages`, que es la que muestra GitHub Pages. Desde el 8 de diciembre sube también la [presentación del examen](../53_presentacion-oficial-examen/README.md) a `presentacion/`. |
 | `servidor-supabase.sql` | Las tablas y funciones del servidor que guarda el avance. No se publica en el sitio. |
 | `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 24 referencias en APA 7. No se publica en el sitio. |
 
@@ -43,6 +43,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — La presentación en el mismo sitio
+
+- **Qué cambió:** `publicar.sh` sube también la presentación del examen a `presentacion/`. `sw.js` deja pasar todo lo de `presentacion/`, que tiene su propio service worker, y su caché cambió de nombre.
+- **Cómo estaba antes:** la rama `gh-pages` tenía solo Repaso Relevo, y su service worker atendía cualquier página del sitio.
+- **Por qué:** el autor pidió tener la presentación en la nube para el día del examen. Sin el cambio, el service worker de Repaso podía guardar la presentación en lugar de Repaso.
 
 ### 2026-12-07 — Aprender haciendo: escribir, decir y explicar
 

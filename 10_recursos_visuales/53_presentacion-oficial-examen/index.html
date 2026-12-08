@@ -243,6 +243,57 @@ body.pdf .pasos-app .n { background: var(--celeste); }
   .ondas circle { animation: none !important; }
 }
 </style>
+<style id="estilos-interfaz">
+/* ---------------------------------------------------------------- Barra de controles y edición (no se ven en el PDF) */
+#controles { position: fixed; left: 50%; bottom: 18px; z-index: 40; display: flex; align-items: center; gap: 2px; padding: 6px;
+  background: rgba(24,23,22,.86); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4);
+  border-radius: 16px; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 12px 32px -12px rgba(0,0,0,.5);
+  color: #F3EFEA; font: 500 14px/1 var(--f); letter-spacing: .005em; user-select: none; -webkit-user-select: none;
+  opacity: 0; transform: translate(-50%, 10px); pointer-events: none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+body.ver-controles #controles, body.editando #controles, #controles:hover, #controles:focus-within { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+#controles button { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer;
+  transition: background-color 160ms ease, transform 160ms var(--ease-out); white-space: nowrap; }
+#controles button:hover { background: rgba(255,255,255,.10); }
+#controles button:active { transform: scale(.97); }
+#controles button:disabled { opacity: .38; cursor: default; background: transparent; }
+#controles i.icono { width: 18px; height: 18px; vertical-align: 0; }
+#controles button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+#controles button.solo { width: 36px; padding: 0; justify-content: center; }
+#controles button.activo { background: #F3EFEA; color: #141312; }
+#controles .pos { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; color: rgba(243,239,234,.7); }
+#controles .sep { width: 1px; height: 20px; margin: 0 6px; background: rgba(255,255,255,.14); }
+body:not(.editando) #controles .ed { display: none !important; }
+body.editando #controles .no-ed { display: none; }
+#controles .estado { display: inline-flex; align-items: center; gap: 8px; padding: 0 10px 0 6px; color: rgba(243,239,234,.75); min-width: 210px; }
+#controles .estado::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #A39D96; flex: none; transition: background-color 200ms ease; }
+#controles .estado[data-e="ok"]::before { background: #B3E788; }
+#controles .estado[data-e="subiendo"]::before { background: #FFD54A; }
+#controles .estado[data-e="error"]::before, #controles .estado[data-e="offline"]::before { background: #F6A3CB; }
+/* Lo que se puede editar */
+body.editando [data-ed] { cursor: text; border-radius: 6px; transition: box-shadow 160ms ease, background-color 160ms ease; }
+body.editando .lam.activa [data-ed]:hover { box-shadow: 0 0 0 3px rgba(62,143,191,.35); }
+body.editando .lam.activa [data-ed]:focus { outline: none; box-shadow: 0 0 0 3px #3E8FBF; background: rgba(255,255,255,.55); }
+body.editando .lam.activa svg text[data-ed]:hover { outline: 2px solid rgba(62,143,191,.5); }
+body.editando .lam.activa [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 2px rgba(201,85,142,.45); }
+body.editando #lienzo { cursor: default; }
+#editor-svg { position: fixed; z-index: 45; font: 600 18px var(--f); padding: 6px 10px; border: 2px solid #3E8FBF; border-radius: 8px; background: #fff; color: #141312; outline: none; box-shadow: 0 8px 24px -8px rgba(0,0,0,.35); }
+/* Panel de versiones */
+#versiones { position: fixed; left: 50%; bottom: 74px; z-index: 41; width: 440px; max-height: 60vh; overflow: auto; transform: translateX(-50%);
+  background: rgba(24,23,22,.94); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); color: #F3EFEA; border-radius: 16px; padding: 14px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 18px 40px -14px rgba(0,0,0,.6); font: 400 14px/1.4 var(--f); }
+#versiones[hidden] { display: none; }
+#versiones h2 { margin: 2px 6px 10px; font: 600 15px var(--f); }
+#versiones p { margin: 0 6px 12px; color: rgba(243,239,234,.65); }
+#versiones ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+#versiones li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 6px 8px 10px; border-radius: 10px; }
+#versiones li:hover { background: rgba(255,255,255,.06); }
+#versiones button { height: 30px; padding: 0 12px; border: 0; border-radius: 8px; background: rgba(255,255,255,.12); color: inherit; font: 500 13px var(--f); cursor: pointer; }
+#versiones button:hover { background: rgba(255,255,255,.2); }
+#versiones .todo { margin-top: 10px; width: 100%; background: transparent; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+body.pdf #controles, body.pdf #versiones, body.rejilla #controles .ed { display: none !important; }
+@media (max-width: 1180px) { #controles .lbl { display: none; } #controles button:not(.solo) { width: 36px; padding: 0; justify-content: center; } #controles .estado { min-width: 0; max-width: 46vw; } }
+@media (prefers-reduced-motion: reduce) { #controles { transition: opacity 150ms linear; transform: translate(-50%, 0); } }
+</style>
 </head>
 <body>
 <div id="escenario"><div id="lienzo">
@@ -417,12 +468,12 @@ body.pdf .pasos-app .n { background: var(--celeste); }
   </svg>
   <div class="abs" data-p="0" style="left:680px; top:340px; width:560px; --d:300ms;">
     <p class="t3" style="color:var(--gris);">Una orden</p><p class="c2" style="margin-top:6px;">Bloquear u obligar.</p>
+    <p class="c2" style="margin-top:14px; font-weight:600;">Motivación más débil</p>
   </div>
   <div class="abs" data-p="0" style="left:680px; top:630px; width:560px; --d:450ms;">
     <p class="t3">Una elección</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Aceptar, ajustar o rechazar.</p>
+    <p class="c2" style="margin-top:14px; font-weight:600; color:var(--verde-o);">Motivación más fuerte</p>
   </div>
-  <p class="abs c2" data-p="0" style="left:1000px; top:356px; font-weight:600; --d:600ms;">Motivación más débil</p>
-  <p class="abs c2" data-p="0" style="left:1000px; top:646px; font-weight:600; color:var(--verde-o); --d:750ms;">Motivación más fuerte</p>
   <div class="abs" data-p="1" style="left:1340px; top:330px; width:484px;">
     <p class="t3">Dos herramientas</p>
     <p class="c1" style="margin-top:22px;">Una <b>fricción</b>, como esperar o confirmar, hace reconsiderar, pero puede estorbar.</p>
@@ -644,9 +695,9 @@ body.pdf .pasos-app .n { background: var(--celeste); }
     <div class="abs" style="left:1170px; top:330px; width:654px;">
       <p class="c1">Al final, elige qué hacer:</p>
       <div class="opciones">
-        <div class="opcion" style="--i:0"><i data-ic="circle-play"></i>Comencé la actividad</div>
-        <div class="opcion" style="--i:1"><i data-ic="rotate-cw-clock"></i>La dejé para después</div>
-        <div class="opcion" style="--i:2"><i data-ic="arrow-right-left"></i>Cambié de idea</div>
+        <div class="opcion" style="--i:0"><i data-ic="circle-play"></i><span>Comencé la actividad</span></div>
+        <div class="opcion" style="--i:1"><i data-ic="rotate-cw-clock"></i><span>La dejé para después</span></div>
+        <div class="opcion" style="--i:2"><i data-ic="arrow-right-left"></i><span>Cambié de idea</span></div>
       </div>
       <p class="c2" style="margin-top:30px;">Las tres tienen el mismo tamaño, color y lugar, y ninguna viene marcada: “Ninguna respuesta es mejor que otra”.</p>
     </div>
@@ -1077,9 +1128,25 @@ body.pdf .pasos-app .n { background: var(--celeste); }
 
 </div></div>
 <div id="barra"></div>
-<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · G todas · R respaldo · B pantalla negra</div>
+<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · G todas · R respaldo · E editar · B pantalla negra</div>
+<nav id="controles" aria-label="Controles de la presentación">
+  <button class="solo" data-a="ant" title="Lámina anterior (←)" aria-label="Lámina anterior"><i data-ic="chevron-left"></i></button>
+  <span class="pos" id="c-pos">1 / 28</span>
+  <button class="solo" data-a="sig" title="Lámina siguiente (→)" aria-label="Lámina siguiente"><i data-ic="chevron-right"></i></button>
+  <span class="sep"></span>
+  <button class="no-ed" data-a="grilla" title="Todas las láminas (G)"><i data-ic="layout-grid"></i><span class="lbl">Todas</span></button>
+  <button class="no-ed" data-a="presentador" title="Vista del presentador, con el guion (P)"><i data-ic="presentation"></i><span class="lbl">Presentador</span></button>
+  <button class="no-ed" data-a="completa" title="Pantalla completa (F)"><i data-ic="maximize"></i><span class="lbl">Pantalla completa</span></button>
+  <button class="no-ed" data-a="pdf" title="Guardar en PDF, con los cambios"><i data-ic="file-down"></i><span class="lbl">PDF</span></button>
+  <button class="no-ed" data-a="editar" title="Cambiar los textos (E)"><i data-ic="pencil"></i><span class="lbl">Editar</span></button>
+  <span class="ed estado" id="c-estado" data-e="">Haz clic en un texto para cambiarlo</span>
+  <button class="ed" data-a="original" title="Deja el texto elegido como estaba" disabled><i data-ic="rotate-ccw"></i><span class="lbl">Original</span></button>
+  <button class="ed" data-a="versiones" title="Versiones guardadas"><i data-ic="history"></i><span class="lbl">Versiones</span></button>
+  <button class="ed activo" data-a="listo" title="Terminar de editar (E o Esc)"><i data-ic="check"></i><span class="lbl">Listo</span></button>
+</nav>
+<div id="versiones" hidden></div>
 <script>
-const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5V3\" /> <path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\" />", "arrow-right-left": "<path d=\"m16 3 4 4-4 4\" /> <path d=\"M20 7H4\" /> <path d=\"m8 21-4-4 4-4\" /> <path d=\"M4 17h16\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bluetooth": "<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />", "book-open": "<path d=\"M12 5v16\" /> <path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\" />", "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />", "cloud-upload": "<path d=\"M12 13v8\" /> <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"m8 17 4-4 4 4\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" />", "flag": "<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />", "guitar": "<path d=\"m11.9 12.1 4.514-4.514\" /> <path d=\"M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z\" /> <path d=\"m6 16 2 2\" /> <path d=\"M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\" />", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "hourglass": "<path d=\"M5 22h14\" /> <path d=\"M5 2h14\" /> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />", "house": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "lock": "<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /> <path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "pencil": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "pencil-line": "<path d=\"M13 21h8\" /> <path d=\"m15 5 4 4\" /> <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />", "rotate-cw": "<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\" /> <path d=\"M21 3v5h-5\" />", "route": "<circle cx=\"6\" cy=\"19\" r=\"3\" /> <path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /> <circle cx=\"18\" cy=\"5\" r=\"3\" />", "smartphone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "speaker": "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <path d=\"M12 6h.01\" /> <circle cx=\"12\" cy=\"14\" r=\"4\" /> <path d=\"M12 14h.01\" />", "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "volume-2": "<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "notebook-pen": "<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\" /> <path d=\"M2 6h4\" /> <path d=\"M2 10h4\" /> <path d=\"M2 14h4\" /> <path d=\"M2 18h4\" /> <path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />", "chart-no-axes-column": "<path d=\"M5 21v-6\" /> <path d=\"M12 21V3\" /> <path d=\"M19 21V9\" />", "headphones": "<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />", "shield-check": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "circle-play": "<path d=\"M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" />", "arrow-right": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />", "sliders-horizontal": "<path d=\"M10 5H3\" /> <path d=\"M12 19H3\" /> <path d=\"M14 3v4\" /> <path d=\"M16 17v4\" /> <path d=\"M21 12h-9\" /> <path d=\"M21 19h-5\" /> <path d=\"M21 5h-7\" /> <path d=\"M8 10v4\" /> <path d=\"M8 12H3\" />", "door-open": "<path d=\"M10 21H2\" /> <path d=\"M10 3H7a2 2 0 00-2 2v16\" /> <path d=\"M14 12h.01\" /> <path d=\"M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z\" /> <path d=\"M22 21h-3\" />", "clapperboard": "<path d=\"m12.296 3.464 3.02 3.956\" /> <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> <path d=\"m6.18 5.276 3.1 3.899\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "footprints": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /> <path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /> <path d=\"M16 17h4\" /> <path d=\"M4 13h4\" />", "circle-x": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m15 9-6 6\" /> <path d=\"m9 9 6 6\" />", "message-square": "<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" />", "infinity": "<path d=\"M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "monitor": "<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/>", "tag": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/><path d=\"M12 6h.01\"/>"};
+const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5V3\" /> <path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\" />", "arrow-right-left": "<path d=\"m16 3 4 4-4 4\" /> <path d=\"M20 7H4\" /> <path d=\"m8 21-4-4 4-4\" /> <path d=\"M4 17h16\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bluetooth": "<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />", "book-open": "<path d=\"M12 5v16\" /> <path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\" />", "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />", "cloud-upload": "<path d=\"M12 13v8\" /> <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"m8 17 4-4 4 4\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" />", "flag": "<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />", "guitar": "<path d=\"m11.9 12.1 4.514-4.514\" /> <path d=\"M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z\" /> <path d=\"m6 16 2 2\" /> <path d=\"M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\" />", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "hourglass": "<path d=\"M5 22h14\" /> <path d=\"M5 2h14\" /> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />", "house": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "lock": "<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /> <path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "pencil": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "pencil-line": "<path d=\"M13 21h8\" /> <path d=\"m15 5 4 4\" /> <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />", "rotate-cw": "<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\" /> <path d=\"M21 3v5h-5\" />", "route": "<circle cx=\"6\" cy=\"19\" r=\"3\" /> <path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /> <circle cx=\"18\" cy=\"5\" r=\"3\" />", "smartphone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "speaker": "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <path d=\"M12 6h.01\" /> <circle cx=\"12\" cy=\"14\" r=\"4\" /> <path d=\"M12 14h.01\" />", "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "volume-2": "<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "notebook-pen": "<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\" /> <path d=\"M2 6h4\" /> <path d=\"M2 10h4\" /> <path d=\"M2 14h4\" /> <path d=\"M2 18h4\" /> <path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />", "chart-no-axes-column": "<path d=\"M5 21v-6\" /> <path d=\"M12 21V3\" /> <path d=\"M19 21V9\" />", "headphones": "<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />", "shield-check": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "circle-play": "<path d=\"M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" />", "arrow-right": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />", "sliders-horizontal": "<path d=\"M10 5H3\" /> <path d=\"M12 19H3\" /> <path d=\"M14 3v4\" /> <path d=\"M16 17v4\" /> <path d=\"M21 12h-9\" /> <path d=\"M21 19h-5\" /> <path d=\"M21 5h-7\" /> <path d=\"M8 10v4\" /> <path d=\"M8 12H3\" />", "door-open": "<path d=\"M10 21H2\" /> <path d=\"M10 3H7a2 2 0 00-2 2v16\" /> <path d=\"M14 12h.01\" /> <path d=\"M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z\" /> <path d=\"M22 21h-3\" />", "clapperboard": "<path d=\"m12.296 3.464 3.02 3.956\" /> <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> <path d=\"m6.18 5.276 3.1 3.899\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "footprints": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /> <path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /> <path d=\"M16 17h4\" /> <path d=\"M4 13h4\" />", "circle-x": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m15 9-6 6\" /> <path d=\"m9 9 6 6\" />", "message-square": "<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" />", "infinity": "<path d=\"M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "monitor": "<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/>", "tag": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/><path d=\"M12 6h.01\"/>", "chevron-left": "<path d=\"m15 18-6-6 6-6\"/>", "chevron-right": "<path d=\"m9 18 6-6-6-6\"/>", "layout-grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>", "presentation": "<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>", "maximize": "<path d=\"M8 3H5a2 2 0 0 0-2 2v3\"/><path d=\"M21 8V5a2 2 0 0 0-2-2h-3\"/><path d=\"M3 16v3a2 2 0 0 0 2 2h3\"/><path d=\"M16 21h3a2 2 0 0 0 2-2v-3\"/>", "file-down": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/>", "rotate-ccw": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>"};
 /* ------------------------------------------------------------------ Guion: lo que se dice en cada lámina.
    Español hablado, simple y directo. Se lee en la vista del presentador (tecla P). */
 const NOTAS = {
@@ -1257,7 +1324,8 @@ function ir(n, p, modo) {
   const nueva = lams[n];
   p = Math.max(0, Math.min(pasosDe(nueva), p));
   if (n !== i || modo === "inicio") {
-    const completa = modo === "atras" || QUIETO;
+    const completa = modo === "atras" || QUIETO || editando;
+    if (editando && document.activeElement && document.activeElement.blur) document.activeElement.blur();
     lams[i].classList.remove("activa");
     nueva.classList.add("sin-anim");
     aplicar(nueva, p);
@@ -1271,6 +1339,7 @@ function ir(n, p, modo) {
   paso = p;
   if (!VISTA) { history.replaceState(null, "", "#" + (i + 1) + (paso ? "." + paso : "")); avisar(); }
   document.getElementById("barra").style.width = (100 * (Math.min(i, principales.length - 1) + 1) / principales.length) + "%";
+  pintarPosicion();
   medios();
 }
 const enRespaldo = () => i >= principales.length;
@@ -1307,8 +1376,9 @@ document.querySelectorAll(".pasos-app[data-clip]").forEach((ol) => {
 
 function escalar() {
   if (PDF || document.body.classList.contains("rejilla")) return;
-  const s = Math.min(innerWidth / 1920, innerHeight / 1080);
-  lienzo.style.transform = "translate(" + ((innerWidth - 1920 * s) / 2) + "px," + ((innerHeight - 1080 * s) / 2) + "px) scale(" + s + ")";
+  const alto = innerHeight - (editando ? 84 : 0);
+  const s = Math.min(innerWidth / 1920, alto / 1080);
+  lienzo.style.transform = "translate(" + ((innerWidth - 1920 * s) / 2) + "px," + ((alto - 1080 * s) / 2) + "px) scale(" + s + ")";
 }
 
 /* Vista del presentador: otra ventana con el guion, la lámina actual, la siguiente y el cronómetro */
@@ -1321,15 +1391,24 @@ if (!PRESENTADOR && !VISTA) addEventListener("message", (e) => {
   if (m.tipo === "sig") siguiente(); else if (m.tipo === "ant") anterior(); else if (m.tipo === "pide") avisar(); else if (m.tipo === "ir") ir(m.i, m.paso || 0, "salto");
 });
 
+function pantallaCompleta() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
+function abrirPresentador() { presWin = window.open(location.href.split("#")[0].split("?")[0] + "?presentador" + (SIN_CAMBIOS ? "&original" : "") + "#" + (i + 1) + (paso ? "." + paso : ""), "presentador", "width=1400,height=860"); setTimeout(avisar, 800); }
 function teclas(e) {
+  const t = e.target;
+  if (escribiendo(t)) {
+    if (e.key === "Escape") { e.preventDefault(); t.blur(); }
+    return;
+  }
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key;
+  if (editando && k === "Escape") { editar(false); return; }
   if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(k)) { e.preventDefault(); siguiente(); }
   else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); anterior(); }
   else if (k === "Home") ir(0, 0, "salto");
   else if (k === "End") ir(principales.length - 1, 0, "salto");
-  else if (k === "f" || k === "F") { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
-  else if (k === "p" || k === "P") { presWin = window.open(location.href.split("#")[0].split("?")[0] + "?presentador#" + (i + 1) + (paso ? "." + paso : ""), "presentador", "width=1400,height=860"); setTimeout(avisar, 800); }
+  else if (k === "f" || k === "F") pantallaCompleta();
+  else if (k === "p" || k === "P") abrirPresentador();
+  else if (k === "e" || k === "E") editar();
   else if (k === "r" || k === "R") alRespaldo();
   else if (k === "Escape" && enRespaldo()) volverDelRespaldo();
   else if (k === "b" || k === "B" || k === ".") document.body.classList.toggle("negro");
@@ -1343,12 +1422,270 @@ function rejilla() {
   medios();
 }
 
+/* ------------------------------------------------------------------ Edición
+   Con E, o con el botón Editar de la barra, se cambian los textos de las láminas. En la vista del presentador, el botón
+   Editar guion cambia el guion. Cada cambio queda en este navegador y en el servidor de Supabase del autor (proyecto
+   repaso-relevo, el mismo de Repaso Relevo, con la misma clave fija), así que aparece en cualquier computador o
+   teléfono que abra la presentación. Se guarda solo lo que cambió: el texto original sigue en este archivo.
+   ?original muestra la presentación sin cambios. Las funciones del servidor están en servidor-supabase.sql. */
+const SERVIDOR = { url: "https://vogqmiuhlgcajhhzvrws.supabase.co", publica: "sb_publishable_KOupW-UYx-x0xwxRFABlqw_UfuQyl2m" };
+const CLAVE_FIJA = "MAXIMO";
+const LS_CAMBIOS = "relevo-presentacion-cambios";
+const SIN_CAMBIOS = Q.has("original");
+const EDITABLE = "h1, p:not(.folio), td, th, figcaption b, figcaption span, .term, .opcion span, .pasos-app .q, .pasos-app .r, .punto, svg text";
+const PERMITIDAS = new Set(["B", "STRONG", "EM", "I", "BR", "SPAN", "SMALL", "SUB", "SUP"]);
+let CAMBIOS = { t: {}, n: {} };
+const originales = {};
+let editando = false;
+const nube = { estado: "", hora: 0 };
+
+function huella(s) { let h = 2166136261; for (let k = 0; k < s.length; k++) { h ^= s.charCodeAt(k); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+const esSvg = (el) => el instanceof SVGElement;
+const escribiendo = (t) => !!(t && (t.isContentEditable || t.tagName === "INPUT" || t.tagName === "TEXTAREA" || (t.closest && t.closest("[contenteditable]"))));
+
+/* Cada texto recibe una llave hecha con su lámina y su contenido original. Si el original cambia en el archivo,
+   el cambio guardado deja de aplicarse en vez de caer en otro texto. */
+function marcarEditables() {
+  lams.forEach((l) => {
+    const cuenta = {};
+    l.querySelectorAll(EDITABLE).forEach((el) => {
+      if (el.parentElement.closest("[data-ed]") || el.closest(".fono")) return;
+      const orig = esSvg(el) ? el.textContent : el.innerHTML;
+      if (!orig.trim()) return;
+      const base = l.id + ":" + huella(orig.replace(/\s+/g, " ").trim());
+      const n = cuenta[base] = (cuenta[base] || 0) + 1;
+      const k = n > 1 ? base + "~" + n : base;
+      el.dataset.ed = k; originales[k] = orig;
+    });
+  });
+}
+/* Solo deja pasar negritas, cursivas, saltos de línea y spans con color: nada que ejecute código. */
+function limpiarHTML(html) {
+  const t = document.createElement("template"); t.innerHTML = html;
+  const limpiar = (n) => {
+    [...n.childNodes].forEach((c) => {
+      if (c.nodeType === 3) return;
+      if (c.nodeType !== 1 || /^(SCRIPT|STYLE|TEMPLATE|IFRAME|OBJECT|EMBED|SVG|MATH|NOSCRIPT|TEXTAREA|SELECT)$/i.test(c.tagName)) { c.remove(); return; }
+      limpiar(c);
+      if (!PERMITIDAS.has(c.tagName)) {
+        if (c.tagName === "DIV" || c.tagName === "P") c.before(document.createElement("br"));
+        c.replaceWith(...c.childNodes); return;
+      }
+      [...c.attributes].forEach((a) => {
+        const ok = a.name === "class" || (a.name === "style" && !/url|expression|@|\\/i.test(a.value));
+        if (!ok) c.removeAttribute(a.name);
+      });
+    });
+  };
+  limpiar(t.content);
+  return t.innerHTML.replace(/^(<br>)+|(<br>)+$/g, "");
+}
+const normal = (s) => String(s).replace(/&nbsp;| /g, " ").replace(/\s+/g, " ").trim();
+function aplicarCambios() {
+  if (SIN_CAMBIOS) return;
+  document.querySelectorAll("[data-ed]").forEach((el) => {
+    if (el === document.activeElement) return;
+    const k = el.dataset.ed, c = CAMBIOS.t[k], orig = originales[k];
+    if (orig === undefined) return;
+    const cambiado = !!(c && typeof c.h === "string");
+    if (esSvg(el)) { const v = cambiado ? c.h : orig; if (el.textContent !== v) el.textContent = v; }
+    else { const v = cambiado ? limpiarHTML(c.h) : orig; if (el.innerHTML !== v) el.innerHTML = v; }
+    el.classList.toggle("cambiado", cambiado);
+  });
+}
+function notaDe(id, paso) {
+  const base = NOTAS[id], orig = Array.isArray(base) ? (base[paso] || "") : (base || "");
+  const c = SIN_CAMBIOS ? null : CAMBIOS.n[Array.isArray(base) ? id + "." + paso : id];
+  return { texto: c && typeof c.h === "string" ? c.h : orig, orig, llave: Array.isArray(base) ? id + "." + paso : id };
+}
+
+/* Guardado en este navegador */
+function validos(o) {
+  const r = { t: {}, n: {} };
+  if (!o || typeof o !== "object") return r;
+  for (const sec of ["t", "n"]) {
+    const x = o[sec]; if (!x || typeof x !== "object") continue;
+    for (const [k, v] of Object.entries(x)) {
+      if (k.length > 120 || !v || typeof v.t !== "number") continue;
+      if (v.h !== null && (typeof v.h !== "string" || v.h.length > 6000)) continue;
+      r[sec][k] = { h: v.h, t: v.t };
+    }
+  }
+  return r;
+}
+function leerLocal() { try { CAMBIOS = validos(JSON.parse(localStorage.getItem(LS_CAMBIOS) || "{}")); } catch (e) { CAMBIOS = { t: {}, n: {} }; } }
+function guardarLocal() { try { localStorage.setItem(LS_CAMBIOS, JSON.stringify(CAMBIOS)); } catch (e) {} }
+/* De cada texto queda el cambio más reciente, venga de este equipo o de otro. */
+function unir(a, b) {
+  const r = { t: { ...a.t }, n: { ...a.n } };
+  for (const sec of ["t", "n"]) for (const [k, v] of Object.entries(b[sec])) if (!r[sec][k] || v.t > r[sec][k].t) r[sec][k] = v;
+  return r;
+}
+const igual = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+/* Servidor */
+async function rpc(fn, cuerpo, keepalive) {
+  const r = await fetch(SERVIDOR.url + "/rest/v1/rpc/" + fn, { method: "POST", keepalive: !!keepalive, headers: { "Content-Type": "application/json", apikey: SERVIDOR.publica }, body: JSON.stringify(cuerpo) });
+  if (!r.ok) { const e = new Error("servidor " + r.status); e.status = r.status; throw e; }
+  const t = await r.text(); return t ? JSON.parse(t) : null;
+}
+let tSubida = null, tReintento = null, sincronizando = null, pendiente = false;
+function programarSubida() { pendiente = true; clearTimeout(tSubida); tSubida = setTimeout(sincronizar, 1200); }
+/* Trae lo del servidor, lo une con lo de aquí y, si aquí había algo más nuevo, lo sube. */
+function sincronizar(soloTraer) {
+  if (SIN_CAMBIOS || PDF) return Promise.resolve();
+  if (sincronizando) { if (!soloTraer) pendiente = true; return sincronizando; }
+  clearTimeout(tSubida); clearTimeout(tReintento);
+  if (navigator.onLine === false) { nube.estado = "offline"; pintarEstado(); return Promise.resolve(); }
+  const subir = pendiente; pendiente = false;
+  if (subir) { nube.estado = "subiendo"; pintarEstado(); }
+  sincronizando = (async () => {
+    try {
+      const r = await rpc("presentacion_leer", { clave: CLAVE_FIJA });
+      const remoto = validos(r && r.datos);
+      const unido = unir(CAMBIOS, remoto);
+      const trajo = !igual(unido, CAMBIOS);
+      CAMBIOS = unido;
+      if (trajo) { guardarLocal(); aplicarCambios(); if (PRESENTADOR && window.pintarNotas) window.pintarNotas(); }
+      if (!igual(unido, remoto)) await rpc("presentacion_guardar", { clave: CLAVE_FIJA, datos: CAMBIOS });
+      nube.estado = "ok"; nube.hora = Date.now();
+    } catch (e) {
+      nube.estado = navigator.onLine === false ? "offline" : "error";
+      if (subir) pendiente = true;
+      tReintento = setTimeout(() => sincronizar(), 30000);
+    } finally {
+      sincronizando = null; pintarEstado();
+      if (pendiente && nube.estado === "ok") programarSubida();
+    }
+  })();
+  return sincronizando;
+}
+function subirAlSalir() { if (!pendiente || SIN_CAMBIOS) return; pendiente = false; clearTimeout(tSubida); rpc("presentacion_guardar", { clave: CLAVE_FIJA, datos: CAMBIOS }, true).catch(() => {}); }
+function pintarEstado() {
+  const el = document.getElementById("c-estado"); if (!el) return;
+  const textos = { subiendo: "Guardando…", ok: "Guardado en la nube", offline: "Sin internet: queda en este equipo", error: "Sin conexión con la nube: queda en este equipo" };
+  el.dataset.e = nube.estado;
+  el.textContent = textos[nube.estado] || "Haz clic en un texto para cambiarlo";
+  const p = document.getElementById("p-guardado"); if (p) p.textContent = textos[nube.estado] || "";
+}
+
+/* Cambiar un texto */
+function registrar(sec, k, valor, orig) {
+  const igualOrig = sec === "t" ? normal(limpiarHTML(valor)) === normal(limpiarHTML(orig)) : normal(valor) === normal(orig);
+  CAMBIOS[sec][k] = { h: igualOrig ? null : valor, t: Date.now() };
+  guardarLocal(); programarSubida(); nube.estado = "subiendo"; pintarEstado();
+}
+function alEscribir(el) {
+  const k = el.dataset.ed;
+  registrar("t", k, esSvg(el) ? el.textContent : limpiarHTML(el.innerHTML), originales[k]);
+  el.classList.toggle("cambiado", typeof CAMBIOS.t[k].h === "string");
+  document.querySelectorAll('[data-ed="' + k + '"]').forEach((o) => { if (o !== el) { if (esSvg(o)) o.textContent = el.textContent; else o.innerHTML = el.innerHTML; } });
+  botonOriginal();
+}
+function botonOriginal() {
+  const b = document.querySelector('#controles [data-a="original"]'); if (!b) return;
+  const el = document.activeElement && document.activeElement.dataset ? document.activeElement : null;
+  b.disabled = !(el && el.dataset.ed && CAMBIOS.t[el.dataset.ed] && typeof CAMBIOS.t[el.dataset.ed].h === "string");
+}
+function volverAlOriginal() {
+  const el = document.activeElement; if (!el || !el.dataset || !el.dataset.ed) return;
+  const k = el.dataset.ed;
+  CAMBIOS.t[k] = { h: null, t: Date.now() }; guardarLocal(); programarSubida();
+  el.blur(); aplicarCambios(); botonOriginal();
+}
+function editar(on) {
+  if (SIN_CAMBIOS || PRESENTADOR || VISTA || PDF) return;
+  editando = on === undefined ? !editando : on;
+  document.body.classList.toggle("editando", editando);
+  document.querySelectorAll("[data-ed]").forEach((el) => {
+    if (esSvg(el)) return;
+    if (editando) { el.setAttribute("contenteditable", "true"); el.setAttribute("spellcheck", "true"); }
+    else { el.removeAttribute("contenteditable"); el.removeAttribute("spellcheck"); }
+  });
+  if (editando) { pararRelojes(); construir(lams[i], 99); sincronizar(true); }
+  else { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); cerrarVersiones(); cerrarEditorSvg(); }
+  pintarEstado(); botonOriginal(); escalar();
+}
+/* Los textos dentro de dibujos (SVG) se cambian en un cuadro flotante */
+let editorSvg = null;
+function abrirEditorSvg(el) {
+  cerrarEditorSvg();
+  const r = el.getBoundingClientRect();
+  const inp = document.createElement("input");
+  inp.id = "editor-svg"; inp.value = el.textContent;
+  inp.style.left = Math.max(8, r.left - 12) + "px"; inp.style.top = Math.max(8, r.top - 10) + "px"; inp.style.width = Math.max(220, r.width + 60) + "px";
+  inp.addEventListener("input", () => { el.textContent = inp.value; alEscribir(el); });
+  inp.addEventListener("keydown", (e) => { e.stopPropagation(); if (e.key === "Enter" || e.key === "Escape") cerrarEditorSvg(); });
+  inp.addEventListener("blur", () => setTimeout(cerrarEditorSvg, 0));
+  document.body.appendChild(inp); inp.focus(); inp.select(); editorSvg = inp;
+}
+function cerrarEditorSvg() { if (editorSvg) { const e = editorSvg; editorSvg = null; e.remove(); } }
+
+/* Versiones guardadas en el servidor, por si hay que volver atrás */
+function cerrarVersiones() { const v = document.getElementById("versiones"); if (v) v.hidden = true; }
+async function abrirVersiones() {
+  const v = document.getElementById("versiones");
+  if (!v.hidden) { cerrarVersiones(); return; }
+  v.hidden = false; v.innerHTML = "<h2>Versiones guardadas</h2><p>Cargando…</p>";
+  const cuantos = (d) => Object.values(d.t || {}).filter((x) => typeof x.h === "string").length + Object.values(d.n || {}).filter((x) => typeof x.h === "string").length;
+  const fmt = (s) => new Intl.DateTimeFormat("es-CL", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(s));
+  try {
+    const lista = (await rpc("presentacion_versiones", { clave: CLAVE_FIJA })) || [];
+    let html = "<h2>Versiones guardadas</h2><p>Cada vez que se guarda, la versión anterior queda aquí.</p><ol>";
+    lista.forEach((x) => { html += '<li><span>' + fmt(x.guardado) + " · " + x.cambios + " cambio" + (x.cambios === 1 ? "" : "s") + '</span><button data-v="' + x.id + '">Volver a esta</button></li>'; });
+    if (!lista.length) html += "<li><span>Todavía no hay versiones anteriores.</span></li>";
+    html += '</ol><button class="todo" data-v="0">Quitar todos los cambios (' + cuantos(CAMBIOS) + ")</button>";
+    v.innerHTML = html;
+  } catch (e) {
+    v.innerHTML = "<h2>Versiones guardadas</h2><p>No se pudo conectar con el servidor.</p>" + '<button class="todo" data-v="0">Quitar todos los cambios (' + cuantos(CAMBIOS) + ")</button>";
+  }
+}
+async function volverAVersion(id) {
+  let datos = { t: {}, n: {} };
+  if (id) { try { datos = validos(await rpc("presentacion_version", { clave: CLAVE_FIJA, id: +id })); } catch (e) { return; } }
+  const ahora = Date.now(), nuevo = { t: {}, n: {} };
+  for (const sec of ["t", "n"]) {
+    const llaves = new Set([...Object.keys(CAMBIOS[sec]), ...Object.keys(datos[sec])]);
+    llaves.forEach((k) => { const v = datos[sec][k]; nuevo[sec][k] = { h: v && typeof v.h === "string" ? v.h : null, t: ahora }; });
+  }
+  CAMBIOS = nuevo; guardarLocal(); aplicarCambios(); programarSubida(); cerrarVersiones();
+  if (PRESENTADOR && window.pintarNotas) window.pintarNotas();
+}
+
+/* Barra de controles: aparece al mover el mouse y se esconde sola */
+function accion(a) {
+  if (a === "ant") anterior();
+  else if (a === "sig") siguiente();
+  else if (a === "grilla") rejilla();
+  else if (a === "presentador") abrirPresentador();
+  else if (a === "completa") pantallaCompleta();
+  else if (a === "pdf") window.open(location.href.split("#")[0].split("?")[0] + "?pdf&imprimir" + (SIN_CAMBIOS ? "&original" : ""), "_blank");
+  else if (a === "editar" || a === "listo") editar();
+  else if (a === "original") volverAlOriginal();
+  else if (a === "versiones") abrirVersiones();
+}
+function pintarPosicion() {
+  const el = document.getElementById("c-pos"); if (!el) return;
+  el.textContent = enRespaldo() ? "R" + (i - principales.length + 1) + " / " + (lams.length - principales.length) : (i + 1) + " / " + principales.length;
+}
+
+let tCursor = null;
+function mostrarControles() {
+  document.body.classList.remove("oculto-cursor"); document.body.classList.add("ver-controles");
+  clearTimeout(tCursor);
+  tCursor = setTimeout(() => { document.body.classList.remove("ver-controles"); if (!editando) document.body.classList.add("oculto-cursor"); }, 2600);
+}
+addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) return; leerLocal(); aplicarCambios(); if (window.pintarNotas) window.pintarNotas(); });
+
 /* ------------------------------------------------------------------ Inicio */
 ponerIconos(document);
 document.querySelectorAll("svg.puntos[data-total]").forEach(hacerPuntos);
 armarHitos(); armarSegundos(); armarOrden(); armarCasa();
 cabeceras();
 medirTrazas(document);
+marcarEditables();
+if (!SIN_CAMBIOS) { leerLocal(); aplicarCambios(); }
+if ("serviceWorker" in navigator && location.protocol === "https:" && !PDF) addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
 
 if (PDF) {
   document.body.classList.add("pdf");
@@ -1363,6 +1700,7 @@ if (PDF) {
       for (let k = 1; k < n; k++) { const c = l.cloneNode(true); aplicar(c, k); ant.after(c); ant = c; }
     }
   }
+  if (Q.has("imprimir")) addEventListener("load", () => setTimeout(() => window.print(), 600));
 } else if (PRESENTADOR) {
   presentador();
 } else {
@@ -1377,25 +1715,42 @@ if (PDF) {
     let x0 = null;
     lienzo.addEventListener("click", (e) => {
       if (document.body.classList.contains("rejilla")) { const l = e.target.closest(".lam"); if (l) { rejilla(); ir(lams.indexOf(l), 0, "salto"); } return; }
+      if (editando) { const tx = e.target.closest && e.target.closest("text[data-ed]"); if (tx) abrirEditorSvg(tx); return; }
       if (e.clientX < innerWidth * 0.25) anterior(); else siguiente();
     });
-    addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    addEventListener("touchstart", (e) => { x0 = editando ? null : e.touches[0].clientX; mostrarControles(); }, { passive: true });
     addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) (dx < 0 ? siguiente : anterior)(); x0 = null; });
-    let tCursor = null;
-    addEventListener("mousemove", () => { document.body.classList.remove("oculto-cursor"); clearTimeout(tCursor); tCursor = setTimeout(() => document.body.classList.add("oculto-cursor"), 2000); });
+    addEventListener("mousemove", mostrarControles);
+    document.getElementById("controles").addEventListener("click", (e) => { const b = e.target.closest("button[data-a]"); if (b && !b.disabled) { e.stopPropagation(); accion(b.dataset.a); } });
+    document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"]')) e.preventDefault(); });
+    document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
+    document.addEventListener("input", (e) => { const el = e.target; if (editando && el && el.dataset && el.dataset.ed) alEscribir(el); });
+    document.addEventListener("keydown", (e) => {
+      const el = e.target; if (!editando || !escribiendo(el) || el.tagName === "INPUT") return;
+      if (e.key === "Enter") { e.preventDefault(); if (e.shiftKey) document.execCommand("insertLineBreak"); else el.blur(); }
+    });
+    document.addEventListener("paste", (e) => { const el = e.target.closest && e.target.closest("[contenteditable]"); if (!el) return; e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text/plain").replace(/\s+/g, " ")); });
+    document.addEventListener("focusin", botonOriginal); document.addEventListener("focusout", () => setTimeout(botonOriginal, 0));
+    addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sincronizar(true); else subirAlSalir(); });
+    addEventListener("pagehide", subirAlSalir);
+    setInterval(() => { if (!editando && document.visibilityState === "visible") sincronizar(true); }, 90000);
+    sincronizar(true);
   }
   escalar(); addEventListener("resize", escalar);
 }
 
 function presentador() {
   document.title = "Presentador · Relevo";
-  document.body.innerHTML = '<div id="pres"><div class="p-actual"><iframe id="f-actual"></iframe></div><div class="p-lado"><div class="p-sig"><p class="p-rot">Siguiente</p><iframe id="f-sig"></iframe></div><div class="p-reloj"><span id="p-tiempo">00:00</span><span id="p-pos"></span><button id="p-cero">Reiniciar</button></div></div><div class="p-notas"><p id="p-cab"></p><div id="p-texto"></div></div></div>';
+  document.body.innerHTML = '<div id="pres"><div class="p-actual"><iframe id="f-actual"></iframe></div><div class="p-lado"><div class="p-sig"><p class="p-rot">Siguiente</p><iframe id="f-sig"></iframe></div><div class="p-reloj"><span id="p-tiempo">00:00</span><span id="p-pos"></span><button id="p-cero">Reiniciar</button></div></div><div class="p-notas"><div class="p-fila"><p id="p-cab"></p><span id="p-guardado"></span><button id="p-editar">Editar guion</button></div><div id="p-texto"></div></div></div>';
   const st = document.createElement("style");
   st.textContent = 'body{background:#141312;color:#F3EFEA;overflow:auto;font-family:var(--f)} #pres{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto 1fr;gap:18px;padding:18px;height:100vh;box-sizing:border-box}' +
     '.p-actual iframe,.p-sig iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000;display:block}.p-lado{display:grid;gap:14px;align-content:start}.p-rot{font:600 13px var(--f);color:#A39D96;margin:0 0 6px;text-transform:uppercase;letter-spacing:.06em}' +
     '.p-reloj{display:flex;align-items:center;gap:18px;font:600 46px var(--f);font-variant-numeric:tabular-nums}.p-reloj #p-pos{font:500 18px var(--f);color:#A39D96}.p-reloj button{margin-left:auto;font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:8px 14px;cursor:pointer}' +
     '.p-notas{grid-column:1/-1;overflow:auto;background:#1E1C1A;border-radius:12px;padding:22px 28px}#p-cab{margin:0 0 10px;font:600 14px var(--f);color:#A39D96;text-transform:uppercase;letter-spacing:.06em}#p-texto{font:400 27px/1.5 var(--f);max-width:1100px}#p-texto mark{background:none;color:#FFD54A;font-weight:600}' +
-    '.alerta #p-tiempo{color:#F6A3CB}';
+    '.alerta #p-tiempo{color:#F6A3CB}' +
+    '.p-fila{display:flex;align-items:center;gap:14px;margin:0 0 10px}.p-fila #p-cab{margin:0}#p-guardado{margin-left:auto;font:500 13px var(--f);color:#A39D96}' +
+    '#p-editar{font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:8px 14px;cursor:pointer}#p-editar.activo{background:#F3EFEA;color:#141312}' +
+    '#p-texto[contenteditable]{outline:none;border-radius:8px;box-shadow:0 0 0 2px #3E8FBF;padding:10px 14px;margin:-10px -14px;background:#26231F;white-space:pre-wrap}';
   document.head.appendChild(st);
   const base = location.href.split("#")[0].split("?")[0] + "?vista";
   const baseSig = base + "&quieto";
@@ -1408,16 +1763,33 @@ function presentador() {
   function pintar() {
     mandar(fa, pos.i, pos.paso);
     const [a, b] = siguientePos(pos.i, pos.paso); mandar(fs, a, b);
-    const nota = NOTAS[ids[pos.i]];
-    const texto = Array.isArray(nota) ? (nota[pos.paso] || "") : (nota || "");
-    document.getElementById("p-texto").innerHTML = texto.replace(/\[Avanzo\]/g, "<mark>[avanzo]</mark>");
+    pintarNotas();
     document.getElementById("p-cab").textContent = (lams[pos.i].dataset.cab || "") + (lams[pos.i].dataset.tema ? " · " + lams[pos.i].dataset.tema : "");
     document.getElementById("p-pos").textContent = "Lámina " + (pos.i + 1) + " de " + principales.length + (pos.paso ? " · paso " + (pos.paso + 1) : "");
   }
+  let notaActual = null;
+  const caja = document.getElementById("p-texto"), botonEd = document.getElementById("p-editar");
+  function pintarNotas() {
+    const n = notaDe(ids[pos.i], pos.paso), otra = !notaActual || notaActual.llave !== n.llave;
+    notaActual = n;
+    if ((otra || document.activeElement !== caja) && caja.textContent !== n.texto) caja.textContent = n.texto;
+  }
+  window.pintarNotas = pintarNotas;
+  botonEd.onclick = () => {
+    const on = !caja.hasAttribute("contenteditable");
+    if (on) { caja.setAttribute("contenteditable", "plaintext-only"); if (caja.contentEditable !== "plaintext-only") caja.setAttribute("contenteditable", "true"); caja.focus(); sincronizar(true); }
+    else { caja.removeAttribute("contenteditable"); caja.blur(); }
+    botonEd.classList.toggle("activo", on); botonEd.textContent = on ? "Listo" : "Editar guion";
+  };
+  caja.addEventListener("input", () => { if (notaActual) registrar("n", notaActual.llave, caja.innerText.replace(/\n{3,}/g, "\n\n").trim(), notaActual.orig); });
+  caja.addEventListener("blur", () => { if (notaActual) caja.textContent = notaDe(ids[pos.i], pos.paso).texto; });
+  addEventListener("pagehide", subirAlSalir);
+  sincronizar(true);
   addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos") { pos = { i: m.i, paso: m.paso }; if (t0 === null && (pos.i > 0 || pos.paso > 0)) t0 = Date.now(); pintar(); } });
   if (principal) principal.postMessage({ tipo: "pide" }, "*");
   const [n, p] = desdeHash(); pos = { i: n, paso: p }; pintar();
   addEventListener("keydown", (e) => {
+    if (escribiendo(e.target)) { if (e.key === "Escape") e.target.blur(); return; }
     if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); principal && principal.postMessage({ tipo: "sig" }, "*"); }
     else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); principal && principal.postMessage({ tipo: "ant" }, "*"); }
   });

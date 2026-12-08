@@ -4,7 +4,7 @@
 
 La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_presentacion-oficial-examen/README.md), en dos formatos:
 
-- **Una página animada** ([`index.html`](53_presentacion-oficial-examen/index.html)) para proyectar desde Chrome, sin internet. Tiene 28 láminas, una vista del presentador con el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo de cada lámina entra solo; la tecla solo cambia de lámina.
+- **Una página animada** ([`index.html`](53_presentacion-oficial-examen/index.html)) para proyectar desde Chrome. Desde el 8 de diciembre está también en internet, en https://joan1542003-byte.github.io/proyecto-titulo/presentacion/, y sus textos y su guion se pueden cambiar desde la misma página, con los cambios guardados en la nube. Tiene 28 láminas, una vista del presentador con el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo de cada lámina entra solo; la tecla solo cambia de lámina.
 - **Un PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 34 páginas y unos 5,3 MB, bajo los 15 MB pedidos. Tiene una página por lámina y por estado, así que se lee completo sin las animaciones, y termina en “Gracias”.
 - **El respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 9 láminas que no se muestran, salvo que la comisión pregunte por ese tema. En la página animada se abren con la tecla R.
 
@@ -228,6 +228,7 @@ Muchas gracias. Quedo atento a sus preguntas.
 - **Los textos:** las láminas parten de la versión de trabajo, verificada contra la memoria v8 ([documento 48](48_presentacion-examen-2026-12.md)). El 26 de noviembre se corrigió el orden de Decidir: en la app y en la memoria, primero vienen las preguntas breves y al final la decisión.
 - **La página:** se recorrió en el navegador de la app. Se comprobaron las apariciones automáticas, la rueda de las definiciones, los cinco estados de la lámina 14, las ocho grabaciones y los saltos por número de lámina. Solo corren las grabaciones de lo que se ve, desde el comienzo, y la lista de Preparar sigue a la grabación. En “Gracias” la tecla no avanza; R abre el respaldo y Esc vuelve.
 - **La vista del presentador:** se probó con Chrome sin ventana, abriendo la página desde el disco. La tecla P la abre en la misma lámina. Los avances desde el presentador mueven la presentación, y al revés. La lámina siguiente se ve completa y quieta. El cronómetro parte con el primer avance.
+- **La edición (8 de diciembre):** una prueba automática en jsdom comprobó 24 casos: los 585 textos editables tienen llaves únicas, un cambio se guarda limpio y aparece en otro equipo, las flechas no cambian de lámina mientras se escribe, ?original no aplica cambios, el PDF y el guion del presentador toman los cambios, y un texto peligroso del servidor se limpia. Las funciones del servidor se probaron con una clave temporal, que después se borró: guardan, leen, llevan el historial, rechazan datos mal formados y una clave falsa, y la tabla no se puede leer directo.
 - **Los PDF:** 34 páginas de la presentación y 9 del respaldo, de 1920 × 1080, revisadas una por una, sin textos que choquen.
 
 ## Pendiente
@@ -237,6 +238,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — En internet y editable
+
+- **Qué cambió:** la presentación se publica en GitHub Pages, con una barra de controles y un modo para cambiar textos y guion que guarda en la nube. La lámina 7 ordena sus rótulos. Se suma cómo se comprobó la edición.
+- **Cómo estaba antes:** solo se abría desde el disco y los textos se cambiaban en el código.
+- **Por qué:** el autor pidió perfeccionarla, tenerla en la nube para el día del examen y poder cambiar textos con los cambios guardados para todos los equipos.
 
 ### 2026-12-02 — Resultado del objetivo 4
 

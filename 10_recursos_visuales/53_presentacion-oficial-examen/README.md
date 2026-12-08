@@ -2,6 +2,7 @@
 
 La presentación del examen de título, en dos formatos:
 
+- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Es la misma página de esta carpeta, publicada en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). Se abre en cualquier computador con Chrome y, después de abrirla una vez, funciona aunque se corte internet.
 - **[`index.html`](index.html):** la versión animada, para proyectar. Tiene 28 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad.
 - **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 34 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa menos de 15 MB.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
@@ -10,7 +11,7 @@ La estructura, el guion completo y lo que se hizo con el feedback del Pase está
 
 ## Cómo presentar
 
-1. Abrir `index.html` con doble clic en Chrome. Funciona sin internet: las letras, las imágenes y las grabaciones están en esta carpeta.
+1. Abrir la dirección de internet en Chrome, o `index.html` con doble clic. Las dos muestran los mismos textos, con los cambios guardados. Desde el disco funciona sin internet: las letras, las imágenes y las grabaciones están en esta carpeta.
 2. Pulsar **F** para la pantalla completa.
 3. Pulsar **P** para abrir la vista del presentador en otra ventana. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance. A los 14 minutos el cronómetro se pone rosado.
 4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas.
@@ -28,10 +29,37 @@ La estructura, el guion completo y lo que se hizo con el feedback del Pase está
 | R | Abre el respaldo; otra vez R, o Esc, vuelve |
 | G | Todas las láminas en una grilla; un clic abre una |
 | B | Pantalla negra; se vuelve con B |
+| E | Cambiar los textos; otra vez E, o Esc, termina |
 | H | Muestra la ayuda de teclas |
 | Inicio y Fin | Primera lámina y “Gracias” |
 
+Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF y Editar. Se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
+
 Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `index.html#14` o `index.html#14.2` para el tercer momento de la lámina 14.
+
+## Cambiar textos
+
+Los textos de las láminas y el guion se pueden cambiar desde la misma página, sin tocar el código. Los cambios se guardan en la nube y aparecen en cualquier computador o teléfono que abra la presentación, también en el que se use el día del examen.
+
+1. Pulsar **E**, o el botón **Editar** de la barra. Cada texto que se puede cambiar se marca en celeste al pasar el mouse, y la lámina se muestra completa.
+2. Hacer clic en un texto y escribir. **Enter** termina; **Mayúscula + Enter** hace un salto de línea. Los textos dentro de un dibujo, como los de la línea de la lámina 4, se cambian en un cuadro que aparece encima.
+3. La barra dice si el cambio quedó guardado en la nube o solo en este equipo, cuando no hay internet. Lo que quedó en el equipo se sube solo al volver la conexión.
+4. **Original** deja el texto elegido como estaba. **Versiones** muestra las últimas 30 versiones guardadas, para volver a una, y permite quitar todos los cambios.
+5. **Listo**, **E** o **Esc** terminan. Los textos cambiados quedan con un borde rosado mientras se edita.
+
+El guion se cambia en la vista del presentador (P), con el botón **Editar guion**.
+
+Cómo funciona:
+
+- Se guarda solo lo que cambió. El texto original sigue en `index.html`, y la dirección `index.html?original` muestra la presentación sin ningún cambio.
+- Cada cambio queda en el navegador (`localStorage`, clave `relevo-presentacion-cambios`) y en el servidor de Supabase de Repaso Relevo (`repaso-relevo`), con la misma clave fija de esa página. Si dos equipos cambian el mismo texto, queda el cambio más reciente.
+- Las funciones del servidor están en [`servidor-supabase.sql`](servidor-supabase.sql). Cada vez que se guarda, la versión anterior pasa a un historial con las últimas 200.
+- Solo se aceptan negritas, cursivas y saltos de línea. Lo demás que se pegue se guarda como texto simple.
+- El PDF de la barra se arma con los cambios. Los PDF de esta carpeta se hicieron sin cambios. Para que un cambio quede para siempre en el archivo, se puede pedir a Claude que lo pase a `index.html`.
+
+## Sin internet
+
+[`sw.js`](sw.js) guarda en el navegador la página, las letras, las imágenes y las grabaciones la primera vez que se abre la dirección de internet. Si después falla la conexión, la presentación se abre igual en ese navegador. Conviene abrirla una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `index.html` desde el disco y el PDF.
 
 ## Las grabaciones de la app
 
@@ -75,11 +103,19 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 ## Contenido de la carpeta
 
 - `index.html`: las láminas, los estilos, el guion (`NOTAS`) y el código, en un solo archivo.
+- `sw.js`: guarda la presentación en el navegador para abrirla sin internet. Solo funciona en la dirección de internet.
+- `servidor-supabase.sql`: las tablas y funciones del servidor que guardan los cambios de texto. No se publica en el sitio.
 - `imagenes/`: fotos del Tag, modelos de Relevo Home y Go, planos, el logo, el logo de la Escuela, la pantalla “Todo listo”, el primer cuadro de cada grabación y la captura que la reemplaza en el PDF.
 - `videos/`: las ocho grabaciones de la app.
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — En internet, con textos que se pueden cambiar
+
+- **Qué cambió:** la presentación se publica en GitHub Pages, en `presentacion/`, y funciona sin internet después de abrirla una vez. Con E o el botón Editar se cambian los textos de las láminas, y en la vista del presentador, el guion. Los cambios se guardan en la nube y tienen historial. Al mover el mouse aparece una barra de controles. En la lámina 7, “Motivación más débil” y “Motivación más fuerte” pasan debajo de cada opción, porque la segunda chocaba con “Aceptar, ajustar o rechazar”. El PDF de la presentación se rehízo.
+- **Cómo estaba antes:** solo se abría con doble clic desde el disco, los textos se cambiaban en el código y los controles eran solo de teclado. En la lámina 7 los dos rótulos flotaban a la derecha.
+- **Por qué:** el autor pidió perfeccionar la presentación, poder abrirla en la nube el día del examen y cambiar textos si lo desea, con los cambios guardados para todos los equipos. Preguntó por Vercel o Netlify: se usó GitHub Pages del mismo repositorio, porque ya publica Repaso Relevo como joan y no hace falta crear otra cuenta.
 
 ### 2026-12-02 — Resultado del objetivo 4
 
