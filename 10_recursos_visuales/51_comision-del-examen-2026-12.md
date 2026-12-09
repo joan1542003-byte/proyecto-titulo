@@ -30,13 +30,13 @@ Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.m
 
 | Integrante | De dónde viene | Qué mirará (especulación) | Láminas que más le hablan |
 | --- | --- | --- | --- |
-| Aarón Montoya-Moraga | Diseño UDP: coordina la mención Interacción Digital y dirige el Laboratorio de Interacción Digital. Ingeniería eléctrica, ITP de NYU y MIT Media Lab. Electrónica, sonido y código abierto. | El objeto como máquina sonora, la conexión por Bluetooth y sus fallas, el modelo 3D, la licencia del código y el rol del diseño frente a la IA. Qué cambió desde el Seminario. | 14, 15, 17 y 18. Respaldo R1, R4, R6 y R9. |
+| Aarón Montoya-Moraga | Diseño UDP: coordina la mención Interacción Digital y los cursos de profundización, y dirige el Laboratorio de Interacción Digital. Ingeniería eléctrica, ITP de NYU y MIT Media Lab. Su línea oficial incluye el diseño computacional paramétrico de fuente abierta. Electrónica, sonido y código abierto. | El objeto como máquina sonora, la conexión por Bluetooth y sus fallas, el modelo 3D, la licencia del código y el rol del diseño frente a la IA. Qué cambió desde el Seminario. | 14, 15, 17 y 18. Respaldo R1, R4, R6 y R9. |
 | Jacob Bustamante Salazar | Cuerpo académico de Diseño UDP. Docente de Diseño en la Universidad de Chile desde 2003: métodos cuantitativos, semiótica de la imagen, visualización de información, IA con mirada crítica, Seminario y Proyecto de título. | Qué se puede afirmar con tres personas, cómo se midió el recuerdo oportuno, los gráficos, el pitido y la identidad como signos, el paso de los hallazgos a los criterios y el cuidado de los datos. | 9, 12, 13, 19 a 21 y 22 a 26. Respaldo R2 y R3. |
-| Luca Dalbosco | Diseño de producto y diseño computacional en Santiago. Ingeniería en Diseño en la UAI. Diseño de producto del reloj El Número Uno, premiado en 2025. No se encontró un vínculo público con la UDP. | La carcasa como pieza de producto: calce, botón, pila, sonido y fabricación. El modelo paramétrico. Qué aporta el objeto frente al teléfono. El paso de prototipo a producto. | 15, 17, 18 y 27. Respaldo R6. |
+| Luca Dalbosco | Diseño de producto y diseño computacional en Santiago. Ingeniería en Diseño en la UAI. Diseño de producto del reloj El Número Uno, premiado en 2025. No tiene ficha en los sitios oficiales de la UDP. | La carcasa como pieza de producto: calce, botón, pila, sonido y fabricación. El modelo paramétrico. Qué aporta el objeto frente al teléfono. El paso de prototipo a producto. | 15, 17, 18 y 27. Respaldo R6. |
 
 ## Aarón Montoya-Moraga
 
-**Forma de trato.** En su presentación docente del Processing Community Day 2026 indica el pronombre elle, y en sus cursos firma como profesore ([GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma)). Este documento usa una redacción neutra.
+**Forma de trato.** En su presentación docente del Processing Community Day 2026 indica el pronombre elle, y en sus cursos firma como profesore ([GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma)). Sus fichas oficiales en Diseño UDP y en la Facultad también usan formas neutras: ingeniere, becarie y coordinadore. Este documento usa una redacción neutra.
 
 ### Perfil público
 
@@ -44,6 +44,10 @@ Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.m
 
 - Es docente de la Escuela de Diseño desde 2023, en la categoría de asistente ([sitio propio](https://montoyamoraga.io/); [ANID](https://investigadores.anid.cl/es/public_search/researcher?id=45418)). Confianza alta.
 - Según la página del equipo docente de Diseño UDP, coordina la mención Interacción Digital ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/)). Confianza alta.
+- Tiene ficha en los tres sitios oficiales de la UDP, revisados el 9 de diciembre de 2026. La de Diseño UDP centra su investigación en el diseño de software y hardware de fuente abierta, con aplicaciones en inteligencia artificial, microcontroladores y aplicaciones web. Dice también que dirige el estudio de arte Piruetas, donde fabrica interfaces para música y artes ([ficha de Diseño UDP](https://diseno.udp.cl/persona/aaron-montoya-moraga/)). Confianza alta.
+- La ficha de la Facultad de Arquitectura, Arte y Diseño (FAAD) dice que es docente y que coordina los cursos de profundización y especialización de la Escuela de Diseño. Declara tres líneas de investigación: interfaces humano-computador, diseño computacional paramétrico de fuente abierta y diseño de instrumentos musicales electrónicos. En el sitio de la Facultad es la única persona de la línea de diseño paramétrico ([ficha de la FAAD](https://faad.udp.cl/persona/aaron-montoya-moraga/); [línea](https://faad.udp.cl/linea/diseno-computacional-parametrico-de-fuente-abierta/)). Confianza alta.
+- La misma ficha suma la traducción de *Introducción a p5.js* (2018), una exhibición en el W3C (2020), charlas en el Museo de Bellas Artes (2023) y becas de Conicyt (2015) y de la Processing Foundation (2018). Registra proyectos con Bernardita Croxatto Díaz: *¿Qué es lo regenerativo?* (2024, con los fondos Facultades y Vértice de la UDP, y una residencia del Programa de Pensamiento Transdisciplinar), la co-curatoría y edición del Programa Transdisciplinar UDP (2023, Escuela de Arte) y *50 AÑOS-LUZ*, en la Bienal de Artes Mediales (2023). Confianza alta.
+- En el directorio general de la UDP figura en el cuerpo académico de la Escuela de Diseño, con una ficha fechada el 27 de abril de 2023 ([Cuerpo académico UDP](https://www.udp.cl/academico/aaron-montoya-moraga/)). Confianza alta.
 - El directorio de ANID registra una jornada en la Facultad de Arquitectura, Arte y Diseño y la coordinación de la Línea Tecnología y Nuevos Medios ([ANID](https://investigadores.anid.cl/es/public_search/researcher?id=45418)). Confianza alta. El perfil no tiene fecha de actualización.
 - Dirige el Laboratorio de Interacción Digital (LID) de Diseño UDP, dedicado a la investigación en pregrado y a talleres y cursos de interacción digital ([GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma); [repositorio del LID](https://github.com/disenoUDP/lid)). Administra además la página de GitHub de la Escuela ([disenoUDP.github.io](https://github.com/disenoUDP/disenoUDP.github.io)). Confianza alta.
 - Cursos documentados en el [GitHub de la Escuela](https://github.com/disenoUDP) (confianza alta):
@@ -84,6 +88,8 @@ Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.m
 - Dio charlas de artista en NYU y en Pioneer Works ([MIT](https://www.media.mit.edu/people/velouria/overview/)).
 - Dictó un taller de introducción a la inteligencia artificial en el Mes del Diseño 2023 y expuso obras hechas con IA en Diseño Abierto UDP 2023 ([taller](https://github.com/disenoUDP/2023-taller-mes-diseno-intro-ia); [muestra](https://github.com/disenoUDP/diseno-abierto-inteligencia-artificial-2023)).
 - El 26 de junio de 2026 dictó en CRTIC una clínica sobre el efecto chroma con p5.js y ml5.js, dentro del Processing Community Day Chile 2026. El evento lo organizaron el Laboratorio de Interacción Digital y CRTIC ([GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma); [foro de Processing](https://discourse.processing.org/t/pcd-santiago-2026/48239)).
+- Según la Facultad, el PCD Chile 2026 se hizo el 26 y 27 de junio en la sede de Salvador Sanfuentes, en el marco de un convenio entre la FAAD y CRTIC. La Escuela fue sede y coorganizadora ([FAAD, 24 de julio de 2026](https://faad.udp.cl/escuela-de-diseno-udp-firma-convenio-con-centro-de-innovacion-tecnologica-en-industrias-creativas-crtic-y-es-sede-de-processing-community-day-chile-2026/)).
+- En abril de 2026, con Matías Serrano, lideró el desarrollo de máquinas percutoras para *Splitting/Absence*, una ópera experimental del compositor Sokio en el Centro Cultural GAM, inspirada en Gordon Matta-Clark. Según la Facultad, las máquinas tradujeron a sonido la fisicalidad del corte ([FAAD, 2 de abril de 2026](https://faad.udp.cl/diseno-udp-participo-en-innovadora-opera-experimental-splitting-absence-en-el-gam/)).
 
 **Novedades del segundo semestre de 2026** (confianza alta, salvo donde se indica)
 
@@ -117,9 +123,9 @@ Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y 
 
 ### Qué mirará (especulación)
 
-- **El objeto como máquina sonora.** Sus talleres llevan un circuito desde la protoboard hasta una PCB con lista de materiales, carcasa y montaje. Su investigación reciente trata el sonido de piezas impresas en 3D. Es probable que mire el Tag por dentro, el pitido, la carcasa de Relevo y cuánto sonido sale por su junta.
+- **El objeto como máquina sonora.** Sus talleres llevan un circuito desde la protoboard hasta una PCB con lista de materiales, carcasa y montaje. Su investigación reciente trata el sonido de piezas impresas en 3D, y en 2026 hizo máquinas percutoras para una ópera. Es probable que mire el Tag por dentro, el pitido, la carcasa de Relevo y cuánto sonido sale por su junta.
 - **La comunicación entre el teléfono y el objeto.** Enseña interacciones inalámbricas. Puede preguntar por la orden al Tag, la conexión, la pila y qué pasa cuando algo falla.
-- **El modelo como código.** La carcasa de *sinte-555* se modela en OpenSCAD para parametrizarla. Puede valorar que el modelo de Relevo también sea paramétrico y preguntar cómo se adapta a otra placa.
+- **El modelo como código.** Su ficha de la Facultad declara la línea de diseño computacional paramétrico de fuente abierta, y la carcasa de *sinte-555* se modela en OpenSCAD para parametrizarla. El modelo de Relevo es un programa en Python con bibliotecas de código abierto. Es probable que pregunte cómo se adapta a otra placa, con qué herramientas se hizo y si se puede reutilizar (lu3 y a1).
 - **Lo abierto y lo documentado.** Publica sus cursos y libros con licencia abierta. Puede preguntar si el código y el modelo de Relevo se pueden reutilizar, y con qué licencia.
 - **El rol del diseñador frente a la IA.** Lo preguntó en el Seminario. Puede pedir que el autor explique el sistema con sus palabras.
 - **El producto y su costo.** Lo pidió en el Seminario: precio, instalación y costos.
@@ -132,6 +138,7 @@ Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y 
 **En la UDP**
 
 - Integra el cuerpo académico de la Escuela de Diseño ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/)). Su ficha nombra estos temas: metodología proyectual, diseño estratégico, experiencia de usuario, inteligencia artificial aplicada al diseño, visualización de información e interacción humano-computador. Dice además que presentó trabajos sobre visualización de datos, inteligencia artificial, educación proyectual, interdisciplina y aprendizaje situado en encuentros académicos de Santiago, entre 2019 y 2026 ([ficha UDP](https://diseno.udp.cl/persona/jacob-bustamante-salazar/)). Confianza alta. La ficha no dice cursos ni desde cuándo.
+- No tiene ficha en el sitio de la Facultad ni en el directorio general de la UDP, revisados el 9 de diciembre de 2026 ([personas de la FAAD](https://faad.udp.cl/wp-sitemap-posts-persona-1.xml); [Cuerpo académico UDP](https://www.udp.cl/docentes/cuerpo-academico-udp/)). Confianza alta, como ausencia.
 
 **En la Universidad de Chile** (confianza alta)
 
@@ -161,19 +168,20 @@ Se descartaron homónimos sin vínculo con el diseño.
 
 ## Luca Dalbosco
 
-**Identidad.** Casi seguro es la persona de Santiago que trabaja en diseño de producto y diseño computacional, con formación en Ingeniería en Diseño en la Universidad Adolfo Ibáñez (UAI). Coinciden el nombre, la ciudad y la disciplina, pero ninguna fuente pública muestra un vínculo con la UDP. Por eso sus datos llegan como máximo a confianza media. Otra persona con el mismo nombre se formó en Venecia y trabaja en escenografía.
+**Identidad.** Casi seguro es la persona de Santiago que trabaja en diseño de producto y diseño computacional, con formación en Ingeniería en Diseño en la Universidad Adolfo Ibáñez (UAI). Coinciden el nombre, la ciudad y la disciplina, pero no aparece en ningún sitio oficial de la UDP. Su vínculo con la UDP es la comisión, que informó el autor el 9 de diciembre. Por eso sus datos llegan como máximo a confianza media. Otra persona con el mismo nombre se formó en Venecia y trabaja en escenografía.
 
 ### Perfil público
 
 **Vínculo con la UDP**
 
-- No figura en la página del equipo docente de Diseño UDP ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/)). No se sabe cuándo se actualizó esa página. Confianza alta, como ausencia.
+- No tiene ficha en ninguno de los tres sitios oficiales de la UDP, revisados completos el 9 de diciembre de 2026. No está entre las 71 fichas de personas de Diseño UDP, ni en el equipo docente, ni en ninguna de las 305 páginas del sitio. Tampoco está entre las fichas de personas de la Facultad, y el directorio general de la UDP no devuelve ni su apellido ni su nombre ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/); [Cuerpo académico UDP](https://www.udp.cl/docentes/cuerpo-academico-udp/)). Confianza alta, como ausencia. *Especulación:* si se sumó a la UDP en 2026, puede que su ficha aún no exista.
 - Los buscadores de los sitios de Diseño UDP, FAAD y UDP no devuelven su apellido. Tampoco aparece en los 47 repositorios públicos de la Escuela en GitHub. Confianza alta, como ausencia.
 - No se encontró docencia ni charlas a su nombre.
 
 **Formación**
 
 - En 2022 estudiaba Ingeniería en Diseño en la UAI, sede Peñalolén ([Madera21](https://www.madera21.cl/project-view/tree_cycle/)). Confianza media.
+- En el segundo semestre de 2022, como estudiante de Ingeniería en Diseño, participó en el Taller de Diseño de Espacios de la UAI, que hizo un prototipo de fachada para sedes comunitarias de TECHO-Chile. La solución elegida fue un sistema de paneles pivotantes, de bajo costo y pensado para que lo armen voluntarios sin experiencia en construcción ([UAI, 16 de enero de 2023](https://www.uai.cl/noticias/designlab/estudiantes-del-design-lab-desarrollan-prototipo-de-fachada-para-sedes-comunitarias-de-techo)). La nota es oficial y de confianza alta; que sea la misma persona de la comisión sigue en confianza media.
 - Según extractos de LinkedIn, se tituló de Ingeniería en Diseño en la UAI y cursó un magíster en la misma universidad, con investigación en mecanismos flexibles (*compliant mechanisms*) y robótica de enjambre. No se confirmó el nombre del programa ni el año. Confianza baja.
 
 **Práctica profesional**
@@ -189,6 +197,7 @@ Se descartaron homónimos sin vínculo con el diseño.
 
 - En una nota de 2023 recomienda a quienes concursan investigar antes del proyecto y conversar con especialistas. Dice que el diseño puede entrar en áreas ajenas si se apoya en la base empírica de quienes las dominan ([Madera21, 2023](https://www.madera21.cl/50833-2/)).
 - En la misma nota pide no subestimar el tiempo, porque los imprevistos siempre llegan.
+- En la nota de la UAI de 2023 cuenta que el taller les mostró los desafíos de fabricar algo real ([UAI](https://www.uai.cl/noticias/designlab/estudiantes-del-design-lab-desarrollan-prototipo-de-fachada-para-sedes-comunitarias-de-techo)). Es coherente con lo que probablemente pregunte de un Relevo que aún no se imprime (lu1).
 - Parte del material. La madera responde distinto según la dirección de la fibra, y Tree_Cycle usa la dirección de las bifurcaciones para repartir las fuerzas sin resinas ([Madera21, 2022](https://www.madera21.cl/proyecto-que-fabrica-bicicletas-a-partir-de-nudos-de-madera-de-nogal-obtuvo-el-primer-lugar-del-xi-concurso-de-diseno/)).
 
 **Homónimos descartados**
@@ -295,7 +304,7 @@ Ya estaban:
 - Dónde: Anexo H (H.8) y el documento del modelo. Respaldo R6.
 
 **lu3. ¿El modelo es paramétrico? ¿Qué pasa si la placa mide otra cosa?** (también Aarón)
-- R: Sí. Un programa en Python lee las medidas de un archivo y genera todas las piezas.
+- R: Sí. Un programa en Python lee las medidas de un archivo y genera todas las piezas, con bibliotecas de código abierto: manifold3d, trimesh y numpy.
 - D: Si cambia la placa, se cambia la medida y se vuelve a generar. Relevo Go mediría 36 × 46,5 mm con una placa de 24 mm y 44 × 54,5 mm con una de 32. Otro programa comprueba que las piezas sean sólidos cerrados, que no choquen en tres posiciones y que la tapa entre girando.
 - L: Las medidas de la placa son supuestas, porque no la medí. El modelo se hizo con Claude a partir de mis bocetos (Anexo E).
 - Dónde: Anexo H (H.8), Anexo E y el documento del modelo. Lámina 17.
@@ -470,6 +479,11 @@ Sus observaciones siguen siendo útiles. Aarón Montoya-Moraga estuvo en esa com
 - NYU Tisch, directorio de ITP: https://tisch.nyu.edu/about/directory/itp/1625063903
 - Hipermédula, entrevista de 2018: https://hipermedula.org/2018/11/aaron-montoya-moraga-la-programacion-como-herramienta-social/
 - Diseño UDP, equipo docente: https://diseno.udp.cl/docentes/equipo-docente/
+- Ficha en Diseño UDP: https://diseno.udp.cl/persona/aaron-montoya-moraga/
+- Ficha en la FAAD: https://faad.udp.cl/persona/aaron-montoya-moraga/ · línea de diseño computacional paramétrico de fuente abierta: https://faad.udp.cl/linea/diseno-computacional-parametrico-de-fuente-abierta/
+- Cuerpo académico UDP: https://www.udp.cl/academico/aaron-montoya-moraga/
+- FAAD, ópera *Splitting/Absence* (2 de abril de 2026): https://faad.udp.cl/diseno-udp-participo-en-innovadora-opera-experimental-splitting-absence-en-el-gam/
+- FAAD, convenio con CRTIC y PCD Chile 2026 (24 de julio de 2026): https://faad.udp.cl/escuela-de-diseno-udp-firma-convenio-con-centro-de-innovacion-tecnologica-en-industrias-creativas-crtic-y-es-sede-de-processing-community-day-chile-2026/
 - GitHub de la Escuela de Diseño UDP: https://github.com/disenoUDP
 - Clínica del PCD 2026 en CRTIC, con su presentación docente: https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma
 - Cursos: https://github.com/disenoUDP/dis8644-2026-1 · https://github.com/disenoUDP/dis8645-2026-2 · https://github.com/disenoUDP/dis9079-2026-1 · https://github.com/disenoUDP/dis09214-2026-1-seccion-4 · https://github.com/disenoUDP/dis9034-2024-1 · https://github.com/disenoUDP/dis9005-2023-1 · https://github.com/disenoUDP/fad9100-2024-1 · https://github.com/disenoUDP/dis8637-2023-2 · https://github.com/disenoUDP/dis8637-2024-2
@@ -485,6 +499,7 @@ Sus observaciones siguen siendo útiles. Aarón Montoya-Moraga estuvo en esa com
 **Jacob Bustamante Salazar** (consultadas el 9 de diciembre de 2026)
 
 - Ficha en Diseño UDP: https://diseno.udp.cl/persona/jacob-bustamante-salazar/
+- Sin ficha en la FAAD ni en el Cuerpo académico UDP: https://faad.udp.cl/wp-sitemap-posts-persona-1.xml · https://www.udp.cl/docentes/cuerpo-academico-udp/
 - ORCID: https://orcid.org/0000-0002-0187-8152
 - U-Campus, catálogo de cursos de Diseño de la FAU: https://ucampus.uchile.cl/m/fau_catalogo/?semestre=20262&depto=12010003
 - Programa del electivo de IA aplicada: https://ucampus.uchile.cl/m/fau_catalogo/programa?bajar=1&id=232233
@@ -501,11 +516,13 @@ Sus observaciones siguen siendo útiles. Aarón Montoya-Moraga estuvo en esa com
 - Wikipedia, El Número Uno: https://es.wikipedia.org/wiki/El_N%C3%BAmero_uno_(reloj)
 - LinkedIn, solo el extracto del buscador (la página no abrió): https://cl.linkedin.com/in/luca-dalbosco-c/en
 - UAI, Ingeniería en Diseño: https://www.uai.cl/designlab/carreras/ingenieria-en-diseno
+- UAI, prototipo de fachada para TECHO (16 de enero de 2023): https://www.uai.cl/noticias/designlab/estudiantes-del-design-lab-desarrollan-prototipo-de-fachada-para-sedes-comunitarias-de-techo
 
 Consultadas y descartadas
 
 - Homónimo de escenografía, copia archivada del Opera Festival of Chicago: https://web.archive.org/web/20260214221330/https://operafestivalchicago.org/team/luca-dalbosco/
 - Buscadores de Diseño UDP, FAAD y UDP, sin resultados para Dalbosco: https://diseno.udp.cl/?s=Dalbosco · https://faad.udp.cl/?s=Dalbosco · https://www.udp.cl/?s=Dalbosco
+- Fichas de personas de Diseño UDP y de la FAAD, y Cuerpo académico UDP, sin Dalbosco: https://diseno.udp.cl/wp-sitemap-posts-persona-1.xml · https://faad.udp.cl/wp-sitemap-posts-persona-1.xml · https://www.udp.cl/docentes/cuerpo-academico-udp/
 - Chile Diseño 2026 y jurados, sin menciones: https://www.chilediseno.org/ganadores-pchd2026 · https://www.chilediseno.org/pchd2026-jurado
 
 **Sofía Suazo** (consultadas el 25 de noviembre de 2026, ver la versión de esa fecha)
@@ -525,6 +542,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Fichas oficiales de la UDP
+
+- **Qué cambió:** se revisaron completos los tres sitios oficiales de la UDP: Diseño UDP (sus 305 páginas y sus fichas de personas), el sitio de la Facultad y el directorio general de la UDP. Aarón Montoya-Moraga tiene ficha en los tres. Se suman su línea oficial de diseño computacional paramétrico de fuente abierta, la coordinación de los cursos de profundización, sus proyectos de la Facultad, la ópera *Splitting/Absence* (2026) y el convenio con CRTIC. Jacob Bustamante tiene ficha solo en Diseño UDP, que ya estaba. Luca Dalbosco no tiene ficha en ninguno. Se suma una nota oficial de la UAI de 2023 sobre su taller de fachada para TECHO. La respuesta lu3 nombra las bibliotecas de código abierto del modelo.
+- **Cómo estaba antes:** de los sitios oficiales se usaban la página del equipo docente de Diseño UDP, la ficha de Jacob Bustamante y los buscadores de cada sitio, que no indexan las fichas de personas.
+- **Por qué:** el autor preguntó si se habían revisado los perfiles de la comisión en los sitios oficiales de la universidad. No se había hecho por completo.
 
 ### 2026-12-09 — La comisión nueva
 
