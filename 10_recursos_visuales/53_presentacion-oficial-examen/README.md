@@ -28,7 +28,7 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 ## Cómo presentar
 
 1. En el computador, abrir la dirección de internet en Chrome y tocar **Presentación**. También sirve abrir `laminas.html` con doble clic desde el disco: las letras, las imágenes y las grabaciones están en esta carpeta.
-2. Pulsar **P** para abrir la vista del presentador en otra ventana y llevarla a la pantalla del computador. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance y vuelve a cero en la portada. A los 14 minutos el cronómetro se pone rosado.
+2. Pulsar **P** para abrir la vista del presentador en otra ventana y llevarla a la pantalla del computador. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance y vuelve a cero si la portada queda a la vista 20 segundos. A los 14 minutos el cronómetro se pone rosado.
 3. Llevar la presentación al proyector y pulsar **F** para la pantalla completa.
 4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas o desde el celular.
 
@@ -42,17 +42,17 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 | --- | --- |
 | → o espacio | Lámina siguiente |
 | ← | Lámina anterior |
-| F | Pantalla completa |
+| F | Pantalla completa; otra vez F sale |
 | P | Vista del presentador |
 | R | Abre el respaldo; otra vez R, o Esc, vuelve |
 | G | Todas las láminas en una grilla; un clic abre una, y una flecha o Esc la cierra sin cambiar de lámina |
 | B o punto | Pantalla negra; B, o cualquier flecha, la devuelve sin avanzar |
 | F5 | Pantalla completa (es lo que manda el botón de inicio de un control de diapositivas); no recarga |
-| E | Cambiar los textos; otra vez E, o Esc, termina |
+| E | Cambiar los textos; otra vez E, Esc o AvPág termina. No funciona en pantalla completa, con el presentador abierto ni con el celular conectado |
 | H | Muestra la ayuda de teclas |
 | Inicio y Fin | Primera y última lámina a la vista (“Gracias”, si no está oculta) |
 
-En la ventana del presentador funcionan las flechas, B, R, Esc, Inicio y Fin, y mueven la presentación, aunque se haya hecho clic en sus vistas. Mientras la presentación está abierta, la pantalla del computador no se apaga, tampoco durante las preguntas.
+En pantalla completa, Esc vuelve del respaldo o cierra la grilla sin salir de la pantalla completa; para salir, F o mantener Esc apretado. Deslizar dos dedos en el trackpad no cambia de página. En la ventana del presentador funcionan las flechas, B, R, Esc, Inicio y Fin, y mueven la presentación, aunque se haya hecho clic en sus vistas. Mientras la presentación está abierta, la pantalla del computador no se apaga, tampoco durante las preguntas.
 
 Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, también después de un clic en sus botones, así que no se ve mientras se presenta con el teclado o un control remoto.
 
@@ -67,14 +67,14 @@ El celular sirve de control remoto, por internet. No hace falta que esté en la 
 3. En el celular se ve la lámina que está en pantalla, el número de lámina, cuál sigue, el guion y un cronómetro. **Siguiente** avanza y la flecha vuelve. También se puede deslizar el dedo sobre la lámina.
 4. **Láminas** abre la lista para saltar a cualquiera, también a las del respaldo. **Negro** deja la pantalla en negro; con la pantalla en negro, Siguiente o la flecha solo la devuelven, sin avanzar. **Respaldo** abre el respaldo y, adentro, **Volver** regresa a donde se estaba.
 
-El cronómetro parte con el primer avance, se pone rosado a los 14 minutos y vuelve a cero cuando la presentación está en la portada, así no arrastra el tiempo de un ensayo. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del celular no se apaga.
+El cronómetro parte con el primer avance, se pone rosado a los 14 minutos y vuelve a cero al abrir el control con la presentación en la portada, o si la portada queda a la vista 20 segundos, así no arrastra el tiempo de un ensayo. Un paso atrás sin querer hasta la portada no lo borra. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del celular no se apaga.
 
 Cómo funciona:
 
 - El computador y el celular se hablan por Realtime de Supabase, en el mismo proyecto de los cambios de texto (`repaso-relevo`), siempre en el mismo canal (`relevo-presentacion-control`). No se guarda nada en el servidor.
 - Cada orden del celular dice desde qué lámina se mandó. Si la presentación ya estaba en otra, no se mueve. Así, un toque atrasado no salta dos láminas.
-- Si hay dos presentaciones abiertas, el celular y el inicio lo avisan, para cerrar una. Recargar la página no cuenta como otra.
-- Si la presentación no responde en tres segundos y medio, el celular lo avisa y abre una conexión nueva, así el toque siguiente llega. Si se corta internet, los dos se reconectan solos, y al volver de bloqueados o dormidos abren una conexión nueva. Si la presentación se recarga, vuelve a la misma lámina y el celular y la ventana del presentador la encuentran solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
+- Si hay dos presentaciones abiertas, el celular y el inicio lo avisan, para cerrar una. Recargar la página no cuenta como otra; una pestaña duplicada sí.
+- Si la presentación no responde en tres segundos y medio, el celular lo avisa y abre una conexión nueva, así el toque siguiente llega. Si se corta internet, los dos se reconectan solos, y al volver de bloqueados o dormidos abren una conexión nueva. Si una conexión queda muerta sin cerrarse, cada uno lo nota en menos de 10 segundos y abre otra. Si el computador tiene otra versión de la página, el celular y el presentador lo avisan: hay que recargar. Si la presentación se recarga, vuelve a la misma lámina y el celular y la ventana del presentador la encuentran solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
 - En el celular la lámina se ve sin las grabaciones, para no gastar datos.
 
 ## Cambiar textos
@@ -192,7 +192,7 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 ### 2026-12-09 — Menos movimiento, textos directos y controles a prueba
 
 - **Qué cambió:** “Movimiento” dice que solo se mueven las láminas 2 y 15. El inicio lleva solo los nombres. Para presentar, primero se abre el presentador (P) y después la pantalla completa (F). La tabla de teclas suma el punto, F5, la grilla y lo que funciona en la ventana del presentador. “Controlar desde el celular” dice qué pasa con la pantalla en negro, que el cronómetro vuelve a cero en la portada y cómo se recupera la conexión. “Sin internet” dice qué pasa si la red no contesta.
-- **Cómo estaba antes:** las figuras de casi todas las láminas se movían al llegar, cada tarjeta del inicio tenía una frase y B solo se apagaba con B. El cronómetro del celular podía arrastrar el tiempo de un ensayo, y al recargar la presentación el celular avisaba por 25 segundos que había dos abiertas.
+- **Cómo estaba antes:** las figuras de casi todas las láminas se movían al llegar, cada tarjeta del inicio tenía una frase y B solo se apagaba con B. El cronómetro del celular podía arrastrar el tiempo de un ensayo, al recargar la presentación el celular avisaba por 25 segundos que había dos abiertas, Esc en pantalla completa sacaba de la pantalla completa y una E sin querer abría la edición.
 - **Por qué:** el autor pidió que no todo tuviera animación ni fuera tan descriptivo, y que todo, también los controles, funcionara sin errores el día del examen.
 
 ### 2026-12-09 — Se entiende con solo verla y leerla

@@ -53,7 +53,7 @@
   --f: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; background: #0E0D0C; overflow: hidden; }
+html, body { margin: 0; height: 100%; background: #0E0D0C; overflow: hidden; overscroll-behavior: none; }
 body { font-family: var(--f); color: var(--tinta); -webkit-font-smoothing: antialiased; font-kerning: normal; }
 #escenario { position: fixed; inset: 0; display: grid; place-items: center; }
 #lienzo { position: relative; width: 1920px; height: 1080px; transform-origin: 0 0; position: absolute; left: 0; top: 0; }
@@ -1893,7 +1893,7 @@ function escalar() {
 /* Vista del presentador: otra ventana con el guion, la lámina actual, la siguiente y el cronómetro */
 /* Se comunican por postMessage entre la ventana principal y la del presentador (funciona también con doble clic). */
 let presWin = null;
-function avisar() { if (presWin && !presWin.closed) presWin.postMessage({ tipo: "pos", i, paso }, "*"); }
+function avisar() { if (presWin && !presWin.closed) presWin.postMessage({ tipo: "pos", i, paso, v: VERSION_PRES }, "*"); }
 if (!PRESENTADOR && !VISTA) addEventListener("message", (e) => {
   const m = e.data || {};
   if (e.source && e.source !== window && m.tipo) presWin = e.source;
@@ -1904,15 +1904,20 @@ if (!PRESENTADOR && !VISTA) addEventListener("message", (e) => {
 });
 
 function pantallaCompleta() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
+/* En pantalla completa, Esc llega a la página (vuelve del respaldo, cierra la grilla) en vez de sacarla de la pantalla
+   completa. Para salir: F, o mantener Esc apretado. Chrome y Edge (Keyboard Lock). */
+document.addEventListener("fullscreenchange", () => { try { if (document.fullscreenElement && navigator.keyboard && navigator.keyboard.lock) navigator.keyboard.lock(["Escape"]).catch(() => {}); } catch (e) {} });
 function abrirPresentador() { presWin = window.open(location.href.split("#")[0].split("?")[0] + "?presentador" + (SIN_CAMBIOS ? "&original" : "") + "#" + (i + 1) + (paso ? "." + paso : ""), "presentador", "width=1400,height=860"); setTimeout(avisar, 800); }
 function teclas(e) {
   const t = e.target;
+  if (editando && (e.key === "PageDown" || e.key === "PageUp")) { e.preventDefault(); if (t && t.blur) t.blur(); editar(false); return; }
   if (escribiendo(t)) {
     if (e.key === "Escape") { e.preventDefault(); t.blur(); }
     return;
   }
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key;
+  if (k !== "Tab" && !editando) { const foco = document.activeElement; if (foco && foco.closest && foco.closest("#controles")) foco.blur(); }
   if (editando && k === "Escape") { editar(false); return; }
   if (k === "F5") { e.preventDefault(); if (!document.fullscreenElement) pantallaCompleta(); return; }
   if (document.body.classList.contains("rejilla") && ["Escape", "Home", "End"].includes(k)) { e.preventDefault(); rejilla(); return; }
@@ -1922,7 +1927,7 @@ function teclas(e) {
   else if (k === "End") ir(ultimaVisible(), 0, "salto");
   else if (k === "f" || k === "F") pantallaCompleta();
   else if (k === "p" || k === "P") abrirPresentador();
-  else if (k === "e" || k === "E") editar();
+  else if ((k === "e" || k === "E") && !(document.fullscreenElement || (presWin && !presWin.closed) || telVivo())) editar();
   else if (k === "r" || k === "R") alRespaldo();
   else if (k === "Escape" && enRespaldo()) volverDelRespaldo();
   else if (k === "b" || k === "B" || k === ".") { document.body.classList.toggle("negro"); avisarControl(); }
@@ -2201,10 +2206,16 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
+const VERSION_PRES = "2026-12-09 18:20"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
-const INSTANCIA = (() => { let id = null; try { id = sessionStorage.getItem("relevo-instancia"); } catch (e) {} if (!id) { id = Math.random().toString(36).slice(2, 8); try { sessionStorage.setItem("relevo-instancia", id); } catch (e) {} } return id; })();
+let INSTANCIA = (() => { let id = null; try { id = sessionStorage.getItem("relevo-instancia"); } catch (e) {} if (!id) { id = Math.random().toString(36).slice(2, 8); try { sessionStorage.setItem("relevo-instancia", id); } catch (e) {} } return id; })();
+if (!PDF && !CONTROL && !EDITOR && !CONFIG && !VISTA && !PRESENTADOR) { try {
+  const bc = new BroadcastChannel("relevo-presentacion-nombre");
+  bc.onmessage = (e) => { const d = e.data || {}; if (d.q === INSTANCIA) bc.postMessage({ hay: INSTANCIA }); else if (d.hay === INSTANCIA) { INSTANCIA = Math.random().toString(36).slice(2, 8); try { sessionStorage.setItem("relevo-instancia", INSTANCIA); } catch (x) {} } };
+  bc.postMessage({ q: INSTANCIA });
+} catch (e) {} }
 
 /* Canal de Realtime (protocolo Phoenix sobre WebSocket). Se reconecta solo. */
 function canalRT(nombre, alMensaje, alEstado) {
@@ -2221,7 +2232,10 @@ function canalRT(nombre, alMensaje, alEstado) {
     ws.onopen = () => {
       crudo({ topic, event: "phx_join", payload: { config: { broadcast: { self: false, ack: false }, presence: { key: "" }, postgres_changes: [], private: false } }, ref: String(++ref), join_ref: "1" });
       tUnir = setTimeout(() => { if (!unido) reintentar(); }, 6000);
-      latido = setInterval(() => { if (sinRespuesta >= 2) return reintentar(); sinRespuesta++; crudo({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) }); }, 12000);
+      /* Latido cada 3 s. Si en 7 s no llega nada, el socket está muerto aunque parezca abierto (un wifi que cambia de
+         antena o internet que se cuelga): se abre otro. Así el celular no queda sin control medio minuto. */
+      ultimoMsj = Date.now();
+      latido = setInterval(() => { if (Date.now() - ultimoMsj > 7000) return reintentar(); crudo({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) }); }, 3000);
     };
     ws.onmessage = (e) => {
       let m; try { m = JSON.parse(e.data); } catch (x) { return; }
@@ -2267,7 +2281,7 @@ function conectarControl() { canal = canalRT(CANAL, alOrden, (e) => { if (e === 
 function avisarControl() {
   if (!canal) return;
   clearTimeout(tEstadoCtl);
-  tEstadoCtl = setTimeout(() => canal.enviar("estado", { i, paso, total: lams.length, prin: principales.length, negro: document.body.classList.contains("negro"), id: INSTANCIA, tel: telVivo(), oc: principales.map((l, k) => (vis.includes(l) ? -1 : k)).filter((k) => k >= 0), num: i < principales.length && vis.includes(lams[i]) ? delante(i) : 0, vis: vis.length }), 30);
+  tEstadoCtl = setTimeout(() => canal.enviar("estado", { i, paso, total: lams.length, prin: principales.length, negro: document.body.classList.contains("negro"), id: INSTANCIA, v: VERSION_PRES, tel: telVivo(), oc: principales.map((l, k) => (vis.includes(l) ? -1 : k)).filter((k) => k >= 0), num: i < principales.length && vis.includes(lams[i]) ? delante(i) : 0, vis: vis.length }), 30);
 }
 function alOrden(ev, d) {
   if (ev === "pregunta") { avisarControl(); return; }
@@ -2502,15 +2516,16 @@ body.rm-negro .rm-velo { opacity: 1; }
     if (ev !== "estado" || !Number.isInteger(d.i)) return;
     if (typeof d.id === "string") vistas.set(d.id, Date.now());
     if (abiertas() > 1 && Date.now() - avisoDos > 30000) { avisoDos = Date.now(); aviso("Hay dos presentaciones abiertas. Cierra una."); }
-    if (d.total !== T && !avisoVersion) { avisoVersion = true; aviso("El computador tiene otra versión. Recarga la presentación."); }
+    if ((d.v ? d.v !== VERSION_PRES : d.total !== T) && !avisoVersion) { avisoVersion = true; aviso("El computador tiene otra versión. Recarga la presentación."); }
     ultimo = Date.now();
     if (Array.isArray(d.oc)) { oc = new Set(d.oc.filter((k) => Number.isInteger(k) && k >= 0 && k < N)); ocPC = true; }
     pos = [d.i, d.paso | 0]; negro = !!d.negro;
     const k = pend.findIndex((p) => p[0] === pos[0] && p[1] === pos[1]);
     pend = k >= 0 ? pend.slice(k + 1) : [];
     if (!pend.length) clearTimeout(tPend);
-    if (pos[0] || pos[1]) arrancarReloj();
-    else if (reloj.t0 || reloj.pausa != null) { reloj = {}; guardarReloj(); }
+    if (pos[0] || pos[1]) { arrancarReloj(); enPortada = 0; }
+    else { if (!enPortada) enPortada = Date.now(); if (!vistoUnaVez) limpiarReloj(); }
+    vistoUnaVez = true;
     pintar(); pintarEstado();
   }
   const saludar = () => cn && cn.enviar("hola", {});
@@ -2521,10 +2536,13 @@ body.rm-negro .rm-velo { opacity: 1; }
   /* Cronómetro: parte solo al primer avance; tocarlo lo pausa o lo sigue. Se guarda en el teléfono. */
   let reloj = {};
   try { reloj = JSON.parse(localStorage.getItem(LS_RELOJ)) || {}; } catch (e) {}
-  if (reloj.t0 && Date.now() - reloj.t0 > 3 * 3600 * 1000) reloj = {};
-  const guardarReloj = () => { try { localStorage.setItem(LS_RELOJ, JSON.stringify(reloj)); } catch (e) {} tic(); };
+  let enPortada = 0, vistoUnaVez = false;
+  if ((reloj.t0 && Date.now() - reloj.t0 > 3600 * 1000) || (reloj.pausa != null && !(reloj.ts && Date.now() - reloj.ts < 3600 * 1000))) reloj = {};
+  function limpiarReloj() { if (reloj.t0 || reloj.pausa != null) { reloj = {}; guardarReloj(); } }
+  const guardarReloj = () => { reloj.ts = Date.now(); try { localStorage.setItem(LS_RELOJ, JSON.stringify(reloj)); } catch (e) {} tic(); };
   function arrancarReloj() { if (!reloj.t0 && reloj.pausa == null) { reloj = { t0: Date.now() }; guardarReloj(); } }
   function tic() {
+    if (enPortada && Date.now() - enPortada > 20000) limpiarReloj();
     const ms = reloj.pausa != null ? reloj.pausa : reloj.t0 ? Date.now() - reloj.t0 : 0, s = Math.floor(ms / 1000);
     const r = $("rm-reloj");
     r.textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
@@ -2972,7 +2990,7 @@ function presentador() {
   const fa = document.getElementById("f-actual"), fs = document.getElementById("f-sig");
   const mandar = (f, a, b) => { if (!f.dataset.cargado) { f.src = (f === fs ? baseSig : base) + "#" + (a + 1) + (b ? "." + b : ""); f.dataset.cargado = "1"; f.onload = () => f.contentWindow.postMessage({ tipo: "ir", i: f._a, paso: f._b }, "*"); } f._a = a; f._b = b; try { f.contentWindow.postMessage({ tipo: "ir", i: a, paso: b }, "*"); } catch (e) {} };
   const principal = window.opener;
-  let t0 = null, pos = { i: 0, paso: 0, total: lams.length };
+  let t0 = null, enPortada = 0, otraVersion = false, pos = { i: 0, paso: 0, total: lams.length };
   const pasos = lams.map(pasosDe), ids = lams.map((l) => l.id);
   function siguientePos(a, b) { if (b < pasos[a]) return [a, b + 1]; if (a >= principales.length) return [Math.min(a + 1, lams.length - 1), 0]; const s = vecina(a, 1); return s >= 0 ? [s, 0] : [a, b]; }
   function pintar() {
@@ -2980,7 +2998,7 @@ function presentador() {
     const [a, b] = siguientePos(pos.i, pos.paso); mandar(fs, a, b);
     pintarNotas();
     document.getElementById("p-cab").textContent = (lams[pos.i].dataset.cab || "") + (lams[pos.i].dataset.tema ? " · " + lams[pos.i].dataset.tema : "");
-    document.getElementById("p-pos").textContent = (pos.i >= principales.length ? "Respaldo " + (pos.i - principales.length + 1) + " de " + (lams.length - principales.length) : vis.includes(lams[pos.i]) ? "Lámina " + delante(pos.i) + " de " + vis.length : "Lámina oculta") + (pos.paso ? " · paso " + (pos.paso + 1) : "");
+    document.getElementById("p-pos").textContent = (pos.i >= principales.length ? "Respaldo " + (pos.i - principales.length + 1) + " de " + (lams.length - principales.length) : vis.includes(lams[pos.i]) ? "Lámina " + delante(pos.i) + " de " + vis.length : "Lámina oculta") + (pos.paso ? " · paso " + (pos.paso + 1) : "") + (otraVersion ? " · Versiones distintas: recarga las dos ventanas" : "");
   }
   let notaActual = null;
   const caja = document.getElementById("p-texto"), botonEd = document.getElementById("p-editar");
@@ -3001,7 +3019,7 @@ function presentador() {
   caja.addEventListener("blur", () => { if (notaActual) caja.textContent = notaDe(ids[pos.i], pos.paso).texto; });
   addEventListener("pagehide", subirAlSalir);
   sincronizar(true);
-  addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos") { if (m.i === pos.i && m.paso === pos.paso) return; pos = { i: m.i, paso: m.paso }; if (pos.i === 0 && pos.paso === 0) t0 = null; else if (t0 === null) t0 = Date.now(); pintar(); } });
+  addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos") { if (m.v && m.v !== VERSION_PRES && !otraVersion) { otraVersion = true; pintar(); } if (m.i === pos.i && m.paso === pos.paso) return; pos = { i: m.i, paso: m.paso }; if (pos.i === 0 && pos.paso === 0) { if (!enPortada) enPortada = Date.now(); } else { enPortada = 0; if (t0 === null) t0 = Date.now(); } pintar(); } });
   const pedir = () => { try { if (principal && !principal.closed) principal.postMessage({ tipo: "pide" }, "*"); } catch (x) {} };
   pedir(); setInterval(pedir, 2000);
   const [n, p] = desdeHash(); pos = { i: n, paso: p }; pintar();
@@ -3019,6 +3037,7 @@ function presentador() {
   });
   document.getElementById("p-cero").onclick = () => { t0 = Date.now(); };
   setInterval(() => {
+    if (enPortada && Date.now() - enPortada > 20000) t0 = null;
     const s = t0 === null ? 0 : Math.floor((Date.now() - t0) / 1000);
     document.getElementById("p-tiempo").textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
     document.querySelector(".p-reloj").classList.toggle("alerta", s >= 14 * 60);
@@ -3027,6 +3046,7 @@ function presentador() {
 </script>
 <style>
 body.negro #escenario { visibility: hidden; }
+body.negro #barra, body.negro #controles, body.negro #ayuda, body.negro #aviso-tel { visibility: hidden !important; }
 body.pdf .ondas circle:nth-child(1) { opacity: .75; transform: scale(.42); }
 body.pdf .ondas circle:nth-child(2) { opacity: .45; transform: scale(.68); }
 body.pdf .ondas circle:nth-child(3) { opacity: .22; transform: scale(.94); }
