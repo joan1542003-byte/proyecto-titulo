@@ -1,26 +1,38 @@
 # Comisión del examen de título
 
-**Qué es:** el perfil público de la comisión del examen de Relevo, su feedback del Seminario y las preguntas que conviene preparar.
-**Examen:** lunes 14 y martes 15 de diciembre de 2026, Escuela de Diseño UDP.
-**Fecha:** 25 de noviembre de 2026.
-**Estado:** para revisar con el autor. Lo que no se pudo verificar va marcado con su nivel de confianza.
+**Qué es:** el perfil público de la comisión del examen de Relevo, las preguntas que conviene preparar ordenadas por tipo y por integrante, y cómo orientar la presentación a cada integrante.
+**Examen:** lunes 14 o martes 15 de diciembre de 2026, Escuela de Diseño UDP. El día de esta presentación no está confirmado.
+**Fecha:** 9 de diciembre de 2026. Reemplaza la versión del 25 de noviembre.
+**Estado:** la comisión cambió el 9 de diciembre. Los perfiles de Jacob Bustamante y Luca Dalbosco son nuevos. Lo que no se pudo verificar va marcado con su nivel de confianza.
 
 ## Para qué sirve
 
-Este documento ayuda a preparar el examen de título. Reúne el perfil profesional público de Aarón Montoya-Moraga y Sofía Suazo, que integran la comisión y fueron la comisión del Seminario (E15). Para cada integrante muestra qué observó en el Seminario, dónde está hoy la respuesta en la memoria v8 y en la presentación del examen, y qué puede verse débil todavía. Después propone preguntas probables y los vacíos que más conviene cerrar. Solo usa información pública y profesional. No incluye datos de contacto, vida privada ni redes sociales personales. Habla del proyecto y no juzga a las personas.
+La comisión del examen es Aarón Montoya-Moraga, Jacob Bustamante Salazar y Luca Dalbosco. El autor lo informó el 9 de diciembre de 2026. Aarón Montoya-Moraga integró la comisión del Seminario. Jacob Bustamante y Luca Dalbosco no han evaluado antes el proyecto, hasta donde se sabe. Sofía Suazo ya no integra la comisión. Su feedback del Seminario queda al final como antecedente.
+
+Este documento reúne el perfil profesional público de cada integrante y lo que probablemente mirará. Ordena las preguntas probables en siete tipos. Las nuevas traen su respuesta en tres partes: respuesta, dato y límite. Después propone cómo orientar cada lámina hacia la comisión. El plan de estudio de los tres días está en el [documento 52](52_plan-de-estudio-examen-2026-12.md). Todas las preguntas, con su respuesta, están en [Repaso Relevo](52_repaso-relevo.html), con un filtro por integrante.
+
+Solo usa información pública y profesional. No incluye datos de contacto, vida privada ni redes sociales personales. Habla del proyecto y no juzga a las personas. Usa una redacción neutra para las tres personas. Aarón Montoya-Moraga indica el pronombre elle, y de las otras dos no se conoce.
 
 **Cómo leer las fuentes.**
 
-- **Confianza alta:** fuente oficial (UDP, ANID, NYU, MIT) o página profesional de la propia persona, con un vínculo claro con Diseño UDP.
-- **Confianza media:** coinciden el nombre y el ámbito, pero la fuente no la vincula con Diseño UDP.
+- **Confianza alta:** fuente oficial (UDP, Universidad de Chile, ANID, ORCID) o página profesional de la propia persona, sin dudas sobre su identidad.
+- **Confianza media:** fuente oficial, como la de un premio o un concurso, pero la identidad se deduce porque coinciden el nombre, la ciudad y la disciplina.
 - **Confianza baja:** solo el extracto de un buscador. La página no se pudo abrir.
 - **Especulación:** lo que este documento infiere. No es un dato.
 
-Los capítulos, figuras y láminas son los de la memoria v8 y del documento 48 al 25 de noviembre de 2026. Si cambia la numeración, hay que revisar estas referencias.
+**Quién vota.** Según el reglamento de titulación (art. 16), la comisión tiene tres integrantes con voto. Son la Dirección de Escuela o su representante, que la preside, la Coordinación de Titulación o su representante y una persona docente de la Escuela. Quien imparte el curso participa con voz y sin voto, y la Dirección puede sumar hasta dos invitados con voz (`01_contexto_y_fuentes/criterios-oficiales-memoria-proyecto-titulo.md`). Los profesores guía, Sergio Majluf y Simón Gallardo, tienen voz y no voto. Este documento no sabe qué rol ocupa cada integrante.
 
-**El Seminario en breve.** El examen de Seminario fue el 20 de julio de 2026 (Figura 20 de la memoria). Su registro escrito tiene notas atribuidas a cada integrante, dos notas atribuidas a Sergio (Majluf, profesor del taller), una síntesis y una deliberación. Este documento usa solo las notas atribuidas. El resultado fue aprobado, con nota 5,0. La nota no está en `01_contexto_y_fuentes/feedback-e15.md`, que dice que no va en la memoria. Está en el registro normalizado y en la matriz de trazabilidad de `99_archivo/fuentes-locales/semestre-1/e15/`, que están en el repositorio aunque no en esta copia de trabajo. La deliberación vio como problema principal haber presentado un prototipo HTML como si fuera el producto, sin *wireframes*, maquetas ni flujos de usuario. Valoró que dos dispositivos se comunicaran por una base de datos. También registró dos énfasis: uno valoraba la base teórica y otro advertía que la teoría ocultaba el objeto. El registro no dice de quién era cada uno. El desafío para el semestre siguiente fue retroceder para planificar, separar flujos y construir representaciones intermedias. Las apreciaciones personales de ese registro no se usan aquí.
+**La rúbrica.** Formulación pesa 20 %, Desarrollo de la investigación 40 % y Propuesta de diseño 40 %. La pauta del Pase marcó Ajustar en cuatro criterios: análisis bibliográfico (D5), usuario y contexto de aplicación (D6), memoria y presentación (1.1) y solución de diseño (P1).
 
-La matriz de incorporación (`08_memoria/matriz-incorporacion-feedback-e15.md`) refleja el estado al 30 de agosto. Varios puntos que figuran allí como pendientes hoy tienen respuesta. Por eso las tablas de abajo se contrastan con la memoria v8.
+Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 29 láminas y nueve de respaldo, R1 a R9. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2.
+
+## La comisión en una mirada
+
+| Integrante | De dónde viene | Qué mirará (especulación) | Láminas que más le hablan |
+| --- | --- | --- | --- |
+| Aarón Montoya-Moraga | Diseño UDP: coordina la mención Interacción Digital y dirige el Laboratorio de Interacción Digital. Ingeniería eléctrica, ITP de NYU y MIT Media Lab. Electrónica, sonido y código abierto. | El objeto como máquina sonora, la conexión por Bluetooth y sus fallas, el modelo 3D, la licencia del código y el rol del diseño frente a la IA. Qué cambió desde el Seminario. | 14, 15, 17 y 18. Respaldo R1, R4, R6 y R9. |
+| Jacob Bustamante Salazar | Cuerpo académico de Diseño UDP. Docente de Diseño en la Universidad de Chile desde 2003: métodos cuantitativos, semiótica de la imagen, visualización de información, IA con mirada crítica, Seminario y Proyecto de título. | Qué se puede afirmar con tres personas, cómo se midió el recuerdo oportuno, los gráficos, el pitido y la identidad como signos, el paso de los hallazgos a los criterios y el cuidado de los datos. | 9, 12, 13, 19 a 21 y 22 a 26. Respaldo R2 y R3. |
+| Luca Dalbosco | Diseño de producto y diseño computacional en Santiago. Ingeniería en Diseño en la UAI. Diseño de producto del reloj El Número Uno, premiado en 2025. No se encontró un vínculo público con la UDP. | La carcasa como pieza de producto: calce, botón, pila, sonido y fabricación. El modelo paramétrico. Qué aporta el objeto frente al teléfono. El paso de prototipo a producto. | 15, 17, 18 y 27. Respaldo R6. |
 
 ## Aarón Montoya-Moraga
 
@@ -31,6 +43,7 @@ La matriz de incorporación (`08_memoria/matriz-incorporacion-feedback-e15.md`) 
 **En la UDP**
 
 - Es docente de la Escuela de Diseño desde 2023, en la categoría de asistente ([sitio propio](https://montoyamoraga.io/); [ANID](https://investigadores.anid.cl/es/public_search/researcher?id=45418)). Confianza alta.
+- Según la página del equipo docente de Diseño UDP, coordina la mención Interacción Digital ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/)). Confianza alta.
 - El directorio de ANID registra una jornada en la Facultad de Arquitectura, Arte y Diseño y la coordinación de la Línea Tecnología y Nuevos Medios ([ANID](https://investigadores.anid.cl/es/public_search/researcher?id=45418)). Confianza alta. El perfil no tiene fecha de actualización.
 - Dirige el Laboratorio de Interacción Digital (LID) de Diseño UDP, dedicado a la investigación en pregrado y a talleres y cursos de interacción digital ([GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma); [repositorio del LID](https://github.com/disenoUDP/lid)). Administra además la página de GitHub de la Escuela ([disenoUDP.github.io](https://github.com/disenoUDP/disenoUDP.github.io)). Confianza alta.
 - Cursos documentados en el [GitHub de la Escuela](https://github.com/disenoUDP) (confianza alta):
@@ -72,214 +85,391 @@ La matriz de incorporación (`08_memoria/matriz-incorporacion-feedback-e15.md`) 
 - Dictó un taller de introducción a la inteligencia artificial en el Mes del Diseño 2023 y expuso obras hechas con IA en Diseño Abierto UDP 2023 ([taller](https://github.com/disenoUDP/2023-taller-mes-diseno-intro-ia); [muestra](https://github.com/disenoUDP/diseno-abierto-inteligencia-artificial-2023)).
 - El 26 de junio de 2026 dictó en CRTIC una clínica sobre el efecto chroma con p5.js y ml5.js, dentro del Processing Community Day Chile 2026. El evento lo organizaron el Laboratorio de Interacción Digital y CRTIC ([GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma); [foro de Processing](https://discourse.processing.org/t/pcd-santiago-2026/48239)).
 
+**Novedades del segundo semestre de 2026** (confianza alta, salvo donde se indica)
+
+- Dicta de nuevo el *Taller de diseño de máquinas computacionales* (DIS8645-2026-2) con Matías Serrano. El curso tiene tres proyectos. En septiembre, código con programación orientada a objetos. En octubre, esquemático, PCB y lista de materiales en KiCad. En noviembre, un objeto que funciona, con PCB soldada, carcasa y montaje. El examen es a inicios de diciembre ([dis8645-2026-2](https://github.com/disenoUDP/dis8645-2026-2)).
+- En el GitHub de la Escuela hay un ejemplo de 2026 que reproduce audio con un módulo DFPlayer Mini y una Raspberry Pi Pico 2 W: un botón pasa a la muestra siguiente ([2026-ejemplo-dfplayer-mini](https://github.com/disenoUDP/2026-ejemplo-dfplayer-mini)). No dice quién lo hizo. *Especulación:* por la placa y el lenguaje, puede ser material de sus talleres.
+- El proyecto *sinte-555*, empezado en 2024, busca crear un sintetizador de audio en Diseño UDP. Su carcasa se modela con código en OpenSCAD, y el README dice que así el diseño se puede parametrizar y automatizar ([sinte-555](https://github.com/disenoUDP/sinte-555)). El modelo de Relevo también es código paramétrico.
+- La Escuela publica una colección de tesis de pregrado sobre diseño de interacción digital. Dos son de 2025, de Diseño Industrial y con los mismos profesores guía de este proyecto: *Auna*, un ecosistema *phygital* para acompañar el dolor crónico, y *Memorias vivas*, ritos y objetos para el duelo ([colección](https://github.com/disenoUDP/coleccion-tesis-interaccion-digital)). No dice quién la mantiene. *Especulación:* la comisión puede comparar Relevo con esas tesis.
+
 No se encontraron otras charlas ni entrevistas públicas sobre diseño de 2025 o 2026.
 
 ### Su feedback del Seminario y su estado hoy
 
-Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y en el registro normalizado. Entre paréntesis va su número en la matriz de trazabilidad archivada.
+Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y en el registro normalizado. Entre paréntesis va su número en la matriz de trazabilidad archivada. Los capítulos son los de la memoria final y las láminas, las del documento 53.
 
 | Lo que pidió en el Seminario | Estado hoy | Dónde está | Qué puede verse débil |
 | --- | --- | --- | --- |
-| Acotar los problemas y priorizar un contexto viable (E15-03). | Resuelto. | Cap. 5: enunciado del problema y desafío. Cap. 10: alcance doméstico y personal. Cap. 12: “Seguridad y alcance”. Láminas 3 y 6. | El marco creció con la memoria prospectiva, la *calm technology* y la interacción tangible. Desde el 25 de noviembre suma el sentido de agencia. Hay que poder decir el problema en una frase. |
-| Definir la plataforma y justificar Android frente a iOS (E15-13). | Resuelto. | Cap. 12, “Tecnología”. Lámina 16 y respaldo 39. Respuesta en el guion. | La app es solo para Android y se instala como archivo, sin tienda. |
-| Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 32. Lámina 20. | No hay precio de venta. El costo del producto está por cotizar. La instalación es un archivo APK. |
-| Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 138 000 pesos, con cuatro Tags. Piloto: entre 10 100 y 12 150 pesos por hogar. Sección “Financiamiento”. | Falta una lista de materiales de Relevo Home y Go. |
-| Definir el rol y el valor del diseñador (E15-16). | En parte. | Cap. 12, “Fabricación, mantenimiento y costos” y Tabla 2: 255 horas de trabajo de diseño, unos 784 000 pesos valoradas como estudiante, y unos 1 466 000 recién titulado. Cap. 10, “Uso de inteligencia artificial”. Anexo E, “Trabajo propio”. Cap. 14: aporte. | El Anexo E dice que no había experiencia previa en Kotlin. |
-| Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 10: definición. Cap. 11, “Objeto”: medidas, cara que funciona como botón y tapa. Figuras 29, 30, 33 y 39. Lámina 19 y respaldo 46. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son estimadas. |
-| No usar “mediación” sin definirla (E15-01). | Resuelto. | La memoria ya no usa la palabra. *Phygital*, señal y Tag están en el glosario. Lámina 1. | En el Pase, las tres definiciones de la portada pasaron muy rápido. |
-| Justificar la modalidad: luz, señal visual o sonido (E15-10). | Resuelto como argumento. No se probó con personas. | Cap. 11, “Señal”. Cap. 4: el sonido frente a la *calm technology*. Tabla 1. Respaldo 38. | No se compararon modalidades con personas. El registro de decisiones dice que la luz se dejó también porque no era factible en el tiempo disponible (D-070). |
-| Mostrar la experiencia y no los lenguajes de programación (E15-14). | Resuelto en la presentación. | Láminas 15 a 17. Demostración en preparación (tarea 18, C). | En el Pase se pidió condensar la primera parte y dar más espacio a cómo funciona Relevo. |
-| Definir el fracaso técnico y el de la experiencia: no basta una app que funcione si el objeto solo molesta (E15-04). | Resuelto como criterio. El riesgo apareció. | Cap. 13: tres condiciones para dar el ciclo por logrado. Tabla 4. Supuesto 3, “sin más molestia”. Lámina 24. | El sonido del Tag molestó a quienes estaban cerca. La segunda persona prefirió el teléfono por el ruido. El soporte se cumplió solo en parte. |
-| Mejorar la redacción, la ortografía y la factura visual (E15-20). | Avanzado. | v8: menos comas y figuras propias. Pauta escrita del Pase. | La pauta del Pase marca como escaso el registro visual del proceso. Quedan detalles de coherencia (vacío 8). |
-| Separar la función de la memoria y la de la presentación (E15-19). | Resuelto. | Documento 48: 26 láminas en cuatro partes. Guion aparte, documento 49. | En el Pase el formato se vio monótono y la presentación se pasó un minuto y medio. |
-| Empezar mostrando qué es Relevo y volver al objeto al final (E15-18). | En parte. | La memoria construye primero el problema, a propósito. En la presentación Relevo aparece en la lámina 15, cerca del minuto 7. | Es justo lo que pidió en el Seminario. El Pase pidió también condensar la primera parte. |
-| Corregir el cronograma para mostrar todo el semestre (E15-21). | Resuelto. | Figura 20: de marzo a noviembre. Respaldo 37. | Falta la línea de tiempo corta, del objeto del Seminario a Relevo, que pidió el Pase (tarea 18, B). |
+| Acotar los problemas y priorizar un contexto viable (E15-03). | Resuelto. | Cap. 5: enunciado del problema y desafío. Cap. 10: alcance doméstico y personal. Láminas 3 a 5. | El marco creció con la memoria prospectiva, la *calm technology*, la interacción tangible y el sentido de agencia. Hay que poder decir el problema en una frase (qd3). |
+| Definir la plataforma y justificar Android frente a iOS (E15-13). | Resuelto. | Cap. 12, “Tecnología”. Láminas 15 y 18. Respuesta g10. | La app es solo para Android y se instala como archivo, sin tienda. |
+| Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 32. Lámina 27. | No hay precio de venta. La instalación es un archivo APK. |
+| Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 138 000 pesos, con cuatro Tags. Piloto: entre 10 100 y 12 150 pesos por hogar. Lámina 27. | No hay una lista de materiales cotizada de Relevo Home y Go. |
+| Definir el rol y el valor del diseñador (E15-16). | En parte. | Cap. 12 y Tabla 2: 255 horas de trabajo de diseño, unos 784 000 pesos valoradas como estudiante y unos 1 466 000 recién titulado. Cap. 10, “Uso de inteligencia artificial”. Anexo E. Cap. 14. | El Anexo E dice que no había experiencia previa en Kotlin. |
+| Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 11, “Objeto propio”. Figuras 29, 30 y 39. Lámina 17 y respaldo R6. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son supuestas. |
+| No usar “mediación” sin definirla (E15-01). | Resuelto. | La memoria ya no usa la palabra. *Phygital*, señal y Tag están en el glosario. Lámina 2. | Nada relevante. |
+| Justificar la modalidad: luz, señal visual o sonido (E15-10). | Resuelto como argumento. No se probó con personas. | Cap. 11, “Señal”. Cap. 4. Tabla 1. Respaldo R4. | La luz se dejó también porque no era factible en el tiempo disponible (D-070). |
+| Mostrar la experiencia y no los lenguajes de programación (E15-14). | Resuelto. | Láminas 15 y 16, con la app funcionando en video. | Nada relevante. |
+| Definir el fracaso técnico y el de la experiencia: no basta una app que funcione si el objeto solo molesta (E15-04). | Resuelto como criterio. El riesgo apareció. | Cap. 13: tres condiciones para dar el ciclo por logrado, Tabla 4 y supuesto 3. Láminas 24 y 25. | El sonido del Tag molestó a quienes estaban cerca. La única persona que dijo que el objeto la ayudó más prefirió, aun así, el teléfono, por el ruido en su casa. El tercer supuesto se sostuvo solo en parte. |
+| Mejorar la redacción, la ortografía y la factura visual (E15-20). | Resuelto. | Memoria final con figuras propias y la revisión del 2 de diciembre. | Nada relevante. |
+| Separar la función de la memoria y la de la presentación (E15-19). | Resuelto. | Documento 53: 29 láminas en cuatro partes, con el guion en la vista del presentador. | Nada relevante. |
+| Empezar mostrando qué es Relevo y volver al objeto al final (E15-18). | En parte. | Relevo se nombra en la portada y en la lámina 2. Cómo funciona llega en la lámina 15, cerca del minuto 6. | La memoria construye primero el problema, a propósito. |
+| Corregir el cronograma para mostrar todo el semestre (E15-21). | Resuelto. | Figura 20: de marzo a noviembre. Lámina 14 y respaldo R1. | Nada relevante. |
 
 ### Qué mirará (especulación)
 
-- **El objeto como máquina sonora.** Sus talleres llevan un circuito desde la protoboard hasta una PCB con lista de materiales, carcasa y montaje. Su investigación reciente trata el sonido de piezas impresas en 3D. Es probable que mire el Tag por dentro, el pitido, la carcasa de Relevo y sus materiales.
+- **El objeto como máquina sonora.** Sus talleres llevan un circuito desde la protoboard hasta una PCB con lista de materiales, carcasa y montaje. Su investigación reciente trata el sonido de piezas impresas en 3D. Es probable que mire el Tag por dentro, el pitido, la carcasa de Relevo y cuánto sonido sale por su junta.
 - **La comunicación entre el teléfono y el objeto.** Enseña interacciones inalámbricas. Puede preguntar por la orden al Tag, la conexión, la pila y qué pasa cuando algo falla.
-- **El rol del diseñador frente a la IA.** Lo preguntó en el Seminario. Además enseña programación creativa y trabaja con IA en arte. Puede pedir que el autor explique el sistema con sus palabras.
-- **Lo abierto y lo documentado.** Publica sus cursos y libros en GitHub con licencia abierta. Puede valorar que el repositorio de Relevo sea público. También puede notar que el código y el modelo 3D no declaran una licencia.
+- **El modelo como código.** La carcasa de *sinte-555* se modela en OpenSCAD para parametrizarla. Puede valorar que el modelo de Relevo también sea paramétrico y preguntar cómo se adapta a otra placa.
+- **Lo abierto y lo documentado.** Publica sus cursos y libros con licencia abierta. Puede preguntar si el código y el modelo de Relevo se pueden reutilizar, y con qué licencia.
+- **El rol del diseñador frente a la IA.** Lo preguntó en el Seminario. Puede pedir que el autor explique el sistema con sus palabras.
 - **El producto y su costo.** Lo pidió en el Seminario: precio, instalación y costos.
-- **El orden del relato.** Pidió en el Seminario mostrar primero qué es Relevo y volver al objeto al final.
+- **Lo que cambió.** Es quien vio el proyecto en julio. La pregunta de apertura más probable es qué cambió desde el Seminario (c1).
 
-### Preguntas probables
-
-Cada pregunta dice por qué es probable, dónde se responde y si el guion (documento 49) ya trae una respuesta preparada.
-
-**1. ¿Qué cambió desde el Seminario y qué hiciste con nuestras observaciones?** (Aarón Montoya y Sofía Suazo)
-- Por qué: fueron la comisión del Seminario.
-- Dónde: Figura 20 y respaldo 37. Las dos tablas de este documento.
-- En el guion: no.
-- Falta: una respuesta de un minuto y una lámina de respaldo con el antes y el después (vacío 2).
-
-**2. ¿Por qué la prueba usó un Tag comercial y no Relevo? ¿Qué falta para fabricarlo?**
-- Por qué: en el Seminario pidió explicar físicamente el objeto. Sus talleres terminan en un objeto funcional con PCB, carcasa y montaje.
-- Dónde: cap. 11, “Tag” y “Objeto propio”. D-178. Cap. 14, “Alcances y proyecciones”: validar la forma, el sonido y la ubicación. Figuras 30 y 39. Láminas 19 y 25, respaldo 46.
-- En el guion: sí, “¿Por qué el objeto propio no está fabricado?”.
-- Falta: decir qué queda de verdad. Hay que medir la placa, imprimir la carcasa y probar que el botón calce.
-
-**3. Si Relevo lleva la placa del Tag, suena el mismo pitido de fábrica, continuo y de volumen fijo. ¿Cómo vas a lograr un volumen regulable y un tono más suave? ¿Qué le hace la carcasa al sonido?**
-- Por qué: investiga el sonido de piezas impresas en 3D y enseña a diseñar máquinas sonoras. Desde el 25 de noviembre, el plan de validación del cap. 14 dice que con la placa del Tag el pitido es el mismo, y que un volumen regulable y un tono más suave exigen un hardware propio.
-- Dónde: cap. 11, “Señal” y “Objeto propio”. Tabla 4: “En el teléfono; en Relevo, por probar”. Cap. 14: un hardware propio permitiría diseñar el sonido. El documento del modelo 3D dice que la salida por la junta es un cálculo geométrico y no dice cuánto se oye (`06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`).
-- En el guion: no.
-- Falta: una respuesta en dos partes. Lo que la carcasa puede cambiar, que no se ha medido, y lo que exige electrónica propia (vacío 3). La memoria ya no promete más de lo que la placa permite.
-
-**4. ¿Cómo le habla la app al Tag y qué pasa cuando falla la conexión o la pila?**
-- Por qué: enseña Interacciones inalámbricas.
-- Dónde: cap. 12, “Tecnología”: solo viajan dos órdenes, sonar y callar. Anexo G, “Señal sonora” y “Tag”: la app repite la orden de alerta cada segundo durante 30 segundos, y si la salida no responde el teléfono vibra, avisa y la señal queda como fallida. Tabla 4: si el Tag no responde, suena el teléfono. El documento técnico nombra el servicio estándar de alerta inmediata de Bluetooth de baja energía y el servicio propio del iTag para el botón (`06_desarrollo_y_factibilidad/app-android/como-funciona-relevo-2026-11-06.md`). Lámina 16 y respaldo 39.
-- En el guion: en parte, “¿Funciona con otros localizadores?”.
-- Falta: explicarlo sin leer, con lo que enseñó el Tag real: su nivel de alerta alto no sonaba, siguió pitando después de una prueba de sonido y respondía lento tras horas sin uso (Anexo G).
-
-**5. La app la escribieron herramientas de IA. ¿Qué diseñaste tú y qué parte del sistema puedes explicar?**
-- Por qué: en el Seminario preguntó por el rol y el valor del diseñador. Enseña pensamiento computacional y dio un taller de IA para diseño.
-- Dónde: cap. 10, “Uso de inteligencia artificial”. Anexo E, “Tareas apoyadas” y “Trabajo propio”. Anexo G. Nota de la Tabla 2. Respaldo 36.
-- En el guion: en parte. “¿Qué hizo la IA?” dice qué hizo cada herramienta, pero no qué hizo el autor.
-- Falta: practicar con palabras propias el conteo del tiempo en cinco pasos (vacío 4). La frase de autoría ya está en el cap. 10 desde el 25 de noviembre.
-
-**6. En el Seminario pregunté por el precio de venta y la instalación. ¿Cuánto costaría Relevo para una persona y cómo lo instala?**
-- Por qué: lo preguntó en el Seminario.
-- Dónde: cap. 12: Tabla 2, “Del prototipo al producto”, “Financiamiento” y Figura 32. Lámina 20.
-- En el guion: en parte, “¿Cuánto costó y cómo se financia lo que sigue?”.
-- Falta: un rango de precio razonado, o decir por qué todavía no se puede fijar. Hoy la app se instala como archivo APK (vacío 7).
-
-**7. Advertí que una app funcional no basta si el objeto solo molesta. ¿Qué pasó con la molestia? ¿Por qué la señal dura unos 30 segundos si casi todos preferían 15 o menos?**
-- Por qué: lo advirtió en el Seminario y trabaja con sonido.
-- Dónde: cap. 7, Figura 11: 41 de 53 personas preferían 15 segundos o menos. Cap. 13: Tabla 3, “La diferencia entre los soportes estuvo en notar la señal” y “El sonido que ayuda es también el que incomoda”. Anexo I, I.8: segunda persona. Tabla 4: el pitido molestó a otros en 2 de 21 respuestas. Cap. 14. Láminas 22 a 24.
-- En el guion: sí, “¿El sonido molestó?”, pero sin la duración.
-- Falta: unir los datos. La mayoría calló la señal antes de que terminara. Una señal más breve podría bastar y queda por probar (cap. 13).
-
-## Sofía Suazo
+## Jacob Bustamante Salazar
 
 ### Perfil público
 
-- **Docencia en Diseño UDP.** Dictó *Pensamiento computacional* (DIS09214) en las secciones 3 y 6 el primer semestre de 2026. Lo dice la tabla de secciones de los repositorios del ramo, que enlaza su portafolio ([sección 5](https://github.com/disenoUDP/dis09214-2026-1-seccion-5); [sección 4](https://github.com/disenoUDP/dis09214-2026-1-seccion-4)). El ramo introduce la programación creativa para diseño con p5.js: cultura computacional, dibujo 2D, lógica, tiempo, aleatoriedad, color, interactividad y web estática. Confianza alta.
-- **Formación.** Estudió en el ITP de NYU. En el Spring Show de 2018 de ITP mostró un espejo que estira y derrite el reflejo. Era un trabajo de la clase *The World, Pixel by Pixel* ([ITP](https://itp.nyu.edu/shows/spring2018/category/student/sofia-suazo/)). En la World Maker Faire de Nueva York de 2018 expuso un espejo interactivo que arma la imagen con emojis, acreditado a ITP. Esa ficha la presenta como artista chilena radicada en Nueva York que trabaja la cultura visual con nuevos medios ([Maker Faire](https://makerfaire.com/maker/entry/67741)). Confianza alta: su portafolio muestra las dos obras.
-- **Obra.** Su portafolio de tecnología creativa reúne una experiencia de realidad aumentada geolocalizada, instalaciones de manipulación de píxeles, una instalación con realidad aumentada y aprendizaje automático, una experiencia multijugador de realidad virtual, filtros de realidad aumentada, un cortometraje 3D, una performance audiovisual y una escultura cinética ([portafolio](https://www.sofialuisa.xyz/creative-technology)). También muestra portadas de discos, fotografía y videos musicales ([portafolio](https://www.sofialuisa.xyz/)). Ilustró un artículo del número 5 de *Adjacent*, la revista de ITP ([Adjacent](https://itp.nyu.edu/adjacent/?p=929)). Confianza alta.
-- **Otras actividades docentes.** Figura en el cuerpo docente de la Escuela Mujeres Tecno-Creativas, un programa gratuito de tecnologías emergentes aplicadas a las artes que partió en julio de 2026 ([nota de prensa](https://www.entnerd.com/nace-la-primera-escuela-mujeres-tecno-creativas-de-chile-para-formar-en-nuevas-tecnologias-aplicadas-a-las-artes/)). La nota solo la nombra en la lista. Confianza media.
-- **Industria.** Solo lo dice el extracto del buscador de su [perfil en LinkedIn](https://cl.linkedin.com/in/sofia-luisa-suazo-monsalve), porque la página no se pudo abrir. Se presenta como productora de tecnología creativa y gestora de proyectos técnicos, con experiencia en XR, realidad aumentada y educación STEAM. Nombra el cargo de Tech Project Manager en GoSpooky, una empresa que presentó en AWE USA 2022 una sesión sobre gamificación y XR en campañas de marcas ([AWE](https://www.awexr.com/usa-2022/agenda/3663-sweet-success-leveling-up-brand-engagement-with-ga)). El mismo extracto menciona docencia en la Universidad Finis Terrae y una licenciatura en Estética de la UC. También menciona su docencia en Diseño UDP desde marzo de 2026, que sí confirma el GitHub de la Escuela. Lo demás de este punto tiene confianza baja.
-- **¿Trabaja en “Critic”?** No se pudo verificar. No se encontró ninguna empresa llamada Critic vinculada a su nombre. Existe CRTIC, el Centro para la Revolución Tecnológica en Industrias Creativas, y su nombre suena parecido. Es un centro tecnológico cofinanciado por Corfo y operado por la Fundación para la Revolución Tecnocreativa. Tiene laboratorios en Santiago, Temuco y Pucón ([CRTIC](https://www.crtic.cl/)). Sus páginas públicas de equipo, directorio, formación y proyectos no la nombran ([Somos](https://www.crtic.cl/somos/); [Directorio](https://www.crtic.cl/directorio/); [Formación](https://www.crtic.cl/formacion/); [Portafolio](https://www.crtic.cl/proyectos/)). Sí hay un vínculo entre CRTIC y Diseño UDP. El Laboratorio de Interacción Digital y CRTIC organizaron el Processing Community Day Chile 2026. El evento coincidió con el examen final de *Pensamiento computacional*, y su repositorio reúne una muestra de los exámenes de las seis secciones ([foro de Processing](https://discourse.processing.org/t/pcd-santiago-2026/48239); [GitHub de Diseño UDP](https://github.com/disenoUDP/2026-pcd-pensamiento-computacional)). *Especulación:* ese evento puede explicar la asociación con “Critic”. Conviene no mencionar Critic en el examen salvo que surja en la conversación.
-- **Homónimos.** Hay al menos otra persona con el mismo nombre que publica textos de humanidades y reseñas de exposiciones. Esos datos no se usan porque nada los vincula con Diseño UDP.
+**En la UDP**
 
-No se encontraron publicaciones académicas, proyectos de investigación ni entrevistas sobre diseño a su nombre.
+- Integra el cuerpo académico de la Escuela de Diseño ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/)). Su ficha nombra estos temas: metodología proyectual, diseño estratégico, experiencia de usuario, inteligencia artificial aplicada al diseño, visualización de información e interacción humano-computador. Dice además que presentó trabajos sobre visualización de datos, inteligencia artificial, educación proyectual, interdisciplina y aprendizaje situado en encuentros académicos de Santiago, entre 2019 y 2026 ([ficha UDP](https://diseno.udp.cl/persona/jacob-bustamante-salazar/)). Confianza alta. La ficha no dice cursos ni desde cuándo.
 
-### Su feedback del Seminario y su estado hoy
+**En la Universidad de Chile** (confianza alta)
 
-Cada punto sale de las notas atribuidas a Sofía Suazo en `feedback-e15.md` y en el registro normalizado.
+- Es docente de la Escuela de Pregrado de Diseño de la Facultad de Arquitectura y Urbanismo desde 2003, según su ORCID ([ORCID](https://orcid.org/0000-0002-0187-8152)).
+- El catálogo de cursos registra desde 2015 *Semiótica de la imagen*, *Diseño, estética y sociedad*, *Métodos de investigación cuantitativos* (2019 a 2026), el electivo *Diseño y visualización de información* (2023 y 2024), *Seminario de licenciatura* y *Proyecto de título* (2025 y 2026), el electivo *IA aplicada a la gestión de proyectos de diseño* (2026) y *Portafolios* (2026) ([U-Campus](https://ucampus.uchile.cl/m/fau_catalogo/?semestre=20262&depto=12010003)).
+- El programa del electivo de IA, compartido con Daniel Ferrera, pide usarla con mirada crítica. Trata sesgos, verificación, ética, privacidad e indicadores ([programa](https://ucampus.uchile.cl/m/fau_catalogo/programa?bajar=1&id=232233)).
+- Desde 2025 guía seminarios y memorias de título. Sus temas van de la semiótica de la imagen y la usabilidad de aplicaciones al uso de IA en diseño y el diseño forense como práctica crítica ([un ejemplo en el repositorio de la U. de Chile](https://repositorio.uchile.cl/handle/2250/209833)).
+- Coorganizó en 2016 y 2018 seminarios sobre la semiótica de Peirce en la Facultad ([FAU, 2018](https://fau.uchile.cl/noticias/148180/fau-realizo-tercer-seminario-sobre-semiotica-filosofica-de-peirce)).
 
-| Lo que pidió en el Seminario | Estado hoy | Dónde está | Qué puede verse débil |
-| --- | --- | --- | --- |
-| Precisar dónde ocurre Relevo y si se queda en un lugar o acompaña a la persona (E15-01 y E15-02). | Resuelto. | Cap. 7: el proyecto se sitúa en el hogar. Cap. 10: alcance. Cap. 11, “Objeto”: Home se deja junto al primer paso y Go es más portátil. Lámina 19. | Relevo Go reabre la pregunta. El documento del modelo 3D lo describe como un llavero para llevar encima. Si acompaña a la persona, ¿sigue siendo una señal desde el lugar? |
-| Justificar con evidencia la elección del hogar (E15-02). | Resuelto. | Encuesta: 44 de 47 personas estaban en casa (Figura 10). Entrevistas, cap. 7. Lámina 10. | Es lo que las personas recuerdan de la última vez. La encuesta no es representativa, y el guion ya lo reconoce. |
-| Mostrar quiénes fueron consultados, sus características y cómo incidieron (E15-05). | Casi resuelto. | Cap. 7: ocho entrevistas de 19 a 27 años, 53 respuestas de 19 a 30, método Framework y tipos ideales. Cap. 9: cada criterio cita su fuente. Anexos A, B y D. | Las tres personas de la prueba solo se describen como mayores de edad, voluntarias y sin pago. Las entrevistas comentaron una propuesta anterior. |
-| Evaluar si la higiene del sueño corresponde al contexto elegido. | Sin abordar como tema. | Aparece de forma indirecta. Cap. 7: una persona siguió en Instagram al acostarse. Cap. 13: la tercera persona oía la señal desde la cama. Tabla 4: “Excluir horas del día”. | Ninguna frase dice si el sueño queda dentro o fuera del alcance. |
-| Investigar el contexto de producto y el mercado, no solo el académico (E15-06). | Resuelto para el producto. Débil para el mercado. | Cap. 8: familias de herramientas, dos memorias chilenas, patentes y mapas de las Figuras 14 y 17. Anexo C. | La memoria no usa la palabra mercado. No da precios de productos comparables ni una medida de éxito como producto. |
-| Responder qué, cómo, cuándo y por qué (E15-17). | Resuelto. | Cap. 10, “Definición y alcance”. Cap. 11, “Funcionamiento” y “Recorrido”. Lámina 15. | Nada relevante. |
-| Aclarar cómo funciona la aplicación (E15-09). | Resuelto. | Figuras 21 a 24 y 31. Anexos F y G. Láminas 15 a 17 y respaldo 39. | Verla funcionar convence más. La demostración depende del Bluetooth, la pila y el ruido de la sala. |
-| Precisar que una aplicación detecta otra aplicación y que no es el teléfono el que detecta (E15-09). | Resuelto. | Cap. 12: un permiso que la persona concede en los ajustes. Anexo G, “Conteo del tiempo”. | Nada relevante. |
-| Separar el flujo técnico, el recorrido de usuario y el flujo de diseño (E15-08). | Resuelto. | Recorrido (Figura 21), flujo de la app (22), estados (23) y sistema (31). Método y proceso (19 y 20). Tabla 1. Láminas 15 y 16. | El flujo de las decisiones está repartido. El Pase pidió mostrar de dónde salen los criterios (tarea 18, B). |
-| Dibujar entradas, salidas y escenarios antes de implementar, incluso si la persona ignora o apaga el estímulo (E15-09). | Resuelto. | Figura 23: seis estados. Anexo F. Anexo G: si la salida no responde, el teléfono vibra y avisa; si se quita el permiso, el conteo se pausa. | Conviene contar el camino alternativo sin mirar el anexo. |
-| Profundizar por qué no gamificar. No todo lo lúdico es punitivo (E15-12). | En parte. | Criterio 4: las respuestas no se califican (Silverman y Barasch, 2023). Cap. 8: la función con rachas y recompensas de Betterfly subió un 6,4 % los usuarios activos semanales, frente a una meta del 20 %. Cap. 7: rechazo a rachas y comparaciones, y el sudoku como uso dirigido. Glosario. | La memoria define la gamificación como rachas, puntos y premios. No distingue el juego de la evaluación del cumplimiento, que fue lo que se pidió. |
-| Justificar cada modalidad sensorial sin usar “simple” como argumento (E15-10). | Resuelto como argumento. | Cap. 11, “Señal”: alcanzar a quien mira una pantalla, y la urgencia y la ubicación del sonido. Tabla 1. | No se probó con personas. La Tabla 1 descarta la vibración, pero el texto no explica por qué. |
-| Considerar la accesibilidad y comparar luz, sonido y vibración (E15-11). | En parte. | Cap. 11, “Accesibilidad”: letra grande, temas, contraste, color con palabra e ícono y prueba de daltonismo. Para quien no oye, la salida en el teléfono avisa en la pantalla. | No se probó. La placa del Tag solo ofrece su pitido como señal probada. Sumar luz o vibración a Relevo exige electrónica propia. |
-| Mostrar una maqueta o un video en la presentación (E15-22). | En parte. | Lámina 17: pantallas. Figuras 22 y 33. Demostración en vivo en preparación. | No hay un video de respaldo con un ciclo real. |
+**Práctica profesional**
+
+- Desde 2000 hace consultoría y diseño de forma independiente: visualización de datos, analítica visual y métricas, estrategia de contenidos digitales e interfaces *multitouch* para educación. Declara clientes como el Ministerio de Educación, la Biblioteca del Congreso Nacional, el Centro Cultural La Moneda, el Museo Interactivo Mirador y la CEPAL ([ORCID](https://orcid.org/0000-0002-0187-8152)). Confianza alta: es su propia declaración.
+- Escribió el capítulo *Metodologías y habilidades para visualizadores de datos en periodismo*, del libro *Visualización de datos* (Editorial Universitaria, 2019) ([uchile.cl](https://uchile.cl/publicaciones/154707/visualizacion-de-datos)). Confianza alta.
+
+**Una aclaración.** La memoria *El giro forense como práctica crítica en diseño* (2025) no es de su autoría. Jacob Bustamante fue su docente guía, como confirma el registro del repositorio. Un extracto de buscador le atribuía la autoría por error. No se encontraron textos suyos sobre diseño forense.
+
+Se descartaron homónimos sin vínculo con el diseño.
 
 ### Qué mirará (especulación)
 
-- **La experiencia de la señal.** Su obra son instalaciones que responden a quien las mira y experiencias de realidad aumentada. Puede mirar cómo se vive el momento en que suena Relevo y qué alternativas se consideraron, como la ubicación del teléfono.
-- **La lógica del sistema.** Enseña pensamiento computacional. Puede pedir los estados, las entradas y salidas y los caminos alternativos, como en el Seminario.
-- **La evidencia de usuario.** Pidió saber quiénes fueron consultados y cómo incidieron. Las tres personas de la prueba son el punto menos descrito.
-- **Juego, motivación y accesibilidad.** Pidió no confundir el juego con el castigo y comparar luz, sonido y vibración. Si el extracto de su perfil es correcto, conoce la gamificación desde la industria (confianza baja).
-- **El producto.** Pidió contexto de producto y mercado. Puede preguntar cómo llegaría Relevo a una persona y cómo se mediría su éxito.
+- **Qué se puede afirmar.** Enseña métodos de investigación cuantitativos. Es probable que mire el tamaño de la muestra, que las 21 respuestas vengan de tres personas, el orden de las etapas, la mediana y los totales de la encuesta.
+- **Cómo se midió.** La pregunta define el recuerdo oportuno. Puede pedir cómo se convirtió en una pregunta de la app y qué tiene de autorreporte.
+- **Los gráficos.** Trabaja visualización de información y métricas. Mirará si cada gráfico muestra bien lo que dice: puntos por respuesta, conteos y medianas.
+- **Signos e identidad.** Enseña semiótica de la imagen y coorganizó seminarios sobre Peirce. Puede leer el pitido, el objeto y el logo como signos.
+- **El método proyectual.** Guía Seminario y Proyecto de título y trabaja metodología proyectual. Mirará la coherencia entre problema, pregunta, hipótesis, objetivos, criterios y prueba.
+- **IA, sesgos y privacidad.** Su electivo pide usar la IA con mirada crítica. Puede preguntar cómo se verificó lo que hizo la IA y qué datos guarda la app.
 
-### Preguntas probables
+## Luca Dalbosco
 
-**8. ¿Quiénes fueron las tres personas de la prueba, cómo llegaron y qué relación tenían contigo? ¿Cómo incidieron las entrevistas en las decisiones?**
-- Por qué: en el Seminario pidió mostrar quiénes fueron consultados y cómo incidieron.
-- Dónde: cap. 13, “Registro y cuidado de los datos”, y Anexo I. Cap. 7 y 9, y Anexos A, B y D. Para la selección, `08_memoria/puntos-de-fondo-2026-11-23.md`, sección 5: muestreo por conveniencia, evaluación formativa y sesgo de cercanía con quien diseña (Dell et al., 2012).
-- En el guion: no para las tres personas. En parte para las entrevistas, “¿Cómo analizaste las entrevistas?”.
-- Falta: llevar al guion la respuesta de los puntos de fondo (vacío 5).
+**Identidad.** Casi seguro es la persona de Santiago que trabaja en diseño de producto y diseño computacional, con formación en Ingeniería en Diseño en la Universidad Adolfo Ibáñez (UAI). Coinciden el nombre, la ciudad y la disciplina, pero ninguna fuente pública muestra un vínculo con la UDP. Por eso sus datos llegan como máximo a confianza media. Otra persona con el mismo nombre se formó en Venecia y trabaja en escenografía.
 
-**9. En el Seminario pregunté por la higiene del sueño. ¿Qué pasa de noche?**
-- Por qué: lo preguntó en el Seminario, y la prueba mostró el caso de la cama.
-- Dónde: cap. 7, “No siempre es un olvido”. Cap. 13, “Empezar dependió del momento más que de la señal”, y Anexo I, I.8: tercera persona. Tabla 4, “Excluir horas del día”. Cap. 12, “Seguridad y alcance”.
-- En el guion: no.
-- Falta: que el autor decida y diga en una frase si el sueño queda fuera del alcance y cómo lo cuida el diseño (vacío 6).
+### Perfil público
 
-**10. ¿Por qué sonido y no vibración o luz? ¿Qué pasa con alguien que no oye?**
-- Por qué: lo preguntó en el Seminario. Su obra trabaja con estímulos visuales e interactivos.
-- Dónde: cap. 11, “Señal” y “Accesibilidad”. Cap. 4. Tabla 1. Respaldo 38. El argumento contra la vibración está en `06_desarrollo_y_factibilidad/senal-luz-sonido-y-vibracion.md`: sobre una mesa se percibe sobre todo como ruido, y llevarla al cuerpo separa la señal del lugar.
-- En el guion: sí, “¿Por qué un sonido y no una luz o una vibración?”.
-- Falta: decir por qué no vibración, reconocer que la luz también se dejó por tiempo (D-070) y que sumarlas exige electrónica propia (vacío 6).
+**Vínculo con la UDP**
 
-**11. ¿Descartaste toda mecánica lúdica? Un juego no es necesariamente punitivo.**
-- Por qué: es su observación del Seminario. Si el extracto de su perfil es correcto, trabaja en una empresa que une gamificación y XR (confianza baja).
-- Dónde: criterio 4, cap. 9. Cap. 8: las dos memorias chilenas. Cap. 7: rechazo a calificaciones y rachas, y el sudoku como uso dirigido. Cap. 11: “Hola de nuevo”, sin contar días. Glosario.
-- En el guion: no.
-- Falta: distinguir en dos frases el juego de la evaluación del cumplimiento. Relevo excluye puntajes, rachas y comparaciones porque vuelven la intención una deuda con el sistema (cap. 6). No excluye el juego como tal (vacío 6).
+- No figura en la página del equipo docente de Diseño UDP ([equipo docente](https://diseno.udp.cl/docentes/equipo-docente/)). No se sabe cuándo se actualizó esa página. Confianza alta, como ausencia.
+- Los buscadores de los sitios de Diseño UDP, FAAD y UDP no devuelven su apellido. Tampoco aparece en los 47 repositorios públicos de la Escuela en GitHub. Confianza alta, como ausencia.
+- No se encontró docencia ni charlas a su nombre.
 
-**12. Muéstrame por separado el flujo técnico y el del usuario. ¿Qué pasa si la persona ignora la señal, quita el permiso o apaga el Bluetooth?**
-- Por qué: lo pidió en el Seminario. Enseña lógica y estados en Pensamiento computacional.
-- Dónde: Figuras 21, 22, 23 y 31. Anexos F y G. Láminas 15 y 16, respaldo 39.
-- En el guion: en parte. La lámina 16 explica el sistema, pero no los caminos alternativos.
-- Falta: contar dos caminos alternativos con el diagrama de estados a la vista, y tener la demostración con respaldo (vacío 9).
+**Formación**
 
-**13. ¿Por qué un objeto y no la ubicación del teléfono, o una notificación que nombre el lugar?**
-- Por qué: *especulación*. Su portafolio incluye una experiencia de realidad aumentada geolocalizada.
-- Dónde: cap. 3 y 8: con Place-Its hubo que volver a colgar cerca de uno de cada cinco recordatorios. Cap. 11, “Justificación del objeto”. Cap. 13, “La diferencia entre los soportes estuvo en notar la señal”. Cap. 14: no se puede afirmar que el lugar sea lo que ayuda, y el protocolo de 21 días lo compararía. Láminas 12, 23 y 24.
-- En el guion: en parte, “¿Por qué un objeto y no solo una notificación?”.
-- Falta: decir sin rodeos que el lugar no se probó por separado y cómo se probaría. Tener también una respuesta sobre Relevo Go (vacío 8).
+- En 2022 estudiaba Ingeniería en Diseño en la UAI, sede Peñalolén ([Madera21](https://www.madera21.cl/project-view/tree_cycle/)). Confianza media.
+- Según extractos de LinkedIn, se tituló de Ingeniería en Diseño en la UAI y cursó un magíster en la misma universidad, con investigación en mecanismos flexibles (*compliant mechanisms*) y robótica de enjambre. No se confirmó el nombre del programa ni el año. Confianza baja.
 
-**14. Si Relevo fuera un producto, ¿quién lo usaría, cómo le llegaría y cómo sabrías que funciona si el éxito es que la persona deje el teléfono?**
-- Por qué: en el Seminario pidió contexto de producto y mercado. El extracto de su perfil menciona gestión de proyectos en la industria (confianza baja).
-- Dónde: cap. 7, Figura 11: la disposición a probarlo quedó repartida, y los temores fueron que sonara en un mal momento, el esfuerzo de prepararlo y el ruido. Cap. 8. Cap. 12: tres etapas. Cap. 14. Láminas 20 y 25.
-- En el guion: no.
-- Falta: una medida de éxito coherente con el criterio 4. Por ejemplo, la proporción de señales con recuerdo oportuno y que la persona siga preparando relevos por su cuenta, sin rachas (vacío 7).
+**Práctica profesional**
 
-## Tercer integrante: por confirmar
+- Su titular profesional en LinkedIn es *Design | Computational Designer*, en Santiago. Confianza baja: solo el extracto.
+- **El Número Uno (2024).** Es el primer reloj digital diseñado, programado, fabricado y ensamblado en Chile, de la empresa Dando La Hora. En los créditos figura a cargo del diseño de producto, en un equipo de cinco con dirección creativa, diseño, relojería y electrónica. En los Premios Chile Diseño 2025 obtuvo el segundo lugar en Diseño de productos y el Premio Especial Aporte Económico. La ficha dice que vendió más de 500 unidades y que se exporta a cinco países ([Chile Diseño](https://www.chilediseno.org/ganadores-pchd2025)). Confianza media.
+- Según una nota de prensa, su parte fueron las piezas y la estructura en 3D. La programación y la electrónica fueron de otro integrante del equipo ([Radio Universidad de Chile](https://radio.uchile.cl/2024/04/24/el-numero-uno-chilenos-fabrican-el-primer-reloj-digital-hecho-totalmente-en-sudamerica/)). La nota escribe su apellido como Dalboso. Confianza media.
+- **Tree_Cycle (2022).** Con otros dos estudiantes de la UAI ganó el primer lugar del XI Concurso de Diseño de Madera21, de la Corporación Chilena de la Madera. Es un marco de bicicleta hecho con bifurcaciones de poda de nogal unidas a tramos de pino. El proceso fue fotogrametría, malla, una librería de nodos y fresado CNC de tres ejes. La ficha cita fuentes técnicas y estima un impacto ambiental hasta diez veces menor que el del aluminio ([proyecto](https://www.madera21.cl/project-view/tree_cycle/); [nota](https://www.madera21.cl/proyecto-que-fabrica-bicicletas-a-partir-de-nudos-de-madera-de-nogal-obtuvo-el-primer-lugar-del-xi-concurso-de-diseno/)). Confianza media.
+- El extracto de LinkedIn nombra un Premio Esceniales 2025, categoría Diseño, por El Número Uno. No se encontró un premio con ese nombre. *Especulación:* puede ser el Premio Especial de Chile Diseño 2025, mal escrito. Confianza baja.
+- No se encontró GitHub, portafolio ni publicaciones a su nombre.
 
-- Al 25 de noviembre de 2026 no está confirmado. Las notas del autor después del Pase lo dejan por confirmar.
-- Según el reglamento de titulación (art. 16), la comisión de Proyecto de Título tiene tres integrantes con voto: la Dirección de Escuela o su representante, que la preside; la Coordinación de Titulación o su representante, y una persona docente de la Escuela. Quien imparte el curso participa con voz y sin voto. La Dirección puede sumar hasta dos invitados con voz (`01_contexto_y_fuentes/criterios-oficiales-memoria-proyecto-titulo.md`). Este documento no sabe qué rol ocupa cada integrante.
-- Los profesores guía, Sergio Majluf y Simón Gallardo, tienen voz y no voto.
-- Mientras tanto conviene preparar la rúbrica: Formulación 20 %, Desarrollo de la investigación 40 % y Propuesta de diseño 40 %. La pauta escrita del Pase marcó “Ajustar” en cuatro criterios: análisis bibliográfico (D5), usuario y contexto de aplicación (D6), memoria y presentación (1.1) y solución de diseño (P1). Esas son las zonas donde una lectura con la rúbrica puede preguntar.
-- Cuando se confirme el nombre, hay que buscar con el mismo método: el nombre con UDP o diseño, sin datos del autor ni del proyecto. Después se suma su perfil aquí.
+**Cómo piensa el diseño** (confianza media)
 
-**15. Si el fenómeno es una pérdida del sentido de agencia, ¿por qué la prueba mide el recuerdo? ¿Respondiste la pregunta o la hipótesis?** (cualquier integrante)
-- Por qué: la formulación pesa un 20 % de la rúbrica y el sentido de agencia entró a la memoria el 25 de noviembre (D-191). La pauta del Pase anota una tensión menor: la evaluación es formativa, y eso no equivale a corroborar.
-- Dónde: cap. 2 y 5: el fenómeno. Cap. 10: “La tensión en la decisión”, la pregunta, la hipótesis y sus supuestos. Relevo actúa cuando la intención debería volver, y la decisión queda en la persona. Cap. 13, “Empezar dependió del momento más que de la señal”: ninguna se sintió obligada. Cap. 14. Glosario: sensación y juicio de agencia. Lámina 24.
-- En el guion: sí para la pregunta, “¿El proyecto respondió la pregunta o la hipótesis?”. No para la agencia.
-- Falta: dos frases que unan la agencia, el recuerdo y la decisión.
+- En una nota de 2023 recomienda a quienes concursan investigar antes del proyecto y conversar con especialistas. Dice que el diseño puede entrar en áreas ajenas si se apoya en la base empírica de quienes las dominan ([Madera21, 2023](https://www.madera21.cl/50833-2/)).
+- En la misma nota pide no subestimar el tiempo, porque los imprevistos siempre llegan.
+- Parte del material. La madera responde distinto según la dirección de la fibra, y Tree_Cycle usa la dirección de las bifurcaciones para repartir las fuerzas sin resinas ([Madera21, 2022](https://www.madera21.cl/proyecto-que-fabrica-bicicletas-a-partir-de-nudos-de-madera-de-nogal-obtuvo-el-primer-lugar-del-xi-concurso-de-diseno/)).
 
-## Vacíos a cerrar antes del examen
+**Homónimos descartados**
 
-En orden de prioridad. Entre paréntesis, las preguntas que cubre cada uno.
+- Una persona formada en la Academia de Bellas Artes de Venecia, con escenografía y vestuario en óperas de Europa y en Chicago ([archivo del festival](https://web.archive.org/web/20260214221330/https://operafestivalchicago.org/team/luca-dalbosco/)). *Especulación con base fuerte:* es otra persona. En julio de 2022 estrenaba en Chicago con ocho años de carrera en Europa. Ese mismo año, la persona de la UAI estudiaba pregrado y fabricaba Tree_Cycle. No comparten obras.
+- Una persona que investiga materiales en la Universidad de Trento, otra que estudia en ETH Zúrich y otras, sin vínculo con el diseño.
 
-1. **Mostrar Relevo al comienzo.** Hoy aparece en la lámina 15, cerca del minuto 7. Una imagen del Tag junto al primer paso y de la app en la portada o en la lámina 2 responde al pedido del Seminario y al del Pase: condensar la primera parte y mostrar más cómo funciona. Después se vuelve al objeto al final (1 y 2).
-2. **Una lámina de respaldo “Del Seminario a hoy”.** Los puntos de las dos tablas de este documento con su estado y su capítulo. Sirve para la pregunta de apertura más probable (1).
-3. **El sonido de Relevo, el objeto propio.** Preparar una respuesta honesta. La placa del Tag fija el pitido. Un volumen regulable y un tono más suave exigen electrónica propia. El efecto de la carcasa no se ha medido. El plan de validación del cap. 14 ya lo dice así desde el 25 de noviembre (3 y 7).
-4. **Autoría y explicación del sistema.** El cap. 10 ya dice qué hizo el autor, como el Anexo E (25 de noviembre). Falta ensayar sin papel el conteo del tiempo, la orden al Tag y las fallas de la prueba (4 y 5).
-5. **Las tres personas de la prueba.** Llevar al guion la respuesta de los puntos de fondo, sección 5: cómo llegaron, por qué basta para una evaluación formativa y qué sesgo puede haber (8).
-6. **Tres respuestas cortas que faltan en el guion.** Si el sueño queda dentro o fuera del alcance, cosa que decide el autor. Por qué Relevo excluye la evaluación del cumplimiento y no el juego. Por qué no vibración, con el argumento del documento de la señal y con D-070 (9, 10 y 11).
-7. **El producto.** Un rango de precio razonado o por qué todavía no se puede fijar, cómo se instala hoy y una medida de éxito sin rachas (6 y 14).
-8. **Detalles de coherencia que la comisión puede notar.** Resueltos en la memoria el 25 de noviembre: el cap. 14 ya no habla de “íconos propios” y el cap. 12 describe a Relevo Go como el cap. 11, más portátil, para quienes cambian de lugar sus actividades. Queda el documento del modelo 3D, que describe a Go como un llavero para llevar encima, y tener una respuesta sobre si Go sigue siendo una señal desde el lugar (13).
-9. **Demostración con respaldo.** Un video corto de un ciclo real, por si fallan el Bluetooth o la pila, o si hay ruido en la sala (tarea 18, C). Responde también al pedido de una maqueta o un video del Seminario (2 y 12).
+### Qué mirará (especulación)
 
-Menor y opcional: declarar una licencia para el código de la app y el modelo 3D. El repositorio es público y hoy no la declara. Su relevancia para la comisión es especulación.
+- **La carcasa como pieza de producto.** Su parte en un reloj que se fabricó y se vende fueron las piezas en 3D. Mirará calce, tolerancias, montaje, pila y salida del sonido. Que Relevo no se haya impreso será tema.
+- **El modelo paramétrico.** Su titular dice diseño computacional, y Tree_Cycle se hizo con un flujo digital de punta a punta. El modelo de Relevo es código paramétrico: es un buen punto de encuentro.
+- **Del prototipo al producto.** El Número Uno llegó a más de 500 unidades y ganó un premio al aporte económico. Puede preguntar por costo, ensamblaje, escala y precio.
+- **Objeto, electrónica y software.** Su equipo sumaba relojería y electrónica. Puede mirar qué hace la app, qué hace el Tag y qué hace la carcasa.
+- **Mecanismos.** Si el extracto es correcto, investigó mecanismos flexibles (confianza baja). Puede mirar el botón, la tapa y la traba de la cúpula.
+- **Evidencia y alcance.** Aconseja investigar con especialistas y no subestimar el tiempo. Puede preguntar qué quedó fuera y a quién se consultó.
+
+## Preguntas por tipo
+
+Son siete tipos. Cada uno dice quién la haría con más probabilidad. Las preguntas nuevas traen su respuesta completa: **R**, la respuesta en una frase; **D**, el dato que la sostiene, y **L**, el límite. Las que ya estaban llevan su número en Repaso Relevo, donde está su respuesta. *Hazla tuya* marca una respuesta que no está en la memoria o que depende de una decisión del autor.
+
+### 1. Formulación y argumento (Jacob Bustamante y cualquiera)
+
+- ¿El proyecto respondió la pregunta o la hipótesis? (g13)
+- Si el fenómeno es una pérdida del sentido de agencia, ¿por qué la prueba mide el recuerdo? (c15)
+- Tu evaluación es formativa. ¿Cómo corroboras una hipótesis con una evaluación que busca problemas? (qd4, Jacob)
+- ¿Qué evidencia tienes de que el problema existe más allá de tu experiencia? (qa9, Jacob)
+- ¿Cómo pasaste de los hallazgos a los criterios de diseño? (qb11, Jacob)
+- El marco es muy amplio. ¿No esconde la teoría al objeto? (qa7, Aarón)
+- Dime el problema en una frase. (qd3, Aarón)
+- ¿En qué se diferencia tu pregunta de diseño de tu pregunta de investigación? (qb13)
+
+### 2. Método, muestra y cifras (Jacob Bustamante)
+
+**j1. Con 21 respuestas de tres personas, ¿qué puedes afirmar? ¿Por qué no hiciste una prueba estadística?**
+- R: Puedo describir lo que pasó con estas tres personas. No puedo estimar un efecto.
+- D: Las 21 respuestas con el Tag son siete de cada persona, así que no son independientes. Por eso no hice pruebas de significación: muestro conteos y la mediana de cada persona. La evaluación era formativa: buscaba problemas para mejorar el diseño.
+- L: Para estimar un efecto hacen falta más personas y un orden contrabalanceado. Es la próxima prueba: seis personas y tres semanas en distinto orden.
+- Dónde: cap. 13 y 14, Tabla 3 y Anexo I. Láminas 22 a 27.
+
+**j2. ¿Por qué usas la mediana de segundos y no el promedio?**
+- R: Porque los tiempos de respuesta tienen valores extremos, y la mediana no se deja arrastrar por ellos.
+- D: Un aviso visto minutos después movería mucho un promedio. Con el teléfono, la mediana fue de 63 y 69 segundos en la segunda y la tercera persona, frente a 15 y 22 con el Tag. En la primera persona fue de 7 segundos con el Tag y 4 con el teléfono.
+- L: Con siete respuestas por persona con el Tag, y entre 4 y 10 con el teléfono, ni la mediana es estable. Es una descripción.
+- Dónde: Tabla 3, cuya nota define los segundos como la mediana del tiempo hasta responder. Lámina 24.
+
+**j3. ¿Cómo mediste el recuerdo oportuno? ¿No es solo lo que la persona dice?**
+- R: Sí. Es lo que la persona declara justo después de la señal.
+- D: Recuerdo oportuno es que, al sonar la señal, la persona sepa qué quería hacer y cómo empezar antes de mirar la pantalla. Después de cada señal la app lo preguntaba, con sí, a medias o no. Además registraba sola la hora, si sonó, cómo se calló y cuánto tardó la respuesta.
+- L: Es autorreporte, y la cercanía con quien diseña puede inflarlo. No hubo una medición previa con que comparar.
+- Dónde: cap. 10 (definición), cap. 13 (Alcance) y Figura 35. Lámina 12.
+
+**j4. La encuesta tiene 53 respuestas, pero las cifras dicen 39 de 45, 43 de 47 y 42 de 43. ¿Por qué cambian los totales?**
+- R: Porque cada cifra se cuenta sobre quienes respondieron esa pregunta.
+- D: 39 de 45 se cuenta sobre quienes dieron un número de días; otras 8 no lo recordaban o respondieron en horas. 43 de 47 y 44 de 47 se cuentan sobre los 47 episodios descritos: había otra actividad y ocurrió en casa. 42 de 43 se cuenta sobre los episodios con otra actividad: nombraron un primer paso concreto.
+- L: La encuesta no es representativa. Describe a quienes respondieron, no a una población.
+- Dónde: cap. 7, nota de la Figura 10, y Anexo B (B.2 y Tabla B1). Lámina 9.
+
+Ya estaban:
+
+- ¿Quiénes fueron las tres personas de la prueba y cómo llegaron? (c8)
+- Tus entrevistados llegaron por contactos cercanos. ¿No sesga eso lo que encontraste? (qb1)
+- Tus entrevistas comentaron una propuesta anterior. ¿Cómo sabes que lo que pidieron vale para Relevo? (qd8)
+- ¿Qué hizo cada persona en la prueba? (pe1)
+- ¿Qué valor tiene una prueba con tres personas? (g14) y ¿qué sesgos tiene? (g15)
+- ¿Por qué la prueba no siguió el protocolo de 21 días? (qd5, *hazla tuya*)
+- ¿Cómo sabes que el recuerdo lo causó Relevo y no que la persona ya se acordaba? (qd15)
+- Si sumo la Tabla 3, con el teléfono empezaron 13 de 21 veces y con el Tag 10. ¿No ayuda más el teléfono? (qd16)
+- ¿Por qué preguntaste si notaron el aviso solo con el teléfono? (qd24)
+- ¿Por qué la app te pregunta qué hiciste en vez de detectarlo sola? (qd12)
+
+### 3. Gráficos, signos y experiencia (Jacob Bustamante)
+
+**j5. ¿Por qué muestras conteos y puntos, y no porcentajes?** *Hazla tuya.*
+- R: Porque con tres personas un porcentaje aparenta una precisión que no hay.
+- D: Una respuesta de 21 vale casi 5 puntos porcentuales. Por eso digo 19 de 21, y la figura dibuja un punto por respuesta, separado por persona, con lo que decidió cada una.
+- L: Los conteos tampoco se generalizan. Describen a estas tres personas.
+- Dónde: cap. 13, Tabla 3 y Figura 36. Láminas 23 y 24.
+
+**j6. ¿Qué tipo de signo es el pitido? ¿Cómo llega a significar la actividad?** *Hazla tuya.*
+- R: Funciona como índice: señala un lugar porque suena desde ahí, junto al primer paso.
+- D: Y se vuelve símbolo por convención: la persona aprende que ese pitido es su relevo, porque lo preparó. La pregunta de la app, si supo qué quería hacer antes de mirar la pantalla, revisa justo si el signo se interpretó: 19 de 21 con el Tag. El logo, en cambio, es un ícono: dibuja el traspaso.
+- L: La memoria no usa estos términos. Es una lectura posterior, con la semiótica de Peirce.
+- Dónde: cap. 11 (“Señal” e “Identidad”) y cap. 13. Láminas 15 y 21.
+
+Ya estaban:
+
+- ¿Por qué ese logo y esos colores? (qc2)
+- ¿Es accesible el color? ¿Qué pasa con una persona daltónica? (qc3)
+- ¿Cómo se vive el momento en que suena? ¿Qué ve y qué oye la persona? (qd27)
+- Muéstrame por separado el flujo técnico y el del usuario. (c12)
+
+### 4. Objeto, fabricación y producto (Luca Dalbosco)
+
+**lu1. La carcasa no se imprimió. ¿Qué queda sin validar y qué probarías primero?**
+- R: Quedan sin validar el calce de la placa, el botón y el sonido.
+- D: Primero mediría la placa del Tag con un pie de metro y volvería a generar el modelo. Después imprimiría el núcleo, que es igual en Home y Go: chasis, pulsador y tapa. Probaría que al apretar el logo haga clic sin quedar apretado, y mediría el sonido a 1 m frente al Tag sin carcasa.
+- L: No sé dónde está el zumbador del Tag. Si es un disco pegado a su carcasa, el chasis necesita un lugar para él.
+- Dónde: Anexo H (H.8) y el [documento del modelo](../06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md), “Límites”. Lámina 17 y respaldo R6.
+
+**lu2. ¿Cómo funciona el botón? ¿Se puede trabar o apretar de más?**
+- R: Toda la cúpula es el botón. Baja 0,45 mm y un pulsador de tres rayos empuja el botón del Tag.
+- D: Los primeros 0,15 mm son juego y los 0,30 siguientes hunden el botón. Al final la junta se cierra y hace de tope, así que el botón no se puede aplastar.
+- L: Si se aprieta en el borde, la cúpula puede inclinarse y llegar al tope sin hacer clic. Hay que probarlo impreso.
+- Dónde: Anexo H (H.8) y el documento del modelo. Respaldo R6.
+
+**lu3. ¿El modelo es paramétrico? ¿Qué pasa si la placa mide otra cosa?** (también Aarón)
+- R: Sí. Un programa en Python lee las medidas de un archivo y genera todas las piezas.
+- D: Si cambia la placa, se cambia la medida y se vuelve a generar. Relevo Go mediría 36 × 46,5 mm con una placa de 24 mm y 44 × 54,5 mm con una de 32. Otro programa comprueba que las piezas sean sólidos cerrados, que no choquen en tres posiciones y que la tapa entre girando.
+- L: Las medidas de la placa son supuestas, porque no la medí. El modelo se hizo con Claude a partir de mis bocetos (Anexo E).
+- Dónde: Anexo H (H.8), Anexo E y el documento del modelo. Lámina 17.
+
+**lu4. ¿Qué cambia si fabricas cien o mil?**
+- R: Para el piloto basta la impresión 3D: unos 20 g de PLA en Home y 13 g en Go, sin soportes.
+- D: Para cien o más habría que cotizar un molde de inyección, el ensamblaje y ensayos, que solo se justifican con volumen. Por eso el producto viene después del piloto, si da evidencia.
+- L: No coticé la producción en serie, y todavía no hay precio de venta.
+- Dónde: cap. 12, “Del prototipo al producto” y Tabla 2. Lámina 27.
+
+**lu5. ¿Cuánto dura la pila y cómo se entera la persona cuando se acaba?**
+- R: Es una pila de botón CR2032. En la prueba, con el Tag siempre encendido, duró cerca de mes y medio.
+- D: La app lee la pila del Tag por Bluetooth. Si el Tag no responde cuando debe sonar, suena el teléfono. En Relevo, la tapa de abajo se abre con una moneda.
+- L: No probé cuánto dura dentro de la carcasa. El piloto suma una pila de repuesto por hogar.
+- Dónde: Anexo G (“Tag”), cap. 12 y Tablas 2 y 4.
+
+**lu6. ¿Cómo se queda el objeto en su lugar? ¿Qué pasa si alguien lo mueve?**
+- R: Relevo Home tiene la base ancha y un rebaje para una goma antideslizante. Relevo Go tiene un agujero para una argolla.
+- D: El lugar lo elige la persona al preparar el relevo: deja el objeto junto al primer paso. Si lo mueve, el sonido sale desde donde quede.
+- L: No probé qué pasa si el objeto cambia de lugar. La ubicación es una de las tres cosas que debe probar Relevo impreso.
+- Dónde: cap. 11 (“Objeto propio”) y cap. 14.
+
+**lu7. ¿Para qué dos variantes? ¿Relevo Go sigue siendo una señal desde el lugar?**
+- R: Home se deja junto al primer paso. Go es más portátil, para quien cambia de lugar sus actividades.
+- D: Comparten el núcleo: chasis, pulsador y tapa son las mismas piezas. Solo cambian la base y la cúpula.
+- L: Si Go se lleva encima, deja de ser una señal desde el lugar. Funciona como Relevo si se deja junto al primer paso, y eso habría que probarlo.
+- Dónde: cap. 11 y 12, Anexo H.
+
+**lu8. ¿Cómo se repara? ¿Qué pasa al final de su vida útil?** *Hazla tuya.*
+- R: La tapa se abre con una moneda y la pila se cambia sin desarmar la cúpula.
+- D: Son cinco piezas por variante. Con la tapa abierta sale la pila, y también la placa y el chasis, porque nada los sujeta. La cúpula y el pulsador van pegados y no se separan sin romperlos.
+- L: No diseñé el fin de vida. La placa y la pila son residuos electrónicos y deben ir a reciclaje.
+- Dónde: Anexo H (H.8) y el documento del modelo.
+
+Ya estaban:
+
+- ¿Por qué Relevo es más grande que el Tag? (o2)
+- ¿De qué material es Relevo, cómo se fabrica y cuánto pesa? (o1, Aarón)
+- ¿Por qué un objeto y no la ubicación del teléfono, o una notificación que nombre el lugar? (c13)
+- Si Relevo fuera un producto, ¿quién lo usaría, cómo le llegaría y cómo sabrías que funciona? (c14, *hazla tuya*)
+- ¿Investigaste el mercado o solo lo académico? (qb12)
+- Si una persona no oye, ¿Relevo la deja fuera? ¿Por qué no sumaste vibración o luz al objeto? (qd20)
+- Para escalar, ¿por qué no diseñas tu propia electrónica? (qc7, Aarón)
+
+### 5. Sonido, conexión y sistema (Aarón Montoya-Moraga)
+
+**a2. El sonido sale por una rendija de 0,30 mm. ¿Cómo sabes que se va a oír?**
+- R: No lo sé todavía. Es un cálculo geométrico, no una medición.
+- D: La rendija recorre todo el contorno y suma unos 41 mm² en Go y 46 mm² en Home. La versión anterior sumaba unos 52 mm² con una ranura y ocho agujeros.
+- L: Hay que medirlo a 1 m y compararlo con el Tag sin carcasa. Si se oye poco, se abre la junta o se suman salidas por debajo.
+- Dónde: Anexo H (H.8) y el documento del modelo.
+
+Ya estaban:
+
+- ¿Por qué la prueba usó un Tag comercial y no Relevo? ¿Qué falta para fabricarlo? (c2)
+- Si Relevo lleva la placa del Tag, el pitido es el mismo. ¿Cómo lograrás un volumen regulable y un tono más suave? (c3)
+- ¿Cómo le habla la app al Tag y qué pasa cuando falla la conexión o la pila? (c4)
+- ¿Qué pasó con la molestia? ¿Por qué 30 segundos? (c7)
+- ¿Por qué sonido y no vibración o luz? ¿Qué pasa con alguien que no oye? (c10)
+- Citas la *calm technology*, pero el Tag suena como una alarma. ¿No contradice tu marco? (qa6)
+- ¿Es viable técnicamente? ¿Qué parte del sistema es más frágil? (qc5)
+- ¿Funciona con otros localizadores? (g11)
+
+### 6. Datos, privacidad e IA (Jacob Bustamante y Aarón Montoya-Moraga)
+
+**j7. Si Relevo fuera un producto, ¿qué indicadores mirarías en un panel?** *Hazla tuya.*
+- R: La proporción de señales con recuerdo oportuno y si la persona sigue preparando relevos por su cuenta.
+- D: En la prueba ya revisaba un panel con cada señal, su respuesta y el tiempo hasta responder. Sumaría cuántas veces la persona calla la señal antes de que termine, porque habla de la molestia.
+- L: No usaría el tiempo de pantalla como meta, ni rachas. Relevo no busca que uses menos el teléfono, y una racha vuelve la intención una deuda.
+- Dónde: cap. 13, Figura 35, y criterio 4. Lámina 18.
+
+**j8. ¿Por qué la app guarda el tiempo total de pantalla si solo te interesan las apps elegidas?**
+- R: Para comparar el uso de las apps elegidas antes y durante la prueba, con una semana previa.
+- D: Cada día guarda el tiempo y las aperturas de las apps elegidas y el total de pantalla. De las demás apps solo suma el tiempo al total y no guarda sus nombres. Nunca ve lo que pasa dentro de una app.
+- L: Es un dato más personal. Por eso entró al consentimiento y al borrado, y todo se elimina a más tardar el 30 de diciembre de 2026. Los resultados de la memoria no lo usan.
+- Dónde: Anexo G (G.4 y Tabla G3), Anexo I y D-097.
+
+**a1. ¿Otras personas podrían usar o adaptar el código y el modelo? ¿Con qué licencia?** *Hazla tuya.*
+- R: Hoy no declaran una licencia. Sin licencia, otras personas no quedan autorizadas a reutilizarlos.
+- D: La memoria sí declara las licencias de lo que usa: los íconos de Lucide (ISC y MIT) y la tipografía (ITF Free Font License).
+- L: Si el proyecto sigue, declararía una licencia abierta, como MIT para el código y Creative Commons para el modelo y los textos. Decide cuál antes del examen.
+- Dónde: Anexo H (H.2 y H.3).
+
+Ya estaban:
+
+- La app la programaron herramientas de IA. ¿Qué diseñaste tú y qué parte del sistema puedes explicar? (c5, Aarón)
+- Usaste IA para buscar fuentes y revisar textos. ¿Cómo sé que las citas y los datos no los inventó una herramienta? (qb9, Jacob)
+- ¿Cómo verificaste que tus citas dicen lo que dicen las fuentes? (qd7)
+- ¿Dónde se guardan los datos y quién los ve? (g12)
+- ¿Cómo cuidaste a las personas y sus datos? (g17)
+- ¿Relevo ve lo que hago dentro de las apps? (qc6)
+
+### 7. Lo que cambió y lo que sigue (Aarón Montoya-Moraga y cualquiera)
+
+- ¿Qué cambió desde el Seminario y qué hiciste con nuestras observaciones? (c1, Aarón)
+- En el Seminario pedí empezar mostrando qué es Relevo. ¿Por qué aparece recién en el capítulo 10? (qd1, Aarón)
+- ¿Cuál es tu aporte como diseñador? (qd9, Aarón)
+- Te pedí definir el fracaso de la experiencia. Si una persona prefirió el teléfono por el ruido, ¿fracasó? (qd23, Aarón)
+- ¿Cuánto costaría Relevo para una persona y cómo lo instala? (c6, Aarón, *hazla tuya*)
+- ¿Qué te observaron en el Pase y qué cambiaste? (qd21)
+- ¿Qué pasa de noche? ¿Relevo cuida el sueño? (c9 y qd18, *hazla tuya*)
+- ¿Descartaste toda mecánica lúdica? ¿Qué mecánica sí cabría? (c11 y qd19, *hazla tuya*)
+- Si tuvieras seis meses más, ¿qué harías? (qd11) y si empezaras de nuevo, ¿qué harías distinto? (qd17)
+
+## Cómo orientar la presentación
+
+Las láminas no cambian. Desde el 9 de diciembre solo se mueven las láminas 2 y 15, y cada lámina se entiende sola. Lo que cambia es lo que se dice y lo que se tiene a mano.
+
+**Dos frases nuevas en el guion.** Están en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Suman unos 8 segundos.
+
+- Lámina 17, para Luca Dalbosco y Aarón Montoya-Moraga: “Está modelado en 3D con un programa paramétrico. Si cambia la placa, las piezas se recalculan. Todavía no se imprime.”
+- Lámina 23, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.”
+
+**Lámina por lámina**
+
+| Lámina | Para quién | Qué decir o tener listo |
+| --- | --- | --- |
+| 1 y 2. Portada y tres palabras | Jacob Bustamante y Luca Dalbosco | No conocen el proyecto. Decir sin apuro que Relevo es una app y un objeto. Es también lo que pidió Aarón Montoya-Moraga en el Seminario. |
+| 9. La encuesta | Jacob Bustamante | Cada cifra se cuenta sobre quienes respondieron esa pregunta. Si pregunta por los totales, la respuesta es j4. |
+| 12 y 13. Pregunta, hipótesis y método | Jacob Bustamante | Decir “recuerdo oportuno” con su definición, sin apurarse. Es lo que la prueba mide (j3). Tener R2 y R3 listos: objetivos y método. |
+| 14. Proceso | Aarón Montoya-Moraga | Es el puente con el Seminario: del lugar donde dejar el teléfono a la señal. Tener R1 listo para c1. |
+| 15. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. |
+| 17. El objeto | Luca Dalbosco y Aarón Montoya-Moraga | La frase nueva sobre el modelo paramétrico. Tener R6 listo: planos y piezas (lu1 a lu3). |
+| 18. Sistema completo | Aarón Montoya-Moraga y Jacob Bustamante | Dos órdenes por Bluetooth, sonar y callar. Sin correo ni contraseña, y cada teléfono ve solo sus datos. Tener R9 listo. |
+| 19 y 20. Criterios y decisiones | Jacob Bustamante | Cada decisión tiene un fundamento y una alternativa descartada. Es metodología proyectual. |
+| 21. Identidad | Jacob Bustamante | Si pregunta, el logo dibuja el traspaso y cada color nombra una parte (qc2 y j6). |
+| 22 a 24. La prueba | Jacob Bustamante | La frase nueva sobre conteos. En la lámina 24, decir “mediana” con claridad (j2). |
+| 25 y 26. Qué respondió y límites | Toda la comisión | Compatible con la hipótesis, no probada. Es la frase que más cuida el método. |
+| 27. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
+
+## Lo que conviene cerrar antes del examen
+
+1. **Las cuatro respuestas de método** (j1 a j4), con los números exactos. Son las más probables de Jacob Bustamante.
+2. **El objeto sin imprimir** (lu1 a lu3): qué se probaría primero, cómo funciona el botón y por qué el modelo es paramétrico. Son las más probables de Luca Dalbosco.
+3. **Cinco respuestas que son tuyas:** el pitido como signo (j6), la licencia (a1), el fin de vida del objeto (lu8), el precio (c6) y si el sueño queda fuera del alcance (c9). Decídelas y dilas con tus palabras.
+4. **Lo que cambió desde el Seminario** (c1), en un minuto, con R1 a la vista. Es la apertura más probable de Aarón Montoya-Moraga.
+5. **El montaje:** R1, R4, R6 y R9 a mano, el Tag con pila nueva y el Tag de repuesto.
+
+## Antecedente: Sofía Suazo y el Seminario
+
+Sofía Suazo integró la comisión del Seminario y estaba prevista para el examen hasta el 9 de diciembre. Ya no integra la comisión. Dictó *Pensamiento computacional* en Diseño UDP en 2026, estudió en el ITP de NYU y su obra es tecnología creativa. Su perfil completo está en la versión del 25 de noviembre de este documento, en el historial del repositorio.
+
+Sus observaciones siguen siendo útiles. Aarón Montoya-Moraga estuvo en esa comisión, y cualquier integrante puede hacer las mismas preguntas. Las preguntas que nacieron de ellas quedaron repartidas en los tipos de arriba.
+
+**El Seminario en breve.** El examen de Seminario fue el 20 de julio de 2026 (Figura 20 de la memoria), con nota 5,0. Su registro escrito tiene notas atribuidas a cada integrante, una síntesis y una deliberación. La deliberación vio como problema principal haber presentado un prototipo HTML como si fuera el producto, sin *wireframes*, maquetas ni flujos de usuario. Valoró que dos dispositivos se comunicaran por una base de datos. Registró dos énfasis: uno valoraba la base teórica y otro advertía que la teoría ocultaba el objeto. El desafío para el semestre siguiente fue retroceder para planificar, separar flujos y construir representaciones intermedias. La nota no está en `01_contexto_y_fuentes/feedback-e15.md`, que dice que no va en la memoria; está en el registro normalizado archivado.
+
+| Lo que pidió Sofía Suazo en el Seminario | Estado hoy | Dónde está |
+| --- | --- | --- |
+| Precisar dónde ocurre Relevo y si se queda en un lugar o acompaña a la persona (E15-01 y E15-02). | Resuelto. | Cap. 7 y 10: el hogar. Cap. 11: Home junto al primer paso y Go más portátil. |
+| Justificar con evidencia la elección del hogar (E15-02). | Resuelto. | Encuesta: 44 de 47 estaban en casa (Figura 10). |
+| Mostrar quiénes fueron consultados y cómo incidieron (E15-05). | Casi resuelto. | Cap. 7 y 9, y Anexos A, B y D. Las tres personas de la prueba se describen poco (c8). |
+| Evaluar si la higiene del sueño corresponde al contexto elegido. | Sin abordar como tema. | Indirecto: cap. 7, cap. 13 (la tercera persona, desde la cama) y Tabla 4, “Excluir horas del día” (c9). |
+| Investigar el contexto de producto y el mercado (E15-06). | Producto sí. Mercado débil. | Cap. 8 y Anexo C (qb12). |
+| Responder qué, cómo, cuándo y por qué (E15-17). | Resuelto. | Cap. 10 y 11. |
+| Aclarar cómo funciona la app y que una app detecta otra (E15-09). | Resuelto. | Figuras 21 a 24 y 31, cap. 12 y Anexos F y G. |
+| Separar el flujo técnico, el recorrido de usuario y el flujo de diseño (E15-08). | Resuelto. | Figuras 19 a 23 y 31 (c12). |
+| Dibujar entradas, salidas y escenarios, incluso si se ignora la señal (E15-09). | Resuelto. | Figura 23 y Anexos F y G. |
+| Profundizar por qué no gamificar. No todo lo lúdico es punitivo (E15-12). | En parte. | Criterio 4, cap. 8 y cap. 7 (c11 y qd19). |
+| Justificar cada modalidad sensorial sin usar “simple” como argumento (E15-10). | Resuelto como argumento. | Cap. 11, “Señal”, y Tabla 1 (c10). |
+| Considerar la accesibilidad y comparar luz, sonido y vibración (E15-11). | En parte. | Cap. 11, “Accesibilidad” (qd20). |
+| Mostrar una maqueta o un video en la presentación (E15-22). | Resuelto. | Láminas 15 y 16, con la app funcionando en video. |
 
 ## Fuentes
 
-**Método.** Las búsquedas usaron solo el nombre de cada persona con contexto profesional: Universidad Diego Portales, diseño, Critic y CRTIC. No usaron el nombre del autor ni del proyecto. Se excluyeron los directorios de datos de contacto.
+**Método.** Las búsquedas usaron solo el nombre de cada persona con contexto profesional: Universidad Diego Portales, Universidad de Chile, diseño y sus obras. No usaron el nombre del autor ni del proyecto. Se excluyeron los directorios de datos de contacto. Los perfiles de Jacob Bustamante y Luca Dalbosco los investigó Claude el 9 de diciembre de 2026. Las fichas de la UDP, el ORCID, el repositorio de la Universidad de Chile, Chile Diseño, Madera21 y Wikipedia se volvieron a abrir para comprobarlos.
 
-**Web, consultadas el 25 de noviembre de 2026**
-
-Aarón Montoya-Moraga
+**Aarón Montoya-Moraga** (consultadas el 25 de noviembre y el 9 de diciembre de 2026)
 
 - ANID, directorio de investigadores: https://investigadores.anid.cl/es/public_search/researcher?id=45418
 - Sitio profesional: https://montoyamoraga.io/
 - MIT Media Lab, ficha de exintegrante: https://www.media.mit.edu/people/velouria/overview/
 - NYU Tisch, directorio de ITP: https://tisch.nyu.edu/about/directory/itp/1625063903
 - Hipermédula, entrevista de 2018: https://hipermedula.org/2018/11/aaron-montoya-moraga-la-programacion-como-herramienta-social/
+- Diseño UDP, equipo docente: https://diseno.udp.cl/docentes/equipo-docente/
 - GitHub de la Escuela de Diseño UDP: https://github.com/disenoUDP
 - Clínica del PCD 2026 en CRTIC, con su presentación docente: https://github.com/disenoUDP/2026-pcd-crtic-clinica-chroma
 - Cursos: https://github.com/disenoUDP/dis8644-2026-1 · https://github.com/disenoUDP/dis8645-2026-2 · https://github.com/disenoUDP/dis9079-2026-1 · https://github.com/disenoUDP/dis09214-2026-1-seccion-4 · https://github.com/disenoUDP/dis9034-2024-1 · https://github.com/disenoUDP/dis9005-2023-1 · https://github.com/disenoUDP/fad9100-2024-1 · https://github.com/disenoUDP/dis8637-2023-2 · https://github.com/disenoUDP/dis8637-2024-2
@@ -288,46 +478,59 @@ Aarón Montoya-Moraga
 - Página de GitHub de la Escuela: https://github.com/disenoUDP/disenoUDP.github.io
 - Taller de IA del Mes del Diseño 2023: https://github.com/disenoUDP/2023-taller-mes-diseno-intro-ia
 - Muestra de IA en Diseño Abierto 2023: https://github.com/disenoUDP/diseno-abierto-inteligencia-artificial-2023
+- Ejemplo con DFPlayer Mini: https://github.com/disenoUDP/2026-ejemplo-dfplayer-mini
+- *sinte-555*: https://github.com/disenoUDP/sinte-555
+- Colección de tesis de interacción digital: https://github.com/disenoUDP/coleccion-tesis-interaccion-digital
 
-Sofía Suazo
+**Jacob Bustamante Salazar** (consultadas el 9 de diciembre de 2026)
 
-- Pensamiento computacional, tabla de secciones: https://github.com/disenoUDP/dis09214-2026-1-seccion-5 · https://github.com/disenoUDP/dis09214-2026-1-seccion-4
-- Portafolio: https://www.sofialuisa.xyz/ · https://www.sofialuisa.xyz/creative-technology
-- ITP Spring Show 2018: https://itp.nyu.edu/shows/spring2018/category/student/sofia-suazo/
-- World Maker Faire Nueva York 2018: https://makerfaire.com/maker/entry/67741
-- *Adjacent*, número 5: https://itp.nyu.edu/adjacent/?p=929
-- Escuela Mujeres Tecno-Creativas, nota de prensa: https://www.entnerd.com/nace-la-primera-escuela-mujeres-tecno-creativas-de-chile-para-formar-en-nuevas-tecnologias-aplicadas-a-las-artes/
-- Perfil en LinkedIn, solo el extracto del buscador (la página respondió con un error): https://cl.linkedin.com/in/sofia-luisa-suazo-monsalve
-- AWE USA 2022, sesión de GoSpooky: https://www.awexr.com/usa-2022/agenda/3663-sweet-success-leveling-up-brand-engagement-with-ga
+- Ficha en Diseño UDP: https://diseno.udp.cl/persona/jacob-bustamante-salazar/
+- ORCID: https://orcid.org/0000-0002-0187-8152
+- U-Campus, catálogo de cursos de Diseño de la FAU: https://ucampus.uchile.cl/m/fau_catalogo/?semestre=20262&depto=12010003
+- Programa del electivo de IA aplicada: https://ucampus.uchile.cl/m/fau_catalogo/programa?bajar=1&id=232233
+- Repositorio de la Universidad de Chile, memoria guiada en 2025: https://repositorio.uchile.cl/handle/2250/209833
+- FAU, seminario sobre Peirce (2018): https://fau.uchile.cl/noticias/148180/fau-realizo-tercer-seminario-sobre-semiotica-filosofica-de-peirce
+- Universidad de Chile, libro *Visualización de datos*: https://uchile.cl/publicaciones/154707/visualizacion-de-datos
 
-CRTIC y Processing Community Day 2026
+**Luca Dalbosco** (consultadas el 9 de diciembre de 2026)
 
-- CRTIC: https://www.crtic.cl/ · https://www.crtic.cl/somos/ · https://www.crtic.cl/directorio/ · https://www.crtic.cl/formacion/ · https://www.crtic.cl/proyectos/
-- Foro de Processing, PCD Santiago 2026: https://discourse.processing.org/t/pcd-santiago-2026/48239
-- Muestra de exámenes de Pensamiento computacional: https://github.com/disenoUDP/2026-pcd-pensamiento-computacional
+- Chile Diseño, ganadores 2025: https://www.chilediseno.org/ganadores-pchd2025 · preselección y ceremonia: https://www.chilediseno.org/pchd2025
+- Empresas Creativas, Premios Chile Diseño 2025: https://empresascreativas.cl/noticias/premios-chile-diseno-2025/
+- Madera21, Tree_Cycle: https://www.madera21.cl/project-view/tree_cycle/ · nota del primer lugar: https://www.madera21.cl/proyecto-que-fabrica-bicicletas-a-partir-de-nudos-de-madera-de-nogal-obtuvo-el-primer-lugar-del-xi-concurso-de-diseno/ · nota de 2023: https://www.madera21.cl/50833-2/
+- Radio Universidad de Chile, El Número Uno: https://radio.uchile.cl/2024/04/24/el-numero-uno-chilenos-fabrican-el-primer-reloj-digital-hecho-totalmente-en-sudamerica/
+- Wikipedia, El Número Uno: https://es.wikipedia.org/wiki/El_N%C3%BAmero_uno_(reloj)
+- LinkedIn, solo el extracto del buscador (la página no abrió): https://cl.linkedin.com/in/luca-dalbosco-c/en
+- UAI, Ingeniería en Diseño: https://www.uai.cl/designlab/carreras/ingenieria-en-diseno
 
 Consultadas y descartadas
 
-- Autora homónima en Letras en Línea, sin vínculo con Diseño UDP: https://letrasenlinea.uahurtado.cl/author/sofia-suazo/
-- Concursos académicos de Diseño UDP, sin datos de las dos personas: https://www.udp.cl/cms/wp-content/uploads/2024/06/docentes-escuela-diseno.pdf · https://www.udp.cl/cms/wp-content/uploads/2025/12/Concurso_Academico_Diseno_UDP_2026.pdf
-- Informe Vértice XR 2024 de la UDP, sin menciones: https://laboratoriodigital.udp.cl/cms/wp-content/uploads/2025/01/Vertice-Informe-Final_Transcripciones-Ponencias-2024.pdf
+- Homónimo de escenografía, copia archivada del Opera Festival of Chicago: https://web.archive.org/web/20260214221330/https://operafestivalchicago.org/team/luca-dalbosco/
+- Buscadores de Diseño UDP, FAAD y UDP, sin resultados para Dalbosco: https://diseno.udp.cl/?s=Dalbosco · https://faad.udp.cl/?s=Dalbosco · https://www.udp.cl/?s=Dalbosco
+- Chile Diseño 2026 y jurados, sin menciones: https://www.chilediseno.org/ganadores-pchd2026 · https://www.chilediseno.org/pchd2026-jurado
+
+**Sofía Suazo** (consultadas el 25 de noviembre de 2026, ver la versión de esa fecha)
+
+- Pensamiento computacional, tabla de secciones: https://github.com/disenoUDP/dis09214-2026-1-seccion-5 · https://github.com/disenoUDP/dis09214-2026-1-seccion-4
+- Portafolio: https://www.sofialuisa.xyz/
+- ITP Spring Show 2018: https://itp.nyu.edu/shows/spring2018/category/student/sofia-suazo/
 
 **Archivos del repositorio, leídos sin modificarlos**
 
-- `01_contexto_y_fuentes/feedback-e15.md`
+- `01_contexto_y_fuentes/feedback-e15.md` y `01_contexto_y_fuentes/criterios-oficiales-memoria-proyecto-titulo.md`
 - `99_archivo/fuentes-locales/semestre-1/e15/registro-normalizado.md` y `matriz-de-trazabilidad.md`, leídos desde el historial de git
-- `08_memoria/matriz-incorporacion-feedback-e15.md`
-- `08_memoria/borrador-memoria-v8-2026-11-21.md`, en su estado del 25 de noviembre por la tarde
-- `08_memoria/anexos/anexo-e-ia.md`, `anexo-g-android.md` y `anexo-i-prueba.md`
-- `08_memoria/puntos-de-fondo-2026-11-23.md`, `evaluacion-como-comision-v6-2026-11-08.md` y `comentarios-de-los-profesores-2026-11-18.md`
-- `10_recursos_visuales/48_presentacion-examen-2026-12.md` y `49_guion-presentacion-examen-2026-12.md`
-- `00_gobernanza/README.md`, `00_gobernanza/por-hacer.md` (tarea 18) y `00_gobernanza/calendario-oficial-segundo-semestre-2026.md`
-- `01_contexto_y_fuentes/feedback-pase-2026-11-25/`: pauta escrita, feedback oral y notas del autor
-- `01_contexto_y_fuentes/criterios-oficiales-memoria-proyecto-titulo.md`
-- `09_decisiones/registro-de-decisiones.md`: D-070, D-078 y D-178
-- `06_desarrollo_y_factibilidad/senal-luz-sonido-y-vibracion.md`, `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md` y `06_desarrollo_y_factibilidad/app-android/como-funciona-relevo-2026-11-06.md`
+- La memoria final en PDF (`Johan Yantén Dis.Gráfico.pdf`), con sus anexos B, E, G, H e I
+- `08_memoria/borrador-memoria-v8-2026-11-21.md` y `08_memoria/cambios-memoria-final-2026-12-01.md`
+- `10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md` y su guion en `53_presentacion-oficial-examen/laminas.html`
+- `09_decisiones/registro-de-decisiones.md`: D-070, D-097 y D-178
+- `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — La comisión nueva
+
+- **Qué cambió:** el documento pasa a la comisión informada el 9 de diciembre: Aarón Montoya-Moraga, Jacob Bustamante Salazar y Luca Dalbosco. Suma los perfiles de Jacob Bustamante y Luca Dalbosco, las novedades de Aarón Montoya-Moraga del segundo semestre y una tabla de la comisión en una mirada. Las preguntas se ordenan en siete tipos, con 13 preguntas nuevas y su respuesta en tres partes, y llevan el número que tienen en Repaso Relevo. Suma cómo orientar cada lámina y las dos frases nuevas del guion. Las referencias a láminas pasan al documento 53. Sofía Suazo pasa a un antecedente al final, con su feedback del Seminario resumido.
+- **Cómo estaba antes:** la comisión era Aarón Montoya-Moraga, Sofía Suazo y un tercer integrante por confirmar. Las preguntas iban por integrante, numeradas del 1 al 15, y las láminas eran las del documento 48.
+- **Por qué:** el autor informó el cambio de comisión y pidió investigar a sus integrantes, organizar qué tipo de preguntas podrían hacer y orientar la presentación hacia la comisión.
 
 ### 2026-12-01 — Referencias a la memoria final
 

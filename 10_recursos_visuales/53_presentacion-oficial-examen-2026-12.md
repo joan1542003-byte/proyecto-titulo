@@ -12,7 +12,7 @@ La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_prese
 
 Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,7 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 9 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
 
-El guion dura unos **13 min 30 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md).
+El guion dura unos **13 min 38 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md).
 
 ## Cómo se planteó
 
@@ -41,7 +41,7 @@ Los puntos son los de la [tarea 18, B](../00_gobernanza/por-hacer.md#b-presentac
 | Mostrar de dónde salen los criterios: primero la interfaz y después una tabla. | Lámina 19: los ocho criterios señalados sobre la pantalla “Todo listo”. Lámina 20: la Tabla 1 de la memoria, con cada decisión, su fundamento y lo descartado. |
 | Una línea de tiempo corta, del objeto del Seminario a Relevo. | Lámina 14: once hitos, de marzo a noviembre, con los tres del giro marcados. |
 | Una lámina de respaldo “Del Seminario a hoy”. | R1: cada observación de la comisión del 20 de julio y dónde se responde. El respaldo va después de “Gracias” solo si se abre con R, y en un PDF aparte. |
-| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 13 min 30 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
+| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 13 min 38 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
 | El PDF de menos de 15 MB es el respaldo oficial. | 35 páginas, 6,7 MB, y el respaldo para preguntas en otro PDF. |
 
 El 26 de noviembre el autor sumó otros pedidos:
@@ -67,25 +67,25 @@ Cuatro partes, como pidió el autor el 25 de noviembre: el problema, lo que inve
 | 8 | 3:03 | Recordar con objetos y lugares | Una señal del entorno trae de vuelta la intención; Relevo usa ese camino |
 | 9 | 3:28 | La encuesta | Seguir de más es frecuente, pasa en casa y casi todos saben su primer paso |
 | 10 | 3:58 | Dos situaciones de uso | El usuario principal necesita recordar; el límite, poder ignorar |
-| 11 | 4:20 | Estado del arte | Casi nada recuerda fuera de la pantalla; ahí se ubica Relevo |
+| 11 | 4:21 | Estado del arte | Casi nada recuerda fuera de la pantalla; ahí se ubica Relevo |
 | 12 | 4:44 | Pregunta e hipótesis | La pregunta, la hipótesis en “si, entonces, porque” y sus tres supuestos |
 | 13 | 5:28 | Objetivos y método | Diseñar y evaluar Relevo, investigando a través del diseño |
 | 14 | 5:56 | Proceso | Del objeto para dejar el celular a una señal en el lugar |
-| 15 | 6:14 | Cómo funciona Relevo | Preparar, seguir en el celular, oír la señal y decidir, con la app funcionando |
+| 15 | 6:15 | Cómo funciona Relevo | Preparar, seguir en el celular, oír la señal y decidir, con la app funcionando |
 | 16 | 7:50 | La aplicación, más allá de un relevo | La primera vez, actividades, ayuda y ajustes |
 | 17 | 8:11 | El objeto | El Tag de la prueba y la propuesta: Relevo Home y Relevo Go |
-| 18 | 8:39 | El sistema completo | Cómo se conectan la persona, la app, el Tag y los datos, y la privacidad |
-| 19 | 9:08 | Criterios | Cada decisión responde a un criterio, sobre la pantalla “Todo listo” |
-| 20 | 9:34 | Por qué cada decisión | La Tabla 1 de la memoria |
-| 21 | 9:50 | Identidad | Cuatro círculos que se pasan el turno: el tiempo, el primer paso, el lugar y la decisión |
-| 22 | 10:15 | Prueba en los hogares | Tres personas, cinco semanas, primero con el Tag y después con el celular |
-| 23 | 10:41 | Con el Tag | Casi siempre recordaron a tiempo |
-| 24 | 11:05 | Con el teléfono | Recordaron igual, pero dos de tres respondieron más tarde |
-| 25 | 11:34 | Qué respondió el proyecto | Compatible con los resultados, pero no probada |
-| 26 | 12:07 | Dos límites para el diseño | La señal depende del objeto y recordar no obliga a empezar |
-| 27 | 12:33 | Lo que sigue | La próxima prueba y la factibilidad en tres etapas |
-| 28 | 13:08 | Aporte | Decisiones de diseño que se pueden comprobar |
-| 29 | 13:27 | Gracias | La presentación se detiene aquí |
+| 18 | 8:43 | El sistema completo | Cómo se conectan la persona, la app, el Tag y los datos, y la privacidad |
+| 19 | 9:12 | Criterios | Cada decisión responde a un criterio, sobre la pantalla “Todo listo” |
+| 20 | 9:38 | Por qué cada decisión | La Tabla 1 de la memoria |
+| 21 | 9:55 | Identidad | Cuatro círculos que se pasan el turno: el tiempo, el primer paso, el lugar y la decisión |
+| 22 | 10:19 | Prueba en los hogares | Tres personas, cinco semanas, primero con el Tag y después con el celular |
+| 23 | 10:45 | Con el Tag | Casi siempre recordaron a tiempo |
+| 24 | 11:12 | Con el teléfono | Recordaron igual, pero dos de tres respondieron más tarde |
+| 25 | 11:42 | Qué respondió el proyecto | Compatible con los resultados, pero no probada |
+| 26 | 12:15 | Dos límites para el diseño | La señal depende del objeto y recordar no obliga a empezar |
+| 27 | 12:41 | Lo que sigue | La próxima prueba y la factibilidad en tres etapas |
+| 28 | 13:16 | Aporte | Decisiones de diseño que se pueden comprobar |
+| 29 | 13:34 | Gracias | La presentación se detiene aquí |
 | R1 a R9 | | Respaldo (tecla R y PDF aparte) | Del Seminario a hoy, objetivos, método, la señal, los cambios, los planos, Chile, la continuidad y el sistema por dentro |
 
 ## Coreografía por lámina
@@ -241,7 +241,7 @@ La aplicación tiene más que el relevo. De izquierda a derecha, la primera vez,
 
 **17. El objeto**
 
-En la prueba usé un Tag comercial, un llavero Bluetooth. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, más portátil, con argolla. En los dos, toda la cara es el botón para callarlo. Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo. Está modelado en 3D y todavía no se imprime.
+En la prueba usé un Tag comercial, un llavero Bluetooth. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, más portátil, con argolla. En los dos, toda la cara es el botón para callarlo. Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo. Está modelado en 3D con un programa paramétrico. Si cambia la placa, las piezas se recalculan. Todavía no se imprime.
 
 **18. El sistema completo**
 
@@ -259,7 +259,7 @@ Esta tabla junta cada decisión con su fundamento y con lo que descarté. Por ej
 
 La identidad sale del nombre. Un relevo es pasar algo de una mano a otra, aquí de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión. A la derecha, una tipografía legible, seis colores pastel de igual peso e íconos de Lucide.
 
-### Parte 4 · La prueba (desde el minuto 10:15)
+### Parte 4 · La prueba (desde el minuto 10:19)
 
 **22. Prueba en los hogares**
 
@@ -267,7 +267,7 @@ Para probarlo, tres personas usaron Relevo cinco semanas en sus casas. Arriba, l
 
 **23. Con el Tag**
 
-¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de mirar la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Las demás la dejaron para después o cambiaron de idea. A la derecha, lo que decidió cada persona.
+¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. Son tres personas, así que muestro conteos y no porcentajes. En 19 de 21 supieron qué querían hacer antes de mirar la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Las demás la dejaron para después o cambiaron de idea. A la derecha, lo que decidió cada persona.
 
 **24. Con el teléfono**
 
@@ -285,7 +285,7 @@ Me quedo con dos límites para el diseño. A la izquierda, la señal depende del
 
 ¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas. El prototipo, que costó unos 138 mil pesos. Un piloto en seis hogares, que es esa próxima prueba, con Relevo impreso y un Fondart. Y el producto, con fondos de Corfo o Sercotec. Cada etapa parte solo si la anterior da evidencia.
 
-### Cierre (desde el minuto 13:08)
+### Cierre (desde el minuto 13:16)
 
 **28. Aporte**
 
@@ -338,6 +338,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Dos frases para la comisión nueva
+
+- **Qué cambió:** el guion suma dos frases. En la lámina 17: “Está modelado en 3D con un programa paramétrico. Si cambia la placa, las piezas se recalculan. Todavía no se imprime.” En la lámina 23: “Son tres personas, así que muestro conteos y no porcentajes.” El guion pasa de 13 min 30 s a 13 min 38 s, y los minutos de la estructura y del guion desde la lámina 18 se corren entre 4 y 8 segundos. Las láminas y el PDF no cambian. La caché del sitio pasa a `relevo-presentacion-2026-12-09-comision`, para que el celular y el computador reciban el guion nuevo.
+- **Cómo estaba antes:** la lámina 17 decía “Está modelado en 3D y todavía no se imprime.” La lámina 23 no explicaba por qué se muestran conteos. La Parte 4 empezaba en el minuto 10:15 y el Cierre en el 13:08.
+- **Por qué:** la comisión cambió el 9 de diciembre. Luca Dalbosco diseña productos y Jacob Bustamante enseña métodos cuantitativos y visualización de información. Las dos frases responden de antemano lo que es probable que miren ([documento 51](51_comision-del-examen-2026-12.md)).
 
 ### 2026-12-09 — Menos movimiento, textos directos y controles a prueba
 
