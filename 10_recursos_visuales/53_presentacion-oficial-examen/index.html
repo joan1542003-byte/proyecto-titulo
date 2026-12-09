@@ -58,6 +58,7 @@ header { margin-bottom: 44px; }
 .sub b { font-weight: 500; color: var(--tinta); }
 
 .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.tarjeta.ancha { grid-column: 1 / -1; }
 .tarjeta { position: relative; display: grid; grid-template-columns: 56px 1fr 20px; gap: 18px; align-items: start;
   padding: 26px 24px 26px 26px; border-radius: 28px; background: linear-gradient(180deg, #FFFFFF 0%, #FCFAF8 100%); box-shadow: var(--sombra);
   color: inherit; text-decoration: none; outline: none;
@@ -142,9 +143,14 @@ footer a svg { width: 17px; height: 17px; flex: none; }
       <span class="txt"><b>Video en loop</b><span>Las visuales del proyecto, a pantalla completa y sin fin.</span></span>
       <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
     </a>
+    <a class="tarjeta ancha entra" style="--i:5" href="laminas.html?configuracion">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg></span>
+      <span class="txt"><b>Configuración</b><span>Elige qué láminas se muestran. Las que apagues no salen al avanzar ni en el PDF.</span></span>
+      <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+    </a>
   </nav>
 
-  <footer class="entra" style="--i:5">
+  <footer class="entra" style="--i:6">
     <a href="presentacion-relevo-examen.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>PDF de la presentación</a>
     <a href="respaldo-para-preguntas.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>PDF del respaldo</a>
     <a href="laminas.html?original"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Láminas sin cambios</a>
@@ -170,7 +176,7 @@ function pintar() {
   else if (abiertas.length > 1) { e = "dos"; texto = "Hay dos presentaciones abiertas. Cierra una."; }
   else if (abiertas.length === 1) {
     const v = abiertas[0]; e = "abierta";
-    texto = v.i < v.prin ? "Presentación abierta en la lámina " + (v.i + 1) + " de " + v.prin : "Presentación abierta, en el respaldo";
+    texto = v.i >= v.prin ? "Presentación abierta, en el respaldo" : v.num === 0 ? "Presentación abierta, en una lámina oculta" : "Presentación abierta en la lámina " + (v.num || v.i + 1) + " de " + (v.vis || v.prin);
     if (v.negro) texto += " · pantalla en negro";
   } else if (unido && ahora - desde > 2500) texto = "La presentación aún no está abierta";
   if (vivo.dataset.e !== e) vivo.dataset.e = e;
@@ -194,7 +200,7 @@ function abrir() {
       if (m.payload && m.payload.status === "ok") { unido = true; espera = 800; desde = Date.now(); preguntar(); pintar(); } else reintentar();
     } else if (m.event === "broadcast" && m.payload && m.payload.event === "estado") {
       const d = m.payload.payload || {};
-      if (typeof d.id === "string" && Number.isInteger(d.i)) { vistas.set(d.id, { i: d.i, prin: Number.isInteger(d.prin) ? d.prin : 29, negro: !!d.negro, t: Date.now() }); pintar(); }
+      if (typeof d.id === "string" && Number.isInteger(d.i)) { vistas.set(d.id, { i: d.i, prin: Number.isInteger(d.prin) ? d.prin : 29, num: Number.isInteger(d.num) ? d.num : null, vis: Number.isInteger(d.vis) ? d.vis : null, negro: !!d.negro, t: Date.now() }); pintar(); }
     } else if (m.event === "phx_error" || m.event === "phx_close") reintentar();
   };
   ws.onclose = reintentar;

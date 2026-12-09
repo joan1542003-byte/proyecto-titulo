@@ -1,17 +1,17 @@
 # Presentación oficial del examen
 
-La presentación del examen de título vive en un sitio con cuatro entradas y en dos PDF:
+La presentación del examen de título vive en un sitio con cinco entradas y en dos PDF:
 
-- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cuatro entradas: la presentación, el control para el celular, el editor y el video en loop. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
+- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cinco entradas: la presentación, el control para el celular, el editor, el video en loop y la configuración. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
 - **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina; solo las figuras se mueven, con calma, y cada lámina queda completa en menos de cuatro segundos.
-- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,9 MB, bajo los 15 MB pedidos.
+- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,7 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
 La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
 
 ## El inicio del sitio
 
-[`index.html`](index.html) es la página que se abre en la dirección de internet. Tiene cuatro tarjetas:
+[`index.html`](index.html) es la página que se abre en la dirección de internet. Tiene cinco tarjetas:
 
 | Entrada | Dirección | Para qué |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ La estructura, el guion completo y la coreografía de cada lámina están en el 
 | Control | `laminas.html?control` | Avanzar desde el celular, con el guion y el cronómetro |
 | Editor | `laminas.html?editor` | Ver todas las láminas con su guion y cambiar textos |
 | Video en loop | `video.html` | Las visuales del proyecto a pantalla completa, sin fin |
+| Configuración | `laminas.html?configuracion` | Elegir qué láminas se muestran |
 
 En el celular, Control aparece primero. La tarjeta del control dice en vivo si hay una presentación abierta y en qué lámina va, o si hay dos abiertas. Abajo están los dos PDF, las láminas sin cambios (`laminas.html?original`) y Repaso Relevo.
 
@@ -48,11 +49,11 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 | B | Pantalla negra; se vuelve con B |
 | E | Cambiar los textos; otra vez E, o Esc, termina |
 | H | Muestra la ayuda de teclas |
-| Inicio y Fin | Primera lámina y “Gracias” |
+| Inicio y Fin | Primera y última lámina a la vista (“Gracias”, si no está oculta) |
 
-Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
+Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
 
-Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#15` o `laminas.html#15.2` para el segundo momento de la lámina 15.
+Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#15` o `laminas.html#15.2` para el segundo momento de la lámina 15. Ese número es su lugar en el archivo: no cambia al ocultar otras láminas.
 
 ## Controlar desde el celular
 
@@ -95,6 +96,25 @@ Cómo funciona:
 - Solo se aceptan negritas, cursivas y saltos de línea. Lo demás que se pegue se guarda como texto simple.
 - El PDF de la barra se arma con los cambios. Los PDF de esta carpeta se hicieron sin cambios. Para que un cambio quede para siempre en el archivo, se puede pedir a Claude que lo pase a `laminas.html`.
 
+## Mostrar u ocultar láminas
+
+Cada lámina de la presentación se puede apagar sin borrarla. Se hace en **Configuración** (`laminas.html?configuracion`), desde el inicio, desde el botón **Configuración** de la barra o desde el editor:
+
+1. La página muestra las 29 láminas en una grilla, en orden y con el nombre de cada parte. Arriba dice cuántas están a la vista y cuánto dura su guion.
+2. El interruptor de cada lámina la apaga o la enciende. También sirve hacer clic en la lámina. La apagada queda tenue, sin número y con la palabra “Oculta”.
+3. **Mostrar todas** las vuelve a encender.
+
+En el editor, cada lámina tiene el mismo interruptor junto a su título.
+
+Qué pasa con una lámina oculta:
+
+- No sale al avanzar ni al volver, con las teclas, el mouse, un control de diapositivas o el celular. Las demás se numeran seguidas, en la lámina, en la barra y en el celular.
+- No sale en el PDF de la barra. Los PDF de esta carpeta tienen todas las láminas.
+- Sigue en **Todas** (G), con la marca “Oculta” donde iría su número, y en la lista del celular. Si una pregunta de la comisión la necesita, se abre desde ahí; al avanzar, la presentación sigue con la próxima a la vista.
+- Siempre queda al menos una lámina a la vista. `laminas.html?original` las muestra todas.
+
+La elección se guarda como los cambios de texto: en el navegador y en la nube, así que vale en cualquier computador o celular. Va en la sección `l` de los cambios, una entrada por lámina, y si dos equipos la cambian queda la más reciente. **Versiones** también la devuelve, y **Quitar todos los cambios** vuelve a mostrar todas las láminas. El respaldo no cambia: siempre se abre con R.
+
 ## Video en loop
 
 [`video.html`](video.html) muestra las visuales del proyecto (2 min 6 s) en loop, sin que se note el empalme: dos copias del video se turnan. **F** o doble clic pone la pantalla completa, la barra espaciadora pausa y **Esc** vuelve al inicio. El cursor y los botones se esconden a los 1,5 segundos, y la pantalla no se apaga mientras corre.
@@ -120,7 +140,7 @@ Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../.
 | 16 · Ayuda | [`videos/app-ayuda.mp4`](videos/app-ayuda.mp4) | `07-perfil-y-ayuda`, de 0:13,6 a 0:53,8: cómo funciona Relevo y cómo usar el Tag | 35 s |
 | 16 · Ajustes | [`videos/app-ajustes.mp4`](videos/app-ajustes.mp4) | `08-ajustes`, de 0:02,6 al final: sonido, horas sin sonar, avisos, permisos y datos | 31 s |
 
-En Preparar, cuando el guion nombra una pregunta, la lista de la izquierda la marca y la grabación salta a esa pantalla. En el PDF, cada grabación es una captura de la misma versión.
+En Preparar, cuando el guion nombra una pregunta, la lista de la izquierda la marca y la grabación salta a esa pantalla. En el PDF, cada grabación es una captura de la misma versión, y la nota de la lámina 16 dice “Capturas” en vez de “Grabaciones” (clases `no-pdf` y `solo-pdf`).
 
 Las grabaciones se hicieron en el emulador de Android, así que los textos del sistema salen en inglés y el aviso suena por notificación (ver las [notas de la grabación](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md#lo-que-hay-que-saber)). La lámina 16 lo dice abajo. La pantalla de “Todo listo” en Criterios (lámina 19) sigue siendo de la 4.7.2, la versión de la prueba, porque dice “15 min en Chrome”, el mismo ejemplo del dibujo de la lámina 15.
 
@@ -152,20 +172,32 @@ La dirección `laminas.html?pdf` pone cada lámina y cada estado en una página 
 
 Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la dirección.
 
-En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página, y los demás *mesh* se simplifican a un degradado. Dibujados por el navegador, los *mesh gradients* hacían un PDF de 26,6 MB; así pesa 6,9 MB.
+En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página, y los demás *mesh* se simplifican a un degradado. Dibujados por el navegador, los *mesh gradients* hacían un PDF de 26,6 MB; así pesa 6,7 MB.
 
 ## Contenido de la carpeta
 
-- `index.html`: el inicio del sitio, con las cuatro entradas y el estado en vivo de la presentación.
-- `laminas.html`: las láminas, los estilos, el guion (`NOTAS`), las frases que mueven la grabación de Preparar (`ANCLAS`) y el código, en un solo archivo. El mismo archivo es el control (`?control`), el editor (`?editor`) y el PDF (`?pdf`).
+- `index.html`: el inicio del sitio, con las cinco entradas y el estado en vivo de la presentación.
+- `laminas.html`: las láminas, los estilos, el guion (`NOTAS`), las frases que mueven la grabación de Preparar (`ANCLAS`) y el código, en un solo archivo. El mismo archivo es el control (`?control`), el editor (`?editor`), la configuración (`?configuracion`) y el PDF (`?pdf`).
 - `video.html`: el video en loop. El video mismo está solo en el sitio publicado.
 - `sw.js`: guarda el sitio en el navegador para abrirlo sin internet. Solo funciona en la dirección de internet.
-- `servidor-supabase.sql`: las tablas y funciones del servidor que guardan los cambios de texto. No se publica en el sitio.
+- `servidor-supabase.sql`: las tablas y funciones del servidor que guardan los cambios de texto y las láminas ocultas. No se publica en el sitio.
 - `imagenes/`: fotos del Tag, modelos de Relevo Home y Go, planos, el logo, el logo de la Escuela, la pantalla “Todo listo”, el primer cuadro de cada grabación y la captura que la reemplaza en el PDF.
 - `videos/`: las ocho grabaciones de la app.
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Se entiende con solo verla y leerla
+
+- **Qué cambió:** “Las grabaciones de la app” dice que la nota de la lámina 16 cambia en el PDF. El PDF pesa 6,7 MB.
+- **Cómo estaba antes:** la nota decía “Grabaciones… a 1,2 veces su velocidad” también en el PDF, que solo tiene capturas. El PDF pesaba 6,9 MB.
+- **Por qué:** el autor pidió que la comisión entienda todo con solo ver y leer la presentación; el detalle de los cambios está en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
+
+### 2026-12-09 — Mostrar u ocultar láminas
+
+- **Qué cambió:** se suma la sección “Mostrar u ocultar láminas”. El inicio tiene una quinta tarjeta, Configuración, y la barra de controles un botón con ese nombre. La tabla de teclas aclara que Inicio y Fin van a la primera y la última lámina a la vista.
+- **Cómo estaba antes:** todas las láminas salían siempre. Para quitar una había que pedir un cambio en el archivo.
+- **Por qué:** el autor pidió poder desactivar o activar láminas específicas en la configuración de la presentación.
 
 ### 2026-12-08 — Mesh gradients y textos que se leen
 
