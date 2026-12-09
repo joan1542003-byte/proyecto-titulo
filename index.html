@@ -177,6 +177,8 @@ body.foco .reproductor { bottom: calc(16px + env(safe-area-inset-bottom, 0px)) }
 details.mas > summary { cursor: pointer; list-style: none; color: var(--muted); font-weight: 600; font-size: .92rem; display: inline-flex; gap: 6px; align-items: center; min-height: 36px }
 details.mas > summary::-webkit-details-marker { display: none }
 details.mas[open] > summary { margin-bottom: 8px }
+.horario { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px }
+.horario li { display: grid; grid-template-columns: 88px 1fr; gap: 10px; align-items: baseline }
 
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
 @media (min-width: 620px) { .tiles.tres { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
@@ -664,10 +666,10 @@ const TARJETAS = [
   { id: "s-seminario", tema: "respuesta", p: "¿Qué pasó en el Seminario?", r: "Fue el 20 de julio de 2026, con nota 5,0. Se criticó presentar un prototipo HTML como si fuera el producto, sin wireframes ni flujos. El desafío fue planificar, separar flujos y hacer representaciones intermedias." },
 ];
 
-/* Preguntas probables. quien: aaron, sofia, ambos, cualquiera o guion. tuya: la respuesta depende de una decisión tuya. */
+/* Preguntas probables. quien: aaron, jacob, luca, cualquiera o guion. tuya: la respuesta depende de una decisión tuya. */
 const PREGUNTAS = [
-  { id: "c1", quien: "ambos", q: "¿Qué cambió desde el Seminario y qué hiciste con nuestras observaciones?",
-    porque: "Fueron tu comisión del Seminario. Es la pregunta de apertura más probable.",
+  { id: "c1", quien: "aaron", q: "¿Qué cambió desde el Seminario y qué hiciste con nuestras observaciones?",
+    porque: "Fue parte de tu comisión del Seminario. Es la pregunta de apertura más probable.",
     r: "Pasé de presentar un prototipo en HTML como si fuera el producto a diseñar y probar un sistema con tres personas en sus casas.",
     d: "Acoté el problema a recordar a tiempo en el hogar, con la encuesta como evidencia: 44 de 47 estaban en casa. Dibujé el recorrido, el flujo, los estados y el sistema antes de implementar. Justifiqué Android y el sonido, y la prueba duró cinco semanas.",
     l: "Quedan en parte el precio de venta y la lista de materiales del objeto propio, que está modelado pero no impreso.",
@@ -708,44 +710,44 @@ const PREGUNTAS = [
     d: "En la encuesta, 41 de 53 personas preferían 15 segundos o menos. En la prueba, el sonido de unos 30 segundos les pareció bueno o neutro casi siempre, pero la mayoría de las veces lo callaron antes de que terminara.",
     l: "Una señal más breve podría bastar, y queda por probar. El volumen y el tono exigen hardware propio.",
     fuente: "Capítulos 7 y 13, Tabla 4" },
-  { id: "c8", quien: "sofia", q: "¿Quiénes fueron las tres personas de la prueba y cómo llegaron? ¿Cómo incidieron las entrevistas en el diseño?",
-    porque: "En el Seminario pidió mostrar quiénes fueron consultados y cómo incidieron.",
+  { id: "c8", quien: "jacob", q: "¿Quiénes fueron las tres personas de la prueba y cómo llegaron? ¿Cómo incidieron las entrevistas en el diseño?",
+    porque: "Enseña métodos de investigación cuantitativos: mirará cómo llegaron las personas y qué sesgo trae eso.",
     r: "Tres personas mayores de edad, invitadas por conveniencia a través de conocidos, que participaron de forma voluntaria y sin pago.",
     d: "La prueba era formativa: buscaba encontrar problemas y mejorar el diseño, no generalizar. Las entrevistas y la encuesta dieron los criterios: por ejemplo, 42 de 43 sabían su primer paso, y de ahí sale el primer paso en Relevo.",
     l: "La cercanía con quien diseña puede inflar las respuestas. Lo compensa en parte el registro automático de la app, y lo que sigue propone más personas.",
     fuente: "Capítulos 7, 9 y 13; puntos de fondo, sección 5" },
-  { id: "c9", quien: "sofia", tuya: true, q: "En el Seminario pregunté por la higiene del sueño. ¿Qué pasa de noche?",
-    porque: "Lo preguntó en el Seminario, y en la prueba una persona oía la señal desde la cama.",
+  { id: "c9", quien: "cualquiera", tuya: true, q: "¿Qué pasa de noche? En la prueba una persona oía la señal desde la cama.",
+    porque: "El Seminario preguntó por la higiene del sueño, y la prueba mostró el caso de la cama.",
     r: "Propuesta para que decidas: el sueño queda fuera del alcance. Relevo no es una herramienta de higiene del sueño.",
     d: "Pero el diseño lo cuida: la persona decide cuándo suena y puede silenciarlo. En la prueba, una persona oía la señal desde la cama, y por eso una mejora es excluir horas del día (Tabla 4).",
     l: "No lo medí. Si se incluyera, habría que estudiarlo aparte.",
     fuente: "Capítulos 7 y 13, Tabla 4" },
-  { id: "c10", quien: "sofia", q: "¿Por qué sonido y no vibración o luz? ¿Qué pasa con alguien que no oye?",
-    porque: "Lo preguntó en el Seminario. Su obra trabaja con estímulos visuales.",
+  { id: "c10", quien: "aaron", q: "¿Por qué sonido y no vibración o luz? ¿Qué pasa con alguien que no oye?",
+    porque: "En el Seminario pidió justificar luz, imagen o sonido. Investiga el sonido y los instrumentos sonoros.",
     r: "Porque el sonido alcanza a quien mira una pantalla, incluso desde otra habitación. Una luz pide mirar, y la persona está mirando otra cosa.",
     d: "La vibración, sobre una mesa, se percibe sobre todo como ruido, y llevarla al cuerpo separa la señal del lugar. Para quien no oye, la salida en el teléfono avisa en la pantalla.",
     l: "No comparé modalidades con personas, y la luz también se dejó por tiempo. Sumar luz o vibración a Relevo exige electrónica propia.",
     fuente: "Capítulo 11 (Señal y Accesibilidad), Tabla 1" },
-  { id: "c11", quien: "sofia", q: "¿Descartaste toda mecánica lúdica? Un juego no es necesariamente punitivo.",
-    porque: "Es su observación del Seminario.",
+  { id: "c11", quien: "cualquiera", q: "¿Descartaste toda mecánica lúdica? Un juego no es necesariamente punitivo.",
+    porque: "Lo observó el Seminario: no todo lo lúdico castiga.",
     r: "No descarté el juego. Descarté evaluar el cumplimiento.",
     d: "Relevo no usa puntajes, rachas ni comparaciones, porque vuelven la intención una deuda con el sistema. Una racha puede volverse una meta en sí misma y desanimar cuando se rompe (Silverman y Barasch, 2023). En Betterfly, una función con rachas subió los usuarios activos un 6,4 % frente a una meta del 20 %.",
     l: "Una mecánica lúdica que no mida el cumplimiento se podría estudiar.",
     fuente: "Criterio 4 (capítulo 9) y capítulo 8" },
-  { id: "c12", quien: "sofia", q: "Muéstrame por separado el flujo técnico y el del usuario. ¿Qué pasa si la persona ignora la señal, quita el permiso o el Tag no responde?",
-    porque: "Lo pidió en el Seminario. Enseña lógica y estados.",
+  { id: "c12", quien: "jacob", q: "Muéstrame por separado el flujo técnico y el del usuario. ¿Qué pasa si la persona ignora la señal, quita el permiso o el Tag no responde?",
+    porque: "Trabaja metodología proyectual y experiencia de usuario: mirará si el flujo técnico y el recorrido se distinguen.",
     r: "Están separados: el recorrido del usuario (Figura 21), el flujo de la app (22), sus estados (23) y el sistema (31).",
     d: "Si ignora la señal, suena unos 30 segundos y termina sola; después la app pregunta qué pasó. Si quita el permiso, el conteo se pausa y aparece un aviso para reactivarlo. Si el Tag no responde, el teléfono vibra, avisa y la señal queda como fallida.",
     l: "Lo mejor es contarlo con el diagrama de estados a la vista.",
     fuente: "Figuras 21, 22, 23 y 31; Anexos F y G" },
-  { id: "c13", quien: "sofia", tuya: true, q: "¿Por qué un objeto y no la ubicación del teléfono, o una notificación que nombre el lugar?",
-    porque: "Su obra incluye una experiencia de realidad aumentada geolocalizada (especulación).",
+  { id: "c13", quien: "luca", tuya: true, q: "¿Por qué un objeto y no la ubicación del teléfono, o una notificación que nombre el lugar?",
+    porque: "Diseña productos físicos: preguntará qué aporta el objeto que no aporte el teléfono.",
     r: "Porque el objeto suena fuera de la pantalla y desde el lugar donde empieza la actividad. La notificación llega a la misma pantalla que concentra la atención.",
     d: "Con Place-Its, notas ligadas a lugares, hubo que volver a colgar cerca de uno de cada cinco recordatorios, porque aparecían en el lugar o el momento equivocado. En la prueba, con el teléfono, el aviso se notó tarde o no se notó cerca de la mitad de las veces.",
     l: "El lugar no se probó por separado; el protocolo de 21 días lo compara. Sobre Relevo Go: sigue siendo una señal desde el lugar si se deja junto al primer paso; si se lleva encima, ya no.",
     fuente: "Capítulos 3, 8, 11, 13 y 14" },
-  { id: "c14", quien: "sofia", tuya: true, q: "Si Relevo fuera un producto, ¿quién lo usaría, cómo le llegaría y cómo sabrías que funciona?",
-    porque: "Pidió contexto de producto y de mercado.",
+  { id: "c14", quien: "luca", tuya: true, q: "Si Relevo fuera un producto, ¿quién lo usaría, cómo le llegaría y cómo sabrías que funciona?",
+    porque: "Su reloj El Número Uno pasó de prototipo a producto y ganó un premio al aporte económico.",
     r: "Lo usaría quien descansa con el teléfono y quiere recuperar actividades propias. El éxito no es usar menos el teléfono, sino recordar a tiempo y decidir.",
     d: "Mediría la proporción de señales con recuerdo oportuno y si la persona sigue preparando relevos por su cuenta, sin rachas. En la encuesta, la disposición a probarlo quedó repartida, y los temores fueron que sonara en mal momento, el esfuerzo de prepararlo y el ruido.",
     l: "Llegaría después del piloto. Hoy se instala como un archivo APK.",
@@ -841,7 +843,7 @@ const PREGUNTAS = [
     d: "Durante, agregué editar un relevo activo y callar el Tag con confirmación. Después, el rediseño incorporó nueve cambios, como pasar de once pantallas iniciales a tres, con un primer relevo guiado.",
     l: "Están en la Tabla 4 y en los Anexos D y G.", fuente: "Capítulo 13" },
 ];
-const QUIEN = { aaron: "Aarón Montoya-Moraga", sofia: "Sofía Suazo", ambos: "Ambos", cualquiera: "Cualquiera", guion: "Del guion" };
+const QUIEN = { aaron: "Aarón Montoya-Moraga", jacob: "Jacob Bustamante", luca: "Luca Dalbosco", cualquiera: "Cualquiera", guion: "Del guion" };
 
 const PUENTES = [
   "Eso no lo medí en esta prueba. Lo que sí vi fue… Para saberlo, haría…",
@@ -851,7 +853,8 @@ const PUENTES = [
   "¿Me repites la pregunta? Quiero responder justo lo que preguntas.",
 ];
 
-/* Plan diario: del jueves 26 de noviembre al examen. */
+/* Plan diario: del jueves 26 de noviembre al examen. Desde el 10 de diciembre, el método de tres días del documento 52:
+   partes: partes de la presentación del día; horario: el día completo, en [hora, qué]. */
 const PLAN = [
   { f: "2026-11-26", sem: 1, titulo: "La puerta: el problema", estacion: 1, temas: ["terminos", "problema"], preg: ["g1", "g3"], min: 15, nota: "Semana de entrega de la memoria: sesiones cortas." },
   { f: "2026-11-27", sem: 1, titulo: "El sillón: lo que investigué", estacion: 2, temas: ["investigacion"], preg: ["g2", "g5"], min: 15 },
@@ -864,17 +867,17 @@ const PLAN = [
   { f: "2026-12-04", sem: 2, titulo: "Antecedentes y teoría · preguntas de Aarón Montoya-Moraga (1)", estacion: null, temas: ["antecedentes", "objeto"], preg: ["c1", "c2", "c3", "o1", "qa6", "qd1"], min: 60, nota: "Desde hoy el repaso cubre la memoria entera. Si tienes poco tiempo, elige 30 minutos: lo que quede se suma mañana." },
   { f: "2026-12-05", sem: 2, titulo: "Estado del arte y método · preguntas de Aarón Montoya-Moraga (2)", estacion: null, temas: ["estado", "metodo"], preg: ["c4", "c5", "c6", "c7", "qb9", "qc5"], min: 60 },
   { f: "2026-12-06", sem: 2, titulo: "Decisiones de diseño, cómo decirlo y simulacro 1", estacion: null, temas: ["diseno", "decir"], preg: ["qc1", "qc2", "qc4", "qc10"], simulacro: 5, min: 60, nota: "Primero, cómo decir los resultados sin exagerar. Después, cinco preguntas al azar." },
-  { f: "2026-12-07", sem: 2, titulo: "Factibilidad y costos · preguntas de Sofía Suazo (1)", estacion: null, temas: ["factibilidad"], preg: ["c8", "c9", "c10", "c11", "qc8", "qc11"], min: 60 },
-  { f: "2026-12-08", sem: 2, titulo: "La comisión y la pauta · preguntas de Sofía Suazo (2)", estacion: null, temas: ["comision"], preg: ["c12", "c13", "c14", "c15", "qd2", "qd9"], min: 60 },
-  { f: "2026-12-09", sem: 2, titulo: "Las preguntas difíciles", estacion: null, temas: [], preg: ["qd4", "qd10", "qd13", "qd15", "qd16", "qd22", "qd25", "g4", "g8", "g9", "g11", "g17", "g18", "g21", "o2"], min: 60, nota: "Las repreguntas incómodas. Usa las frases puente si te trabas." },
-  { f: "2026-12-10", sem: 3, titulo: "Simulacro 2, completo y con alguien", estacion: null, temas: [], preg: [], simulacro: 10, min: 45, nota: "Presenta con cronómetro frente a una persona y responde diez preguntas al azar." },
-  { f: "2026-12-11", sem: 3, titulo: "Lo que más cuesta", estacion: null, temas: [], preg: [], debiles: true, min: 30, nota: "Repasa las tarjetas en No o A medias y las preguntas en que te trabaste." },
-  { f: "2026-12-12", sem: 3, titulo: "Simulacro 3 y ensayo del montaje", estacion: null, temas: [], preg: [], simulacro: 10, min: 45, nota: "Ensaya también la demostración con el Tag." },
-  { f: "2026-12-13", sem: 3, titulo: "Día liviano", estacion: null, temas: [], preg: [], min: 15, nota: "Nada nuevo. Recorre la casa dos veces, di la frase de Relevo y duerme temprano." },
-  { f: "2026-12-14", sem: 4, titulo: "Examen", estacion: null, temas: [], preg: [], min: 5, examen: true },
-  { f: "2026-12-15", sem: 4, titulo: "Examen (segundo día)", estacion: null, temas: [], preg: [], min: 5, examen: true },
+  { f: "2026-12-07", sem: 2, titulo: "Factibilidad y costos · preguntas de la comisión (1)", estacion: null, temas: ["factibilidad"], preg: ["c8", "c9", "c10", "c11", "qc8", "qc11"], min: 60 },
+  { f: "2026-12-08", sem: 2, titulo: "La comisión y la pauta · preguntas de la comisión (2)", estacion: null, temas: ["comision"], preg: ["c12", "c13", "c14", "c15", "qd2", "qd9"], min: 60 },
+  { f: "2026-12-09", sem: 2, titulo: "La comisión nueva y las preguntas difíciles", estacion: null, temas: ["comision"], preg: ["qd4", "qd10", "qd13", "qd15", "qd16", "qd22", "qd25", "g4", "g8", "g9", "g11", "g17", "g18", "g21", "o2"], min: 60, nota: "La comisión cambió hoy: Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco. Lee la lección 16. Después, las repreguntas incómodas, con las frases puente si te trabas." },
+  { f: "2026-12-10", sem: 3, titulo: "Partes 1 y 2: el problema y lo que investigué", estacion: null, partes: [1, 2], temas: ["terminos", "problema", "antecedentes", "investigacion", "criterios", "estado"], preg: ["qa9", "qb1", "qb11", "j4", "qd8", "qa7", "qd3", "g5"], min: 60, nota: "Empieza el método de tres días: decir y revisar, sin presión. En la noche, una ronda corta y nada nuevo.", horario: [["08:30", "Diagnóstico: preguntas al azar en voz alta, un minuto cada una, sin mirar. Marca las que no salieron y lee la respuesta después."], ["09:45", "Partes 1 y 2: lee una lámina, tápala, dila y revisa. Di por qué es así. Bloques de 25 minutos y 5 de pausa, con el teléfono en otra pieza."], ["12:30", "Almuerzo y descanso quieto, o una siesta de hasta una hora."], ["14:00", "Preguntas de las partes 1 y 2 con cronómetro: respuesta, dato y límite."], ["15:45", "Explícale las partes 1 y 2 a alguien que no conoce el proyecto, sin apuntes. Que te interrumpa con preguntas."], ["16:45", "Ensayo 1, a solas y grabado. Anota el minuto en que termina cada parte."], ["21:30", "Ronda de las partes 1 y 2: solo decir y revisar. Nada nuevo."], ["23:00", "A dormir. El sueño fija lo de hoy."]] },
+  { f: "2026-12-11", sem: 3, titulo: "Partes 3 y 4: la propuesta y la prueba", estacion: null, partes: [3, 4], temas: ["formulacion", "relevo", "objeto", "metodo", "diseno", "factibilidad", "prueba", "personas", "respuesta", "decir"], preg: ["j3", "lu1", "lu2", "lu3", "a2", "c4", "j1", "j2", "j5", "qd15", "qd16"], min: 60, nota: "Parte con la ronda de las partes 1 y 2. Después, lo mismo de ayer con las partes 3 y 4.", horario: [["08:30", "Ronda de las partes 1 y 2, antes de mirar nada."], ["09:30", "Partes 3 y 4: lee, tapa, di y revisa, en bloques de 25 minutos."], ["12:30", "Almuerzo y descanso."], ["14:00", "Preguntas de las partes 3 y 4 con cronómetro."], ["15:45", "Explica cómo funciona Relevo y qué mostró la prueba a alguien que te interrumpa."], ["16:45", "Ensayo 2, grabado. Mira dónde te aceleraste y fija ahí una pausa."], ["21:30", "Ronda de las partes 3 y 4 y de las diez tarjetas que más cuestan."], ["23:00", "A dormir."]] },
+  { f: "2026-12-12", sem: 3, titulo: "Todo mezclado y simulacro 1", estacion: null, temas: [], preg: ["c1", "j6", "j7", "j8", "lu4", "lu5", "lu6", "lu7", "lu8", "a1", "c13", "c14", "qb9", "qd4"], simulacro: 10, min: 60, nota: "Las preguntas van al azar, como las hará la comisión. Antes de responder, una pausa de dos o tres segundos.", horario: [["08:30", "Ronda de las partes 3 y 4."], ["09:30", "Todas las preguntas al azar. Antes de cada respuesta, una pausa de dos o tres segundos."], ["11:15", "Diez preguntas nuevas, escritas por ti o por otra persona. Practica la frase puente."], ["12:30", "Almuerzo y descanso."], ["15:00", "Simulacro 1 con una a tres personas: 15 minutos de pie y 15 a 20 de preguntas, grabado."], ["16:30", "Pide comentarios. Vuelve a estudiar y a responder lo que falló."], ["21:30", "Ronda de las partes 1 y 2 y de lo que falló en el simulacro."], ["23:00", "A dormir."]] },
+  { f: "2026-12-13", sem: 3, titulo: "Simulacro 2 y descanso", estacion: null, temas: [], preg: [], debiles: true, simulacro: 10, min: 45, nota: "Nada nuevo. Una última ronda, el simulacro como en el examen y solo lo que falló. La tarde es para descansar.", horario: [["09:00", "Ronda final de todas las tarjetas y cifras: un acierto cada una."], ["10:30", "Simulacro 2 como en el examen: de pie, con el montaje, el Tag y el cronómetro."], ["11:45", "Solo lo que falló."], ["Tarde", "Descanso. Nada nuevo."], ["20:30", "Las anclas en voz alta: la primera frase, la pregunta, la hipótesis, las cifras y la casa."], ["23:00", "A dormir. Si duermes mal, no es grave: cuenta más el sueño de la semana que el de una noche."]] },
+  { f: "2026-12-14", sem: 4, titulo: "Examen", estacion: null, temas: [], preg: [], min: 5, nota: "H es la hora de tu examen. Si presentas el martes 15, hoy repite el domingo sin el simulacro completo.", examen: true, horario: [["H − 2 h", "15 minutos de anclas en voz alta y una mirada a la ficha."], ["H − 30 min", "Escribe de 5 a 10 minutos lo que te preocupa."], ["H − 10 min", "Respira lento, de 2 a 5 minutos."], ["Al entrar", "Dite: estoy entusiasmado, esta activación me ayuda a rendir."], ["Durante", "Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite."]] },
+  { f: "2026-12-15", sem: 4, titulo: "Examen (segundo día)", estacion: null, temas: [], preg: [], min: 5, nota: "H es la hora de tu examen.", examen: true, horario: [["H − 2 h", "15 minutos de anclas en voz alta y una mirada a la ficha."], ["H − 30 min", "Escribe de 5 a 10 minutos lo que te preocupa."], ["H − 10 min", "Respira lento, de 2 a 5 minutos."], ["Al entrar", "Dite: estoy entusiasmado, esta activación me ayuda a rendir."], ["Durante", "Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite."]] },
 ];
-const SEMANAS = { 1: "Semana 1 · Entender la historia", 2: "Semana 2 · Recordar sin mirar", 3: "Semana 3 · Ensayar como en el examen", 4: "El examen" };
+const SEMANAS = { 1: "Semana 1 · Entender la historia", 2: "Semana 2 · Recordar sin mirar", 3: "Semana 3 · El método de tres días", 4: "El examen" };
 
 
 /* ------------------------------------------------------------------ Contenido nuevo (26 de noviembre de 2026)
@@ -919,14 +922,14 @@ PREGUNTAS.push(
     d: "La cúpula con el logo, el pulsador, la base, el chasis y la tapa. Usa a lo más 20 g de plástico en Home y 13 g en Go. Solo el chasis depende de la placa del Tag. Los planos, el corte y las piezas están en el Anexo H.",
     l: "No se imprimió para esta entrega, y la placa del Tag no se midió: sus medidas son supuestas. Lo primero es medirla e imprimirlo.",
     fuente: "Capítulos 11 y 12, Anexo H (H.8)" },
-  { id: "o2", quien: "cualquiera", q: "¿Por qué Relevo es más grande que el Tag?",
-    porque: "En la Figura 39 se ven el Tag, Home y Go a la misma escala.",
+  { id: "o2", quien: "luca", q: "¿Por qué Relevo es más grande que el Tag?",
+    porque: "Diseña productos y piezas en 3D. En la Figura 39 se ven el Tag, Home y Go a la misma escala.",
     r: "Por tres razones: encontrarlo, controlarlo y fabricarlo.",
     d: "Un objeto que hay que hallar para silenciarlo no puede quedar tapado. Una persona de la prueba nunca encontró el botón del Tag; en Relevo, toda la cara es el botón. Y sus detalles necesitan espacio para imprimirse. Home mide 52 mm de diámetro y Go, 44 × 54,5 mm.",
     l: "El tamaño se validaría al imprimirlo y probarlo con personas.",
     fuente: "Capítulo 11, Figura 39" },
-  { id: "pe1", quien: "sofia", q: "¿Qué hizo cada persona en la prueba?",
-    porque: "En el Seminario pidió mostrar quiénes fueron consultados y cómo incidieron.",
+  { id: "pe1", quien: "jacob", q: "¿Qué hizo cada persona en la prueba?",
+    porque: "Enseña métodos cuantitativos: con tres personas conviene contar cada caso por separado.",
     r: "Cada una repitió su actividad en un mismo lugar: estudiar, la guitarra y la croquera.",
     d: "Con el Tag empezaron 5, 3 y 2 de 7 veces. La primera fue la que más empezó. A la segunda el pitido le pareció una alarma y bajó su límite. La tercera oía la señal desde la cama y no se levantaba.",
     l: "Son tres casos: describen lo que vivió cada una y no permiten generalizar.",
@@ -1166,8 +1169,8 @@ PREGUNTAS.push(
     d: "Para alcanzar a alguien absorto en una pantalla, la señal tiene que pasar al primer plano. El sonido lo logra porque se oye aunque la atención esté en otra parte, y eso mismo lo vuelve intrusivo (Norman, 1988/2002, p. 103). De la *calm technology* tomo que la señal pase al primer plano solo cuando hace falta y luego vuelva: suena unos 30 segundos y termina sola. En la prueba molestó a otros en 2 de 21 respuestas.",
     l: "El pitido del Tag es de fábrica. Un sonido más suave exige hardware propio, y una señal más breve queda por probar.",
     fuente: "Capítulos 4, 11 y 13" },
-  { id: "qa7", quien: "ambos", q: "El marco es muy amplio: ocio, atención, memoria, interacción tangible, agencia. ¿No esconde la teoría al objeto?",
-    porque: "En el Seminario un énfasis advirtió que la teoría ocultaba el objeto, y se pidió acotar el problema.",
+  { id: "qa7", quien: "aaron", q: "El marco es muy amplio: ocio, atención, memoria, interacción tangible, agencia. ¿No esconde la teoría al objeto?",
+    porque: "En el Seminario la comisión advirtió que la teoría ocultaba el objeto y pidió acotar el problema. Aarón Montoya-Moraga estuvo en esa comisión.",
     r: "Cada teoría está porque deja una condición que Relevo cumple.",
     d: "Lukoff et al. (2018) funda el criterio 1. Gollwitzer y Sheeran (2006), el primer paso (criterio 2). Grüning et al. (2023), la decisión abierta (criterio 4). Tonietto et al. (2021), intervenir solo cuando hace falta (criterio 5). Chiu y Gilbert (2024), el bajo esfuerzo (criterio 6). O’Rear y Radvansky (2019) y Kirsh (1995), el lugar (criterio 8 e hipótesis).",
     l: "La prueba no aisló cada condición. No puedo decir que el lugar explique el resultado, porque el Tag nunca estuvo lejos de la actividad.",
@@ -1178,8 +1181,8 @@ PREGUNTAS.push(
     d: "El mismo uso puede recuperar o postergar, y juzgarse resta bienestar (Reinecke y Hofmann, 2016). Considerar el ocio una pérdida de tiempo disminuye su disfrute (Tonietto et al., 2021). Y mirar contenido pasivo se vive con sentido cuando es una elección consciente (Lukoff et al., 2018). Por eso la persona anota su actividad (criterio 1) y Relevo suena solo si ella lo preparó (criterio 5).",
     l: "Tonietto et al. no estudian el teléfono. Y si no hay otra intención, Relevo no tiene nada que recordar.",
     fuente: "Capítulos 1, 4 y 5, criterios 1 y 5" },
-  { id: "qa9", quien: "sofia", q: "¿Qué evidencia tienes de que el problema existe más allá de tu experiencia?",
-    porque: "En el Seminario pidió mostrar quiénes fueron consultados y cómo incidieron.",
+  { id: "qa9", quien: "jacob", q: "¿Qué evidencia tienes de que el problema existe más allá de tu experiencia?",
+    porque: "Enseña métodos de investigación: pedirá evidencia más allá de la experiencia propia.",
     r: "Tres fuentes: las entrevistas y la encuesta, los estudios y un contexto que lo facilita.",
     d: "En la encuesta, 43 de 47 querían hacer otra cosa y casi la mitad de ellas no la empezó. Lukoff et al. (2018) vieron bajar el propósito del uso de 65,6 % al abrir la app a 51,4 % durante su uso. De Segovia Vicente et al. (2024), con más de mil adultos, ligaron el desplazamiento sin propósito a la culpa, en parte por el conflicto entre metas.",
     l: "La encuesta no es representativa. Lukoff mide el propósito del propio uso, no otra actividad. De Segovia no distingue el olvido de la postergación.",
@@ -1314,8 +1317,8 @@ CIFRAS.push(
   { id: "nb-cf-wobble", tema: "estado", p: "¿Cómo se probó Wobble?", r: "3 personas durante 8 días", ops: ["10 personas durante 2 semanas", "11 personas en una evaluación heurística", "28 personas durante 2 semanas"], x: "Tres personas en su casa durante ocho días (Zekveld et al., 2017)." },
 );
 PREGUNTAS.push(
-  { id: "qb1", quien: "sofia", q: "Tus entrevistados llegaron por contactos cercanos. ¿No sesga eso lo que encontraste?",
-    porque: "En el Seminario pidió mostrar quiénes fueron consultados y sus características.",
+  { id: "qb1", quien: "jacob", q: "Tus entrevistados llegaron por contactos cercanos. ¿No sesga eso lo que encontraste?",
+    porque: "Enseña métodos de investigación: el muestreo por conveniencia es lo primero que se revisa.",
     r: "Sí, es un límite. Por eso trato las entrevistas como un levantamiento exploratorio de ocho casos.",
     d: "Llegaron por referencias de contactos cercanos y el único criterio común fue la edad: de 19 a 27 años. Para no confirmar solo lo esperado, anoté en un memo lo que esperaba encontrar y busqué a propósito los casos contrarios. Cada hallazgo llevó un nivel de confianza, y lo dudoso quedó como pregunta.",
     l: "No representan a los adultos jóvenes en general. No calculé porcentajes con ellas.",
@@ -1362,8 +1365,8 @@ PREGUNTAS.push(
     d: "The Tangible Reminder avisa un plazo; Relevo trae algo que la persona puede decidir no hacer. Wobble recuerda sin decir qué; Relevo suena junto al primer paso. Los dos dependen del reloj; Relevo, del tiempo que la persona se dio en ciertas apps. Ninguno se pensó para el ocio digital.",
     l: "Las patentes impiden presentar como nuevo el concepto amplio. Mi revisión no permite concluir patentabilidad.",
     fuente: "Capítulos 8 y 10, Figura 17; Anexo C" },
-  { id: "qb9", quien: "aaron", q: "Usaste IA para buscar fuentes y revisar textos. ¿Cómo sé que las citas y los datos no los inventó una herramienta?",
-    porque: "En el Seminario preguntó por el rol del diseñador, y trabaja con IA.",
+  { id: "qb9", quien: "jacob", q: "Usaste IA para buscar fuentes y revisar textos. ¿Cómo sé que las citas y los datos no los inventó una herramienta?",
+    porque: "Su electivo de IA pide usarla con mirada crítica: sesgos, verificación y ética.",
     r: "Ninguna herramienta generó datos, participantes, citas ni resultados.",
     d: "Las herramientas propusieron fuentes con su ficha. Las revisé una por una y leí las que servían antes de usarlas. También revisé que cada cita tuviera su referencia y al revés. En la redacción, la herramienta señaló errores y yo decidí qué cambiar, como acepta Springer Nature.",
     l: "La revisión de redacción sí la apoyó la IA. Los textos son míos y respondo por ellos.",
@@ -1374,14 +1377,14 @@ PREGUNTAS.push(
     d: "Grabé en audio y transcribí con ortografía regularizada; uso paráfrasis, no citas textuales. La encuesta informaba su propósito académico y que las respuestas eran anónimas. No publico las respuestas completas, porque reunidas podrían ayudar a reconocer a alguien.",
     l: "El consentimiento de las entrevistas fue oral, no firmado. Las notas de las dos últimas preguntas ya no están disponibles.",
     fuente: "Anexos A y B" },
-  { id: "qb11", quien: "sofia", q: "¿Cómo pasaste de los hallazgos a los criterios de diseño?",
-    porque: "Pidió saber cómo incidieron las personas consultadas, y el Pase pidió mostrar de dónde salen los criterios.",
+  { id: "qb11", quien: "jacob", q: "¿Cómo pasaste de los hallazgos a los criterios de diseño?",
+    porque: "Trabaja metodología proyectual: mirará el paso de los hallazgos a los criterios. El Pase pidió mostrar de dónde salen los criterios.",
     r: "Por síntesis: traduje la oportunidad que mostró la investigación en ocho criterios (Kolko, 2011, p. 40).",
     d: "Cada criterio junta un estudio con lo que dijeron las personas. Por ejemplo, 42 de 43 sabían su primer paso: criterio 2. 18 de 53 usaban el teléfono para aprender algo: criterio 3. La videollamada y el pódcast de las personas 6 y 7: criterio 5. El Anexo D sigue cada criterio hasta la prueba.",
     l: "Los criterios son una síntesis mía. La prueba los examinó con tres personas.",
     fuente: "Capítulo 9, Figura 15; Anexo D, Tabla D1" },
-  { id: "qb12", quien: "sofia", q: "¿Investigaste el mercado o solo lo académico?",
-    porque: "En el Seminario pidió investigar el contexto de producto y el mercado.",
+  { id: "qb12", quien: "luca", q: "¿Investigaste el mercado o solo lo académico?",
+    porque: "Viene del diseño de productos que se venden: puede preguntar por el mercado.",
     r: "Revisé productos vigentes, con su mecanismo, precio y modelo de negocio, además de los estudios.",
     d: "Brick cuesta USD 59 en una compra única y Brick Zone USD 99. Focusaur, USD 129 en oferta. Screenless Breaker, 45 euros. Unpluq funciona por suscripción y one sec es gratis con funciones pagadas. Para ninguno de los objetos comerciales encontré una evaluación independiente.",
     l: "No hay cifras de ventas, retención ni tamaño del mercado. No es un estudio de mercado.",
@@ -1529,14 +1532,14 @@ PREGUNTAS.push(
     d: "Sus pautas equilibran belleza y legibilidad. Seguí tres principios de su sistema de 2025: jerarquía, armonía y consistencia (Apple, 2025a). La letra usa el cuerpo de iOS, un poco mayor que el de Material y con más interlineado. Los permisos, las notificaciones y el gesto de volver se ven como en cualquier Android.",
     l: "No comparé con personas esta interfaz frente a una con Material Design completo.",
     fuente: "Capítulo 11, Lenguaje visual; Tabla 1" },
-  { id: "qc2", quien: "sofia", q: "¿Por qué ese logo y esos colores?",
-    porque: "Trabaja la cultura visual con nuevos medios, y la identidad es lo primero que se ve.",
+  { id: "qc2", quien: "jacob", q: "¿Por qué ese logo y esos colores?",
+    porque: "Enseña semiótica de la imagen: mirará qué significa cada signo de la identidad.",
     r: "El logo dibuja cómo funciona un relevo: cuatro círculos que se pasan el turno, con el centro abierto como traspaso.",
     d: "Cada círculo es una parte: tiempo, primer paso, lugar y decisión. Los colores siguen la señalética de seguridad: el amarillo pide atención sin prohibir, el azul indica una acción y el verde dónde está algo. El rosa conserva el amor del rojo sin la rabia. Son pastel y de igual luminosidad en OKLCH, para que ninguna parte pese más.",
     l: "Las asociaciones entre color y emoción cambian según el contexto (Elliot y Maier, 2014). Por eso decidí por función y no por emoción.",
     fuente: "Capítulo 11, Identidad; Figura 27; Anexo H" },
-  { id: "qc3", quien: "sofia", q: "¿Es accesible el color? ¿Qué pasa con una persona daltónica?",
-    porque: "En el Seminario pidió considerar la accesibilidad.",
+  { id: "qc3", quien: "jacob", q: "¿Es accesible el color? ¿Qué pasa con una persona daltónica?",
+    porque: "Enseña visualización de información, donde el color accesible es básico.",
     r: "El color nunca informa solo: siempre va con una palabra y un ícono.",
     d: "Simulé las deficiencias de visión del color con el modelo de Machado et al. (2009). Dos pares se confunden: el celeste con el lila y el rosa con el durazno. La letra negra sobre cualquier ficha alcanza al menos 12,7:1, y las WCAG piden 4,5:1. Además hay letra grande, tema oscuro y movimiento reducido.",
     l: "Fue una simulación, no una prueba con personas daltónicas. La revisión de accesibilidad queda para el piloto.",
@@ -1655,18 +1658,23 @@ TARJETAS.push(
   { id: "nd-c-validar", tema: "respuesta", p: "¿Qué tres aspectos debe probar Relevo impreso?", r: "Forma: si la persona lo encuentra, lo silencia y halla su botón sin ayuda.\nSonido: si se oye bien a través de la carcasa sin molestar a otros.\nUbicación: si sonar junto al primer paso ayuda más que en otro lugar.\nSe miden con las mismas preguntas de la app." },
   { id: "nd-c-control", tema: "respuesta", p: "En la comparación propuesta (Figura 40), ¿qué permite atribuir la diferencia a la señal y al lugar?", r: "El mismo sonido y las mismas preguntas en todas las condiciones, un orden distinto para cada una de las seis personas y algunos relevos en que el tiempo se cumple sin señal. Más adelante, un hardware propio permitiría diseñar también el sonido y el control." },
   // La comisión
-  { id: "nd-aaron-udp", tema: "comision", p: "¿Qué hace Aarón Montoya-Moraga en Diseño UDP?", r: "Es docente desde 2023, coordina la Línea Tecnología y Nuevos Medios y dirige el Laboratorio de Interacción Digital. Dicta los talleres de máquinas electrónicas y computacionales, Interacciones inalámbricas y Pensamiento computacional. Redacción neutra: su pronombre es elle." },
+  { id: "nd-aaron-udp", tema: "comision", p: "¿Qué hace Aarón Montoya-Moraga en Diseño UDP?", r: "Es docente desde 2023, coordina la mención Interacción Digital y dirige el Laboratorio de Interacción Digital. Dicta los talleres de máquinas electrónicas y computacionales, Interacciones inalámbricas y Pensamiento computacional. En 2026 su taller llevó un objeto de la PCB en KiCad a la carcasa y el montaje. Redacción neutra: su pronombre es elle." },
   { id: "nd-aaron-form", tema: "comision", p: "¿Cuál es la formación de Aarón Montoya-Moraga y qué investiga?", r: "Ingeniería civil electricista en la UC, magíster del ITP de NYU (2017) y del MIT Media Lab (2021). Investiga instrumentos sonoros de código abierto y el sonido de piezas impresas en 3D, como una guitarra impresa." },
-  { id: "nd-aaron-mira", tema: "comision", p: "¿Qué es probable que mire Aarón Montoya-Moraga?", r: "El objeto como máquina sonora: el Tag por dentro, el pitido y la carcasa.\nLa conexión entre el teléfono y el objeto, y qué pasa si falla.\nEl rol del diseñador frente a la IA.\nEl producto, su costo y el orden del relato.\nEs especulación del documento 51." },
+  { id: "nd-aaron-mira", tema: "comision", p: "¿Qué es probable que mire Aarón Montoya-Moraga?", r: "El objeto como máquina sonora: el Tag por dentro, el pitido y la carcasa.\nLa conexión entre el teléfono y el objeto, y qué pasa si falla.\nEl modelo paramétrico y la licencia del código.\nEl rol del diseñador frente a la IA.\nEl producto, su costo y lo que cambió desde el Seminario.\nEs especulación del documento 51." },
   { id: "nd-aaron-sem1", tema: "comision", p: "Seminario, Aarón Montoya-Moraga: ¿qué pidió sobre el problema, la plataforma y el producto?", r: "Acotar el problema: resuelto, alcance doméstico y personal.\nJustificar Android: resuelto en el capítulo 12.\nPrecio, instalación y costos: en parte; Tabla 2, sin precio de venta.\nEl rol y el valor del diseñador: en parte; 255 horas de diseño y capítulo 10." },
   { id: "nd-aaron-sem2", tema: "comision", p: "Seminario, Aarón Montoya-Moraga: ¿qué pidió sobre el objeto y la señal?", r: "Explicar físicamente el objeto: medidas y piezas en el capítulo 11, sin imprimir.\nNo usar “mediación” sin definirla: ya no se usa.\nJustificar luz, imagen o sonido: argumentado, no probado con personas.\nDefinir el fracaso técnico y el de la experiencia: tres condiciones y el supuesto 3." },
-  { id: "nd-aaron-sem3", tema: "comision", p: "Seminario, Aarón Montoya-Moraga: ¿qué pidió sobre la presentación?", r: "Mostrar la experiencia y no los lenguajes de programación: láminas 14 a 16.\nSeparar memoria y presentación: guion aparte.\nEmpezar mostrando qué es Relevo: hoy está en la portada y en la lámina 2.\nCorregir el cronograma: Figura 20, de marzo a noviembre." },
-  { id: "nd-sofia-perfil", tema: "comision", p: "¿Qué se sabe del perfil de Sofía Suazo?", r: "Dictó Pensamiento computacional en Diseño UDP en 2026: programación creativa con p5.js. Estudió en el ITP de NYU. Su obra es tecnología creativa: espejos interactivos, realidad aumentada y virtual, instalaciones y una escultura cinética." },
-  { id: "nd-sofia-mira", tema: "comision", p: "¿Qué es probable que mire Sofía Suazo?", r: "Cómo se vive el momento en que suena.\nLa lógica del sistema: estados, entradas, salidas y caminos alternativos.\nQuiénes fueron las tres personas.\nJuego, motivación y accesibilidad.\nCómo llegaría Relevo a alguien y cómo se mediría su éxito.\nEs especulación del documento 51." },
-  { id: "nd-sofia-sem1", tema: "comision", p: "Seminario, Sofía Suazo: ¿qué pidió sobre el contexto y las personas?", r: "Dónde ocurre Relevo: en el hogar; Home queda junto al primer paso.\nJustificar el hogar: 44 de 47 estaban en casa.\nQuiénes fueron consultados: capítulo 7 y Anexos A y B.\nLa higiene del sueño: solo indirecta, con excluir horas.\nEl mercado: producto sí, mercado débil." },
-  { id: "nd-sofia-sem2", tema: "comision", p: "Seminario, Sofía Suazo: ¿qué pidió sobre el sistema y la señal?", r: "Separar flujo técnico, recorrido y flujo de diseño: Figuras 21, 22, 23 y 31.\nEscenarios si ignoran o apagan la señal: seis estados y caminos alternativos.\nNo todo juego es punitivo: en parte.\nComparar luz, sonido y vibración, con accesibilidad: argumentado, no probado.\nUna maqueta o un video: en parte." },
+  { id: "nd-aaron-sem3", tema: "comision", p: "Seminario, Aarón Montoya-Moraga: ¿qué pidió sobre la presentación?", r: "Mostrar la experiencia y no los lenguajes de programación: láminas 15 y 16.\nSeparar memoria y presentación: guion aparte.\nEmpezar mostrando qué es Relevo: hoy está en la portada y en la lámina 2.\nCorregir el cronograma: Figura 20, de marzo a noviembre." },
+  { id: "nd-jacob-udp", tema: "comision", p: "¿Quién es Jacob Bustamante Salazar?", r: "Integra el cuerpo académico de Diseño UDP. Su ficha nombra metodología proyectual, diseño estratégico, experiencia de usuario, IA aplicada al diseño, visualización de información e interacción humano-computador. Es docente de Diseño en la Universidad de Chile desde 2003." },
+  { id: "nd-jacob-cursos", tema: "comision", p: "¿Qué enseña Jacob Bustamante en la Universidad de Chile?", r: "Métodos de investigación cuantitativos.\nSemiótica de la imagen y Diseño, estética y sociedad.\nVisualización de información.\nIA aplicada, con mirada crítica: sesgos, verificación, ética y privacidad.\nSeminario y Proyecto de título: guía memorias desde 2025." },
+  { id: "nd-jacob-practica", tema: "comision", p: "¿Qué práctica profesional tiene Jacob Bustamante?", r: "Desde 2000 hace consultoría en visualización de datos, analítica visual y métricas, contenidos digitales e interfaces multitouch para educación. Declara clientes como el Mineduc, la Biblioteca del Congreso, el Centro Cultural La Moneda, el MIM y la CEPAL. Escribió un capítulo del libro Visualización de datos (2019) y coorganizó seminarios sobre Peirce." },
+  { id: "nd-jacob-mira", tema: "comision", p: "¿Qué es probable que mire Jacob Bustamante?", r: "Qué se puede afirmar con tres personas y 21 respuestas.\nCómo se midió el recuerdo oportuno.\nLos gráficos: conteos, puntos y medianas.\nEl pitido y la identidad como signos.\nEl paso de los hallazgos a los criterios.\nIA, sesgos y privacidad.\nEs especulación del documento 51." },
+  { id: "nd-luca-perfil", tema: "comision", p: "¿Quién es Luca Dalbosco?", r: "Trabaja en diseño de producto y diseño computacional en Santiago. Estudió Ingeniería en Diseño en la UAI. No se encontró un vínculo público con la UDP: sus datos llegan como máximo a confianza media." },
+  { id: "nd-luca-obra", tema: "comision", p: "¿Qué obra de Luca Dalbosco conviene conocer?", r: "El Número Uno (2024): el primer reloj digital diseñado, programado, fabricado y ensamblado en Chile. Su crédito es diseño de producto: piezas y estructura en 3D. Segundo lugar en Diseño de productos y Premio Especial Aporte Económico en Chile Diseño 2025.\nTree_Cycle (2022): un marco de bicicleta con bifurcaciones de nogal, hecho con fotogrametría y fresado CNC. Primer lugar en el concurso de Madera21." },
+  { id: "nd-luca-mira", tema: "comision", p: "¿Qué es probable que mire Luca Dalbosco?", r: "La carcasa como pieza de producto: calce, botón, pila y sonido.\nQue Relevo no se haya impreso.\nEl modelo paramétrico.\nDel prototipo al producto: costo, ensamblaje y escala.\nQué aporta el objeto frente al teléfono.\nEs especulación del documento 51." },
+  { id: "nd-sofia-sem1", tema: "comision", p: "Seminario, Sofía Suazo (ya no integra la comisión): ¿qué pidió sobre el contexto y las personas?", r: "Dónde ocurre Relevo: en el hogar; Home queda junto al primer paso.\nJustificar el hogar: 44 de 47 estaban en casa.\nQuiénes fueron consultados: capítulo 7 y Anexos A y B.\nLa higiene del sueño: solo indirecta, con excluir horas.\nEl mercado: producto sí, mercado débil." },
+  { id: "nd-sofia-sem2", tema: "comision", p: "Seminario, Sofía Suazo (ya no integra la comisión): ¿qué pidió sobre el sistema y la señal?", r: "Separar flujo técnico, recorrido y flujo de diseño: Figuras 21, 22, 23 y 31.\nEscenarios si ignoran o apagan la señal: seis estados y caminos alternativos.\nNo todo juego es punitivo: en parte.\nComparar luz, sonido y vibración, con accesibilidad: argumentado, no probado.\nUna maqueta o un video: video sí, en la lámina 15; maqueta no." },
   { id: "nd-sem-delib", tema: "comision", p: "¿Qué criticó y qué valoró la deliberación del Seminario?", r: "Criticó presentar un prototipo HTML como si fuera el producto, sin *wireframes*, maquetas ni flujos. Valoró que dos dispositivos se comunicaran por una base de datos. Hubo dos énfasis: uno valoraba la base teórica y otro advertía que la teoría ocultaba el objeto." },
-  { id: "nd-comision", tema: "comision", p: "¿Quiénes integran la comisión del examen y quién vota?", r: "Aarón Montoya-Moraga, Sofía Suazo y un tercer integrante por confirmar. Votan tres: la Dirección de Escuela, que preside, la Coordinación de Titulación y una persona docente. Los profesores guía, Sergio Majluf y Simón Gallardo, tienen voz y no voto." },
+  { id: "nd-comision-dic", tema: "comision", p: "¿Quiénes integran la comisión del examen y quién vota?", r: "Aarón Montoya-Moraga, Jacob Bustamante Salazar y Luca Dalbosco, desde el 9 de diciembre. Aarón Montoya-Moraga integró la comisión del Seminario. Votan tres: la Dirección de Escuela, que preside, la Coordinación de Titulación y una persona docente. No se sabe qué rol tiene cada integrante. Los profesores guía, Sergio Majluf y Simón Gallardo, tienen voz y no voto." },
   // La pauta
   { id: "nd-pauta-pesos", tema: "comision", p: "¿Cómo pondera la rúbrica del Proyecto de Título?", r: "Formulación, 20 %.\nDesarrollo de la investigación, 40 %.\nPropuesta de diseño, 40 %.\n2 · 4 · 4." },
   { id: "nd-pauta-form", tema: "comision", p: "¿Qué criterios tiene la Formulación?", r: "1.1 Memoria y presentación en examen.\n1.2 Pertinencia disciplinar de la investigación y la propuesta.\n1.3 Problemáticas abordadas.\n2.1 Hipótesis y objetivos.\n2.2 Metodología y plan de trabajo." },
@@ -1719,14 +1727,14 @@ PREGUNTAS.push(
     d: "Los conceptos no son problemas nuevos: explican ese mismo momento. La experiencia del ocio digital explica por qué la sesión sigue por costumbre. El diseño de la atención, cómo ayudar sin ordenar. Recordar con objetos y lugares, cómo puede volver la intención. El sentido de agencia nombra lo que se pierde: no horas, sino una decisión.",
     l: "El alcance es doméstico y personal. La adicción, el tratamiento clínico y el control parental quedan fuera.",
     fuente: "Capítulos 4, 5 y 12" },
-  { id: "qd4", quien: "cualquiera", q: "Tu evaluación es formativa. ¿Cómo corroboras una hipótesis con una evaluación que busca problemas?",
-    porque: "La pauta del Pase lo anotó como tensión menor: lo formativo no equivale a corroborar. La formulación pesa un 20 %.",
+  { id: "qd4", quien: "jacob", q: "Tu evaluación es formativa. ¿Cómo corroboras una hipótesis con una evaluación que busca problemas?",
+    porque: "Enseña métodos de investigación. La pauta del Pase lo anotó como tensión menor: lo formativo no equivale a corroborar. La formulación pesa un 20 %.",
     r: "No la corroboro. Digo que los resultados son compatibles con la hipótesis, pero no bastan para probarla.",
     d: "El objetivo general es diseñar y evaluar. La prueba buscaba problemas para mejorar el diseño (Nielsen, 1993, p. 170), y además midió el recuerdo oportuno como proporción: 19 de 21 con el Tag. Eso me permitió contrastar los tres supuestos, no probarlos.",
     l: "Para corroborarla hace falta la comparación sin sesgos del protocolo de 21 días, con seis personas.",
     fuente: "Capítulos 10, 13 y 14; pauta del Pase" },
-  { id: "qd5", quien: "cualquiera", tuya: true, q: "Diseñaste un protocolo de 21 días con seis personas y tres condiciones. ¿Por qué la prueba no lo siguió?",
-    porque: "El Anexo I muestra el protocolo completo junto a la prueba aplicada. La metodología es el criterio 2.2.",
+  { id: "qd5", quien: "jacob", tuya: true, q: "Diseñaste un protocolo de 21 días con seis personas y tres condiciones. ¿Por qué la prueba no lo siguió?",
+    porque: "Enseña métodos de investigación. El Anexo I muestra el protocolo completo junto a la prueba aplicada. La metodología es el criterio 2.2.",
     r: "La prueba aplicada mantuvo sus preguntas, sus reglas de decisión y sus fallos críticos, pero con tres personas y el Tag.",
     d: "La comparación con el teléfono se sumó como una etapa aparte, del 21 de octubre al 8 de noviembre. Como vino después del Tag, el orden no se contrabalanceó, y la memoria lo declara como sesgo de orden. El protocolo completo queda en el Anexo I para repetir la prueba a mayor escala.",
     l: "La memoria no dice por qué no se aplicó completo. Decide cómo lo explicas en una frase.",
@@ -1743,8 +1751,8 @@ PREGUNTAS.push(
     d: "Corregí lo que no calzaba. Norman dice que un recordatorio tiene dos aspectos y que muchos dan solo uno. Guynn et al. hablan de la ocasión de actuar, no del momento. Además junté la bibliografía de los anexos en una sola lista en APA 7: la memoria tiene 132 referencias.",
     l: "No contrasté las 132 obras con su texto completo, solo una muestra de 42.",
     fuente: "Referencias; pauta del Pase" },
-  { id: "qd8", quien: "sofia", q: "Tus entrevistas comentaron una propuesta anterior. ¿Cómo sabes que lo que pidieron vale para Relevo?",
-    porque: "En el Seminario pidió mostrar quiénes fueron consultados y cómo incidieron. D6, usuario y contexto, quedó en Ajustar en el Pase.",
+  { id: "qd8", quien: "jacob", q: "Tus entrevistas comentaron una propuesta anterior. ¿Cómo sabes que lo que pidieron vale para Relevo?",
+    porque: "Es una pregunta de validez, propia de quien enseña métodos. D6, usuario y contexto, quedó en Ajustar en el Pase.",
     r: "No lo supe hasta probarlo. La prueba matizó lo que habían dicho.",
     d: "En las entrevistas la mayoría pidió señales simples, calmadas, discretas o visuales, y nadie pidió un sonido. En la prueba, el sonido les pareció bueno o neutro en 19 de 21 respuestas, aunque la mayoría de las veces lo callaron antes de terminar. Lo que sí se sostuvo fue el rechazo a rachas y comparaciones: ninguna habló de obligación ni de culpa.",
     l: "Las tres personas de la prueba solo se describen como mayores de edad, voluntarias y sin pago. Son casos, no una población.",
@@ -1767,8 +1775,8 @@ PREGUNTAS.push(
     d: "Primero mediría la placa del Tag, imprimiría Home y Go en PLA y probaría forma, sonido y ubicación con las mismas preguntas. Después, un piloto con seis personas en distinto orden, con algunos relevos que se cumplan sin señal. Cada hogar costaría entre 10 100 y 12 150 pesos, y el piloto podría postular a Fondart.",
     l: "Un volumen regulable y un tono más suave exigen hardware propio. Y el producto viene solo si el piloto da evidencia.",
     fuente: "Capítulos 12 y 14" },
-  { id: "qd12", quien: "sofia", q: "¿Por qué la app te pregunta qué hiciste en vez de detectarlo sola?",
-    porque: "Enseña Pensamiento computacional y en el Seminario pidió dibujar entradas, salidas y escenarios. Toca las tecnologías de la propuesta.",
+  { id: "qd12", quien: "jacob", q: "¿Por qué la app te pregunta qué hiciste en vez de detectarlo sola?",
+    porque: "Enseña métodos cuantitativos: preguntará por qué autorreporte y no un sensor.",
     r: "Porque el registro muestra qué hizo la persona, pero no por qué. Y el teléfono no puede saber si empezó a dibujar.",
     d: "La app registra sola cuándo se activó cada relevo, si sonó, cómo se calló, cuánto tardó la respuesta y el uso de las apps 10 minutos antes y después. Las preguntas completan ese registro (Nielsen, 1993, p. 221). Se pueden omitir, y la decisión se responde con tres opciones del mismo tamaño.",
     l: "Lo que hizo la persona se conoce por lo que declara. El protocolo no responde si la actividad se realizó.",
@@ -1785,14 +1793,14 @@ PREGUNTAS.push(
     d: "El tiempo de pantalla es una medida demasiado general para la variedad de metas y usos (Monge Roffarello y De Russis, 2023). Un mismo rato en el teléfono puede ser el descanso que la persona quería. Por eso medí el recuerdo oportuno y la decisión.",
     l: "La app sí registró el uso de las apps 10 minutos antes y después de cada señal (Figura 35), pero la memoria no lo analiza. Decide si lo revisas antes del examen o lo dejas fuera.",
     fuente: "Capítulos 6 y 13, Figura 35" },
-  { id: "qd15", quien: "cualquiera", q: "¿Cómo sabes que el recuerdo lo causó Relevo y no que la persona ya se acordaba?",
-    porque: "Es la objeción de método más fuerte, y la memoria la reconoce.",
+  { id: "qd15", quien: "jacob", q: "¿Cómo sabes que el recuerdo lo causó Relevo y no que la persona ya se acordaba?",
+    porque: "Enseña métodos de investigación. Es la objeción de método más fuerte, y la memoria la reconoce.",
     r: "No lo sé. No puedo atribuirlo a la señal.",
     d: "No hubo una medición previa, y quienes respondían habían preparado el relevo poco antes: saber qué querían hacer puede deberse a esa preparación. Para separarlo, la próxima prueba suma relevos en que el tiempo se cumple sin señal. Lo que la persona haga entonces mostrará cuánto se debe solo a haberlo preparado.",
     l: "Lo que sí puedo decir es que el ciclo funcionó en el uso cotidiano de tres personas y que la señal se entendió.",
     fuente: "Capítulo 13 (Alcance) y capítulo 14" },
-  { id: "qd16", quien: "cualquiera", q: "Si sumo la Tabla 3, con el teléfono empezaron 13 de 21 veces y con el Tag 10. ¿No ayuda más el teléfono?",
-    porque: "Es una cuenta que la comisión puede hacer con la tabla en la mano.",
+  { id: "qd16", quien: "jacob", q: "Si sumo la Tabla 3, con el teléfono empezaron 13 de 21 veces y con el Tag 10. ¿No ayuda más el teléfono?",
+    porque: "Enseña métodos cuantitativos. Es una cuenta que se puede hacer con la Tabla 3 en la mano.",
     r: "No se puede leer así. Empezar no dependió del soporte, sino del momento.",
     d: "La etapa con el teléfono vino siempre después, cuando ya conocían la señal. Con el Tag, empezar ya variaba según dónde los encontraba el sonido: cerca de la actividad o de noche, desde la cama. Y con el teléfono notaron el aviso tarde o no lo notaron en 10 de 21 respuestas.",
     l: "Recordar no obliga a empezar. Comparar cuánto empiezan con cada soporte necesita el orden contrabalanceado.",
@@ -1803,20 +1811,20 @@ PREGUNTAS.push(
     d: "La etapa con el teléfono vino siempre después, y la pregunta sobre el aviso se hizo solo con el teléfono: por eso la comparación no dice cuál ayuda más. También haría corta la primera vez desde el inicio, porque resultó larga, y propondría un límite breve al comienzo.",
     l: "Son las mismas correcciones que hoy están en la Tabla 4 y en el protocolo de 21 días.",
     fuente: "Capítulos 13 y 14, Anexo I" },
-  { id: "qd18", quien: "sofia", tuya: true, q: "Una persona oía la señal desde la cama. Al excluir horas, ¿no reconoces que Relevo no sirve de noche?",
-    porque: "En el Seminario preguntó si la higiene del sueño corresponde al contexto elegido, y la prueba mostró el caso de la cama.",
+  { id: "qd18", quien: "cualquiera", tuya: true, q: "Una persona oía la señal desde la cama. Al excluir horas, ¿no reconoces que Relevo no sirve de noche?",
+    porque: "El Seminario preguntó si la higiene del sueño corresponde al contexto elegido, y la prueba mostró el caso de la cama.",
     r: "Reconozco que de noche, desde la cama, la señal no llevó a levantarse. Por eso la persona puede elegir horas sin sonar.",
     d: "La tercera persona aprovechó la señal cuando estaba en el escritorio. De noche la oía desde la cama y no se levantaba. Empezar dependió del momento más que de la señal. Excluir horas del día ya está hecho.",
     l: "No estudié el sueño. Propuesta para que decidas: dejarlo fuera del alcance y decirlo en una frase.",
     fuente: "Capítulo 13, Tabla 4; Anexo I (I.8)" },
-  { id: "qd19", quien: "sofia", tuya: true, q: "Si no todo juego castiga, ¿qué mecánica lúdica sí cabría en Relevo?",
-    porque: "Es su observación del Seminario, que la memoria resolvió solo en parte.",
+  { id: "qd19", quien: "cualquiera", tuya: true, q: "Si no todo juego castiga, ¿qué mecánica lúdica sí cabría en Relevo?",
+    porque: "Es una observación del Seminario que la memoria resolvió solo en parte.",
     r: "Una que no mida el cumplimiento: nada que convierta la intención en una deuda con el sistema.",
     d: "Relevo excluye puntajes, rachas y comparaciones. Ya tiene gestos que no juzgan: “Hola de nuevo” sin contar los días, un resumen de la semana que solo cuenta hechos y tres respuestas que valen lo mismo. Una racha puede volverse una meta en sí misma y desanimar cuando se rompe (Silverman y Barasch, 2023).",
     l: "No diseñé ni probé una mecánica lúdica. Cuál propondrías es decisión tuya.",
     fuente: "Capítulos 9 y 11" },
-  { id: "qd20", quien: "sofia", q: "Si una persona no oye, ¿Relevo la deja fuera? ¿Por qué no sumaste vibración o luz al objeto?",
-    porque: "En el Seminario pidió considerar la accesibilidad y comparar luz, sonido y vibración.",
+  { id: "qd20", quien: "luca", q: "Si una persona no oye, ¿Relevo la deja fuera? ¿Por qué no sumaste vibración o luz al objeto?",
+    porque: "Diseña productos con electrónica: puede preguntar por otra salida en el objeto. El Seminario también pidió considerar la accesibilidad.",
     r: "Hoy el objeto la deja fuera. La salida en el teléfono avisa también en la pantalla, pero pierde el lugar.",
     d: "Lo que depende solo del sonido deja fuera a quien no lo oye (World Wide Web Consortium, 2024). La placa del Tag solo ofrece su pitido. Relevo, el objeto propio, debería sumar una señal visual y una vibración, y eso exige electrónica propia. El quinto paso de lo que sigue es abrirlo a personas con problemas de audición o de visión.",
     l: "No lo probé con personas con baja audición. Una etapa futura podría hacerlo.",
@@ -1839,8 +1847,8 @@ PREGUNTAS.push(
     d: "Definí tres condiciones para dar el ciclo por logrado: que el Tag sonara, que la persona supiera qué hacer y cómo empezar, y que siguiera usando Relevo. Las tres se cumplieron, y las tres personas seguirían usándolo. Pero la segunda dijo que el objeto la ayudó más y prefirió el teléfono por el ruido en su casa.",
     l: "La señal necesita presencia para alcanzar a alguien absorto, y esa presencia alcanza a los demás. El volumen y el tono de Relevo exigen hardware propio.",
     fuente: "Capítulo 13; Anexo I (I.8)" },
-  { id: "qd24", quien: "cualquiera", q: "¿Por qué preguntaste si notaron el aviso solo con el teléfono?",
-    porque: "Las conclusiones lo nombran como límite, y debilita la comparación.",
+  { id: "qd24", quien: "jacob", q: "¿Por qué preguntaste si notaron el aviso solo con el teléfono?",
+    porque: "Enseña métodos de investigación. Las conclusiones lo nombran como límite, y debilita la comparación.",
     r: "Porque esa pregunta nació para la etapa con el teléfono, que se sumó para comparar. Es un límite de la comparación.",
     d: "Desde el 20 de octubre, la primera pregunta tras cada relevo era si notaron el aviso apenas sonó. Con el Tag no se hizo. Lo que sí se puede comparar es el tiempo hasta responder: la segunda y la tercera persona tardaron tres o cuatro veces más con el teléfono.",
     l: "Por eso los 10 de 21 avisos notados tarde o no notados no tienen con qué contrastarse en el Tag.",
@@ -1857,12 +1865,124 @@ PREGUNTAS.push(
     d: "La hipótesis ya tiene X, Y y Z: el sistema que vincula la actividad con su lugar, el recuerdo a tiempo y la memoria prospectiva como mecanismo. Lo que sí cambió fue el objetivo 4, que ahora mide como proporciones el recuerdo oportuno y el inicio de la actividad.",
     l: "La hipótesis habla de un sistema y no de Relevo. Relevo es la forma concreta con que la puse a prueba.",
     fuente: "Capítulo 10; pauta del Pase" },
-  { id: "qd27", quien: "sofia", q: "¿Cómo se vive el momento en que suena? ¿Qué ve y qué oye la persona?",
-    porque: "Su obra son instalaciones que responden a quien las mira. El documento 51 supone que mirará la experiencia de la señal.",
+  { id: "qd27", quien: "jacob", q: "¿Cómo se vive el momento en que suena? ¿Qué ve y qué oye la persona?",
+    porque: "Trabaja experiencia de usuario e interacción humano-computador: mirará la experiencia de la señal.",
     r: "Oye el objeto desde el lugar de la actividad, unos 30 segundos, y puede callarlo con el botón o desde la app.",
     d: "En la app el color crece con el momento: al preparar domina el blanco y negro, y cuando suena el degradado de la actividad llena toda la pantalla. Si suena el objeto, el sonido se dibuja en los anillos. Después vienen preguntas breves que se pueden saltar y la decisión, con tres opciones del mismo tamaño, color y lugar.",
     l: "La mayoría de las veces lo callaron antes de que terminara. Una señal más breve queda por probar.",
     fuente: "Capítulo 11 (Lenguaje visual y Recorrido), Figura 25" },
+);
+
+/* Comisión de diciembre (9 de diciembre de 2026): Jacob Bustamante, Luca Dalbosco y Aarón Montoya-Moraga. Documento 51. */
+PREGUNTAS.push(
+  { id: "j1", quien: "jacob", q: "Con 21 respuestas de tres personas, ¿qué puedes afirmar? ¿Por qué no hiciste una prueba estadística?",
+    porque: "Enseña métodos de investigación cuantitativos. Es la pregunta de método más probable.",
+    r: "Puedo describir lo que pasó con estas tres personas. No puedo estimar un efecto.",
+    d: "Las 21 respuestas con el Tag son siete de cada persona, así que no son independientes. Por eso no hice pruebas de significación: muestro conteos y la mediana de cada persona. La evaluación era formativa: buscaba problemas para mejorar el diseño.",
+    l: "Para estimar un efecto hacen falta más personas y un orden contrabalanceado. Es la próxima prueba: seis personas y tres semanas en distinto orden.",
+    fuente: "Capítulos 13 y 14, Tabla 3 y Anexo I; láminas 22 a 27" },
+  { id: "j2", quien: "jacob", q: "¿Por qué usas la mediana de segundos y no el promedio?",
+    porque: "Enseña métodos cuantitativos y visualización de información.",
+    r: "Porque los tiempos de respuesta tienen valores extremos, y la mediana no se deja arrastrar por ellos.",
+    d: "Un aviso visto minutos después movería mucho un promedio. Con el teléfono, la mediana fue de 63 y 69 segundos en la segunda y la tercera persona, frente a 15 y 22 con el Tag. En la primera fue de 7 segundos con el Tag y 4 con el teléfono.",
+    l: "Con siete respuestas por persona con el Tag, y entre 4 y 10 con el teléfono, ni la mediana es estable. Es una descripción.",
+    fuente: "Tabla 3; lámina 24" },
+  { id: "j3", quien: "jacob", q: "¿Cómo mediste el recuerdo oportuno? ¿No es solo lo que la persona dice?",
+    porque: "Enseña métodos de investigación: mirará cómo se pasó de un concepto a una medida.",
+    r: "Sí. Es lo que la persona declara justo después de la señal.",
+    d: "Recuerdo oportuno es que, al sonar la señal, la persona sepa qué quería hacer y cómo empezar antes de mirar la pantalla. Después de cada señal la app lo preguntaba, con sí, a medias o no. Además registraba sola la hora, si sonó, cómo se calló y cuánto tardó la respuesta.",
+    l: "Es autorreporte, y la cercanía con quien diseña puede inflarlo. No hubo una medición previa con que comparar.",
+    fuente: "Capítulos 10 y 13, Figura 35; lámina 12" },
+  { id: "j4", quien: "jacob", q: "La encuesta tiene 53 respuestas, pero las cifras dicen 39 de 45, 43 de 47 y 42 de 43. ¿Por qué cambian los totales?",
+    porque: "Enseña métodos cuantitativos: revisará cada denominador.",
+    r: "Porque cada cifra se cuenta sobre quienes respondieron esa pregunta.",
+    d: "39 de 45 se cuenta sobre quienes dieron un número de días; otras 8 no lo recordaban o respondieron en horas. 43 de 47 y 44 de 47 se cuentan sobre los 47 episodios descritos: había otra actividad y ocurrió en casa. 42 de 43 se cuenta sobre los episodios con otra actividad: nombraron un primer paso concreto.",
+    l: "La encuesta no es representativa. Describe a quienes respondieron, no a una población.",
+    fuente: "Capítulo 7, Figura 10; Anexo B, Tabla B1; lámina 9" },
+  { id: "j5", quien: "jacob", tuya: true, q: "¿Por qué muestras conteos y puntos, y no porcentajes?",
+    porque: "Trabaja visualización de información y métricas.",
+    r: "Porque con tres personas un porcentaje aparenta una precisión que no hay.",
+    d: "Una respuesta de 21 vale casi 5 puntos porcentuales. Por eso digo 19 de 21, y la figura dibuja un punto por respuesta, separado por persona, con lo que decidió cada una.",
+    l: "Los conteos tampoco se generalizan. Describen a estas tres personas.",
+    fuente: "Capítulo 13, Tabla 3; láminas 23 y 24" },
+  { id: "j6", quien: "jacob", tuya: true, q: "¿Qué tipo de signo es el pitido? ¿Cómo llega a significar la actividad?",
+    porque: "Enseña semiótica de la imagen y coorganizó seminarios sobre Peirce.",
+    r: "Funciona como índice: señala un lugar porque suena desde ahí, junto al primer paso.",
+    d: "Y se vuelve símbolo por convención: la persona aprende que ese pitido es su relevo, porque lo preparó. La pregunta de la app, si supo qué quería hacer antes de mirar la pantalla, revisa justo si el signo se interpretó: 19 de 21 con el Tag. El logo se acerca más al ícono: dibuja el traspaso.",
+    l: "La memoria no usa estos términos. Es una lectura posterior, con la semiótica de Peirce.",
+    fuente: "Capítulos 11 y 13; láminas 15 y 21" },
+  { id: "j7", quien: "jacob", tuya: true, q: "Si Relevo fuera un producto, ¿qué indicadores mirarías en un panel?",
+    porque: "Trabaja visualización de datos y métricas como consultor.",
+    r: "La proporción de señales con recuerdo oportuno y si la persona sigue preparando relevos por su cuenta.",
+    d: "En la prueba ya revisaba un panel con cada señal, su respuesta y el tiempo hasta responder. Sumaría cuántas veces la persona calla la señal antes de que termine, porque habla de la molestia.",
+    l: "No usaría el tiempo de pantalla como meta, ni rachas. Relevo no busca que uses menos el teléfono, y una racha vuelve la intención una deuda.",
+    fuente: "Capítulo 13 y criterio 4; lámina 18" },
+  { id: "j8", quien: "jacob", q: "¿Por qué la app guarda el tiempo total de pantalla si solo te interesan las apps elegidas?",
+    porque: "Su electivo de IA trata la privacidad, y enseña a revisar qué datos se recogen y para qué.",
+    r: "Para comparar el uso de las apps elegidas antes y durante la prueba, con una semana previa.",
+    d: "Cada día guarda el tiempo y las aperturas de las apps elegidas y el total de pantalla. De las demás apps solo suma el tiempo al total y no guarda sus nombres. Nunca ve lo que pasa dentro de una app.",
+    l: "Es un dato más personal. Por eso entró al consentimiento y al borrado, y todo se elimina a más tardar el 30 de diciembre de 2026. Los resultados de la memoria no lo usan.",
+    fuente: "Anexo G, G.4; Anexo I; D-097" },
+  { id: "lu1", quien: "luca", q: "La carcasa no se imprimió. ¿Qué queda sin validar y qué probarías primero?",
+    porque: "Diseña productos físicos y piezas en 3D: que Relevo no se haya impreso será tema.",
+    r: "Quedan sin validar el calce de la placa, el botón y el sonido.",
+    d: "Primero mediría la placa del Tag con un pie de metro y volvería a generar el modelo. Después imprimiría el núcleo, que es igual en Home y Go: chasis, pulsador y tapa. Probaría que al apretar el logo haga clic sin quedar apretado, y mediría el sonido a 1 m frente al Tag sin carcasa.",
+    l: "No sé dónde está el zumbador del Tag. Si es un disco pegado a su carcasa, el chasis necesita un lugar para él.",
+    fuente: "Anexo H, H.8; documento del modelo 3D, Límites; lámina 17 y respaldo R6" },
+  { id: "lu2", quien: "luca", q: "¿Cómo funciona el botón? ¿Se puede trabar o apretar de más?",
+    porque: "Diseña piezas de producto: mirará el mecanismo.",
+    r: "Toda la cúpula es el botón. Baja 0,45 mm y un pulsador de tres rayos empuja el botón del Tag.",
+    d: "Los primeros 0,15 mm son juego y los 0,30 siguientes hunden el botón. Al final la junta se cierra y hace de tope, así que el botón no se puede aplastar.",
+    l: "Si se aprieta en el borde, la cúpula puede inclinarse y llegar al tope sin hacer clic. Hay que probarlo impreso.",
+    fuente: "Anexo H, H.8; documento del modelo 3D; respaldo R6" },
+  { id: "lu3", quien: "luca", q: "¿El modelo es paramétrico? ¿Qué pasa si la placa mide otra cosa?",
+    porque: "Su titular profesional es diseño computacional, y Tree_Cycle usó un flujo digital de punta a punta.",
+    r: "Sí. Un programa en Python lee las medidas de un archivo y genera todas las piezas.",
+    d: "Si cambia la placa, se cambia la medida y se vuelve a generar. Relevo Go mediría 36 × 46,5 mm con una placa de 24 mm y 44 × 54,5 mm con una de 32. Otro programa comprueba que las piezas sean sólidos cerrados, que no choquen en tres posiciones y que la tapa entre girando.",
+    l: "Las medidas de la placa son supuestas, porque no la medí. El modelo se hizo con Claude a partir de mis bocetos.",
+    fuente: "Anexo H, H.8; Anexo E; documento del modelo 3D; lámina 17" },
+  { id: "lu4", quien: "luca", q: "¿Qué cambia si fabricas cien o mil?",
+    porque: "El Número Uno pasó de prototipo a más de 500 unidades vendidas.",
+    r: "Para el piloto basta la impresión 3D: unos 20 g de PLA en Home y 13 g en Go, sin soportes.",
+    d: "Para cien o más habría que cotizar un molde de inyección, el ensamblaje y ensayos, que solo se justifican con volumen. Por eso el producto viene después del piloto, si da evidencia.",
+    l: "No coticé la producción en serie, y todavía no hay precio de venta.",
+    fuente: "Capítulo 12, Del prototipo al producto, y Tabla 2; lámina 27" },
+  { id: "lu5", quien: "luca", q: "¿Cuánto dura la pila y cómo se entera la persona cuando se acaba?",
+    porque: "Diseña productos con electrónica, como un reloj con pila.",
+    r: "Es una pila de botón CR2032. En la prueba, con el Tag siempre encendido, duró cerca de mes y medio.",
+    d: "La app lee la pila del Tag por Bluetooth. Si el Tag no responde cuando debe sonar, suena el teléfono. En Relevo, la tapa de abajo se abre con una moneda.",
+    l: "No probé cuánto dura dentro de la carcasa. El piloto suma una pila de repuesto por hogar.",
+    fuente: "Anexo G, Tag; capítulo 12 y Tabla 2" },
+  { id: "lu6", quien: "luca", q: "¿Cómo se queda el objeto en su lugar? ¿Qué pasa si alguien lo mueve?",
+    porque: "Mirará el objeto en uso, fuera de la pantalla.",
+    r: "Relevo Home tiene la base ancha y un rebaje para una goma antideslizante. Relevo Go tiene un agujero para una argolla.",
+    d: "El lugar lo elige la persona al preparar el relevo: deja el objeto junto al primer paso. Si lo mueve, el sonido sale desde donde quede.",
+    l: "No probé qué pasa si el objeto cambia de lugar. La ubicación es una de las tres cosas que debe probar Relevo impreso.",
+    fuente: "Capítulos 11 y 14" },
+  { id: "lu7", quien: "luca", q: "¿Para qué dos variantes? ¿Relevo Go sigue siendo una señal desde el lugar?",
+    porque: "Mirará si cada variante responde a un uso distinto.",
+    r: "Home se deja junto al primer paso. Go es más portátil, para quien cambia de lugar sus actividades.",
+    d: "Comparten el núcleo: chasis, pulsador y tapa son las mismas piezas. Solo cambian la base y la cúpula.",
+    l: "Si Go se lleva encima, deja de ser una señal desde el lugar. Funciona como Relevo si se deja junto al primer paso, y eso habría que probarlo.",
+    fuente: "Capítulos 11 y 12; Anexo H, H.8" },
+  { id: "lu8", quien: "luca", tuya: true, q: "¿Cómo se repara? ¿Qué pasa al final de su vida útil?",
+    porque: "Diseña productos que se venden: puede preguntar por la reparación y el fin de vida.",
+    r: "La tapa se abre con una moneda y la pila se cambia sin desarmar la cúpula.",
+    d: "Son cinco piezas por variante. Con la tapa abierta sale la pila, y también la placa y el chasis, porque nada los sujeta. La cúpula y el pulsador van pegados y no se separan sin romperlos.",
+    l: "No diseñé el fin de vida. La placa y la pila son residuos electrónicos y deben ir a reciclaje.",
+    fuente: "Anexo H, H.8; documento del modelo 3D" },
+  { id: "a1", quien: "aaron", tuya: true, q: "¿Otras personas podrían usar o adaptar el código y el modelo? ¿Con qué licencia?",
+    porque: "Publica sus cursos y libros con licencia abierta.",
+    r: "Hoy no declaran una licencia. Sin licencia, otras personas no quedan autorizadas a reutilizarlos.",
+    d: "La memoria sí declara las licencias de lo que usa: los íconos de Lucide, con ISC y MIT, y la tipografía, con la ITF Free Font License.",
+    l: "Si el proyecto sigue, declararía una licencia abierta, como MIT para el código y Creative Commons para el modelo y los textos. Decide cuál antes del examen.",
+    fuente: "Anexo H, H.2 y H.3" },
+  { id: "a2", quien: "aaron", q: "El sonido sale por una rendija de 0,30 mm. ¿Cómo sabes que se va a oír?",
+    porque: "Investiga el sonido de piezas impresas en 3D.",
+    r: "No lo sé todavía. Es un cálculo geométrico, no una medición.",
+    d: "La rendija recorre todo el contorno y suma unos 41 mm² en Go y 46 mm² en Home. La versión anterior sumaba unos 52 mm² con una ranura y ocho agujeros.",
+    l: "Hay que medirlo a 1 m y compararlo con el Tag sin carcasa. Si se oye poco, se abre la junta o se suman salidas por debajo.",
+    fuente: "Anexo H, H.8; documento del modelo 3D" },
 );
 Object.assign(CLAVES, {
   qd1: ["Memoria y presentación, funciones distintas", "Portada y lámina 2 · parte 1 en 1,5 min", "Nueve capítulos para verlo"],
@@ -2104,19 +2224,32 @@ const LECCIONES = [
     preg: ["g13", "qd22", "qd11"] },
 
   { id: "l15", cap: 15, titulo: "El examen y la comisión", tema: "comision",
-    idea: "Tengo unos 15 minutos para mostrar qué es Relevo y cómo funciona, y unos 30 para responder a una comisión que ya conoce el proyecto desde el Seminario.",
+    idea: "Tengo unos 15 minutos para mostrar qué es Relevo y cómo funciona, y unos 30 para responder a una comisión en la que solo Aarón Montoya-Moraga conoce el proyecto desde el Seminario.",
     pantallas: [
       { t: "Formato del examen", x: "Lunes 14 y martes 15 de diciembre de 2026. Unos 15 minutos de exposición, unos 30 de preguntas y discusión, y después la evaluación a puerta cerrada. Se aprueba con 4,0.", d: "Reglamento de Titulación, art. 19. El instructivo 2026 pide unos 15 minutos de exposición." },
       { t: "La pauta", x: "La rúbrica pesa Formulación 20 %, Desarrollo de la investigación 40 % y Propuesta de diseño 40 %. En el Pase quedaron por ajustar el análisis bibliográfico, el usuario y contexto, la memoria y presentación, y la solución de diseño.", d: "Criterios D5, D6, 1.1 y P1. Los demás, logrados." },
       { t: "Lo que pidió el Pase", x: "La formulación se vio ejemplar. Se pidió separar lo que la prueba afirma de lo que no, un indicador para el objetivo 4, cómo validar el objeto propio y una línea de tiempo del Seminario a Relevo.", d: "Pauta escrita de los profesores, 25 de noviembre de 2026." },
-      { t: "La presentación", x: "En el Pase se pasó un minuto y medio, el formato se vio monótono y las tres definiciones pasaron rápido. Hay que condensar la primera parte y dar más espacio a cómo funciona Relevo.", d: "Ocio digital, intenciones personales y phygital. Hoy es animada, con un PDF de respaldo." },
-      { t: "Aarón Montoya-Moraga", x: "Estudió ingeniería civil electricista en la UC e hizo magísteres en el ITP de NYU y en el MIT Media Lab. Enseña máquinas electrónicas e interacciones inalámbricas en Diseño UDP e investiga el sonido de piezas impresas en 3D.", d: "Puede mirar el pitido, la carcasa, la orden al Tag y el rol del diseño frente a la IA." },
-      { t: "Lo que pidió Aarón Montoya-Moraga", x: "En el Seminario pidió acotar el problema, justificar Android, explicar el objeto, sus costos y el valor del diseño, y mostrar primero qué es Relevo. Advirtió que una app funcional no basta si el objeto solo molesta.", d: "En la prueba el pitido del Tag molestó en 2 de 21 respuestas." },
-      { t: "Sofía Suazo", x: "Enseña Pensamiento computacional en Diseño UDP y estudió en el ITP de NYU. Su obra son instalaciones interactivas y realidad aumentada. En el Seminario pidió saber dónde ocurre Relevo, quiénes fueron consultados, separar flujos y por qué un sonido.", d: "También preguntó por el sueño y la gamificación: no todo juego castiga." },
+      { t: "La presentación", x: "Son 29 láminas en cuatro partes, unos 14 minutos, con el guion en la vista del presentador. Relevo aparece en la portada y cómo funciona llega cerca del minuto 6.", d: "En el Pase se pasó un minuto y medio. Hoy es animada, con un PDF de respaldo y nueve láminas de respaldo, R1 a R9." },
+      { t: "Cómo responder", x: "Primero una pausa de dos o tres segundos. Después, respuesta en una frase, un dato y el límite. Si no la tienes: “Eso no lo medí. Lo que sí vi fue… Para saberlo, haría…”.", d: "Un error dicho con mucha seguridad daña más la credibilidad que uno dicho con duda (Tenney et al., 2007)." },
     ],
-    recuerda: ["15 minutos de exposición y unos 30 de preguntas", "Rúbrica: 20, 40 y 40 %", "Los dos fueron la comisión del Seminario", "Mostrar Relevo pronto y cómo funciona", "Aarón Montoya-Moraga: redacción neutra, decir su nombre"],
-    conecta: "Vuelve a la lección 1 y repasa el recorrido completo, del problema a lo que respondió la prueba.",
+    recuerda: ["15 minutos de exposición y unos 30 de preguntas", "Rúbrica: 20, 40 y 40 %", "Solo Aarón Montoya-Moraga vio el Seminario", "Mostrar Relevo pronto y cómo funciona", "Pausa, respuesta, dato y límite"],
+    conecta: "La lección 16 presenta a cada integrante de la comisión y lo que puede preguntar.",
     preg: ["c1", "qd21", "qd1"] },
+
+  { id: "l16", cap: 16, titulo: "La comisión de diciembre", tema: "comision",
+    idea: "La comisión es Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco. Cada integrante mira el proyecto desde su oficio: el sonido y el código, el método y los signos, y el producto.",
+    pantallas: [
+      { t: "Aarón Montoya-Moraga", x: "Coordina la mención Interacción Digital de Diseño UDP y dirige su Laboratorio de Interacción Digital. Estudió ingeniería civil electricista en la UC e hizo magísteres en el ITP de NYU y en el MIT Media Lab. Enseña máquinas electrónicas y computacionales e investiga el sonido de piezas impresas en 3D.", d: "Integró la comisión del Seminario. Redacción neutra: su pronombre es elle." },
+      { t: "Qué puede preguntar Aarón Montoya-Moraga", x: "Qué cambió desde el Seminario. Cómo suena el Tag dentro de la carcasa y qué pasa si falla la conexión. Si el modelo es paramétrico y con qué licencia se compartiría. Qué diseñaste tú frente a la IA.", d: "Preguntas c1 a c5, a1 y a2." },
+      { t: "Jacob Bustamante Salazar", x: "Integra el cuerpo académico de Diseño UDP. Enseña Diseño en la Universidad de Chile desde 2003: métodos de investigación cuantitativos, semiótica de la imagen, visualización de información e IA con mirada crítica. Guía Seminario y Proyecto de título.", d: "Desde 2000 hace consultoría en visualización de datos y métricas." },
+      { t: "Qué puede preguntar Jacob Bustamante", x: "Qué se puede afirmar con 21 respuestas de tres personas. Por qué la mediana. Cómo se midió el recuerdo oportuno. Por qué conteos y no porcentajes. Qué signo es el pitido. Cómo verificaste lo que hizo la IA.", d: "Preguntas j1 a j8, qb9 y qd15." },
+      { t: "Luca Dalbosco", x: "Trabaja en diseño de producto y diseño computacional. Estudió Ingeniería en Diseño en la UAI. Hizo el diseño de producto del reloj El Número Uno, premiado en Chile Diseño 2025, y la bicicleta Tree_Cycle, con nudos de nogal.", d: "No se encontró un vínculo público con la UDP." },
+      { t: "Qué puede preguntar Luca Dalbosco", x: "Qué queda sin validar si Relevo no se imprimió. Cómo funciona el botón. Cómo se adapta el modelo a otra placa. Qué cambia al fabricar cien o mil. Cuánto dura la pila y cómo se repara.", d: "Preguntas lu1 a lu8, c13 y c14." },
+      { t: "Cómo responder a cada integrante", x: "A Aarón Montoya-Moraga, con el sistema por dentro: órdenes, pila y sonido. A Jacob Bustamante, con cifras exactas y sus límites. A Luca Dalbosco, con medidas, piezas y lo que probarías primero. A los tres, con respuesta, dato y límite.", d: "Documento 51: cómo orientar cada lámina." },
+    ],
+    recuerda: ["Aarón Montoya-Moraga: sonido, código y lo que cambió", "Jacob Bustamante: método, cifras y signos", "Luca Dalbosco: producto, piezas y fabricación", "Conteos y no porcentajes", "El modelo es paramétrico y Relevo no se imprimió"],
+    conecta: "Vuelve a la lección 1 y repasa el recorrido completo, del problema a lo que respondió la prueba.",
+    preg: ["j1", "lu1", "a2"] },
 ];
 
 // Juegos rápidos del sitio Repaso Relevo: verdadero o falso, ordenar y completar.
@@ -2229,7 +2362,11 @@ const VF = [
   { id: "vf104", tema: "decir", a: "Al hablar de la prueba hay que aclarar que usó un Tag comercial y que Relevo está modelado en 3D, no impreso.", v: true, x: "Verdadero: es lo primero que puede pillar la comisión." },
   { id: "vf105", tema: "decir", a: "La presentación se ordena en tres partes: problema, propuesta y prueba.", v: false, x: "Falso: son cuatro partes, El problema, Lo que investigué, La propuesta y La prueba." },
   { id: "vf106", tema: "decir", a: "La memoria final tiene 132 referencias en una sola lista.", v: true, x: "Verdadero: incluye las obras citadas en los anexos." },
-  { id: "vf107", tema: "comision", a: "Aarón Montoya-Moraga y Sofía Suazo no vieron el proyecto antes del examen de título.", v: false, x: "Falso: fueron la comisión del Seminario, el 20 de julio de 2026." },
+  { id: "vf111", tema: "comision", a: "Aarón Montoya-Moraga y Jacob Bustamante fueron la comisión del Seminario.", v: false, x: "Falso: la comisión del Seminario fue Aarón Montoya-Moraga y Sofía Suazo. Jacob Bustamante y Luca Dalbosco no han evaluado antes el proyecto, hasta donde se sabe." },
+  { id: "vf112", tema: "comision", a: "Jacob Bustamante enseña métodos de investigación cuantitativos en la Universidad de Chile.", v: true, x: "Verdadero: desde 2019, además de semiótica de la imagen y visualización de información." },
+  { id: "vf113", tema: "comision", a: "Luca Dalbosco programó la electrónica del reloj El Número Uno.", v: false, x: "Falso: su crédito es diseño de producto, con las piezas y la estructura en 3D. La programación y la electrónica fueron de otro integrante del equipo." },
+  { id: "vf114", tema: "objeto", a: "El modelo 3D de Relevo es paramétrico: si cambia la placa, las piezas se vuelven a generar.", v: true, x: "Verdadero: un programa en Python lee las medidas y genera todas las piezas. Con una placa de 24 mm, Go mediría 36 × 46,5 mm." },
+  { id: "vf115", tema: "prueba", a: "Con 21 respuestas de tres personas, la prueba permite estimar el efecto del Tag.", v: false, x: "Falso: las respuestas de una misma persona no son independientes y el orden no se contrabalanceó. Se describen conteos y medianas por persona." },
   { id: "vf108", tema: "comision", a: "En el Seminario, Aarón Montoya-Moraga pidió justificar Android frente a iOS.", v: true, x: "Verdadero: la respuesta está en el capítulo 12, Tecnología." },
   { id: "vf109", tema: "comision", a: "En la rúbrica del examen, la formulación pesa un 40 %.", v: false, x: "Falso: la formulación pesa 20 %, el desarrollo de la investigación 40 % y la propuesta de diseño 40 %." },
   { id: "vf110", tema: "comision", a: "Los profesores guía tienen voz pero no voto en la comisión.", v: true, x: "Verdadero: Sergio Majluf y Simón Gallardo participan con voz y sin voto." },
@@ -2312,7 +2449,10 @@ const COMPLETAR = [
   { id: "co57", tema: "decir", t: "El fenómeno se nombra como una pérdida del ___.", r: "sentido de agencia", ops: ["control parental", "tiempo libre", "autocontrol"], x: "La sesión sigue sin que la persona vuelva a decidirla." },
   { id: "co58", tema: "comision", t: "En el Seminario, el problema principal fue presentar un prototipo ___ como si fuera el producto.", r: "HTML", ops: ["en Figma", "impreso", "en papel"], x: "Faltaban wireframes, maquetas y flujos de usuario." },
   { id: "co59", tema: "comision", t: "Aarón Montoya-Moraga advirtió que una app funcional no basta si el objeto solo ___.", r: "molesta", ops: ["suena", "decora", "se pierde"], x: "El riesgo apareció: el sonido del Tag molestó a quienes estaban cerca." },
-  { id: "co60", tema: "comision", t: "Sofía Suazo pidió profundizar por qué no gamificar, porque no todo lo lúdico es ___.", r: "punitivo", ops: ["productivo", "infantil", "adictivo"], x: "Relevo excluye puntajes, rachas y comparaciones, no el juego como tal." },
+  { id: "co60", tema: "comision", t: "En el Seminario se pidió profundizar por qué no gamificar, porque no todo lo lúdico es ___.", r: "punitivo", ops: ["productivo", "infantil", "adictivo"], x: "Relevo excluye puntajes, rachas y comparaciones, no el juego como tal." },
+  { id: "co61", tema: "comision", t: "En El Número Uno, el crédito de Luca Dalbosco es diseño de ___.", r: "producto", ops: ["electrónica", "interfaz", "marca"], x: "Las piezas y la estructura en 3D. El reloj ganó el Premio Especial Aporte Económico en Chile Diseño 2025." },
+  { id: "co62", tema: "comision", t: "Jacob Bustamante coorganizó seminarios sobre la semiótica de ___.", r: "Peirce", ops: ["Saussure", "Barthes", "Eco"], x: "En 2016 y 2018, en la Facultad de Arquitectura y Urbanismo de la Universidad de Chile." },
+  { id: "co63", tema: "decir", t: "Con tres personas, la presentación muestra ___ y no porcentajes.", r: "conteos", ops: ["promedios", "tendencias", "probabilidades"], x: "Una respuesta de 21 vale casi 5 puntos porcentuales: 19 de 21 dice más que un 90 %." },
 ];
 
 /* El tema de cada pregunta de la comisión, para estudiar por tema y guardar los errores por tema. */
@@ -2329,7 +2469,7 @@ const INVESTIGA = [
   { t: "Explicar con tus palabras", dice: "Pedir que uno se explique lo que estudia mejoró el aprendizaje en 69 comparaciones (g = 0,55). Explicar en voz alta produjo más elaboración y mejor transferencia que hacerlo por escrito. Explicar un tema en video a un compañero imaginario superó a releer una semana después.", app: "Explícalo te pide contar una lección a alguien que no conoce tu proyecto. Es lo más parecido al examen.", cita: "Bisra et al. (2018); Lachner et al. (2018); Fiorella y Kuhlmann (2020)" },
   { t: "Recordar rinde más que esquematizar", dice: "Practicar el recuerdo produjo más aprendizaje que estudiar haciendo mapas conceptuales, también en preguntas de inferencia.", app: "Por eso la app no te pide resúmenes ni esquemas: te pide reconstruir lo que sabes.", cita: "Karpicke y Blunt (2011)" },
   { t: "Lo que más protege de los nervios", dice: "Bajo estrés, quienes estudiaron releyendo recordaron menos. Quienes estudiaron respondiendo de memoria rindieron igual que sin estrés.", app: "Los simulacros y las preguntas con cronómetro entrenan justo eso.", cita: "Smith et al. (2016)" },
-  { t: "Espaciar cada 1 a 3 días", dice: "El mejor intervalo entre repasos depende de cuánto falta para la prueba. Con una semana de plazo, ronda entre el 20 y el 40 % de ese plazo.", app: "Con 8 días, lo que sabes vuelve en unos días y lo que fallas, mañana. La app lo programa sola y todo vuelve antes del sábado 12.", cita: "Cepeda et al. (2008)" },
+  { t: "Espaciar, también en pocos días", dice: "El mejor intervalo entre repasos depende de cuánto falta para la prueba: con una semana, ronda entre el 20 y el 40 % de ese plazo. Espaciar la práctica de recuerdo rindió más que juntarla (g = 0,74), con intervalos fijos o crecientes.", app: "Desde el jueves 10, lo que sabes vuelve al día siguiente, en la ronda de la noche o de la mañana. La app lo programa sola y todo vuelve antes del domingo 13.", cita: "Cepeda et al. (2008); Latimier et al. (2021)" },
   { t: "Acertar en días distintos", dice: "Practicar hasta acertar y volver a hacerlo en sesiones espaciadas tuvo un efecto fuerte en el recuerdo meses después, con poco tiempo extra. Recomiendan 3 aciertos al aprender y 3 sesiones de repaso.", app: "Lo que fallas vuelve en la misma ronda hasta que sale bien. Queda en Mis errores hasta que lo aciertas en tres días distintos.", cita: "Rawson y Dunlosky (2011)" },
   { t: "Equivocarse, con corrección", dice: "Equivocarse y ver la respuesta correcta ayuda a aprender. Con corrección, el acierto a la semana subió de 31 % a entre 45 y 56 %, y las alternativas falsas se colaron menos.", app: "Cada respuesta muestra la correcta y por qué. Tu error queda guardado con lo que respondiste.", cita: "Butler y Roediger (2008); Metcalfe (2017)" },
   { t: "Mezclar lo que se parece", dice: "Intercalar temas ayuda en promedio, con un efecto moderado, sobre todo para distinguir ideas parecidas. Para aprender un texto la evidencia no es clara.", app: "La práctica mezclada junta temas que se confunden, como las cifras de la prueba, los objetivos y los criterios. Las lecciones se leen de a una.", cita: "Brunmair y Richter (2019)" },
@@ -2338,22 +2478,36 @@ const INVESTIGA = [
   { t: "Un recorrido para el orden", dice: "El palacio de la memoria produjo recuerdos que duraron meses, aunque se entrenó por semanas.", app: "La casa de Relevo usa un recorrido que ya conoces solo para el orden de la exposición: de la puerta a la ventana.", cita: "Wagner et al. (2021)" },
   { t: "Que cueste un poco", dice: "Espaciar, mezclar y ponerse a prueba hacen que el avance se sienta más lento, pero lo aprendido dura más. Si fallas casi todo, primero falta la base.", app: "No midas tu avance por lo fácil que se siente. Si un tema está bajo 30 %, lee su lección antes de jugar.", cita: "Bjork y Bjork (2011)" },
   { t: "Dormir completo", dice: "Mientras duermes, el cerebro reactiva lo aprendido en el día y lo consolida.", app: "Duerme todas las noches hasta el examen. No cambies horas de sueño por horas de estudio.", cita: "Diekelmann y Born (2010)" },
-  { t: "Los nervios a tu favor", dice: "A quienes se les dijo que la activación ayuda a rendir les fue mejor en un examen real, aunque el estudio fue pequeño. Escribir las preocupaciones antes de un examen mejoró las notas en un estudio, pero una réplica no lo confirmó.", app: "El día del examen, escribe unos minutos lo que te preocupa. Si el corazón se acelera, piensa que tu cuerpo se prepara para rendir.", cita: "Jamieson et al. (2010); Ramirez y Beilock (2011); Myers et al. (2021)" },
+  { t: "Los nervios a tu favor", dice: "A quienes se les dijo que la activación ayuda a rendir les fue mejor en un examen real. Decirse “estoy entusiasmado” rindió más que intentar calmarse, y respirar lento baja el estrés. En un metaanálisis el efecto fue pequeño. Escribir las preocupaciones mejoró las notas en un estudio, pero una réplica no lo confirmó.", app: "Media hora antes, escribe lo que te preocupa. Diez minutos antes, respira lento. Al entrar, dite que estás entusiasmado.", cita: "Jamieson et al. (2010); Brooks (2014); Fincham et al. (2023); Bosshard y Gomez (2024); Ramirez y Beilock (2011); Myers et al. (2021)" },
+  { t: "Dormir entre rondas", dice: "Aprender de noche y volver a practicar a la mañana siguiente pidió la mitad de práctica que hacerlo en un mismo día, y se recordó más a la semana y a los seis meses. Una siesta también ayuda (d = 0,38). Una noche sin dormir daña la memoria del día siguiente.", app: "Cada día termina con una ronda corta antes de dormir y empieza con otra al despertar. Nada de trasnochar.", cita: "Mazza et al. (2016); Leong et al. (2022); Yoo et al. (2007)" },
+  { t: "La presión, al final", dice: "Practicar con mucho en juego le quitó el beneficio a responder de memoria. Entrenar después bajo una presión simulada mejoró el rendimiento (g = 0,67), y ensayar ante público se asoció a mejores presentaciones.", app: "El jueves y el viernes se aprende sin presión. El sábado y el domingo vienen los simulacros con personas, grabados.", cita: "Hinze y Rapp (2014); Low et al. (2021); Smith y Frymier (2006)" },
+  { t: "Enseñarlo sin apuntes", dice: "Enseñar después de preparar mejoró el aprendizaje (g = 0,56), más si la otra persona pregunta. Enseñar sin notas ayudó y con notas no: el beneficio viene de recordar.", app: "Cada tarde, explícale el proyecto a alguien que no lo conoce y deja que te interrumpa.", cita: "Kobayashi (2019); Koh et al. (2018)" },
+  { t: "Responder con calma y sin inventar", dice: "Un error dicho con mucha seguridad daña más la credibilidad que uno dicho con duda. Anunciar la estructura de lo que se dice ayuda a quien escucha.", app: "Antes de responder, una pausa de dos o tres segundos. Después, respuesta, dato y límite. Si no lo sabes, la frase puente.", cita: "Tenney et al. (2007); Schneider et al. (2018)" },
 ];
 const REFERENCIAS = [
   "Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F. y Winne, P. H. (2018). Inducing self-explanation: A meta-analysis. *Educational Psychology Review*, *30*(3), 703–725. https://doi.org/10.1007/s10648-018-9434-x",
   "Bjork, E. L. y Bjork, R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. En M. A. Gernsbacher, R. W. Pew, L. M. Hough y J. R. Pomerantz (Eds.), *Psychology and the real world: Essays illustrating fundamental contributions to society* (pp. 56–64). Worth Publishers.",
+  "Bosshard, M. y Gomez, P. (2024). Effectiveness of stress arousal reappraisal and stress-is-enhancing mindset interventions on task performance outcomes: A meta-analysis of randomized controlled trials. *Scientific Reports*, *14*, Artículo 7923. https://doi.org/10.1038/s41598-024-58408-w",
+  "Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. *Journal of Experimental Psychology: General*, *143*(3), 1144–1158. https://doi.org/10.1037/a0035325",
   "Brunmair, M. y Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. *Psychological Bulletin*, *145*(11), 1029–1052. https://doi.org/10.1037/bul0000209",
   "Butler, A. C. y Roediger, H. L., III (2008). Feedback enhances the positive effects and reduces the negative effects of multiple-choice testing. *Memory & Cognition*, *36*(3), 604–616. https://doi.org/10.3758/MC.36.3.604",
   "Cepeda, N. J., Vul, E., Rohrer, D., Wixted, J. T. y Pashler, H. (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. *Psychological Science*, *19*(11), 1095–1102. https://doi.org/10.1111/j.1467-9280.2008.02209.x",
   "Diekelmann, S. y Born, J. (2010). The memory function of sleep. *Nature Reviews Neuroscience*, *11*(2), 114–126. https://doi.org/10.1038/nrn2762",
   "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. y Willingham, D. T. (2013). Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest*, *14*(1), 4–58. https://doi.org/10.1177/1529100612453266",
+  "Fincham, G. W., Strauss, C., Montero-Marin, J. y Cavanagh, K. (2023). Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials. *Scientific Reports*, *13*, Artículo 432. https://doi.org/10.1038/s41598-022-27247-y",
   "Fiorella, L. y Kuhlmann, S. (2020). Creating drawings enhances learning by teaching. *Journal of Educational Psychology*, *112*(4), 811–822. https://doi.org/10.1037/edu0000392",
+  "Hinze, S. R. y Rapp, D. N. (2014). Retrieval (sometimes) enhances learning: Performance pressure reduces the benefits of retrieval practice. *Applied Cognitive Psychology*, *28*(4), 597–606. https://doi.org/10.1002/acp.3032",
   "Jamieson, J. P., Mendes, W. B., Blackstock, E. y Schmader, T. (2010). Turning the knots in your stomach into bows: Reappraising arousal improves performance on the GRE. *Journal of Experimental Social Psychology*, *46*(1), 208–212. https://doi.org/10.1016/j.jesp.2009.08.015",
   "Kang, S. H. K., McDermott, K. B. y Roediger, H. L., III (2007). Test format and corrective feedback modify the effect of testing on long-term retention. *European Journal of Cognitive Psychology*, *19*(4–5), 528–558. https://doi.org/10.1080/09541440601056620",
   "Karpicke, J. D. y Blunt, J. R. (2011). Retrieval practice produces more learning than elaborative studying with concept mapping. *Science*, *331*(6018), 772–775. https://doi.org/10.1126/science.1199327",
+  "Kobayashi, K. (2019). Learning by preparing-to-teach and teaching: A meta-analysis. *Japanese Psychological Research*, *61*(3), 192–203. https://doi.org/10.1111/jpr.12221",
+  "Koh, A. W. L., Lee, S. C. y Lim, S. W. H. (2018). The learning benefits of teaching: A retrieval practice hypothesis. *Applied Cognitive Psychology*, *32*(3), 401–410. https://doi.org/10.1002/acp.3410",
   "Lachner, A., Ly, K.-T. y Nückles, M. (2018). Providing written or oral explanations? Differential effects of the modality of explaining on students’ conceptual learning and transfer. *The Journal of Experimental Education*, *86*(3), 344–361. https://doi.org/10.1080/00220973.2017.1363691",
+  "Latimier, A., Peyre, H. y Ramus, F. (2021). A meta-analytic review of the benefit of spacing out retrieval practice episodes on retention. *Educational Psychology Review*, *33*(3), 959–987. https://doi.org/10.1007/s10648-020-09572-8",
+  "Leong, R. L. F., Lo, J. C. y Chee, M. W. L. (2022). Systematic review and meta-analyses on the effects of afternoon napping on cognition. *Sleep Medicine Reviews*, *65*, Artículo 101666. https://doi.org/10.1016/j.smrv.2022.101666",
+  "Low, W. R., Sandercock, G. R. H., Freeman, P., Winter, M. E., Butt, J. y Maynard, I. (2021). Pressure training for performance domains: A meta-analysis. *Sport, Exercise, and Performance Psychology*, *10*(1), 149–163. https://doi.org/10.1037/spy0000202",
   "MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, *36*(3), 671–685. https://doi.org/10.1037/a0018785",
+  "Mazza, S., Gerbier, E., Gustin, M.-P., Kasikci, Z., Koenig, O., Toppino, T. C. y Magnin, M. (2016). Relearn faster and retain longer: Along with practice, sleep makes perfect. *Psychological Science*, *27*(10), 1321–1330. https://doi.org/10.1177/0956797616659930",
   "McDaniel, M. A., Howard, D. C. y Einstein, G. O. (2009). The read-recite-review study strategy: Effective and portable. *Psychological Science*, *20*(4), 516–522. https://doi.org/10.1111/j.1467-9280.2009.02325.x",
   "Metcalfe, J. (2017). Learning from errors. *Annual Review of Psychology*, *68*, 465–489. https://doi.org/10.1146/annurev-psych-010416-044022",
   "Myers, S. J., Davis, S. D. y Chan, J. C. K. (2021). Does expressive writing or an instructional intervention reduce the impacts of test anxiety in a college classroom? *Cognitive Research: Principles and Implications*, *6*(1), Artículo 44. https://doi.org/10.1186/s41235-021-00309-x",
@@ -2362,19 +2516,22 @@ const REFERENCIAS = [
   "Richland, L. E., Kornell, N. y Kao, L. S. (2009). The pretesting effect: Do unsuccessful retrieval attempts enhance learning? *Journal of Experimental Psychology: Applied*, *15*(3), 243–257. https://doi.org/10.1037/a0016496",
   "Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, *17*(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x",
   "Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. *Psychological Bulletin*, *140*(6), 1432–1463. https://doi.org/10.1037/a0037559",
+  "Schneider, S., Beege, M., Nebel, S. y Rey, G. D. (2018). A meta-analysis of how signaling affects learning with media. *Educational Research Review*, *23*, 1–24. https://doi.org/10.1016/j.edurev.2017.11.001",
   "Slamecka, N. J. y Graf, P. (1978). The generation effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Human Learning and Memory*, *4*(6), 592–604. https://doi.org/10.1037/0278-7393.4.6.592",
   "Smith, A. M., Floerke, V. A. y Thomas, A. K. (2016). Retrieval practice protects memory against acute stress. *Science*, *354*(6315), 1046–1048. https://doi.org/10.1126/science.aah5067",
+  "Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches before an audience improve performance? *Communication Quarterly*, *54*(1), 111–125. https://doi.org/10.1080/01463370500270538",
+  "Tenney, E. R., MacCoun, R. J., Spellman, B. A. y Hastie, R. (2007). Calibration trumps confidence as a basis for witness credibility. *Psychological Science*, *18*(1), 46–50. https://doi.org/10.1111/j.1467-9280.2007.01847.x",
   "Wagner, I. C., Konrad, B. N., Schuster, P., Weisig, S., Repantis, D., Ohla, K., Kühn, S., Fernández, G., Steiger, A., Lamm, C., Czisch, M. y Dresler, M. (2021). Durable memories and efficient neural coding through mnemonic training using the method of loci. *Science Advances*, *7*(10), Artículo eabc7606. https://doi.org/10.1126/sciadv.abc7606",
+  "Yoo, S.-S., Hu, P. T., Gujar, N., Jolesz, F. A. y Walker, M. P. (2007). A deficit in the ability to form new human memories without sleep. *Nature Neuroscience*, *10*(3), 385–392. https://doi.org/10.1038/nn1851",
 ];
 const PLAN_FINAL = [
-  ["Hoy o mañana, el diagnóstico", "Dos preguntas por tema. Te dice por dónde partir y guarda lo que falles."],
-  ["Cada día, la sesión de hoy", "Elige 1 hora. Parte con tus errores y sigue con una lección, tarjetas, cifras, Explícalo, práctica mezclada y preguntas. Escribe o di cada respuesta antes de mirar."],
-  ["Las 15 lecciones antes del viernes 11", "Dos o tres por día. Antes de leer, intenta responder la pregunta del inicio. En cada pantalla, tápala y dila. Al final, di los puntos sin mirar."],
-  ["Tus errores, todos los días", "Reforzar al final del día, de 5 a 10 minutos. Un error se supera al acertarlo en tres días distintos."],
-  ["Simulacros en voz alta el jueves 10 y el sábado 12", "Con cronómetro y, si puedes, frente a alguien. Responder de memoria bajo presión es lo que te protege de los nervios."],
-  ["El domingo 13, liviano", "Nada nuevo. Recorre la casa dos veces y duerme temprano."],
-  ["Todas las noches, dormir completo", "El sueño fija lo que estudiaste ese día."],
-  ["El lunes 14, antes de entrar", "Escribe unos minutos lo que te preocupa, recorre la casa y di la frase de Relevo. Si el corazón se acelera, es tu cuerpo preparándose para rendir."],
+  ["Jueves 10: partes 1 y 2", "Diagnóstico en voz alta. Después, cada lámina: léela, tápala, dila y revisa. En la tarde, las preguntas con respuesta, dato y límite, explicarlo a alguien y el ensayo 1 grabado."],
+  ["Viernes 11: partes 3 y 4", "Parte con una ronda de las partes 1 y 2. Lo mismo con las partes 3 y 4, y el ensayo 2."],
+  ["Sábado 12: todo mezclado", "Todas las preguntas al azar, con una pausa antes de responder. En la tarde, simulacro con una a tres personas, grabado, y corregir lo que falló."],
+  ["Domingo 13: liviano", "Una última ronda, un simulacro como en el examen y solo lo que falló. La tarde, descanso. En la noche, las anclas."],
+  ["Cada noche y cada mañana", "Una ronda corta de lo del día, 30 a 60 minutos antes de dormir y al despertar. Dormir entre rondas fija lo aprendido."],
+  ["Bloques de 25 minutos", "Con 5 de pausa y el teléfono en otra pieza. No releer ni subrayar: decir y revisar."],
+  ["Antes de entrar", "Dos horas antes, las anclas en voz alta. Media hora antes, escribe lo que te preocupa. Diez minutos antes, respira lento. Al entrar, dite que estás entusiasmado."],
 ];
 
 /* ------------------------------------------------------------------ Estado y guardado
@@ -2382,7 +2539,8 @@ const PLAN_FINAL = [
    y se sincroniza solo con el servidor. También se puede pasar con una copia o un código. */
 const SITIO = "https://joan1542003-byte.github.io/proyecto-titulo/";
 const EN_WEB = location.protocol === "https:" || location.protocol === "http:";
-const ULTIMO_REPASO = "2026-12-12";       // todo lo aprendido vuelve al menos una vez antes del examen
+const ULTIMO_REPASO = "2026-12-13";       // todo lo aprendido vuelve al menos una vez antes del examen
+const TRAMO_FINAL = "2026-12-10";         // desde aquí, lo que vuelve después de mañana vuelve mañana (método de tres días)
 const INTERVALO = [0, 1, 2, 4, 7, 12];   // días hasta volver a ver una tarjeta, según su caja
 const LS = "repaso-relevo-v1";
 const base = () => ({ v: 2, t: 0, lugares: {}, cards: {}, preg: {}, dias: {}, pasos: {}, cifras: {}, estaciones: {}, ajustes: {}, copia: 0, intro: false, xp: {}, vf: {}, co: {}, or: {}, lec: {}, rec: {}, err: {}, diag: null });
@@ -2611,7 +2769,12 @@ const sumar = (s, n) => { const d = aFecha(s); d.setDate(d.getDate() + n); retur
 const entre = (a, b) => Math.round((aFecha(b) - aFecha(a)) / 86400000);
 const fmtLargo = (s) => new Intl.DateTimeFormat("es-CL", { weekday: "long", day: "numeric", month: "long" }).format(aFecha(s));
 const fmtCorto = (s) => { const d = aFecha(s); return { dia: new Intl.DateTimeFormat("es-CL", { weekday: "short" }).format(d).replace(".", ""), num: d.getDate() + " " + new Intl.DateTimeFormat("es-CL", { month: "short" }).format(d).replace(".", "") }; };
-function proxima(dias) { const h = hoy(), d = sumar(h, dias); return h < ULTIMO_REPASO && d > ULTIMO_REPASO ? ULTIMO_REPASO : d; }
+function proxima(dias) {
+  const h = hoy();
+  let d = sumar(h, dias);
+  if (h >= TRAMO_FINAL && h < ULTIMO_REPASO && d > sumar(h, 1)) d = sumar(h, 1);
+  return h < ULTIMO_REPASO && d > ULTIMO_REPASO ? ULTIMO_REPASO : d;
+}
 
 function diaDePlan() {
   const h = hoy();
@@ -3589,6 +3752,11 @@ function bloqueFrase(clave, titulo) {
 const tile = (act, k, i, c, t, d, extra = "") => `<button type="button" class="tile${c === "oscuro" ? " oscuro" : ""}" style="--c:${c === "oscuro" ? "var(--ink)" : c}" data-act="${act}" data-k="${k}">${extra}<span class="ico">${ic(i, 22)}</span><span><b>${esc(t)}</b><span class="sub">${esc(d)}</span></span></button>`;
 
 /* Hoy: la sesión del día y los atajos. */
+/* El horario del día completo del método de tres días (documento 52). */
+function uiHorario(p) {
+  if (!p.horario) return "";
+  return `<details class="mas"><summary>${ic("der", 16)}Horario del día (${p.horario.length} bloques)</summary><ol class="horario">${p.horario.map(([h, x]) => `<li><b class="num">${esc(h)}</b><span class="small">${esc(x)}</span></li>`).join("")}</ol></details>`;
+}
 function vHoy() {
   const { p, cuando } = diaDePlan(), h = hoy();
   const pBase = cuando === "despues" ? { f: h, min: 15, preg: [], temas: [], titulo: "Repaso libre" } : p;
@@ -3602,7 +3770,7 @@ function vHoy() {
   const ret = atajoRetomar(), sig = lecSiguiente(), deb = cuantasDebiles(), prep = dominioTotal(), debil = temasDebiles(1)[0];
   const local = EN_WEB ? "" : `<p class="small muted">Esta es la copia local. En el teléfono, abre <a href="${SITIO}">${esc(SITIO.replace("https://", ""))}</a></p>`;
   return `<section class="hero">
-      <span class="eyebrow">${saludo} · examen el lunes 14</span>
+      <span class="eyebrow">${saludo} · examen el 14 o el 15</span>
       <div class="cuenta num">${grande}</div>
       <div class="meta-box"><div class="big-ring">${anillo(x / META, 64, 7)}<b class="num">${Math.min(100, Math.round((100 * x) / META))}%</b></div>
         <div><b>${x >= META ? "Meta de hoy cumplida" : `${x} de ${META} puntos hoy`}</b><br><span class="small muted">${r ? `${r} ${r === 1 ? "día" : "días"} seguidos · ` : ""}${xpTotal()} puntos en total</span></div></div>
@@ -3614,6 +3782,7 @@ function vHoy() {
       ${tiempos}
       <details class="mas"><summary>${ic("der", 16)}Qué incluye (${pasos.length - 1} pasos)</summary><ol class="plan-hoy">${lista}</ol></details>
       <button class="btn primary big full" type="button" data-act="guia-empezar">${hecho ? "Repasar otra vez" : "Empezar la sesión"}</button>
+      ${cuando === "hoy" ? uiHorario(p) : ""}
     </section>
     <div class="tiles tres">
       ${tile("atajo", "mix", "cronometro", "var(--p1)", "5 minutos", "Diez, de memoria")}
@@ -4042,12 +4211,12 @@ function uiSimul() {
 }
 function listaPreguntas() {
   const b = busca.trim().toLowerCase();
-  const lista = PREGUNTAS.filter((q) => (filtroQuien === "todas" || q.quien === filtroQuien || (q.quien === "ambos" && (filtroQuien === "aaron" || filtroQuien === "sofia"))) && (!soloTuyas || q.tuya)
+  const lista = PREGUNTAS.filter((q) => (filtroQuien === "todas" || q.quien === filtroQuien) && (!soloTuyas || q.tuya)
     && (!b || (q.q + " " + q.r + " " + q.d + " " + q.porque).toLowerCase().includes(b)));
   return lista.length ? lista.map((q) => bloquePregunta(q, false)).join("") : '<p class="muted">Ninguna pregunta calza con esa búsqueda.</p>';
 }
 function vPreguntas() {
-  const chips = ["todas", "aaron", "sofia", "ambos", "cualquiera", "guion"].map((k) => `<button class="chip" type="button" aria-pressed="${filtroQuien === k}" data-act="filtro" data-k="${k}">${k === "todas" ? "Todas" : esc(QUIEN[k])}</button>`).join("");
+  const chips = ["todas", "aaron", "jacob", "luca", "cualquiera", "guion"].map((k) => `<button class="chip" type="button" aria-pressed="${filtroQuien === k}" data-act="filtro" data-k="${k}">${k === "todas" ? "Todas" : esc(QUIEN[k])}</button>`).join("");
   const practicadas = PREGUNTAS.filter((q) => S.preg[q.id] && S.preg[q.id].n).length;
   return `<section class="hero"><span class="eyebrow">Preguntas de la comisión</span><h1>${practicadas} de ${PREGUNTAS.length} practicadas</h1>
       <div class="progreso" style="--c:var(--p4)"><i style="width:${Math.round((100 * practicadas) / PREGUNTAS.length)}%"></i></div>
@@ -4137,16 +4306,17 @@ function vPlan() {
     if (p.sem !== sem) { sem = p.sem; html += `<div class="semana">${esc(SEMANAS[sem])}</div>`; }
     const f = fmtCorto(p.f), tareas = [];
     if (p.estacion) tareas.push(`estación ${p.estacion}${S.estaciones[p.estacion] ? " (ya la sabes)" : ""}`);
-    if (p.temas.length) tareas.push("tarjetas: " + p.temas.map((t) => TEMAS[t].nombre.toLowerCase()).join(" y "));
+    if (p.partes) tareas.push("tarjetas de las partes " + p.partes.join(" y "));
+    else if (p.temas.length) tareas.push("tarjetas: " + p.temas.map((t) => TEMAS[t].nombre.toLowerCase()).join(" y "));
     if (p.preg.length) tareas.push(`${p.preg.length} ${p.preg.length === 1 ? "pregunta" : "preguntas"}`);
     if (p.simulacro) tareas.push(`simulacro de ${p.simulacro}`);
     const atras = !p.examen && p.f < h && !S.dias[p.f];
     html += `<div class="dia${p.f === h ? " hoy" : ""}"><div class="fecha">${esc(f.dia)}<small class="num">${esc(f.num)}</small></div>
-      <div class="stack" style="gap:2px"><b>${esc(p.titulo)}</b><span class="small muted">${p.min} min${tareas.length ? " · " + esc(tareas.join(" · ")) : ""}</span>${p.nota ? `<span class="small">${esc(p.nota)}</span>` : ""}${atras ? '<span class="small muted">Sin marcar. Lo que faltó vuelve en tus próximas sesiones.</span>' : ""}</div>
+      <div class="stack" style="gap:2px"><b>${esc(p.titulo)}</b><span class="small muted">${p.horario && !p.examen ? `Día completo · sesión de ${p.min} min` : `${p.min} min`}${tareas.length ? " · " + esc(tareas.join(" · ")) : ""}</span>${p.nota ? `<span class="small">${esc(p.nota)}</span>` : ""}${uiHorario(p)}${atras ? '<span class="small muted">Sin marcar. Lo que faltó vuelve en tus próximas sesiones.</span>' : ""}</div>
       ${p.examen ? "<span></span>" : `<button class="check" type="button" aria-pressed="${!!S.dias[p.f]}" aria-label="Marcar ${esc(f.dia + " " + f.num)} como hecho" data-act="dia" data-k="${p.f}">${S.dias[p.f] ? ICON.check : ""}</button>`}</div>`;
   }
   const hechos = PLAN.filter((p) => S.dias[p.f]).length;
-  return `<a class="volver" href="#yo">${ic("izq", 18)}Yo</a><section class="card"><h2>El plan</h2><p>Dieciocho días de estudio, de 10 a 60 minutos. La primera semana fue corta por la entrega. La segunda es para recordar sin mirar. La tercera, para ensayar como en el examen.</p>
+  return `<a class="volver" href="#yo">${ic("izq", 18)}Yo</a><section class="card"><h2>El plan</h2><p>Dieciocho días de estudio. La primera semana fue corta por la entrega y la segunda fue para recordar sin mirar. Desde el jueves 10 rige el método de tres días: decir y revisar, una ronda cada noche y cada mañana, y ensayar con alguien. Cada día trae su horario.</p>
       <p class="num muted">${hechos} de ${PLAN.length - 2} días hechos.</p></section>
     <section class="card planbox">${html}</section>`;
 }
