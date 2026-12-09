@@ -22,21 +22,25 @@
   --papel: #F7F4F0; --papel2: #EFEAE3; --blanco: #FFFFFF; --tinta: #141312; --gris: #5E5954; --gris2: #7A746E; --linea: #E4DED6; --linea2: #D3CCC2;
   --amarillo: #FFD54A; --celeste: #9DD6F4; --verde: #B3E788; --rosa: #F6A3CB; --lila: #C5B2F6; --durazno: #F3B38E;
   --amarillo-o: #C99A00; --celeste-o: #3E8FBF; --verde-o: #4E9A2E; --rosa-o: #C9558E;
-  /* Degradados suaves: ningún color va plano. Amarillo es el tiempo, celeste el primer paso, verde el lugar y la señal,
-     rosa la decisión; el teléfono y los datos neutros, tinta. */
-  --g-papel: radial-gradient(130% 110% at 22% 0%, #FBF9F6 0%, #F7F4F0 48%, #F2EEE8 100%);
-  --g-blanco: linear-gradient(180deg, #FFFFFF 0%, #FCFAF8 100%);
-  --g-papel2: linear-gradient(160deg, #F5F1EC 0%, #EAE4DC 100%);
-  --g-linea: linear-gradient(160deg, #DDD7CF 0%, #CBC4BA 100%);
-  --g-tinta: linear-gradient(160deg, #3B3734 0%, #1F1D1B 52%, #141312 100%);
-  --g-amarillo: linear-gradient(150deg, #FFE58C 0%, #FFD54A 55%, #F9C83A 100%);
-  --g-celeste: linear-gradient(150deg, #C3E8FA 0%, #9DD6F4 55%, #88CAEE 100%);
-  --g-verde: linear-gradient(150deg, #CFF0B1 0%, #B3E788 55%, #A0DB73 100%);
-  --g-rosa: linear-gradient(150deg, #FAC4DD 0%, #F6A3CB 55%, #EF8EBE 100%);
-  --g-lila: linear-gradient(150deg, #DACEFA 0%, #C5B2F6 55%, #B4A0F0 100%);
-  --g-durazno: linear-gradient(150deg, #F8CDB0 0%, #F3B38E 55%, #EDA17A 100%);
-  --g-celeste-suave: linear-gradient(160deg, #F0F9FE 0%, #DDF0FB 100%);
-  --g-verde-suave: linear-gradient(160deg, #F3FBEE 0%, #E3F5D5 100%);
+  /* Mesh gradients sutiles: cada superficie mezcla tres manchas suaves de tonos vecinos, sin bordes. Ningún color va
+     plano. Amarillo es el tiempo, celeste el primer paso, verde el lugar y la señal, rosa la decisión; el teléfono y los
+     datos, tinta. El papel solo varía entre tonos neutros, para que el fondo no diga nada. */
+  --g-papel: radial-gradient(70% 80% at 0% 0%, #FDFBF8 0%, transparent 70%), radial-gradient(60% 70% at 100% 0%, #F3F3F0 0%, transparent 70%),
+    radial-gradient(70% 80% at 100% 100%, #EFEAE3 0%, transparent 70%), radial-gradient(60% 70% at 0% 100%, #F5EFEA 0%, transparent 70%),
+    linear-gradient(#F6F3EF, #F6F3EF);
+  --g-blanco: radial-gradient(90% 100% at 0% 0%, #FFFFFF 0%, transparent 70%), radial-gradient(80% 90% at 100% 100%, #F7F4F0 0%, transparent 70%),
+    linear-gradient(#FDFCFA, #FDFCFA);
+  --g-papel2: radial-gradient(85% 85% at 18% 14%, #F9F6F2 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #E2DBD1 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #F1EDE8 0%, transparent 60%), linear-gradient(#EEE9E2, #EEE9E2);
+  --g-linea: radial-gradient(85% 85% at 18% 14%, #E4DFD8 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #C6BFB5 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #DCD7D0 0%, transparent 60%), linear-gradient(#D6D0C7, #D6D0C7);
+  --g-tinta: radial-gradient(85% 85% at 18% 14%, #45403B 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #100F0E 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #2E2925 0%, transparent 60%), linear-gradient(#1E1C1A, #1E1C1A);
+  --g-amarillo: radial-gradient(85% 85% at 18% 14%, #FFEDA6 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #F5BE30 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #FFE385 0%, transparent 60%), linear-gradient(#FFD54A, #FFD54A);
+  --g-celeste: radial-gradient(85% 85% at 18% 14%, #D3EFFC 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #78BDE8 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #B5DDF8 0%, transparent 60%), linear-gradient(#9DD6F4, #9DD6F4);
+  --g-verde: radial-gradient(85% 85% at 18% 14%, #DEF6C8 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #93D366 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #C8EEA3 0%, transparent 60%), linear-gradient(#B3E788, #B3E788);
+  --g-rosa: radial-gradient(85% 85% at 18% 14%, #FCD2E5 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #EA86B8 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #F9BCD5 0%, transparent 60%), linear-gradient(#F6A3CB, #F6A3CB);
+  --g-lila: radial-gradient(85% 85% at 18% 14%, #E6DDFC 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #AE98EE 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #D2C6F8 0%, transparent 60%), linear-gradient(#C5B2F6, #C5B2F6);
+  --g-durazno: radial-gradient(85% 85% at 18% 14%, #FAD8C3 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #EB9C72 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #F6C4A5 0%, transparent 60%), linear-gradient(#F3B38E, #F3B38E);
+  --g-celeste-suave: radial-gradient(85% 85% at 18% 14%, #F5FBFE 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #D3EBF8 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #EAF5FC 0%, transparent 60%), linear-gradient(#E5F4FC, #E5F4FC);
+  --g-verde-suave: radial-gradient(85% 85% at 18% 14%, #F7FCF3 0%, transparent 62%), radial-gradient(80% 80% at 90% 92%, #DCF1CB 0%, transparent 64%), radial-gradient(60% 60% at 92% 8%, #EEF8E6 0%, transparent 60%), linear-gradient(#EAF7E0, #EAF7E0);
   --g-senal: radial-gradient(circle at 35% 30%, #A6DD7A 0%, #4E9A2E 75%);
   --salida: cubic-bezier(0.22, 0.61, 0.36, 1);
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -142,6 +146,22 @@ body.pdf .lam { position: relative; inset: auto; opacity: 1; visibility: visible
 body.pdf .lam *, body.pdf .lam *::before, body.pdf .lam *::after { transition: none !important; animation: none !important; }
 body.pdf #barra, body.pdf #ayuda { display: none; }
 body.pdf .aura::before { background-repeat: no-repeat !important; background-size: 100% 100% !important; }
+/* En el PDF: el papel es una foto de su mesh y las superficies, un degradado opaco con los mismos tonos (ver armar.py) */
+body.pdf {
+  --g-papel2: radial-gradient(140% 140% at 18% 14%, #F9F6F2 0%, #EEE9E2 50%, #E2DBD1 100%);
+  --g-linea: radial-gradient(140% 140% at 18% 14%, #E4DFD8 0%, #D6D0C7 50%, #C6BFB5 100%);
+  --g-tinta: radial-gradient(140% 140% at 18% 14%, #45403B 0%, #1E1C1A 50%, #100F0E 100%);
+  --g-amarillo: radial-gradient(140% 140% at 18% 14%, #FFEDA6 0%, #FFD54A 50%, #F5BE30 100%);
+  --g-celeste: radial-gradient(140% 140% at 18% 14%, #D3EFFC 0%, #9DD6F4 50%, #78BDE8 100%);
+  --g-verde: radial-gradient(140% 140% at 18% 14%, #DEF6C8 0%, #B3E788 50%, #93D366 100%);
+  --g-rosa: radial-gradient(140% 140% at 18% 14%, #FCD2E5 0%, #F6A3CB 50%, #EA86B8 100%);
+  --g-lila: radial-gradient(140% 140% at 18% 14%, #E6DDFC 0%, #C5B2F6 50%, #AE98EE 100%);
+  --g-durazno: radial-gradient(140% 140% at 18% 14%, #FAD8C3 0%, #F3B38E 50%, #EB9C72 100%);
+  --g-celeste-suave: radial-gradient(140% 140% at 18% 14%, #F5FBFE 0%, #E5F4FC 50%, #D3EBF8 100%);
+  --g-verde-suave: radial-gradient(140% 140% at 18% 14%, #F7FCF3 0%, #EAF7E0 50%, #DCF1CB 100%);
+  --g-blanco: linear-gradient(160deg, #FFFFFF 0%, #F9F6F2 100%);
+}
+body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wgARCAQ4B4ADASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAAAAEDAgQI/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAH6kGKgAAAAAAQAAAAAEAAAAAAlgAACgAAQAAAACWAAAACAAAABABAAAEAAAABAAAAJYAAAAAAAAAAAAAAAAAAABQAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAeoKAAAAAAlgAAAAABAAAAAAJYAAAAoAEAAAABAAAAAQAAAAEAEAAAQAAAAEAAAAlgAAAAAAAAAAAAAAAAAAAFAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAB6goAAAAAgAAAAAAlgAAAAAAgAAAoACWAAAAAEAAAABAAAAAQAQAABAAAAJYAAAAJYAAAAAAAAAAAAAAAAAAAABQAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAeoKAAAAIAAAAAAAQAAAAAAgAAACgAJYAAAACAAAAAEAAAAIABAAAgAAAAlgAAAAlgAAAAAAAAAAAAAAAAAAAAFAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAB6goABBYAAAAAAACAAAAAAAgAAAAoAEAAAAAlgAAAAlgAAAAlgAEAAJYAAAAJYAAAAIAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAHpCgAAAAAAAAAIAAAAAAAgAACgAAJYAAAAAIAAAACAAAAAgBAAACAAAABAAAAAQAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgHpCgAAAAAAACFgAAAAAACAAAAAKABAAAAACAAAAAgAAAAIABAAAEAAAABAAAACAAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAekAAAAAAAhYAAAAAAAAgAAACgAAIAAAAACAAAAAgAAAAJYABAACWAAAACWAAAACWAAAAAAAAAAAAAAAAAAAAAAAUACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAekAAABBUAAAAAAAAACAAAACgAAIAAAAACWAAAAAgAAAABABAAACAAAAAgAAAAQAAAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAegAAAAAAAAAAAAAhYAAAAKAAAQAAAAACAAAAACAAAAAgBAAAAgAAAAIAAAACAAAAAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAegAAAAAAAAAAAhUAAAAKCAoACAAAAAAIAAAAAIAAAAAgEAAAAIAAAACAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAABQAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB6AAAAAAAAAEFgAAAAAAAoACAAAAAAIAAAAACAAAAAEAEAAAJYAAAACAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHoAAAAAQVBYAAAAAAAKAAAQAAAAAACAAAAAAgAAAAAgBAAAAgAAAAIWAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAABQAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABuAAAAAAAAAAAFAAAAELAAAAAAAIAAAAABAAAAABAACAAAEAAAABLAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADcAAAAAAAAKAAAAAQAAAAAAAAIAAAAAAgAAAAAgABAAACAAAAAIAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbgAAAABQAAAACCwAAAAAAAACAAAAAABAAAAAASwACAAAEAAAAACAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3CgAAAAAEFQWAAAAAAAAAAQAAAAAACFgAAAAAEAAQAAAIAAAAAIAAAACWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAboWoKgAAAAAAAAAAAAAAIAAAAAAACAAAAAAQsIAAAAAIAAAAAEAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYKAAAAAAAAAAAAAQWAAAAAAAAQAAAAAACAQAAAAAgAAAAAIAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAGwUAAAAAAAAAgqAAAAAAAAAAgAAAAAAAQAgAAAAQsAAAAABAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoAAEAAAAAAAAAAAAAAAAAAAAAAAAAAA2CgCFQVBUFQWAAAAAAAAAAAIVAAAAAAAAQBAAAAAAgAAAAAAgAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUAACAAAAAAAAAAAAAAAAAAAAAAAAAAahQAAAAAAAAAAAAABCoAAAAAAAACAIAAAAAAQAAAAABAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAQAAAAAAAAAAAAAAAAAAAAADUKAAAAAAAAAAIVBYAAAAAAAAABAEAAAAAAEAAAAAABAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAAAAAAAAAAABqFAAAIKgqCoLAAAAAAAAAAAAILACAAAAAACAAAAAAAQsAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAQAAAAAAAAAAAAAAAADQKAAAAAAAAAAAAAAAAQWAEAAAAAAAEAAAAAAABAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQAAAAAAAAIAAAAAAAAAAAABoFAAAAAAAAAAAEKgqAIAAAAAAAAEKgAAAAAAAIAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAABAAAAAAAANAoAAAABBUFQVAEAAAAAAAAAAAEFgAAAAAAAEFgAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAACAAAAAAdiUKACAoIAAAAAAAAAAAAEKgsAAAAAAAAAgAAAAAAELAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAOxAAAAAAAAAAAAAAhUFgAAAAAAAAACFgAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHYAAAAAAABCoKgqAAAAAAAAAAAAQqAAAAAAAAQsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADtAAAAAAAAAAAAAAAAAAAAIVAAAAAAAAAIWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAAQqCoLAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOgAAAAAAAAAEFQVAAAAAAAAAAAAAQWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIVBUFQVBYAAAACwVB2gqCoKgAAAAAAAAAAAAAAAAAEKgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEKgqCwAAAAAAAAAAAAAAOgAAAAAAAAAAAAAAAAEFQWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIVBYAAAAAAAAAAAAAAAAAAAHQAAAAAAAAAACCoKgsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgqAAAAAAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEKgAAAAAAAAAAAAAAAAIKgqCoKgsAAAADoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBYAAAAAAAAAAAAAhUFQAAAAAAAAAAAAAdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAABCoAAAAAAAAAAAAAAAAAAOgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAABBYAAAAAAAAAAAAAAAAAAAAAHQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAQsAAAAAAAAAAAAAAAAgqCoKgqCwAAAOwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAhYAAAAAAAAAAAAhUFQAAAAAAAAAAAAdgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAELAAAAAAAAAILAAAAAAAAAAAILAAAAAAAAAAAAAAAAA7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAACFgAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCwAAAAAAABCwAAAAAAAACCwAAAAAAAAAAAAAACCoKgqCoAAANAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAABAAAAAAAAAIAAAAAAAAAAACFQVAAAAAAAAAAABogqCoKgqCoKgoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAQsAAAAAAAAQsAAAAAAAAAAQqAAAAAAAAAAAAAAADsAAAAAAAACwVBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAABAAAAAAAAIWAAAAAAAAAAQAAAAAAABAAAAAAAAAAHYtAAAABAAAAAAAFgqCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAEAAAAAAABAAAAAAAAAELAAAAAAACAAAAAACCoKgqCoKgqDQWgAAAAAAAAAgAAAACwVKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAACAAAAAAAIWAAAAAAAAIWAAAAAAEAAAACFQWAAAAAAAAABoLQAAAAAAAAAAAAAQAABYKlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAABAAAAAAAEAAAAAAABCwAAAAAAgAAAgsAAAAAAAAAAAAADQWgAAAAAAAAAAAAAAAgAACwVKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAACAAAAAAAQAAAAAAAEAAAAAAQAAIVAAAAAAAAAAAAEEVUFRFQao1agqCpQAAAAAAAAAAAAAEAAAAWCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAEAAAAAABAAAAAAAAQAAAAAAgAQsAAAAAAAAASKgsAAAAAAADQa0AAAAAsFQlSgAAAAAAAAAAIAAABUoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAJYAAAAAAIAAAAAAAhYAAAAAQAAQAAAAAABAhUAAAAAAAAAAAGg1oAAAAAAAABYKlQAAAAAAAAEAAAAqCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAABAAAAAAAQAAAAAAEAAAAAgAAQAAAAAACCAAAAAAAAAAFAAIKg1GqAAAAAAAAAAABUJQAAAAAAAAgAACwUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAABAAAAAACAAAAAAAgAAAAEAAEAAAAAABEAAAAAAAApBUAAAAAAGo1QAAAAAAAAAAAAAKlQAAAAAAAEAAAWCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAEsAAAAAAEAAAAAABAAAACAAEAAAAAASLAAAAABQCCwAAAAAAAAANRqgAAAAAAAAAAAAAALBUqAAAAAAAgAAFSgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAIAAAAAAJYAAAAAAIAAAAQAAgAAAAACQAAAAACkAAAAAABBUFQoAAGw0AAAAAAAAAAAAAAAAAqVAAAAAAAQAACpQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAQAAAAABAAAAAAAQAAAACAEsAAAAABIAAAAAEUAAAAAgsFAAAAAAA1GgAAFQVBQAAAAAAAAAAAAVKgAAAAAIAAAsFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAQAAAAACAAAAAABAAAABAAgAAAAAJAAAAAKgAAAAEAKAAAAAIVBUFQbDQAAAAACoKlAAAAAAAAAAAKlQAAAAAEAAAWUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAEsAAAAAAIAAAAABLAAAAAIAQAAAABIAAAABUAAAAQsFAAAAILAAAAAA2GgAAAAAAAFQUAAAAAAAAAAFCAAAAAAgAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlgAAAAABAAAAAAJYAAAAAAQAAAAQAlgAAAABBAAAAKgAAACAKAAAQAAAAAAAAbCgAoAAAAAABYKAAAAAAAAABZQEAAAABAAAFlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEsAAAAAAIAAAAABAAAAAAEAAAAgACAAAAASyAAAAUQAAAEAUAABAAAAAAAAAA2FAAAAABQAAACwVKAAAAAAAAAVKgAAAAIAAAsFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAJYAAAAAAQAAAAACWAAAAQAIAAAABEAAAACwAAAEACgAIAAAAAAAhUFgAbigAAAAAAoAAACpQAAAAAAAABZUAAAAABAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAASwAAAAAEAAAAAAEAAAAIASwAAAASyAAAAVLAAABLAFAAQAAAAAACAAAADYCwVLQAAAAAUAAABQAAAAAAAALBQgAAAAIAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAACWAAAAACWAAAAAAEAAAEAAJYAAAAJZAAAAKgAAAQAKAIAAAAAAIAAAAAGwAAFlAoAAAKAAAAoAAAAAAAAAKEAAAABAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAQAAAAAEsAAAAAAIAAAAIAgAAAAEIAAABYAAACBQAEsAAAAAEsAAAAAANgAAAUUAAAAFAAAKAAAAAAAAAFACAAAAgAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAQAAAAACAAAAAABAAABAAEAAAAEQAAAALAAAAQKAAgAAAAAQAAAAAAH/8QAFBABAAAAAAAAAAAAAAAAAAAA4P/aAAgBAQABBQJ9If/EABQRAQAAAAAAAAAAAAAAAAAAAMD/2gAIAQMBAT8Bfwf/xAAUEQEAAAAAAAAAAAAAAAAAAADA/9oACAECAQE/AX8H/8QAFBABAAAAAAAAAAAAAAAAAAAA4P/aAAgBAQAGPwJ9If/EABQQAQAAAAAAAAAAAAAAAAAAAOD/2gAIAQEAAT8hfSH/2gAMAwEAAgADAAAAEA3/AP8ArDDD/wD/AMMMP/8A/rDDX/8A6gggvvvgglvqww3faQQff6ww/wD+sEH32kFX33333333333333333/8A888+/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A++//AP8A/wC+++++/wD/AP8AjDDX/wD+www//wD+MMNf/wDrCCC+++CC++qDD99pBB9/rDD/AP6wQffQQVffffffffffffffffff/wDzzz7/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD7777/AP8A/vvvvv8A/OMMMf8A/wD4ww1//wD8MMN//wDqCCW++qCC++rDD99pBB9/rDD/AP4wVffQQ1ffffffffffffffffff/wD/AM8+/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A++++/wD/AP77774MMMMMf/8A/wCwww//AP8ArDDH/wD/AMIIJb76oIb76MMP32EEX38MMf8A/BBV99BDV99999999999999999//AP8Azz7/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AO+++/8A/wD/AO++DDDPf/8A/wDMMMN//wD7DDDf/wD6wggvvvgglvvgg1/fQQVffww1/fwQVffQQ3ffffffffffffffffff/wD/AM88/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AL7777//AP8A/wD/AP8A/wD/AP7jDDDf/wD/AOMMMf8A/wDogglvvuggnvqgw3feQQXf6ww3/ewQffaQQ/ffffffffffffffffff/wD/AM88/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wDvvvvv/wD/AP8A+84wwwx3/wD/APjDDH//AP6wggvvvoghvvowx/fYQRff4ww//wCsEH32kEX3333333333333333333//AM88/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP77774MMMMMMMd//wD/AO4wwx//AP8A6CCCe++qCCe+7DDf99BBV9/DDX//AAQVffQQ1ffffffffffffffffffff/8A/wA8/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ADDDDPP8A/wD/AP8A8www3/8A/wD6CCCe++6CCW++CDH99hBB9/rDDf8AewQXfaQQ/ffffffffffffffffffff/8A/wA8+/8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wDvMMMMd/8A/wD+gggjvvvoghvvqAw3/eQQXf8A8MMf/wDjBF99hBF999999999999999999999/wD/APzz7/8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wA8wwwwxz//AP8A+jCCCe+++iCG++6DDf8AfYQRf/4ww3/ewQXfeQQ3ffffffffffffffffffffff8A/wD/APPP/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wAMMMMMMMMM9/8A/wD/AOMMIIJ7776IIb77oMMf32EEH3/sMNf/APDBF99hBF99999999999999999999999/8A/wD3z7//AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wAMMMMM89//AP8A/wD/ADCCCCO+++6CCG++6DDG99pBBd//AAwx/wD+MEV33kEN3333333333333333333333333/8A/wDfPv8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/vIIIIIZ7777III777oMMf33kEF33+MMN/3sMFX30EMX3333333333333333333333333/8A/wD/AHz/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/APzziCCCCCO++++yCCCe++yDDH995BBd9/jDDf8A+wwRffYQQfffffffffffffffffffffffffffff8A/wD88/8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wAMMMMMIIIIII57777rIIII777KMMN/33kEFX3+MMN//wDjBB995BDd99999999999999999999999999999/8A/wD3z/8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ACCCCCCCOOe++++6yCCCO++/zDDHf99hBBN9/jDDH9/jBBd95BDV9999999999999999999999999999999//AP8Azz7/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wA44777777777LIIIII777/ADDDDP8A/eYQRX//AOMMM/3+MEF33kEEX333333333333333333333333333333333//AP8AfPv/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A++++++yyyCCCCCOe++/zCDDP999xBBF//wC4ww3/AP8AjBBd99hDF99999999999999999999999999999999999/wD/AP3zz/8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ACCCCCCCCCCOO+/8Aus4wwwz/AP33EEEF3/8A7DDHf/7jBBd99hDH9999999999999999999999999999999999999/8A/wD/AM8+/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ACCGOOOOe/wD/AL7rOMMMMc/333EEEE3/AP7jDDH/APewwQXfeQQx/fffffffffffffffffffffffffffffffffffffff/wD/AP8AfPP/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A++++++/6yzjDDDDHP/8AffcQQQTf/wD/ADDDDf8A/wDMEEX33kEMf333333333333333333333333333333333333333333/AP8A/wD3z7z7/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AM84wwwwggwwxz3/AP333GEEEE3/AP8A8wwwz/8A3uMEE333EEM3333333333333333333333333333333333333333333333/8A/wD/AHzzz7//AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wAMMMM8889//wD9995xhBBBNd//AP8AMMMM/wD/AP4wQRXffYQQ3ffffffffffffffffffffffffffffffffffffffffffffffff/8A/wD88888++//AP8A/wD/AP8A/wD/AP8A/wD/AP8A/wD/APffffffffeccYQQQQTXf/8A/uMMMM//AP8A8wQQTffeQQx/fffffffffffffffffffffffffffffffffffffffffffffffffff/AP8A/wDPPPPPPvvv/wD/AP8A/wD/AP8A/wD/AP8A/wDHHHHGEEEEEEEU03//AP8A+8wwwxz/AP8A/wAwQQTffeYQQzfffffffffffffffffffffffffffffffffffffffffffffffffffffff/8A/wD/APPPPPPPPvvvv/8A/wD/AP8A/wD/AAQQQQQTTTTf/wD/AP8A+88wwwwz3/8A/vMEEE1333EEMf3333333333333333333333333333333333333333333333333333333333/wD/AP8A/wD88888888++/8A/wD/AP8A/wD/AN9/9/8A/wD/AP8A884wwwwxz3//AP8AzhBBBN999xBDHd99999999999999999999999999999999999999999999999999999999999999/wD/AP8A/wD/APzzzzzzzzzzzzzPPPPPPOMMMMMMMc9//wB/9zhBBBFd999xBDDd99999999999999999999999999999999999999999999999999999999999999999999/wD/AP8A/wD/AP8A/wD/AP8A/wD/AP8ADDDDDDDDHPPP/wD/AP8A/wC84QQQRTfffeYQQR3ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff/AP3/AP8A/wD/AP8A/wA//wD/AP8A/wD/AP8A/wD/AO88wwQQQRTfffecQQQxXfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccc88888884wwwQQQRTTXfffccQQQQzffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeccQQQQQQQQQQQQQQQQQQQQQQQQTTTffffffccQQQQzXfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffecYQQQQQQQRTTTTXffffbTTTTTffffffffffccYQQQQxTffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcYQQQQQRTTXfffffffffffffffffffcccccYQQQQwwzTXffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcQQQQQRTXfffffffffecccccYQQQQQQQQQwQwwwzzzXffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcYQQQQTTfffffffcccQQQQQQQQQQQQQffffcfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffecQQQQRTffffffccQQQQQQQQTTTTTXffffQQQQQQQQQUcccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeYQQQQTXffffecQQQQQQRTTfffffffffffffQQQQQQQQQQQQQQQUcdffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffeYQQQQTffffecQQQQQRTfffffffffcccccYQQQQQQQQQQQQQQQQQQQQQQUcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcQQQQTffffcQQQQQTXffffffccYQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQUdfffffffffffffffffffffffffffffffffffffffffffffffffffffffeQQQQTffffcQQQQRXfffffccQQQQQQQQTTTTTXfffQQQQQQQQQQQQQQQQQQQQQQQQQcffffffffffffffffffffffffffffffffffffffffffffffffffffYQQQTffffcQQQQRXffffcYQQQQQRTTffffffffffffQQQQQQQQQQQQQQQQQQQQQQQQQQQUdfffffffffffffffffffffffffffffffffffffffffffffffeQQQRXfffcQQQQTXfffeYQQQQQTXfffffffdccccccQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQUdffffffffffffffffffffffffffffffffffffffffffffcQQQTfffeQQQQRXfffcQQQQQTffffffecYQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQdffffffffffffffffffffffffffffffffffffffffffYQQRXfffYQQQRXfffcQQQQTXffffecYQQQQQQQTTTTTfffQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQUUfffffffffffffffffffffffffffffffffffffffeYQQRfffeYQQQTfffeQQQQRfffffcQQQQQRTTfffffffffffTTTTTTTQQQQQQQQQQQQQQQQQQQQQQQQQQQdffffffffffffffffffffffffffffffffffffeQQQRfffcQQQRXffeYQQQRXfffeYQQQQRTffffffffeccccccfffffffffbTQQQQQQQQQQQQQQQQQQQQQQQQUffffffffffffffffffffffffffffffffffeQQQRfffcQQQTfffcQQQRXfffcYQQQQTffffffcc4wwwwwwwww/PPPPPfffffffbTQQQQQQQQQQQQQQQQQQQQQUffffffffffffffffffffffffffffffffeQQQRfffYQQQXfffYQQQXfffeYQQQRXfffffcYwwwwwwzzzzzzz8MMMMPPPPPPfffffbSQQQQQQQQQQQQQQQQQQQUfffffffffffffffffffffffffffffffQQQRfffYQQQXfffYQQRXfffcQQQRXffffcYwwwwxz3/wD/AN999999AAAAAAAAww88889999tJBBBBBBBBBBBBBBBBBBR99999999999999999999999999999hBBF999hBBBd995BBBF9995hBBFd9999xDDDDPf/AP8A/wB5xxxBBBBBBBBBBBBAAAAAw0889999tJBBBBBBBBBBBBBBBBBR999999999999999999999999999pBBF999hBBBd995BBBN9995BBBN9999xDDDHP/wD/AH3HEEEEEEM0088000kEEEEEEEAABDDz333320EEEEEEEEEEEEEEEEFH3333333333333333333333333kEEF333kEEF333kEEF3332EEEF3333kEMMd/wD995hBBBHPf/8A/wD/AP8A/wDzzzzzyw0kEEEEEAADDz33330kEEEEEEEEEEEEEEEFH333333333333333333333332EEF333kEEFX332EEF3332EEEV3332kMMM//AN9xBBDHP/8A/wD/ADzzDDDD8888888888sJBBBBBAA099999NBBBBBBBBBBBBBBBB19999999999999999999999pBBF999hBBF999hBBF999hBBF9999jDDH/995hBDP8A/wD/ALzjDDDCCCOOwww8888888888NBBBBAAQ89999tBBBBBBBBBBBBBBBB9999999999999999999999BBBd99pBBB999hBBF999pBBF9995DDDP/8AfYQQT/8A/wDzjDDCOO++++++AAAAAAww8888888JBBBBAQ89999tBBBBBBBBBBBBBBBR99999999999999999999pBBF999BBBV995BBBd995BBBd995DDDf/wDeQQR3/wD/ADDCCOe++yzjDDDDAAAAAAAAAQ088888sJBBBAA09999JBBBBBBBBBBBBBBB19999999999999999999BBBd99pBBF999hBBV999BBBd999jDDf/APeQQR//APuMMI777oMMM887774AAAAAAAAAABDTzzzzwkEEEBDz3330kEEEEEEEEEEEEEFH333333333333333333kEEX330EEF333kEEX332EEEX332EMNf/3kEEf/AP7DDG++7DDPe++6yyyy8888MMAAAAAAAw88888JBBBAQ9999tBBBBBBBBBBBBBBB999999999999999999BBBd99pBBB999hBBd995BBB9995DDH/8AeQQR/wD/ADDCe+6jDP8AvsogghjjjvPPPPPPDCAAAAAEPPPPPCQQQQFPfffaQQQQQQQQQQQQQQVffffffffffffffffeQQQfffYQQVffeQQQfffYQQVfffQQw3/fQQR//wDsMJ77sMd77qII5777777zzzzzzzzwwAAAABDzzzzwEEEADz3330EEEEEEEEEEEEEFH3333333333333332kEFX330EEH332kEFX330EEH332kMNf/ANpBB/8A+wwnvuwx/vogjvvvussgggggEMPPPPPLAAAAAEPPPPKAQQQFPfffaQQQQQQQQQQQQQQffffffffffffffffYQQVffaQQQfffQQQXffaQQRfffQww/wD30EFf/wDjCG+6DH++iCe++yCCCCCCCCCCCC08888sIAAAA08888JBBAE9999tBBBBBBBBBBBBBBd999999999999999JBBd99pBBV995BBB999hBBV999DDH/APaQQ/8A+sML76MP/wCiCe++iCCCGOe+AAACCCC08888IAAAAU8888pBBBA09999BBBBBBBBBBBBBBV999999999999999BBB999BBBV99pBBF999BBBd99pDDX99BBX/wDwwlvqg1/qgnvvogggjvvvvvriAAAggvPPPPAAAAAPPPPLAQQQFPfffQQQQQQQQQQQQQQVfffffffffffffffQQQfffQQQVffaQQVfffQQQfffYww1/fQQV/8A8MJ74MP/AOCG++qCCCe++6yC+++qACCCU8888AAAAA88888BBBAU9999BBBBBBBBBBBBBBV999999999999999BBB999BBBd99pBBV995BBB999BDD/95BBf/rDC++DD+6CW++iCCW++6CCC++++ACCCe8888gAAAA88888ABBAc9999BBBBBBBBBBBBBBd999999999999999BBB999BBB999hBBd99hBBB999DDD/9hBD/AP4wwvvgw/ognvvgggvvvogggv/EABQRAQAAAAAAAAAAAAAAAAAAAMD/2gAIAQMBAT8Qfwf/xAAUEQEAAAAAAAAAAAAAAAAAAADA/9oACAECAQE/EH8H/8QAHBABAAMBAQEBAQAAAAAAAAAAEQABcICQoLDQ/9oACAEBAAE/EPkhvcL3C/b+/b++378z77fvt+/xWb+3h29298zHb3t17ddue3Xbnbnbnbntt252121jtjHbGO1sdrY7UxjtLGOzsYx2VjGP9r//AP/Z) 0 0 / 1920px 1080px no-repeat; }
 
 @media (prefers-reduced-motion: reduce) {
   .lam [data-p] { transform: none !important; filter: none !important; transition: opacity 300ms ease !important; }
@@ -208,7 +228,7 @@ body.pdf .aura::before { background-repeat: no-repeat !important; background-siz
 /* Objetivos y método */
 #objetivos .obj { padding-top: 22px; border-top: 2px solid var(--linea2); }
 #objetivos .paso-m { position: absolute; top: 30px; width: 190px; margin-left: -95px; height: 154px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; }
-#objetivos .paso-m b { order: 1; font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+#objetivos .paso-m b { order: 1; font-size: 28px; font-weight: 600; letter-spacing: -0.01em; }
 #objetivos .paso-m small { order: 2; margin-top: 4px; font-size: 19px; line-height: 1.28; color: var(--gris); text-wrap: balance; }
 #objetivos .paso-m span { order: 3; flex: none; width: 24px; height: 24px; margin-top: 16px; border-radius: 50%; background: var(--g-tinta); box-shadow: 0 0 0 6px #fff; }
 #objetivos .iterar { transform: translateX(-50%); }
@@ -356,7 +376,7 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 
 /* Lo que sigue: tres condiciones, con los colores de su significado */
 .cond { display: grid; place-items: center; height: 46px; border-radius: 10px; font-size: 22px; font-weight: 600; }
-.cond.mini { display: inline-grid; width: 30px; height: 30px; border-radius: 8px; font-size: 18px; margin-right: 10px; vertical-align: middle; }
+.cond.mini { display: inline-grid; width: 34px; height: 34px; border-radius: 9px; font-size: 22px; margin-right: 10px; vertical-align: middle; }
 .cond-A { background: var(--g-verde); }
 .cond-B { background: var(--g-blanco); box-shadow: inset 0 0 0 2.5px #8FCF63; }
 .cond-C { background: var(--g-tinta); color: #fff; }
@@ -375,7 +395,7 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 #situaciones .situ { top: 282px; width: 842px; height: 548px; border-radius: 36px; background: var(--g-blanco); box-shadow: var(--sombra); padding: 50px 56px; }
 #situaciones .titulo-situ { display: flex; align-items: center; gap: 22px; }
 #situaciones .tiempo { position: relative; width: 730px; height: 180px; margin-top: 28px; }
-#situaciones .et { font-size: 22px; font-weight: 500; letter-spacing: .01em; fill: var(--gris); }
+#situaciones .et { font-size: 26px; font-weight: 500; letter-spacing: .01em; fill: var(--gris); }
 #situaciones .et.fuerte { fill: var(--tinta); font-weight: 600; }
 
 /* Objetivos: el ícono junto al nombre */
@@ -398,6 +418,17 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 #aporte .cuatro .bola .ic { stroke-width: 1.5; }
 #aporte .cuatro .t3 { margin-top: 26px; text-wrap: balance; }
 
+/* Claridad (8-12): nada se atenúa. En Preparar todas las preguntas se leen; la de la grabación lleva su número en
+   celeste. Arriba, los cuatro momentos quedan a la vista y el actual se marca con un anillo y su nombre en tinta. */
+.pasos-app li { opacity: 1; }
+.pasos-app li.ahora .r { color: var(--tinta); }
+#como:not([data-paso="0"]) .mom { opacity: 1; }
+#como:not([data-paso="0"]) .mom .nombre { color: var(--gris); font-weight: 500; }
+#como[data-paso="1"] .m1 .nombre, #como[data-paso="2"] .m2 .nombre, #como[data-paso="3"] .m3 .nombre, #como[data-paso="4"] .m4 .nombre { color: var(--tinta); font-weight: 600; }
+#como .mom .bola { transition: transform 760ms var(--resorte), box-shadow 300ms var(--ease-out); }
+#como[data-paso="1"] .m1 .bola, #como[data-paso="2"] .m2 .bola, #como[data-paso="3"] .m3 .bola, #como[data-paso="4"] .m4 .bola { box-shadow: inset 0 -10px 24px -14px rgba(20,19,18,.18), 0 0 0 12px var(--tinta); }
+/* Dos límites: la flecha de la facilidad lleva el nombre de Relevo */
+#hallazgos .relevo-flecha { padding: 6px 20px; border-radius: 999px; background: var(--g-blanco); box-shadow: var(--sombra); font-size: 24px; font-weight: 600; line-height: 32px; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   #como .mom, #como .mom .bola, #definiciones .lista, #definiciones .term { transition-duration: 1ms !important; }
   .ondas circle, #como .mom, #como .mom .bola, #criterios .toque, #objeto .cara, #identidad .logo-turno path, #hallazgos .fuera circle, #referentes .relevo-mapa svg { animation: none !important; }
@@ -573,13 +604,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <div class="abs lado" data-p="1" style="left:96px; top:520px; width:640px;">
     <div style="display:flex; gap:24px; align-items:flex-start;">
       <div class="circ" style="width:72px; height:72px; background:var(--g-papel2); flex:none;"><i class="icono" data-ic="users" style="width:34px;height:34px"></i></div>
-      <div><p class="t3">Otras personas</p><p class="c2" style="margin-top:6px;">En 8 entrevistas y una encuesta a 53 personas, a muchas les pasaba lo mismo, sobre todo en casa.</p><p class="fuente" style="margin-top:8px;">Anexos A y B</p></div>
+      <div><p class="t3">Otras personas</p><p class="c2" style="margin-top:6px;">A muchas les pasaba lo mismo, sobre todo en casa.</p><p class="fuente" style="margin-top:8px;">Anexos A y B</p></div>
     </div>
   </div>
   <div class="abs lado" data-p="2" style="left:96px; top:760px; width:640px;">
     <div style="display:flex; gap:24px; align-items:flex-start;">
       <div class="circ" style="width:72px; height:72px; background:var(--g-papel2); flex:none;"><i class="icono" data-ic="smartphone" style="width:34px;height:34px"></i></div>
-      <div><p class="t3">El contexto</p><p class="c2" style="margin-top:6px;">En Chile, el 99,1 % de los hogares conectados tiene teléfono inteligente, y muchas aplicaciones están hechas para no terminar.</p><p class="fuente" style="margin-top:8px;">Subtel (2025); Montag et al. (2019)</p></div>
+      <div><p class="t3">El contexto</p><p class="c2" style="margin-top:6px;">En Chile, el 99,1 % de los hogares conectados tiene teléfono inteligente.</p><p class="fuente" style="margin-top:8px;">Subtel (2025)</p></div>
     </div>
   </div>
   <svg class="abs" data-p="3" style="left:760px; top:300px;" width="360" height="600" viewBox="0 0 360 600" fill="none">
@@ -624,7 +655,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <div class="abs circ" style="left:300px; top:122px; width:72px; height:72px; background:var(--g-senal); color:#fff;"><i class="icono" data-ic="volume-2" style="width:32px;height:32px"></i></div>
     </div>
     <p class="t3" style="margin-top:30px;">Atención ocupada</p>
-    <p class="c1" style="margin-top:10px;">La sesión absorbe la atención. Por eso la intención depende de una señal.</p>
+    <p class="c1" style="margin-top:10px;">La sesión absorbe la atención.</p>
     <p class="fuente" style="margin-top:12px;">McDaniel y Einstein (2000, p. S138)</p>
   </div>
   <div class="abs causa" style="left:690px; top:228px; width:540px;">
@@ -637,8 +668,8 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <div class="abs circ video" style="left:544px;"><i class="icono" data-ic="circle-play" style="width:46px;height:46px"></i></div>
     </div>
     <p class="t3" style="margin-top:30px;">Continuidad sin final</p>
-    <p class="c1" style="margin-top:10px;">El contenido sigue solo, y un sistema elige qué viene después.</p>
-    <p class="fuente" style="margin-top:12px;">Montag et al. (2019); Covington et al. (2016)</p>
+    <p class="c1" style="margin-top:10px;">El contenido sigue solo.</p>
+    <p class="fuente" style="margin-top:12px;">Montag et al. (2019)</p>
   </div>
   <div class="abs causa" style="left:1284px; top:228px; width:540px;">
     <div class="fig-causa" aria-hidden="true">
@@ -651,36 +682,29 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="c1" style="margin-top:10px;">Si el descanso se vive como tiempo perdido, se disfruta menos.</p>
     <p class="fuente" style="margin-top:12px;">Tonietto et al. (2021)</p>
   </div>
-  <div class="abs" style="left:96px; top:716px; width:1728px; height:244px; background:var(--g-tinta); border-radius:32px; padding:44px 56px;">
-    <p class="c2" style="color:#BDB6AD; font-weight:600;">Desafío de diseño</p>
-    <p class="t2 blanco" style="margin-top:14px; font-weight:500; font-size:38px; line-height:1.28;">Ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.</p>
+  <div class="abs" style="left:96px; top:716px; width:1728px; height:244px; background:var(--g-blanco); box-shadow:var(--sombra); border-radius:32px; padding:44px 56px;">
+    <p class="c2" style="font-weight:600;">Desafío de diseño</p>
+    <p class="t2" style="margin-top:14px; font-weight:500; font-size:38px; line-height:1.28;">Ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.</p>
   </div>
 </section>
 
 <!-- =========================================================== PARTE 2 · LO QUE INVESTIGUÉ -->
 <section class="lam" id="ambito1" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 1 de 3">
   <h1 class="t">La experiencia del ocio digital</h1>
-  <p class="b" style="top:200px;">El motivo se pierde mientras se usa.</p>
-  <svg class="abs" style="left:96px; top:330px;" width="820" height="470" viewBox="0 0 820 470" fill="none">
-    <path class="traza" data-p="2" d="M60 90 C 300 90, 420 380, 720 380" stroke="#141312" stroke-width="3" style="--largo:760"/>
-    <circle data-p="1" cx="60" cy="90" r="18" fill="url(#gp-tinta)" stroke="#141312" stroke-width="3"/>
-    <circle data-p="2" cx="720" cy="380" r="18" fill="#F7F4F0" stroke="#141312" stroke-width="3" style="--d:1100ms"/>
-  </svg>
-  <div class="abs" data-p="1" style="left:138px; top:334px; width:820px;"><p class="t2">Una aplicación se abre a propósito</p></div>
-  <div class="abs" data-p="2" style="left:194px; top:750px; width:640px; text-align:right; --d:900ms;"><p class="t2" style="color:var(--gris);">pero sigue por costumbre</p></div>
-  <div class="abs tarjeta" data-p="3" style="left:1040px; top:300px; width:784px; height:500px; padding:44px 48px;">
+  <p class="b" style="top:200px;">Una aplicación se abre a propósito, pero sigue por costumbre.</p>
+  <div class="abs" style="left:96px; top:340px; width:1728px;">
     <p class="t3">¿Usaban la aplicación para algo concreto?</p>
-    <p class="c2" style="margin-top:8px; font-size:23px;">45 personas respondieron cada vez que usaban el teléfono.</p>
-    <div data-p="4" style="margin-top:44px;">
-      <div style="display:flex; justify-content:space-between; align-items:baseline;"><p class="c1">Al abrirla: sí, 2 de cada 3 veces</p><p class="t2 num"><span class="cuenta">65,6</span> %</p></div>
-      <div style="margin-top:12px; height:22px; border-radius:11px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:65.6%; height:100%; background:var(--g-tinta); border-radius:11px;"></div></div>
-    </div>
-    <div data-p="5" style="margin-top:40px;">
-      <div style="display:flex; justify-content:space-between; align-items:baseline;"><p class="c1">Mientras la usaban: sí, 1 de cada 2 veces</p><p class="t2 num"><span class="cuenta">51,4</span> %</p></div>
-      <div style="margin-top:12px; height:22px; border-radius:11px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:51.4%; height:100%; background:var(--g-tinta); border-radius:11px;"></div></div>
-    </div>
-    <p class="fuente" style="margin-top:30px;">Lukoff et al. (2018, p. 22:16)</p>
+    <p class="c2" style="margin-top:8px;">45 personas respondieron cada vez que usaban el teléfono.</p>
   </div>
+  <div class="abs" data-p="1" style="left:96px; top:500px; width:1728px;">
+    <div style="display:flex; align-items:baseline; gap:20px;"><p class="t2">Al abrirla</p><p class="c1" style="color:var(--gris);">sí, 2 de cada 3 veces</p><p class="t2 num" style="margin-left:auto; font-size:48px;">65,6 %</p></div>
+    <div style="margin-top:16px; height:32px; border-radius:16px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:65.6%; height:100%; background:var(--g-tinta); border-radius:16px;"></div></div>
+  </div>
+  <div class="abs" data-p="2" style="left:96px; top:700px; width:1728px;">
+    <div style="display:flex; align-items:baseline; gap:20px;"><p class="t2">Mientras la usaban</p><p class="c1" style="color:var(--gris);">sí, 1 de cada 2 veces</p><p class="t2 num" style="margin-left:auto; font-size:48px;">51,4 %</p></div>
+    <div style="margin-top:16px; height:32px; border-radius:16px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:51.4%; height:100%; background:var(--g-tinta); border-radius:16px;"></div></div>
+  </div>
+  <p class="abs fuente" style="left:96px; top:880px;">Lukoff et al. (2018, p. 22:16)</p>
 </section>
 
 <section class="lam" id="ambito2" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 2 de 3">
@@ -706,14 +730,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div data-p="4"><p class="c1" style="margin-top:28px;">Un <b>plan</b> ayuda si vuelve a la mente a tiempo.</p>
     <p class="fuente" style="margin-top:8px;">Gollwitzer y Sheeran (2006)</p></div>
   </div>
-  <p class="abs t3" data-p="5" style="left:96px; top:880px; width:1700px;"><span style="color:var(--gris)">Por eso, una ayuda que se pueda</span> aceptar, ajustar o rechazar.</p>
 </section>
 
 <section class="lam" id="ambito3" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 3 de 3">
   <h1 class="t">Recordar con objetos y lugares</h1>
   <p class="b" style="top:200px;">La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla (McDaniel y Einstein, 2000).</p>
   <div class="abs" data-p="1" style="left:96px; top:525px; width:300px; text-align:center;">
-    <div class="circ" style="width:150px; height:150px; margin:0 auto; background:var(--g-blanco); box-shadow:var(--sombra);"><i class="icono" data-ic="smartphone" style="width:60px;height:60px"></i></div>
+    <div class="circ oscuro" style="width:150px; height:150px; margin:0 auto; background:var(--g-tinta); box-shadow:var(--sombra);"><i class="icono" data-ic="smartphone" style="width:60px;height:60px"></i></div>
     <p class="c2" style="margin-top:18px; color:var(--tinta);">La atención está en otra parte</p>
   </div>
   <div class="abs" data-p="1" style="left:1524px; top:525px; width:300px; text-align:center; --d:150ms;">
@@ -724,7 +747,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <path class="traza" data-p="2" d="M40 230 C 150 70, 300 80, 420 130 C 530 175, 580 80, 700 90 C 830 100, 880 175, 1000 140 C 1100 110, 1180 160, 1230 230" stroke="#A39D96" stroke-width="4" stroke-linecap="round" style="--largo:1700"/>
     <path class="traza" data-p="3" d="M40 250 C 400 470, 860 470, 1230 250" stroke="#141312" stroke-width="5" stroke-linecap="round" style="--largo:1400"/>
   </svg>
-  <div class="abs" data-p="2" style="left:460px; top:296px; width:1000px; text-align:center; --d:400ms;"><p class="t3" style="color:var(--gris);">Vigilar</p><p class="c2" style="margin-top:6px;">Exige atención constante y se vuelve difícil si otra actividad la absorbe.</p></div>
+  <div class="abs" data-p="2" style="left:460px; top:296px; width:1000px; text-align:center; --d:400ms;"><p class="t3" style="color:var(--gris);">Vigilar</p><p class="c2" style="margin-top:6px;">Exige atención constante.</p></div>
   <div class="abs" style="left:330px; top:360px; width:1260px; height:520px;"><div class="viajero" data-e="3" style="offset-path: path('M40 250 C 400 470, 860 470, 1230 250'); --dur:1500ms; --retraso:400ms; background:var(--g-senal);"></div></div>
   <div class="abs circ pulso" data-p="3" data-e="3" style="left:912px; top:727px; width:96px; height:96px; background:var(--g-verde); color:var(--verde-o); --d:300ms; --retraso-pulso:900ms;"><i class="icono" data-ic="volume-2" style="width:44px;height:44px; color:var(--tinta)"></i></div>
   <div class="abs" data-p="3" style="left:560px; top:840px; width:800px; text-align:center; --d:500ms;"><p class="t3">Una señal del entorno</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Puede funcionar aunque la atención esté en otra parte.<br><b>Relevo usa este camino.</b></p></div>
@@ -758,7 +781,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 <section class="lam" id="situaciones" data-cab="Parte 2 · Lo que investigué" data-tema="Personas">
   <h1 class="t">Dos situaciones de uso</h1>
-  <p class="b" style="top:200px;">Tipos ideales, a partir de las entrevistas y la encuesta (Stapley et al., 2022).</p>
+  <p class="b" style="top:200px;">Tipos ideales: perfiles que resumen las entrevistas y la encuesta (Stapley et al., 2022).</p>
   <div class="abs situ" style="left:96px;">
     <div class="titulo-situ"><div class="circ" style="width:72px; height:72px; background:var(--g-papel2);"><i class="icono" data-ic="user" style="width:34px;height:34px"></i></div><p class="t2">Usuario principal</p></div>
     <p class="c1" style="margin-top:22px;">Quiere hacer otra cosa y la pierde de vista mientras la sesión sigue.</p>
@@ -775,7 +798,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
         <path class="traza" d="M7 124 H410" stroke="url(#sit-sesion)" stroke-width="14" stroke-linecap="round" style="--largo:410"/>
         <path class="aparece" d="M478 98 C 488 74, 504 54, 530 47" stroke="#4E9A2E" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 9" style="--d:1700ms"/>
         <path class="traza" d="M540 46 H724" stroke="url(#sit-vuelve)" stroke-width="10" stroke-linecap="round" style="--largo:190; --d:2000ms"/>
-        <text class="et fuerte aparece" x="540" y="20" style="--d:2000ms">vuelve a tiempo</text>
+        <text class="et fuerte aparece" x="724" y="20" text-anchor="end" style="--d:2000ms">vuelve a tiempo</text>
         <text class="et aparece" x="460" y="177" text-anchor="middle" style="--d:1700ms">la señal</text>
       </svg>
       <div class="abs circ aparece" style="left:430px; top:94px; width:60px; height:60px; background:var(--g-senal); color:#fff; --d:1700ms;"><i class="icono" data-ic="volume-2" style="width:28px;height:28px"></i></div>
@@ -797,7 +820,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     </div>
     <p class="t3" style="margin-top:28px;">Necesita poder ignorar o detener la señal.</p>
   </div>
-  <p class="abs c1" style="left:96px; top:888px; width:1700px;">Ambas pasan sobre todo en casa, y una misma persona puede estar en una u otra según el día.</p>
+  <p class="abs c1" style="left:96px; top:888px; width:1700px;">Una misma persona puede estar en una u otra según el día.</p>
 </section>
 
 <section class="lam" id="referentes" data-cab="Parte 2 · Lo que investigué" data-tema="Estado del arte">
@@ -808,10 +831,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <path class="traza" data-p="0" d="M0 330 H1728" stroke="#141312" stroke-width="2" style="--largo:1728"/>
       <path class="traza" data-p="0" d="M864 0 V660" stroke="#141312" stroke-width="2" style="--largo:660; --d:200ms"/>
     </svg>
-    <p class="abs c3" data-p="1" style="left:8px; top:296px; color:var(--tinta); font-weight:600;">Limita el uso del teléfono</p>
-    <p class="abs c3" data-p="1" style="right:8px; top:296px; color:var(--tinta); font-weight:600; text-align:right; --d:120ms;">Recuerda lo que la persona quería hacer</p>
-    <p class="abs c3" data-p="2" style="left:880px; top:8px; color:var(--tinta); font-weight:600;">Fuera de la pantalla</p>
-    <p class="abs c3" data-p="2" style="left:880px; top:626px; color:var(--tinta); font-weight:600; --d:120ms;">En la pantalla</p>
+    <p class="abs c3" data-p="1" style="left:8px; top:290px; font-size:26px; color:var(--tinta); font-weight:600;">Limita el uso del teléfono</p>
+    <p class="abs c3" data-p="1" style="right:8px; top:290px; font-size:26px; color:var(--tinta); font-weight:600; text-align:right; --d:120ms;">Recuerda lo que la persona quería hacer</p>
+    <p class="abs c3" data-p="2" style="left:880px; top:8px; font-size:26px; color:var(--tinta); font-weight:600;">Fuera de la pantalla</p>
+    <p class="abs c3" data-p="2" style="left:880px; top:620px; font-size:26px; color:var(--tinta); font-weight:600; --d:120ms;">En la pantalla</p>
     <div class="punto" data-p="3" style="left:190px; top:70px; --d:0ms;">kSafe y dejar el teléfono lejos</div>
     <div class="punto" data-p="3" style="left:120px; top:150px; --d:40ms;">Brick y Unpluq</div>
     <div class="punto" data-p="3" style="left:520px; top:210px; --d:80ms;">Focusaur</div>
@@ -835,26 +858,27 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="t2" style="margin-top:12px; font-size:40px;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
     <p class="c2 def-ro" data-p="1" style="margin-top:22px; padding-top:20px; border-top:1px solid var(--linea2); --d:200ms;"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla.</p>
   </div>
-  <p class="abs t3" data-p="2" style="left:96px; top:584px;">Hipótesis</p>
-  <div class="abs" data-p="2" style="left:96px; top:634px; width:540px; --d:150ms;">
+  <p class="abs t3" data-p="2" style="left:96px; top:564px;">Hipótesis</p>
+  <div class="abs" data-p="2" style="left:96px; top:614px; width:540px; --d:150ms;">
     <p class="t2">Si</p>
     <p class="c1" style="margin-top:10px;">se diseña un sistema <em>phygital</em> que vincula una actividad que la persona quiere hacer con el lugar donde comienza,</p>
   </div>
-  <div class="abs" data-p="3" style="left:690px; top:634px; width:540px;">
+  <div class="abs" data-p="3" style="left:690px; top:614px; width:540px;">
     <p class="t2">entonces</p>
     <p class="c1" style="margin-top:10px;">la persona la recordará a tiempo durante el ocio digital,</p>
   </div>
-  <div class="abs" data-p="4" style="left:1284px; top:634px; width:540px;">
+  <div class="abs" data-p="4" style="left:1284px; top:614px; width:540px;">
     <p class="t2">porque</p>
     <p class="c1" style="margin-top:10px;">una intención se recupera cuando aparece una señal asociada a ella.</p>
   </div>
-  <svg class="abs" style="left:596px; top:637px;" width="1240" height="40" viewBox="0 0 1240 40" fill="none"><g data-p="3"><path class="traza" d="M0 20 H70 M58 8 L70 20 L58 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g data-p="4"><path class="traza" d="M594 20 H664 M652 8 L664 20 L652 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-  <div class="abs" style="left:96px; top:902px; width:1728px; display:grid; grid-template-columns: repeat(3, 1fr); gap:54px;">
+  <svg class="abs" style="left:596px; top:617px;" width="1240" height="40" viewBox="0 0 1240 40" fill="none"><g data-p="3"><path class="traza" d="M0 20 H70 M58 8 L70 20 L58 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g data-p="4"><path class="traza" d="M594 20 H664 M652 8 L664 20 L652 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+  <div class="abs" style="left:96px; top:912px; width:1728px; display:grid; grid-template-columns: repeat(3, 1fr); gap:54px;">
     <div data-p="5" class="sup"><p class="t3">Asociación</p><p class="c2" style="margin-top:6px; font-size:24px;">Al oír la señal, recuerda qué hacer y cómo empezar.</p></div>
     <div data-p="6" class="sup"><p class="t3">Decisión</p><p class="c2" style="margin-top:6px; font-size:24px;">Elige con libertad qué hacer.</p></div>
     <div data-p="7" class="sup"><p class="t3">Soporte</p><p class="c2" style="margin-top:6px; font-size:24px;">El objeto ayuda tanto como una notificación, sin más molestia.</p></div>
   </div>
-  <div class="abs linea-sup" data-p="5" style="left:96px; top:880px; width:1728px; height:2px; background:var(--g-tinta);"></div>
+  <p class="abs t3" data-p="5" style="left:96px; top:861px; line-height:38px;">Supuestos</p>
+  <div class="abs linea-sup" data-p="5" style="left:284px; top:880px; width:1540px; height:2px; background:var(--g-tinta);"></div>
 </section>
 
 <section class="lam" id="objetivos" data-cab="Parte 3 · La propuesta" data-tema="Objetivos y método">
@@ -875,20 +899,20 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <path d="M318 218 L330 202 L342 218" stroke="#141312" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="aparece" style="--d:2700ms"/>
     </svg>
     <div class="abs ciclo" style="left:520px; top:0; width:1180px; height:350px;">
-      <div class="paso-m" style="left:70px; --i:0;"><span></span><b>Fuentes</b><small>Estudios, 8 entrevistas, encuesta y estado del arte</small></div>
-      <div class="paso-m" style="left:330px; --i:1;"><span></span><b>Criterios</b><small>Ocho criterios de diseño</small></div>
-      <div class="paso-m" style="left:530px; --i:2;"><span></span><b>Diseño</b><small>La aplicación y el objeto</small></div>
-      <div class="paso-m" style="left:730px; --i:3;"><span></span><b>Prueba</b><small>Tres personas, cinco semanas</small></div>
-      <div class="paso-m" style="left:930px; --i:4;"><span></span><b>Hallazgos</b><small>Lo que hicieron, no solo lo que dijeron</small></div>
-      <div class="paso-m" style="left:1110px; --i:5;"><span></span><b>Cambios</b><small>Nueve cambios en la aplicación</small></div>
-      <p class="abs c3 iterar" style="left:685px; top:308px; color:var(--tinta); font-weight:600;">Iterar</p>
+      <div class="paso-m" style="left:70px; --i:0;"><span></span><b>Fuentes</b></div>
+      <div class="paso-m" style="left:330px; --i:1;"><span></span><b>Criterios</b></div>
+      <div class="paso-m" style="left:530px; --i:2;"><span></span><b>Diseño</b></div>
+      <div class="paso-m" style="left:730px; --i:3;"><span></span><b>Prueba</b></div>
+      <div class="paso-m" style="left:930px; --i:4;"><span></span><b>Hallazgos</b></div>
+      <div class="paso-m" style="left:1110px; --i:5;"><span></span><b>Cambios</b></div>
+      <p class="abs c3 iterar" style="left:680px; top:304px; font-size:26px; color:var(--tinta); font-weight:600;">Iterar</p>
     </div>
   </div>
 </section>
 
 <section class="lam" id="proceso" data-ritmo="500" data-cab="Parte 3 · La propuesta" data-tema="Proceso">
   <h1 class="t">De un objeto para dejar el teléfono a una señal en el lugar</h1>
-  <svg class="abs" style="left:96px; top:520px;" width="1728" height="60" viewBox="0 0 1728 60" fill="none"><path class="traza" data-p="0" d="M0 30 H1728" stroke="#141312" stroke-width="3" style="--largo:1728"/></svg>
+  <svg class="abs" style="left:96px; top:520px;" width="1728" height="60" viewBox="0 0 1728 60" fill="none"><defs><linearGradient id="giro" x1="0" y1="0" x2="1728" y2="0" gradientUnits="userSpaceOnUse"><stop offset=".245" stop-color="#141312"/><stop offset=".415" stop-color="#4E9A2E"/></linearGradient></defs><path class="traza" data-p="0" d="M0 30 H1728" stroke="url(#giro)" stroke-width="4" style="--largo:1728"/></svg>
   <div id="hitos"></div>
 </section>
 
@@ -953,8 +977,8 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div class="abs" style="left:96px; top:300px; width:540px;">
       <p class="t2" style="font-size:52px;">Oír la señal</p>
       <p class="c1" style="margin-top:22px;">Cuando se cumple el tiempo, el objeto suena unos 30 segundos desde el lugar de la actividad.</p>
-      <p class="c2" style="margin-top:24px;">Se puede callar con el botón del objeto o desde la aplicación, a la derecha.</p>
-      <p class="c2" style="margin-top:14px;">El sonido avisa. El lugar y el primer paso dicen qué hacer (Norman, 1988/2002, p. 73).</p>
+      <p class="c2" style="margin-top:24px;">El sonido avisa. El lugar y el primer paso dicen qué hacer (Norman, 1988/2002, p. 73).</p>
+      <p class="c2" style="margin-top:14px;">Se puede callar con el botón del objeto o desde la aplicación, a la derecha.</p>
     </div>
     <div class="abs" style="left:700px; top:300px; width:620px; height:640px; border-radius:32px; overflow:hidden; box-shadow:var(--sombra);">
       <img src="imagenes/tag-en-un-mueble.jpg" alt="El Tag junto a unos libros, en un hogar de la prueba" style="width:100%; height:100%; object-fit:cover; object-position:50% 60%;">
@@ -968,7 +992,6 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div class="abs" style="left:96px; top:300px; width:560px;">
       <p class="t2" style="font-size:52px;">Decidir</p>
       <p class="c1" style="margin-top:22px;">Después de la señal vienen unas preguntas breves, que se pueden saltar.</p>
-      <p class="c2" style="margin-top:18px;">Registran si notó el aviso, cómo le cayó el sonido y si supo qué hacer antes de mirar la pantalla.</p>
     </div>
     <div class="fono" style="left:720px; top:290px; width:340px;"><video class="clip" data-en="4" src="videos/app-decidir.mp4" poster="imagenes/app-decidir-inicio.jpg" data-pdf="imagenes/app-decidir-pdf.jpg" muted loop playsinline preload="auto" aria-label="Grabación de la app: después de la señal, las preguntas breves y la decisión"></video></div>
     <div class="abs" style="left:1170px; top:330px; width:654px;">
@@ -999,7 +1022,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <h1 class="t">El objeto</h1>
   <p class="b" style="top:200px;">La prueba usó un Tag comercial. La propuesta es Relevo: una carcasa propia para la placa del Tag, en dos variantes.</p>
   <div class="abs" data-p="0" style="left:96px; top:300px; width:380px;">
-    <div style="width:380px; height:480px; border-radius:28px; overflow:hidden; box-shadow:var(--sombra);"><img src="imagenes/tag-en-un-escritorio.jpg" alt="El Tag de la prueba sobre un escritorio" style="width:100%; height:100%; object-fit:cover; object-position:30% 70%;"></div>
+    <div style="width:380px; height:480px; border-radius:28px; overflow:hidden; box-shadow:var(--sombra);"><img src="imagenes/tag-en-un-escritorio.jpg" alt="El Tag de la prueba sobre un escritorio" style="width:100%; height:100%; object-fit:cover; object-position:36% 84%; transform-origin:0 0; transform:translate(-43px, -336px) scale(1.7);"></div>
     <p class="t3" style="margin-top:20px;">Tag de la prueba</p>
     <p class="c2" style="margin-top:6px;">Llavero Bluetooth que suena cuando la aplicación lo pide.</p>
   </div>
@@ -1015,7 +1038,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   </div>
   <div class="abs" style="left:540px; top:846px; width:1284px;">
     <p class="c1" data-p="3"><b>Toda la cara es el botón</b> para silenciar, y el sonido sale por esa misma zona.</p>
-    <p class="c1" data-p="4" style="margin-top:10px; text-wrap:balance;">Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo: se imprime en 3D, sin soportes.</p>
+    <p class="c1" data-p="4" style="margin-top:10px; text-wrap:balance;">Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo: está pensado para imprimirse en 3D, sin soportes.</p>
   </div>
   <p class="nota" data-p="5">Modelos 3D, no impresos. Las medidas de la placa del Tag son supuestas. Planos, corte y piezas en el Anexo H.</p>
 </section>
@@ -1033,25 +1056,25 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div class="viajero" data-e="2" style="offset-path: path('M890 470 H 1490'); --dur:1400ms; background:var(--g-senal);"></div>
     <div class="viajero" data-e="3" style="offset-path: path('M820 540 V 690'); --dur:1000ms; background:var(--g-tinta);"></div>
   </div>
-  <p class="abs c3" style="left:1730px; top:578px; color:var(--gris);">se ve</p>
-  <p class="abs c3" style="left:1730px; top:624px; color:var(--gris);">no se ve</p>
+  <p class="abs c3" style="left:96px; top:570px; font-size:26px; color:var(--gris);">↑ se ve</p>
+  <p class="abs c3" style="left:96px; top:620px; font-size:26px; color:var(--gris);">↓ no se ve</p>
   <div class="abs" data-p="1" style="left:96px; top:268px; width:560px;"><p class="t3">La persona</p><p class="c2" style="margin-top:8px; font-size:24px;">Prepara el relevo y, cuando suena, decide qué hacer.</p></div>
   <div class="abs circ" data-p="1" style="left:96px; top:410px; width:120px; height:120px; background:var(--g-blanco); box-shadow:var(--sombra);"><i class="icono" data-ic="user" style="width:52px;height:52px"></i></div>
   <div class="abs" data-p="1" style="left:760px; top:268px; width:600px; --d:150ms;"><p class="t3">La aplicación</p><p class="c2" style="margin-top:8px; font-size:24px;">Cuenta el tiempo de uso con un permiso de Android y, al cumplirse, hace sonar el Tag.</p></div>
   <div class="abs circ oscuro" data-p="1" style="left:760px; top:410px; width:120px; height:120px; background:var(--g-tinta); --d:150ms;"><i class="icono" data-ic="smartphone" style="width:52px;height:52px"></i></div>
-  <p class="abs c3" data-p="1" style="left:460px; top:432px; color:var(--tinta); --d:300ms;">usa</p>
-  <div class="abs" data-p="2" style="left:1500px; top:268px; width:324px;"><p class="t3">El Tag</p><p class="c2" style="margin-top:8px; font-size:24px;">Suena junto al primer paso. Solo entiende dos órdenes.</p></div>
+  <p class="abs c3" data-p="1" style="left:460px; top:430px; font-size:24px; color:var(--tinta); --d:300ms;">usa</p>
+  <div class="abs" data-p="2" style="left:1500px; top:268px; width:324px;"><p class="t3">El Tag</p><p class="c2" style="margin-top:8px; font-size:24px;">Suena junto al primer paso.</p></div>
   <div class="abs circ" data-p="2" style="left:1500px; top:410px; width:120px; height:120px; background:var(--g-verde);"><i class="icono" data-ic="tag" style="width:52px;height:52px"></i></div>
-  <p class="abs c3" data-p="2" style="left:1130px; top:408px; width:300px; color:var(--tinta); --d:300ms;">Bluetooth · <span style="color:var(--gris)">sonar y callar</span></p>
-  <p class="abs c3" data-p="3" style="left:846px; top:556px; width:520px; color:var(--tinta); --d:200ms;">internet · <span style="color:var(--gris)">con un código en lugar del nombre</span></p>
+  <p class="abs c3" data-p="2" style="left:1130px; top:406px; width:360px; font-size:24px; color:var(--tinta); --d:300ms;">Bluetooth · <span style="color:var(--gris)">sonar y callar</span></p>
+  <p class="abs c3" data-p="3" style="left:846px; top:554px; width:560px; font-size:24px; color:var(--tinta); --d:200ms;">internet · <span style="color:var(--gris)">con un código en lugar del nombre</span></p>
   <div class="abs" data-p="3" style="left:760px; top:840px; width:600px; --d:100ms;"><p class="t3">Supabase</p><p class="c2" style="margin-top:8px; font-size:24px;">Base de datos en internet. Guarda relevos y respuestas.</p></div>
   <div class="abs circ" data-p="3" style="left:760px; top:700px; width:120px; height:120px; background:var(--g-papel2); --d:100ms;"><i class="icono" data-ic="database" style="width:52px;height:52px"></i></div>
-  <p class="abs c3" data-p="4" style="left:1130px; top:722px; color:var(--tinta); --d:300ms;">consulta</p>
-  <div class="abs" data-p="4" style="left:1500px; top:840px; width:324px; --d:150ms;"><p class="t3">Panel de la prueba</p><p class="c2" style="margin-top:8px; font-size:24px;">En el computador del investigador. Muestra resultados y envía mensajes.</p></div>
+  <p class="abs c3" data-p="4" style="left:1130px; top:720px; font-size:24px; color:var(--tinta); --d:300ms;">consulta</p>
+  <div class="abs" data-p="4" style="left:1500px; top:840px; width:324px; --d:150ms;"><p class="t3">Panel de la prueba</p><p class="c2" style="margin-top:8px; font-size:24px;">En el computador del investigador. Muestra los resultados.</p></div>
   <div class="abs circ" data-p="4" style="left:1500px; top:700px; width:120px; height:120px; background:var(--g-blanco); box-shadow:var(--sombra); --d:150ms;"><i class="icono" data-ic="monitor" style="width:52px;height:52px"></i></div>
   <div class="abs" data-p="5" style="left:96px; top:700px; width:560px; padding:28px 32px; border-radius:28px; background:var(--g-blanco); box-shadow:var(--sombra);">
     <div style="display:flex; gap:14px; align-items:center;"><i class="icono" data-ic="lock" style="width:34px;height:34px"></i><p class="t3">Privacidad</p></div>
-    <p class="c2" style="margin-top:12px; font-size:24px;">Sin correo ni contraseña. Cada teléfono ve solo sus datos, y la persona puede borrarlos. Se eliminan a más tardar el 30 de diciembre de 2026.</p>
+    <p class="c2" style="margin-top:12px; font-size:24px;">Sin correo ni contraseña. Cada teléfono ve solo sus datos, y la persona puede borrarlos.</p>
   </div>
 </section>
 
@@ -1063,17 +1086,16 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <g data-p="1"><path class="traza" d="M708 403 H 794" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="796" cy="403" r="5" fill="#141312"/></g>
     <g data-p="1" style="--d:120ms"><path class="traza" d="M708 456 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="456" r="5" fill="#141312"/></g>
     <g data-p="1" style="--d:240ms"><path class="traza" d="M708 506 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="506" r="5" fill="#141312"/></g>
-    <g data-p="3"><path class="traza" d="M1214 602 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="602" r="5" fill="#141312"/></g>
-    <g data-p="3" style="--d:120ms"><path class="traza" d="M1214 650 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="650" r="5" fill="#141312"/></g>
+    <g data-p="3"><path class="traza" d="M1214 554 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="554" r="5" fill="#141312"/></g>
+    <g data-p="3" style="--d:120ms"><path class="traza" d="M1214 602 H 1080" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="1078" cy="602" r="5" fill="#141312"/></g>
   </svg>
-  <p class="abs c1" data-p="1" style="left:96px; top:384px; width:600px; text-align:right; font-size:26px;"><b>6 · Prepararlo toma poco esfuerzo.</b></p>
-  <p class="abs c1" data-p="1" style="left:96px; top:437px; width:600px; text-align:right; font-size:26px; --d:120ms;"><b>1 · La persona elige qué quiere hacer.</b></p>
-  <p class="abs c1" data-p="1" style="left:96px; top:487px; width:600px; text-align:right; font-size:26px; --d:240ms;"><b>2 · Cada actividad empieza con un paso concreto.</b></p>
-  <p class="abs c1" data-p="3" style="left:1226px; top:583px; width:600px; font-size:26px;"><b>3 · La persona decide cuándo suena.</b></p>
-  <p class="abs c1" data-p="3" style="left:1226px; top:631px; width:600px; font-size:26px; --d:120ms;"><b>8 · El objeto suma algo que el teléfono no da.</b></p>
-  <div class="abs" data-p="2" style="left:96px; top:640px; width:600px; text-align:right;"><p class="c1" style="font-size:26px;"><b>7 · Lo que la persona escribe es privado.</b></p><p class="c2" style="font-size:24px; margin-top:6px;">Se guarda con un código en lugar del nombre. Al Tag solo llegan dos órdenes.</p></div>
-  <div class="abs" data-p="4" style="left:1226px; top:760px; width:600px;"><p class="c1" style="font-size:26px;"><b>4 · La persona decide qué hacer cuando suena.</b></p><p class="c1" style="font-size:26px; margin-top:8px;"><b>5 · El sistema interviene solo cuando hace falta:</b> suena solo si hay un relevo preparado.</p></div>
-  <p class="nota" data-p="5" style="width:640px;">Tres ideas: partir de la persona (1 y 2), dejarle las decisiones (3 a 5) y justificar el esfuerzo (6 a 8).</p>
+  <p class="abs c1" data-p="1" style="left:96px; top:384px; width:600px; text-align:right; font-size:26px;"><b>Prepararlo toma poco esfuerzo.</b></p>
+  <p class="abs c1" data-p="1" style="left:96px; top:437px; width:600px; text-align:right; font-size:26px; --d:120ms;"><b>La persona elige qué quiere hacer.</b></p>
+  <p class="abs c1" data-p="1" style="left:96px; top:487px; width:600px; text-align:right; font-size:26px; --d:240ms;"><b>Cada actividad empieza con un paso concreto.</b></p>
+  <p class="abs c1" data-p="3" style="left:1226px; top:535px; width:600px; font-size:26px;"><b>El objeto suma algo que el teléfono no da.</b></p>
+  <p class="abs c1" data-p="3" style="left:1226px; top:583px; width:600px; font-size:26px; --d:120ms;"><b>La persona decide cuándo suena.</b></p>
+  <div class="abs" data-p="2" style="left:96px; top:640px; width:600px; text-align:right;"><p class="c1" style="font-size:26px;"><b>Lo que la persona escribe es privado.</b></p></div>
+  <div class="abs" data-p="4" style="left:1226px; top:760px; width:600px;"><p class="c1" style="font-size:26px;"><b>La persona decide qué hacer cuando suena.</b></p><p class="c1" style="font-size:26px; margin-top:8px;"><b>El sistema interviene solo cuando hace falta:</b> suena solo si hay un relevo preparado.</p></div>
 </section>
 
 <section class="lam" id="decisiones" data-cab="Parte 3 · La propuesta" data-tema="Criterios">
@@ -1133,10 +1155,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div class="abs crece" style="left:64px; top:56px; width:560px; height:40px; background:var(--g-verde); --d:200ms"></div>
     <div class="abs crece" style="left:690px; top:56px; width:900px; height:40px; background:var(--g-tinta); --d:350ms"></div>
     <div class="abs crece" style="left:1650px; top:56px; width:78px; height:40px; border-radius:0 20px 20px 0; background:var(--g-linea); --d:500ms"></div>
-    <p class="abs c3" style="left:0; top:6px; color:var(--tinta);"><b>7 oct.</b> Inicio</p>
-    <p class="abs c3" style="left:120px; top:110px; color:var(--tinta);"><b>8 al 19 oct.</b> Con el Tag</p>
-    <p class="abs c3" style="left:740px; top:110px; color:var(--tinta);"><b>21 oct. al 8 nov.</b> Solo con el teléfono</p>
-    <p class="abs c3" style="right:0; top:6px; color:var(--tinta); text-align:right;"><b>10 nov.</b> Cierre</p>
+    <p class="abs c3" style="left:0; top:6px; font-size:26px; color:var(--tinta);"><b>7 oct.</b> Inicio</p>
+    <p class="abs c3" style="left:120px; top:110px; font-size:26px; color:var(--tinta);"><b>8 al 19 oct.</b> Con el Tag</p>
+    <p class="abs c3" style="left:740px; top:110px; font-size:26px; color:var(--tinta);"><b>21 oct. al 8 nov.</b> Solo con el teléfono</p>
+    <p class="abs c3" style="right:0; top:6px; font-size:26px; color:var(--tinta); text-align:right;"><b>10 nov.</b> Cierre</p>
   </div>
   <div class="abs" data-p="2" style="left:96px; top:520px; width:546px; padding:36px; border-radius:28px; background:var(--g-blanco); box-shadow:var(--sombra);">
     <div style="display:flex; gap:18px; align-items:center;"><div class="circ" style="width:72px;height:72px;background:var(--g-papel2);flex:none;"><i class="icono" data-ic="notebook-pen" style="width:34px;height:34px"></i></div><p class="t3">Primera persona</p></div>
@@ -1153,7 +1175,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="c1" style="margin-top:20px;">Dibujar en su croquera.</p>
     <p class="c2" style="margin-top:12px;">Tag en el escritorio.<br>25 min en TikTok.</p>
   </div>
-  <p class="abs c1" data-p="5" style="left:96px; top:880px; width:1728px;">Después de cada señal, la aplicación preguntó: ¿supiste qué querías hacer antes de leerlo?, ¿recordaste cómo empezar? y ¿qué decidiste?</p>
+  <p class="abs c1" data-p="5" style="left:96px; top:880px; width:1728px;">Después de cada señal, la aplicación preguntó: ¿supiste qué querías hacer antes de leerlo en la pantalla?, ¿recordaste cómo empezar? y ¿qué decidiste?</p>
 </section>
 
 <section class="lam" id="resultados-tag" data-ritmo="500" data-cab="Parte 4 · La prueba" data-tema="Resultados">
@@ -1180,7 +1202,6 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <p class="c1">Tercera</p><svg class="puntos" data-total="7" data-grupos="2:gp-tinta;4:gp-gris;1:gp-claro" data-cols="7" data-r="15" data-sep="42" width="300" height="34" style="--d:400ms"></svg>
     </div>
   </div>
-  <p class="abs c1" data-p="5" style="left:96px; top:880px; width:1728px;">El Tag sonó en <b><span class="cuenta">23</span> de 24</b> relevos. El que faltó se cumplió fuera de casa.</p>
 </section>
 
 <section class="lam" id="resultados-telefono" data-cab="Parte 4 · La prueba" data-tema="Resultados">
@@ -1205,13 +1226,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <h1 class="t">Qué respondió el proyecto</h1>
   <div class="abs" style="left:96px; top:228px; width:1728px; display:grid; grid-template-columns: 1fr 1fr; gap:44px; align-items:stretch;">
     <div data-p="0" style="padding:34px 40px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
-      <p class="c2" style="font-weight:600;">La pregunta</p>
+      <p class="c2" style="font-weight:600;">La pregunta, en simple</p>
       <p class="c1" style="margin-top:10px;">¿Una señal desde el lugar de la actividad ayuda a recordarla a tiempo?</p>
       <p class="t2" data-p="1" style="margin-top:24px;">Casi siempre recordaron a tiempo.</p>
       <p class="c2" data-p="2" style="margin-top:12px; color:var(--tinta);">Pero no se puede atribuir al Tag, porque con el teléfono recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad.</p>
     </div>
     <div data-p="0" style="padding:34px 40px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra); --d:120ms;">
-      <p class="c2" style="font-weight:600;">La hipótesis</p>
+      <p class="c2" style="font-weight:600;">La hipótesis, en simple</p>
       <p class="c1" style="margin-top:10px;">Si la señal está en el lugar, la persona recordará a tiempo.</p>
       <p class="t2" data-p="3" style="margin-top:24px;">Compatible con los resultados, pero no probada.</p>
       <p class="c2" data-p="3" style="margin-top:12px; color:var(--tinta); --d:300ms;">Fueron tres personas, y la etapa con el teléfono vino siempre después de la del Tag.</p>
@@ -1246,20 +1267,22 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <g class="puntos" id="casa-puntos"></g>
       <g class="fuera" data-e="2"><circle cx="600" cy="380" r="15" fill="none" stroke="#A39D96" stroke-width="3"/>
       <path d="M590 370 L610 390 M610 370 L590 390" stroke="#A39D96" stroke-width="3" stroke-linecap="round"/></g>
-      <text x="600" y="430" text-anchor="middle" font-size="22" fill="#6E6964" font-family="Instrument Sans, sans-serif">fuera de casa</text>
-      <text x="260" y="460" text-anchor="middle" font-size="22" fill="#141312" font-family="Instrument Sans, sans-serif">23 de 24 sonaron en casa</text>
+      <text x="600" y="430" text-anchor="middle" font-size="26" fill="#5E5954" font-family="Instrument Sans, sans-serif">fuera de casa</text>
+      <text x="260" y="460" text-anchor="middle" font-size="26" fill="#141312" font-family="Instrument Sans, sans-serif">23 de 24 sonaron en casa</text>
     </svg>
   </div>
   <div class="abs" data-p="3" style="left:980px; top:240px; width:844px;">
     <p class="t2">Recordar no obliga a empezar</p>
     <p class="c1" style="margin-top:14px;">Una señal lleva a actuar solo si coincide con la motivación y la facilidad del momento (Fogg, 2009, p. 1).</p>
     <div class="abs fogg" style="left:70px; top:220px; width:760px; height:420px;">
-      <div class="abs" style="left:0; top:0; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:23px;">Quiere hacerlo, pero el primer paso cuesta.</p></div>
-      <div class="abs facil" data-e="4" style="left:380px; top:0; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:23px; font-weight:600;">La señal basta para empezar.</p></div>
-      <div class="abs" style="left:0; top:210px; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:23px;">La señal recuerda, pero no lleva a empezar.</p></div>
-      <div class="abs" style="left:380px; top:210px; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:23px;">Puede empezar o dejarlo para después.</p></div>
-      <p class="abs c3" style="left:-92px; top:192px; transform:rotate(-90deg); transform-origin:center; color:var(--tinta); font-weight:600; width:150px;">Motivación →</p>
-      <p class="abs c3" style="left:0; top:430px; color:var(--tinta); font-weight:600;">Facilidad para empezar →</p>
+      <div class="abs" style="left:0; top:0; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:26px;">Quiere hacerlo, pero el primer paso cuesta.</p></div>
+      <div class="abs facil" data-e="4" style="left:380px; top:0; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:26px; font-weight:600;">La señal basta para empezar.</p></div>
+      <div class="abs" style="left:0; top:210px; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:26px;">La señal recuerda, pero no lleva a empezar.</p></div>
+      <div class="abs" style="left:380px; top:210px; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:26px;">Puede empezar o dejarlo para después.</p></div>
+      <p class="abs c3" style="left:-114px; top:188px; transform:rotate(-90deg); transform-origin:center; font-size:26px; color:var(--tinta); font-weight:600; width:190px; text-align:center;">Motivación →</p>
+      <p class="abs c3" style="left:0; top:430px; font-size:26px; color:var(--tinta); font-weight:600;">Facilidad para empezar →</p>
+      <svg class="abs" data-p="4" style="left:0; top:0;" width="760" height="210" viewBox="0 0 760 210" fill="none"><path class="traza" d="M196 152 H560 M546 140 L560 152 L546 164" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:400"/></svg>
+      <div data-p="4"><div class="abs aparece relevo-flecha" style="left:318px; top:130px; --d:500ms;">Relevo</div></div>
     </div>
   </div>
   <p class="abs c1" data-p="4" style="left:96px; top:956px; width:1600px;">Relevo actúa sobre la facilidad: deja la señal junto a un primer paso concreto. La decisión sigue siendo de la persona.</p>
@@ -1274,11 +1297,11 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   </div>
   <div class="abs etapas" style="left:1080px; top:236px; width:744px;">
     <p class="t3">Factibilidad en tres etapas</p>
-    <div class="etapa" style="margin-top:32px;"><div class="circ n hecha">1</div><div><p class="t3">Prototipo académico</p><p class="c2">Unos 138 000 pesos y 255 horas de trabajo de diseño, unos 784 000. Ya existe.</p></div></div>
+    <div class="etapa" style="margin-top:32px;"><div class="circ n hecha">1</div><div><p class="t3">Prototipo académico</p><p class="c2">Ya existe. Costó unos 138 000 pesos.</p></div></div>
     <div class="puerta"><div class="circ"><i class="icono" data-ic="check" style="width:18px;height:18px"></i></div><p class="c3">si hay evidencia</p></div>
-    <div class="etapa"><div class="circ n">2</div><div><p class="t3">Piloto en seis hogares</p><p class="c2">Con Relevo impreso: de 10 100 a 12 150 pesos por hogar. Fondart Nacional, línea de Investigación.</p></div></div>
+    <div class="etapa"><div class="circ n">2</div><div><p class="t3">Piloto en seis hogares</p><p class="c2">Con Relevo impreso. Fondo: Fondart Nacional.</p></div></div>
     <div class="puerta"><div class="circ"><i class="icono" data-ic="check" style="width:18px;height:18px"></i></div><p class="c3">si hay evidencia</p></div>
-    <div class="etapa"><div class="circ n">3</div><div><p class="t3">Producto</p><p class="c2">Costos por cotizar. Semilla Inicia de Corfo o Capital Semilla de Sercotec.</p></div></div>
+    <div class="etapa"><div class="circ n">3</div><div><p class="t3">Producto</p><p class="c2">Fondos: Semilla Inicia de Corfo o Capital Semilla de Sercotec.</p></div></div>
   </div>
 </section>
 
@@ -1455,19 +1478,19 @@ const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5
 const NOTAS = {
   portada: "Hola. Soy Johan Yantén y les presento Relevo, un sistema phygital para recuperar intenciones personales durante el ocio digital. Primero quiero aclarar tres palabras que van a escuchar todo el rato.",
   definiciones: [
-    "La primera es ocio digital. Es lo que hacemos con el celular en el tiempo libre, para descansar, entretenernos, buscar algo por curiosidad o hablar con otros. Su valor depende de para qué lo usamos y no solo de cuánto dura.",
+    "La primera es ocio digital. Es lo que hacemos con el celular en nuestro tiempo disponible, para descansar, entretenernos, buscar algo por curiosidad o hablar con otros. Su valor depende de para qué lo usamos y no solo de cuánto dura.",
     "La segunda es intenciones personales. Es lo que uno se propone hacer, como leer o dibujar, y quiere tener presente mientras descansa con el celular.",
     "Y la tercera es phygital, que junta lo físico y lo digital. En Relevo es una aplicación para Android y un objeto."
   ],
-  origen: "¿De dónde nace el problema? De mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile casi todos los hogares conectados tienen celular. A la derecha, el problema. Una actividad que la persona también quería hacer deja de estar presente y vuelve cuando la oportunidad ya pasó. O sea, no importa cuánto se usa el celular, sino lo que se deja de hacer.",
+  origen: "Les voy a contar el problema, lo que investigué, la propuesta y la prueba. ¿De dónde nace el problema? De mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile el 99,1 % de los hogares conectados tiene celular. A la derecha, el problema. Una actividad que la persona también quería hacer deja de estar presente y vuelve cuando la oportunidad ya pasó. O sea, no importa cuánto se usa el celular, sino lo que se deja de hacer.",
   ejemplo: "Les doy un ejemplo. Antes, alguien quiere dibujar en la tarde. Es la barra celeste. Durante, abre una aplicación para descansar y la intención se va apagando. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
   causas: "¿Y por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sin final, porque el contenido sigue solo. Y el ocio juzgado, porque si el descanso se vive como tiempo perdido, se disfruta menos. De ahí sale el desafío de diseño. Ayudar a recordar a tiempo, sin bloquear, sin decidir por la persona y sin interrumpir cuando el celular sí tiene sentido.",
-  ambito1: "Para entenderlo revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero sigue por costumbre. A la derecha, un estudio que le preguntó a 45 personas cada vez que usaban el celular. Al abrir una aplicación tenían un motivo concreto 2 de cada 3 veces. Y mientras la usaban, solo 1 de cada 2.",
-  ambito2: "El segundo es el diseño de la atención. Cuando una ayuda da órdenes, como bloquear, la motivación se debilita. Cuando deja elegir, se fortalece. A la derecha, dos herramientas. Una fricción hace reconsiderar, pero puede estorbar. Y un plan ayuda si vuelve a la mente a tiempo. Por eso la ayuda tiene que dejar aceptar, ajustar o rechazar.",
-  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar algo que uno quiere hacer cuando llega la ocasión. Una intención puede volver por dos caminos. Arriba, vigilarla todo el rato, que cuesta mucho si otra cosa nos absorbe. Abajo, que una señal del entorno la traiga de vuelta. Relevo usa este segundo camino.",
+  ambito1: "Para entenderlo revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero sigue por costumbre. Abajo, un estudio que le preguntó a 45 personas cada vez que usaban el celular. Al abrir una aplicación tenían un motivo concreto 2 de cada 3 veces. Y mientras la usaban, solo 1 de cada 2.",
+  ambito2: "El segundo es el diseño de la atención. Cuando una ayuda da órdenes, como bloquear, la motivación se debilita. Cuando deja elegir, se fortalece. Por eso la ayuda tiene que dejar aceptar, ajustar o rechazar. A la derecha, dos herramientas. Una fricción hace reconsiderar, pero puede estorbar. Y un plan ayuda si vuelve a la mente a tiempo.",
+  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar algo que uno quiere hacer cuando llega la ocasión. Una intención puede volver por dos caminos. Arriba, vigilarla todo el rato, que cuesta mucho si otra cosa nos absorbe. Abajo, que una señal del entorno, como un objeto en un lugar, la traiga de vuelta. Relevo usa este segundo camino.",
   encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. 43 de 47 querían hacer otra cosa. Y 44 de 47 estaban en la casa. Pero lo más importante está en celeste. 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir el libro. Eso es lo que Relevo recuerda.",
-  situaciones: "Con eso definí dos situaciones de uso. A la izquierda, el usuario principal, que quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. A la derecha, el usuario límite, que usa el celular con sentido, como en una videollamada. Necesita poder ignorar la señal. Una misma persona puede estar en las dos.",
-  referentes: "Después revisé lo que existe. En este mapa, a la izquierda está lo que limita el uso del celular y a la derecha lo que recuerda lo que la persona quería hacer. Arriba, lo que funciona fuera de la pantalla. Casi todo queda a la izquierda o abajo. Arriba a la derecha hay un espacio casi vacío, y ahí se ubica Relevo.",
+  situaciones: "Con eso definí dos situaciones de uso. A la izquierda, el usuario principal, que quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. A la derecha, el usuario límite, que usa el celular con sentido, como en una videollamada. Necesita poder ignorar o detener la señal. Una misma persona puede estar en las dos.",
+  referentes: "Después revisé lo que existe. En este mapa, a la izquierda está lo que limita el uso del celular y a la derecha lo que recuerda lo que la persona quería hacer. Arriba, lo que funciona fuera de la pantalla. Casi todo queda a la izquierda o abajo. Arriba a la derecha hay solo dos, y ahí se ubica Relevo.",
   pregunta: "Con todo esto formulé la pregunta. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla. La hipótesis dice que, si se vincula la actividad con su lugar, la persona la recordará a tiempo, porque una intención vuelve cuando aparece una señal asociada a ella. Y supone tres cosas. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude como una notificación sin molestar más.",
   objetivos: "El objetivo general fue diseñar y evaluar Relevo, con cuatro objetivos. Entender cuándo el celular desplaza algo que la persona quería hacer. Diseñar una aplicación y un objeto que lleven esa intención al lugar donde empieza. Comparar el sonido del objeto con una notificación. Y probar en hogares si reconocen la señal y si les resulta cómoda. Abajo, el método. Investigué a través del diseño, o sea, diseñar también fue una forma de investigar.",
   proceso: "El proyecto cambió de rumbo. En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En septiembre llegaron la señal sonora, el Tag y la primera aplicación, y en octubre, la prueba.",
@@ -1479,17 +1502,17 @@ const NOTAS = {
     "Y cuarto, decidir. Después vienen unas preguntas breves que se pueden saltar. Al final elige entre comencé la actividad, la dejé para después o cambié de idea. Las tres tienen el mismo tamaño y ninguna viene marcada, porque ninguna respuesta es mejor que otra."
   ],
   app: "La aplicación tiene más que el relevo. De izquierda a derecha, la primera vez, que pide el consentimiento y explica cada permiso. Las actividades, con ideas y pasos. La ayuda, que enseña a usar el Tag. Y los ajustes, para elegir el sonido y las horas sin sonar, y para borrar los datos.",
-  objeto: "En la prueba usé un Tag comercial, un llavero Bluetooth. La propuesta es Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, más portátil, con argolla. En los dos, toda la cara es el botón para callarlo. Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo. Está modelado en 3D y todavía no se imprime.",
+  objeto: "En la prueba usé un Tag comercial, un llavero Bluetooth. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, más portátil, con argolla. En los dos, toda la cara es el botón para callarlo. Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo. Está modelado en 3D y todavía no se imprime.",
   sistema: "Así se conecta todo. Arriba, lo que se ve. La persona usa la aplicación y la aplicación hace sonar el Tag por Bluetooth, con solo dos órdenes, sonar y callar. Abajo, lo que no se ve. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. A la izquierda, la privacidad. Sin correo ni contraseña, y cada celular ve solo sus datos.",
-  criterios: "¿Por qué la aplicación es así? Cada decisión responde a uno de ocho criterios que salieron de lo investigado. Aquí están sobre la pantalla que resume un relevo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. La persona decide cuándo suena. Y el objeto suma algo que el celular no da, el lugar. Los demás cuidan el esfuerzo, la privacidad y la decisión.",
+  criterios: "¿Por qué la aplicación es así? Cada decisión responde a uno de ocho criterios que salieron de lo investigado. Aquí están sobre la pantalla que resume un relevo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena. Los demás cuidan el esfuerzo, la privacidad y la decisión.",
   decisiones: "Esta tabla junta cada decisión con su fundamento y con lo que descarté. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla. Y un código en vez del nombre, porque lo que la persona escribe es privado.",
   identidad: "La identidad sale del nombre. Un relevo es pasar algo de una mano a otra, aquí de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión. A la derecha, una tipografía legible, seis colores pastel de igual peso e íconos de Lucide.",
   prueba: "Para probarlo, tres personas usaron Relevo cinco semanas en sus casas. Arriba, las etapas. Primero con el Tag y después solo con una notificación en el celular. Abajo, cada persona. La primera quería estudiar, ordenar o dibujar. La segunda, tocar guitarra. La tercera, dibujar en su croquera. Después de cada señal, la aplicación preguntaba si supo qué quería hacer, si recordó cómo empezar y qué decidió.",
-  "resultados-tag": "¿Qué pasó con el Tag? Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de mirar la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Las demás la dejaron para después o cambiaron de idea. A la derecha, lo que decidió cada persona. Y el Tag sonó en 23 de 24 relevos. El que faltó se cumplió fuera de la casa.",
+  "resultados-tag": "¿Qué pasó con el Tag? Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de mirar la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Las demás la dejaron para después o cambiaron de idea. A la derecha, lo que decidió cada persona.",
   "resultados-telefono": "Con el celular recordaron igual de bien, pero cambió el momento de notar el aviso. A la izquierda, los segundos que tardaron en responder. La segunda y la tercera persona tardaron tres o cuatro veces más con el celular. A la derecha, en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Una persona lo dijo así. Con el celu veía el aviso, decía ya voy y seguía viendo el video.",
   respuesta: "Entonces, ¿qué respondió el proyecto? Casi siempre recordaron a tiempo. Pero no puedo atribuirlo al Tag, porque con el celular recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad. Por eso la hipótesis es compatible con los resultados, pero no está probada. De los supuestos, la asociación y la decisión se cumplieron, y el soporte en parte, porque el Tag molestó más a quienes estaban cerca. Y de los objetivos, comparar se cumplió en parte, porque el celular vino siempre después.",
-  hallazgos: "Me quedo con dos límites para el diseño. A la izquierda, la señal depende del objeto. El único relevo que no sonó se cumplió fuera de la casa. A la derecha, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con las ganas y con lo fácil que es empezar. Relevo actúa sobre lo fácil, porque deja la señal junto a un primer paso.",
-  sigue: "¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas. El prototipo, que costó unos 138 mil pesos. Un piloto en seis hogares con Relevo impreso. Y el producto. Cada etapa parte solo si la anterior da evidencia.",
+  hallazgos: "Me quedo con dos límites para el diseño. A la izquierda, la señal depende del objeto. El único relevo que no sonó se cumplió fuera de la casa. A la derecha, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con la motivación y con la facilidad para empezar. Relevo actúa sobre la facilidad, porque deja la señal junto a un primer paso.",
+  sigue: "¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación. Así se separa el efecto del objeto, del lugar y del orden. A la derecha, la factibilidad en tres etapas. El prototipo, que costó unos 138 mil pesos. Un piloto en seis hogares con Relevo impreso, con un Fondart. Y el producto, con fondos de Corfo o Sercotec. Cada etapa parte solo si la anterior da evidencia.",
   aporte: "Para cerrar, este proyecto convirtió algo cotidiano, quedarse en el celular más de lo que uno quería, en decisiones de diseño que se pueden comprobar. Qué se recuerda, cuándo, dónde y con qué objeto, y con qué opciones. Sin reducirlo a una cuestión de disciplina.",
   gracias: "Muchas gracias. Quedo atento a sus preguntas.",
   "r-seminario": "Respaldo para la pregunta de apertura: ¿qué cambió desde el Seminario? Recorrer dos o tres puntos de cada integrante, sin leer todo.",
@@ -1528,6 +1551,8 @@ const HITOS = [
 ];
 /* Hitos que el guion nombra: el examen de julio, septiembre y octubre (paso en que se llenan) */
 const MARCAS_HITOS = { 2: 1, 4: 2, 6: 3 };
+/* Hitos que el guion nombra (en negrita): el Seminario, las entrevistas, el examen, septiembre y octubre */
+const NOMBRADOS = new Set([0, 1, 2, 4, 6]);
 const SEGUNDOS = [["Primera", 7, 4], ["Segunda", 15, 63], ["Tercera", 22, 69]];
 const ORDEN = ["ABC", "BCA", "CAB", "ACB", "BAC", "CBA"];
 /* A, el objeto en el lugar (verde); B, el mismo objeto en otro lugar (solo el borde verde); C, el teléfono (tinta) */
@@ -1566,7 +1591,7 @@ function armarHitos() {
     html += '<div class="abs hito' + (e ? ' pulso" data-e="' + e : "") + '" data-p="0" style="left:' + (x - 10) + 'px; top:' + (y - 10) + 'px; width:20px; height:20px; color:#141312; --escala:2.6; --d:' + d + 'ms"></div>';
     html += '<div class="abs" data-p="0" style="left:' + (x - 1.5) + 'px; top:' + (arriba ? y - 64 : y + 14) + 'px; width:3px; height:50px; background:#D3CCC2; --d:' + d + 'ms"></div>';
     html += '<div class="abs" data-p="0" style="left:' + (x - 128) + 'px; width:256px; text-align:center; ' + (arriba ? "bottom:" + (1080 - (y - 76)) + "px" : "top:" + (y + 76) + "px") + '; --d:' + (d + 60) + 'ms">' +
-      '<p class="c3" style="color:var(--gris); font-size:20px;">' + fecha + '</p><p class="c2" style="color:var(--tinta); font-size:23px; line-height:1.28; margin-top:4px;">' + texto + "</p></div>";
+      '<p class="c3" style="color:var(--gris); font-size:22px;">' + fecha + '</p><p class="c2" style="color:var(--tinta); font-size:24px; line-height:1.28; margin-top:4px;' + (NOMBRADOS.has(k) ? ' font-weight:600;' : '') + '">' + texto + "</p></div>";
   });
   cont.outerHTML = html;
 }

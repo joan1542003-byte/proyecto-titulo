@@ -4,7 +4,7 @@ La presentación del examen de título vive en un sitio con cuatro entradas y en
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cuatro entradas: la presentación, el control para el celular, el editor y el video en loop. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
 - **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina; solo las figuras se mueven, con calma, y cada lámina queda completa en menos de cuatro segundos.
-- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,4 MB, bajo los 15 MB pedidos.
+- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,9 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
 La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
@@ -126,7 +126,7 @@ Las grabaciones se hicieron en el emulador de Android, así que los textos del s
 
 ## Color
 
-Los colores significan lo mismo en toda la presentación, como en el logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y lo demás es neutro. Ninguna superficie es de un color plano: todas tienen un degradado suave, y los puntos y los círculos tienen un brillo arriba a la izquierda. Solo el logo mantiene sus colores planos. Los textos secundarios van en un gris oscuro, para que se lean bien en un proyector.
+Los colores significan lo mismo en toda la presentación, como en el logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y lo demás es neutro. El fondo de cada lámina es un *mesh gradient* sutil: manchas de luz suaves sobre el papel, y en la portada, el aporte y “Gracias”, manchas de los colores del logo. Ninguna superficie es de un color plano: cada una es un *mesh*, con un tono más claro arriba a la izquierda y uno más hondo abajo a la derecha, y los puntos y los círculos tienen un brillo arriba a la izquierda. Solo el logo mantiene sus colores planos. Los textos secundarios van en un gris oscuro y ningún texto mide menos de 22 px, salvo las fuentes y las notas al pie, para que se lean bien en un proyector.
 
 ## Movimiento
 
@@ -134,7 +134,7 @@ Los colores significan lo mismo en toda la presentación, como en el logo: amari
 - Lo que se lee (títulos, textos, cifras, tarjetas, fotos y tablas) llega con la lámina y no se anima.
 - Solo se mueven las figuras que explican algo: las líneas se dibujan, las barras crecen, los puntos se llenan, un punto recorre el camino de una intención y un anillo late sobre lo importante. La primera parte a los 0,35 segundos y las demás siguen cada 0,65, en el orden de lectura. Cada una dura cerca de un segundo y en menos de cuatro segundos la lámina está completa. Una lámina usa otro ritmo con `data-ritmo` (en milisegundos), y `data-figuras` suma pasos que se mueven solo con CSS.
 - Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
-- Nada se atenúa: todo queda a la vista. No hay subrayados ni desenfoques: lo importante va en negrita.
+- Nada se atenúa: todo queda a la vista. En la lámina 15, el momento actual lleva un anillo y su nombre en negrita. No hay subrayados ni desenfoques: lo importante va en negrita.
 - En el PDF y en el editor todo se ve completo y sin movimiento.
 - Si el computador tiene activado “Reducir movimiento”, todo aparece con un fundido simple.
 
@@ -152,6 +152,8 @@ La dirección `laminas.html?pdf` pone cada lámina y cada estado en una página 
 
 Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la dirección.
 
+En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página, y los demás *mesh* se simplifican a un degradado. Dibujados por el navegador, los *mesh gradients* hacían un PDF de 26,6 MB; así pesa 6,9 MB.
+
 ## Contenido de la carpeta
 
 - `index.html`: el inicio del sitio, con las cuatro entradas y el estado en vivo de la presentación.
@@ -164,6 +166,12 @@ Si la carpeta tiene espacios en la ruta, hay que escribirlos como `%20` en la di
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-08 — Mesh gradients y textos que se leen
+
+- **Qué cambió:** “Color” explica los *mesh gradients* y el tamaño mínimo de los textos. “Movimiento” dice cómo se marca el momento actual de la lámina 15. “Cómo rehacer los PDF” explica el fondo como imagen. El PDF pesa 6,9 MB.
+- **Cómo estaba antes:** “Color” hablaba de degradados suaves, sin tamaños de letra. El PDF pesaba 6,4 MB.
+- **Por qué:** el autor pidió láminas que se entiendan fácil, sin texto que abrume, y *mesh gradients* sutiles.
 
 ### 2026-12-08 — Solo se mueven las figuras
 
