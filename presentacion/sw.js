@@ -3,7 +3,7 @@
    más nueva de cada página. Los cambios de texto no pasan por aquí: viven en el navegador (localStorage) y en el
    servidor. El video en loop (46 MB) se guarda aparte y solo si se pide, con el botón de video.html; ese guardado no se
    borra al actualizar. */
-const CACHE = "relevo-presentacion-2026-12-08-claridad";
+const CACHE = "relevo-presentacion-2026-12-09-claridad2";
 const ARCHIVOS = [
   "./", "./index.html", "./laminas.html", "./video.html",
   "./fuentes/InstrumentSans-Regular.ttf", "./fuentes/InstrumentSans-Medium.ttf", "./fuentes/InstrumentSans-SemiBold.ttf", "./fuentes/InstrumentSans-Italic.ttf", "./fuentes/InstrumentSans-SemiBoldItalic.ttf",
