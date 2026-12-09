@@ -248,7 +248,7 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 #como .mom .nombre { margin-top: 26px; font-size: 32px; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
 #como .mom .nro { position: absolute; left: 50%; top: -54px; transform: translateX(-50%); font-size: 26px; font-weight: 600; color: var(--gris); }
 /* Al entrar, las cuatro llegan una tras otra; luego cada una se adelanta cuando se nombra, como si recibiera el turno */
-#como .mom.on .bola { animation: turno 900ms var(--suave); }
+
 @keyframes turno { 0%, 100% { scale: 1; } 40% { scale: 1.07; } }
 #como .flecha-g { transition: opacity 300ms var(--ease-out); }
 #como[data-paso="1"] .flecha-g, #como[data-paso="2"] .flecha-g, #como[data-paso="3"] .flecha-g, #como[data-paso="4"] .flecha-g { opacity: 0; }
@@ -282,7 +282,9 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 #como[data-paso="2"] .t-c { transition-delay: calc(var(--a1, 350ms) * 4.4); }
 /* Ondas del sonido */
 .ondas circle { fill: none; stroke: var(--verde-o); stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
-#como[data-paso="3"] .ondas circle { animation: onda 2400ms var(--suave) infinite; animation-delay: calc(var(--a1, 300ms) + var(--i) * 800ms); }
+#como .ondas circle:nth-child(1) { opacity: .75; transform: scale(.42); }
+#como .ondas circle:nth-child(2) { opacity: .45; transform: scale(.68); }
+#como .ondas circle:nth-child(3) { opacity: .22; transform: scale(.94); }
 @keyframes onda { 0% { opacity: .9; transform: scale(.35); } 100% { opacity: 0; transform: scale(1); } }
 
 /* Grabaciones de la app 4.8.2, a 1,2 veces su velocidad */
@@ -463,8 +465,12 @@ body.pdf .no-pdf { display: none; }
 .lam.quieta .viajero, .lam.quieta .pulso::after, .lam.quieta .toque, .lam.quieta .cara, .lam.quieta .fuera circle,
 .lam.quieta .logo-turno path, .lam.quieta .relevo-mapa svg, .lam.quieta .mom, .lam.quieta .mom .bola, .lam.quieta .flecha-g { animation: none !important; }
 
+/* Láminas fijas (todas menos la 2 y la 15): llegan completas y nada se mueve, igual que en el PDF */
+.lam.fija *, .lam.fija *::before, .lam.fija *::after { transition: none !important; animation: none !important; }
+.lam.fija .viajero, #ejemplo.fija .ahora { display: none; }
+
 /* Aura de marca: respira muy lento */
-.aura::before { will-change: transform; animation: respira 28s var(--suave) infinite alternate; }
+.aura::before { transform: scale(1.04); }
 @keyframes respira { 0% { transform: scale(1.04); } 50% { transform: scale(1.1) translate(-1.2%, .8%); } 100% { transform: scale(1.06) translate(1%, -1%); } }
 
 /* Lámina fija (PDF y editor): todo visible y quieto */
@@ -493,7 +499,8 @@ body.rejilla .lam.oculta::after { content: "Oculta"; position: absolute; right: 
   border-radius: 16px; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 12px 32px -12px rgba(0,0,0,.5);
   color: #F3EFEA; font: 500 14px/1 var(--f); letter-spacing: .005em; user-select: none; -webkit-user-select: none;
   opacity: 0; transform: translate(-50%, 10px); pointer-events: none; transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
-body.ver-controles #controles, body.editando #controles, #controles:hover, #controles:focus-within { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+body.ver-controles #controles, body.editando #controles, #controles:hover { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+#controles:has(:focus-visible) { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
 #controles button { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border: 0; border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer;
   transition: background-color 160ms ease, transform 160ms var(--ease-out); white-space: nowrap; }
 #controles button:hover { background: rgba(255,255,255,.10); }
@@ -1690,8 +1697,8 @@ function cabeceras() {
 }
 
 /* ------------------------------------------------------------------ Navegación
-   La tecla cambia de lámina. Lo que se lee llega con ella. Solo se mueven las figuras que explican algo, una tras otra
-   y con calma (ver animarEntrada). La rueda de las tres palabras y los cuatro momentos de Relevo cambian con la tecla,
+   La tecla cambia de lámina. Lo que se lee llega con ella. Solo se mueve lo que cambia con la tecla: las tres palabras y los
+   cuatro momentos (ver MUEVE). Las demás láminas llegan completas y quietas. La rueda de las tres palabras y los cuatro momentos de Relevo cambian con la tecla,
    porque cada estado es como una lámina.
    La presentación se detiene en “Gracias”: el respaldo se abre con R y se vuelve con R o Esc. */
 let i = 0, paso = 0, antesDelRespaldo = null;
@@ -1802,13 +1809,17 @@ function aplicar(l, p, inmediato) {
   }
   l.dataset.paso = p;
 }
+/* Láminas que se mueven: las demás llevan la clase fija y llegan completas (9-12-2026) */
+const MUEVE = new Set(["definiciones", "como"]);
+lams.forEach((l) => l.classList.toggle("fija", !MUEVE.has(l.id)));
 function ir(n, p, modo) {
   n = Math.max(0, Math.min(lams.length - 1, n));
+  document.body.classList.remove("negro");
   const nueva = lams[n];
   p = Math.max(0, Math.min(pasosDe(nueva), p));
   pararRelojes();
   if (n !== i || modo === "inicio") {
-    const completa = modo === "atras" || QUIETO || editando;
+    const completa = modo === "atras" || QUIETO || editando || nueva.classList.contains("fija");
     if (editando && document.activeElement && document.activeElement.blur) document.activeElement.blur();
     lams[i].classList.remove("activa");
     nueva.classList.add("sin-anim");
@@ -1832,12 +1843,17 @@ const enRespaldo = () => i >= principales.length;
 function pintarBarra() { const b = document.getElementById("barra"); if (b) b.style.width = (100 * delante(i) / vis.length) + "%"; }
 /* Las láminas ocultas se saltan al avanzar y al volver. Si se llega a una desde Todas o desde el celular, se sigue
    desde ahí a la siguiente que esté a la vista. */
+/* Si la pantalla está en negro, la primera tecla solo la devuelve: así no se avanza a ciegas */
+function quitarRejilla() { if (!document.body.classList.contains("rejilla")) return false; rejilla(); return true; }
+function quitarNegro() { if (!document.body.classList.contains("negro")) return false; document.body.classList.remove("negro"); avisarControl(); return true; }
 function siguiente() {
+  if (quitarRejilla() || quitarNegro()) return;
   if (paso < pasosDe(lams[i])) ir(i, paso + 1, "paso");
   else if (enRespaldo()) { if (i < lams.length - 1) ir(i + 1, 0, "adelante"); }
   else { const s = vecina(i, 1); if (s >= 0) ir(s, 0, "adelante"); }
 }
 function anterior() {
+  if (quitarRejilla() || quitarNegro()) return;
   if (paso > 0) ir(i, paso - 1, "paso-atras");
   else if (enRespaldo() && i === principales.length) volverDelRespaldo();
   else if (enRespaldo()) ir(i - 1, pasosDe(lams[i - 1]), "atras");
@@ -1882,6 +1898,9 @@ if (!PRESENTADOR && !VISTA) addEventListener("message", (e) => {
   const m = e.data || {};
   if (e.source && e.source !== window && m.tipo) presWin = e.source;
   if (m.tipo === "sig") siguiente(); else if (m.tipo === "ant") anterior(); else if (m.tipo === "pide") avisar(); else if (m.tipo === "ir") ir(m.i, m.paso || 0, "salto");
+  else if (m.tipo === "negro") { document.body.classList.toggle("negro"); avisarControl(); }
+  else if (m.tipo === "respaldo") alRespaldo(); else if (m.tipo === "volver") { if (enRespaldo()) volverDelRespaldo(); }
+  else if (m.tipo === "inicio") ir(primeraVisible(), 0, "salto"); else if (m.tipo === "fin") ir(ultimaVisible(), 0, "salto");
 });
 
 function pantallaCompleta() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => {}); }
@@ -1895,6 +1914,8 @@ function teclas(e) {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key;
   if (editando && k === "Escape") { editar(false); return; }
+  if (k === "F5") { e.preventDefault(); if (!document.fullscreenElement) pantallaCompleta(); return; }
+  if (document.body.classList.contains("rejilla") && ["Escape", "Home", "End"].includes(k)) { e.preventDefault(); rejilla(); return; }
   if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(k)) { e.preventDefault(); siguiente(); }
   else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); anterior(); }
   else if (k === "Home") ir(primeraVisible(), 0, "salto");
@@ -2058,9 +2079,9 @@ function sincronizar(soloTraer) {
 function subirAlSalir() { if (!pendiente || SIN_CAMBIOS) return; pendiente = false; clearTimeout(tSubida); rpc("presentacion_guardar", { clave: CLAVE_FIJA, datos: CAMBIOS }, true).catch(() => {}); }
 function pintarEstado() {
   const el = document.getElementById("c-estado"); if (!el) return;
-  const textos = { subiendo: "Guardando…", ok: "Guardado en la nube", offline: "Sin internet: queda en este equipo", error: "Sin conexión con la nube: queda en este equipo" };
+  const textos = { subiendo: "Guardando…", ok: "Guardado", offline: "Sin internet · guardado aquí", error: "Sin conexión · guardado aquí" };
   el.dataset.e = nube.estado;
-  el.textContent = textos[nube.estado] || (CONFIG ? "Se guarda solo" : "Haz clic en un texto para cambiarlo");
+  el.textContent = textos[nube.estado] || "";
   const p = document.getElementById("p-guardado"); if (p) p.textContent = textos[nube.estado] || "";
 }
 
@@ -2126,13 +2147,13 @@ async function abrirVersiones() {
   const fmt = (s) => new Intl.DateTimeFormat("es-CL", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(s));
   try {
     const lista = (await rpc("presentacion_versiones", { clave: CLAVE_FIJA })) || [];
-    let html = "<h2>Versiones guardadas</h2><p>Cada vez que se guarda, la versión anterior queda aquí.</p><ol>";
+    let html = "<h2>Versiones guardadas</h2><ol>";
     lista.forEach((x) => { html += '<li><span>' + fmt(x.guardado) + " · " + x.cambios + " cambio" + (x.cambios === 1 ? "" : "s") + '</span><button data-v="' + x.id + '">Volver a esta</button></li>'; });
-    if (!lista.length) html += "<li><span>Todavía no hay versiones anteriores.</span></li>";
+    if (!lista.length) html += "<li><span>Sin versiones anteriores.</span></li>";
     html += '</ol><button class="todo" data-v="0">Quitar todos los cambios (' + cuantos(CAMBIOS) + ")</button>";
     v.innerHTML = html;
   } catch (e) {
-    v.innerHTML = "<h2>Versiones guardadas</h2><p>No se pudo conectar con el servidor.</p>" + '<button class="todo" data-v="0">Quitar todos los cambios (' + cuantos(CAMBIOS) + ")</button>";
+    v.innerHTML = "<h2>Versiones guardadas</h2><p>Sin conexión.</p>" + '<button class="todo" data-v="0">Quitar todos los cambios (' + cuantos(CAMBIOS) + ")</button>";
   }
 }
 async function volverAVersion(id) {
@@ -2181,15 +2202,17 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
 const LS_RELOJ = "relevo-control-reloj";
-const INSTANCIA = Math.random().toString(36).slice(2, 8);
+/* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
+   y el inicio no crean que hay dos abiertas (9-12-2026). */
+const INSTANCIA = (() => { let id = null; try { id = sessionStorage.getItem("relevo-instancia"); } catch (e) {} if (!id) { id = Math.random().toString(36).slice(2, 8); try { sessionStorage.setItem("relevo-instancia", id); } catch (e) {} } return id; })();
 
 /* Canal de Realtime (protocolo Phoenix sobre WebSocket). Se reconecta solo. */
 function canalRT(nombre, alMensaje, alEstado) {
   const topic = "realtime:" + nombre;
   const url = SERVIDOR.url.replace(/^http/, "ws") + "/realtime/v1/websocket?apikey=" + encodeURIComponent(SERVIDOR.publica) + "&vsn=1.0.0";
-  let ws = null, ref = 0, unido = false, cerrado = false, latido = null, sinRespuesta = 0, tReabrir = null, espera = 800;
+  let ws = null, ref = 0, unido = false, cerrado = false, latido = null, sinRespuesta = 0, tReabrir = null, espera = 800, tSondeo = null, ultimoMsj = 0, tUnir = null, ocultaDesde = 0;
   const crudo = (o) => { if (ws && ws.readyState === 1) { try { ws.send(JSON.stringify(o)); return true; } catch (e) {} } return false; };
-  function soltar() { clearInterval(latido); if (ws) { ws.onopen = ws.onmessage = ws.onclose = ws.onerror = null; try { ws.close(); } catch (e) {} } ws = null; if (unido) { unido = false; alEstado("conectando"); } }
+  function soltar() { clearInterval(latido); clearTimeout(tSondeo); clearTimeout(tUnir); tSondeo = null; if (ws) { ws.onopen = ws.onmessage = ws.onclose = ws.onerror = null; try { ws.close(); } catch (e) {} } ws = null; if (unido) { unido = false; alEstado("conectando"); } }
   function reintentar() { soltar(); if (cerrado) return; clearTimeout(tReabrir); alEstado(navigator.onLine === false ? "offline" : "conectando"); tReabrir = setTimeout(abrir, espera); espera = Math.min(espera * 2, 8000); }
   function abrir() {
     if (cerrado) return;
@@ -2197,11 +2220,12 @@ function canalRT(nombre, alMensaje, alEstado) {
     try { ws = new WebSocket(url); } catch (e) { return reintentar(); }
     ws.onopen = () => {
       crudo({ topic, event: "phx_join", payload: { config: { broadcast: { self: false, ack: false }, presence: { key: "" }, postgres_changes: [], private: false } }, ref: String(++ref), join_ref: "1" });
+      tUnir = setTimeout(() => { if (!unido) reintentar(); }, 6000);
       latido = setInterval(() => { if (sinRespuesta >= 2) return reintentar(); sinRespuesta++; crudo({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) }); }, 12000);
     };
     ws.onmessage = (e) => {
       let m; try { m = JSON.parse(e.data); } catch (x) { return; }
-      sinRespuesta = 0;
+      sinRespuesta = 0; ultimoMsj = Date.now();
       if (m.topic !== topic) return;
       if (m.event === "phx_reply" && m.ref === "1") { if (m.payload && m.payload.status === "ok") { unido = true; espera = 800; alEstado("unido"); } else reintentar(); }
       else if (m.event === "broadcast" && m.payload) alMensaje(m.payload.event, m.payload.payload || {});
@@ -2210,9 +2234,22 @@ function canalRT(nombre, alMensaje, alEstado) {
     ws.onclose = () => reintentar();
     ws.onerror = () => {};
   }
-  const despertar = () => { if (!cerrado && (!ws || ws.readyState > 1 || !unido)) { espera = 800; clearTimeout(tReabrir); abrir(); } };
-  addEventListener("online", despertar);
-  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") despertar(); });
+  /* Despertar. Con forzar (volvió internet, una orden sin respuesta o la pestaña estuvo oculta más de 2 s, por ejemplo
+     con el celular bloqueado o el computador dormido) se abre un socket nuevo: el viejo puede seguir "abierto" pero
+     muerto. Sin forzar, si el canal parece abierto se prueba con un latido y, si no contesta en 2 s, se abre de nuevo. */
+  const despertar = (forzar) => {
+    if (cerrado) return;
+    if (forzar === true || !ws || ws.readyState > 1 || !unido) { espera = 800; clearTimeout(tReabrir); abrir(); return; }
+    if (tSondeo) return;
+    const desde = Date.now();
+    crudo({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) });
+    tSondeo = setTimeout(() => { tSondeo = null; if (!cerrado && ultimoMsj < desde) { espera = 800; clearTimeout(tReabrir); abrir(); } }, 2000);
+  };
+  addEventListener("online", () => despertar(true));
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState !== "visible") { ocultaDesde = Date.now(); return; }
+    despertar(ocultaDesde > 0 && Date.now() - ocultaDesde > 2000); ocultaDesde = 0;
+  });
   abrir();
   return {
     get unido() { return unido; },
@@ -2225,6 +2262,7 @@ function canalRT(nombre, alMensaje, alEstado) {
 /* En el computador: escucha al celular y le cuenta dónde está la presentación */
 let canal = null, telUltimo = 0, tEstadoCtl = null;
 const telVivo = () => Date.now() - telUltimo < 25000;
+addEventListener("pagehide", () => { if (canal) canal.enviar("chao", { id: INSTANCIA }); });
 function conectarControl() { canal = canalRT(CANAL, alOrden, (e) => { if (e === "unido") avisarControl(); pintarTelefono(); }); }
 function avisarControl() {
   if (!canal) return;
@@ -2258,7 +2296,7 @@ function pintarTelefono() {
   const b = document.getElementById("c-tel"); if (!b) return;
   const ok = telVivo(), red = canal && canal.unido;
   b.classList.toggle("tel-ok", ok);
-  b.title = ok ? "Celular conectado" : red ? "Abre el control en el celular: está en el inicio del sitio" : "Sin conexión con el celular";
+  b.title = ok ? "Celular conectado" : red ? "Celular sin conectar" : "Sin conexión";
 }
 
 /* En el celular: el control remoto */
@@ -2418,7 +2456,7 @@ body.rm-negro .rm-velo { opacity: 1; }
     if (!p) {
       $("rm-num").textContent = ""; $("rm-sigue").textContent = "";
       g.className = "ayuda"; g.dataset.llave = "";
-      g.textContent = "Abre la presentación en el computador. El celular la encuentra solo en unos segundos.\n\nSi no aparece, recarga la presentación en el computador o revisa que los dos tengan internet.";
+      g.textContent = "Abre la presentación en el computador.";
       return;
     }
     moverVista(p);
@@ -2438,10 +2476,10 @@ body.rm-negro .rm-velo { opacity: 1; }
   function pintarEstado() {
     const e = $("rm-estado");
     let t = "Conectado", k = "ok";
-    if (navigator.onLine === false) { t = "El teléfono no tiene internet"; k = "error"; }
+    if (navigator.onLine === false) { t = "Sin internet"; k = "error"; }
     else if (!cn || !cn.unido) { t = "Conectando…"; k = ""; }
-    else if (!vivo()) { t = pos ? "Se perdió la presentación…" : "Buscando la presentación…"; k = pos ? "error" : ""; }
-    else if (abiertas() > 1) { t = "Hay dos presentaciones abiertas"; k = "error"; }
+    else if (!vivo()) { t = pos ? "Sin señal de la presentación…" : "Buscando la presentación…"; k = pos ? "error" : ""; }
+    else if (abiertas() > 1) { t = "Dos presentaciones abiertas"; k = "error"; }
     e.textContent = t; e.dataset.e = k;
   }
 
@@ -2453,13 +2491,14 @@ body.rm-negro .rm-velo { opacity: 1; }
     if (esperado) pend.push(esperado);
     pintar();
     clearTimeout(tPend);
-    tPend = setTimeout(() => { if (!pend.length) return; pend = []; pintar(); aviso("La presentación no respondió. Toca otra vez."); }, 3500);
+    tPend = setTimeout(() => { if (!pend.length) return; pend = []; pintar(); aviso("La presentación no respondió. Toca otra vez."); cn.despertar(true); }, 3500);
   }
   const sig = () => { const p = actual(); const s = p && predSig(p); if (s) mandar("sig", {}, s); };
   const ant = () => { const p = actual(); const s = p && predAnt(p); if (s) mandar("ant", {}, s === "?" ? null : s); };
   const vistas = new Map(); let avisoDos = 0;
   const abiertas = () => { const ahora = Date.now(); let n = 0; vistas.forEach((t) => { if (ahora - t < 25000) n++; }); return n; };
   function alMensaje(ev, d) {
+    if (ev === "chao") { if (typeof d.id === "string" && vistas.delete(d.id)) pintarEstado(); return; }
     if (ev !== "estado" || !Number.isInteger(d.i)) return;
     if (typeof d.id === "string") vistas.set(d.id, Date.now());
     if (abiertas() > 1 && Date.now() - avisoDos > 30000) { avisoDos = Date.now(); aviso("Hay dos presentaciones abiertas. Cierra una."); }
@@ -2471,6 +2510,7 @@ body.rm-negro .rm-velo { opacity: 1; }
     pend = k >= 0 ? pend.slice(k + 1) : [];
     if (!pend.length) clearTimeout(tPend);
     if (pos[0] || pos[1]) arrancarReloj();
+    else if (reloj.t0 || reloj.pausa != null) { reloj = {}; guardarReloj(); }
     pintar(); pintarEstado();
   }
   const saludar = () => cn && cn.enviar("hola", {});
@@ -2545,6 +2585,15 @@ medirTrazas(document);
 marcarEditables();
 if (!SIN_CAMBIOS) { leerLocal(); aplicarCambios(); }
 if ("serviceWorker" in navigator && location.protocol === "https:" && !PDF && !CONTROL && !Q.has("mini")) addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+/* El computador no apaga la pantalla mientras la presentación está abierta, también durante las preguntas */
+if (!PDF && !CONTROL && !EDITOR && !CONFIG && !VISTA) {
+  let candadoPantalla = null;
+  const mantenerPantalla = async () => { try { if (!candadoPantalla && "wakeLock" in navigator && document.visibilityState === "visible") { candadoPantalla = await navigator.wakeLock.request("screen"); candadoPantalla.addEventListener("release", () => { candadoPantalla = null; }); } } catch (e) {} };
+  mantenerPantalla();
+  document.addEventListener("visibilitychange", mantenerPantalla);
+  addEventListener("keydown", mantenerPantalla, { passive: true });
+  addEventListener("pointerdown", mantenerPantalla, { passive: true });
+}
 
 if (PDF) {
   document.body.classList.add("pdf", "estatico");
@@ -2587,7 +2636,7 @@ if (PDF) {
     addEventListener("touchstart", (e) => { x0 = editando ? null : e.touches[0].clientX; mostrarControles(); }, { passive: true });
     addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) (dx < 0 ? siguiente : anterior)(); x0 = null; });
     addEventListener("mousemove", mostrarControles);
-    document.getElementById("controles").addEventListener("click", (e) => { const b = e.target.closest("button[data-a]"); if (b && !b.disabled) { e.stopPropagation(); accion(b.dataset.a); } });
+    document.getElementById("controles").addEventListener("click", (e) => { const b = e.target.closest("button[data-a]"); if (b && !b.disabled) { e.stopPropagation(); if (e.detail) b.blur(); accion(b.dataset.a); } });
     document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"]')) e.preventDefault(); });
     document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
     conectarControl();
@@ -2677,7 +2726,7 @@ body.editor [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 3px rgba(201,85,1
 
   const cab = document.createElement("header"); cab.id = "ed-cab";
   cab.innerHTML = '<a href="./"><i data-ic="chevron-left"></i>Inicio</a><h1>Editor</h1><p class="ed-dur" id="ed-dur"></p>' +
-    '<span class="estado" id="c-estado" data-e="">Haz clic en un texto para cambiarlo</span>' +
+    '<span class="estado" id="c-estado" data-e=""></span>' +
     '<a href="laminas.html?configuracion"><i data-ic="sliders-horizontal"></i>Configuración</a><button type="button" id="ed-versiones"><i data-ic="history"></i>Versiones</button><a href="laminas.html" target="_blank" rel="noopener"><i data-ic="presentation"></i>Presentar</a>';
   const main = document.createElement("main"); main.id = "ed";
   document.body.prepend(main); document.body.prepend(cab);
@@ -2705,7 +2754,7 @@ body.editor [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 3px rgba(201,85,1
     const ta = lado.querySelector("textarea"); ta.dataset.id = base.id; ta.dataset.paso = k;
     if (!resp) {
       fila.dataset.id = base.id;
-      if (k === 0) lado.querySelector(".ed-tit").insertAdjacentHTML("beforeend", '<label class="interruptor" title="Si la apagas, no sale al avanzar ni en el PDF"><input type="checkbox" role="switch" class="ed-ver" data-id="' + base.id + '"><span>Se muestra</span></label>');
+      if (k === 0) lado.querySelector(".ed-tit").insertAdjacentHTML("beforeend", '<label class="interruptor"><input type="checkbox" role="switch" class="ed-ver" data-id="' + base.id + '"><span>Se muestra</span></label>');
     }
     marco.appendChild(l); fila.append(marco, lado); main.appendChild(fila);
   });
@@ -2809,6 +2858,7 @@ body.config #escenario { display: none; }
 #cf-resumen { margin: 0; color: #6E6964; }
 #cf-resumen b { color: #141312; font-weight: 600; }
 #cf-cab .estado { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: #6E6964; }
+#ed-cab .estado:empty::before, #cf-cab .estado:empty::before, #controles .estado:empty::before { display: none; }
 #cf-cab .estado::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #A39D96; }
 #cf-cab .estado[data-e="ok"]::before { background: #4E9A2E; }
 #cf-cab .estado[data-e="subiendo"]::before { background: #C99A00; }
@@ -2843,8 +2893,7 @@ body.config .lam { position: absolute; left: 0; top: 0; opacity: 1; visibility: 
     '<a href="laminas.html?editor"><i data-ic="pencil-line"></i>Editor</a>' +
     '<a href="laminas.html" target="_blank" rel="noopener"><i data-ic="presentation"></i>Presentar</a>';
   const main = document.createElement("main"); main.id = "cf";
-  main.innerHTML = '<p class="cf-intro">Apaga una lámina para que no salga al avanzar ni en el PDF. Las demás se numeran seguidas. ' +
-    'La lámina apagada sigue en Todas (tecla G) y en la lista del celular, por si la necesitas en las preguntas.</p><div class="cf-grilla" id="cf-grilla"></div>';
+  main.innerHTML = '<div class="cf-grilla" id="cf-grilla"></div>';
   document.body.prepend(main); document.body.prepend(cab);
 
   /* Una tarjeta por lámina, con la lámina completa (su primer estado) en chico. La primera de cada parte la nombra. */
@@ -2907,10 +2956,10 @@ body.config .lam { position: absolute; left: 0; top: 0; opacity: 1; visibility: 
 
 function presentador() {
   document.title = "Presentador · Relevo";
-  document.body.innerHTML = '<div id="pres"><div class="p-actual"><iframe id="f-actual"></iframe></div><div class="p-lado"><div class="p-sig"><p class="p-rot">Siguiente</p><iframe id="f-sig"></iframe></div><div class="p-reloj"><span id="p-tiempo">00:00</span><span id="p-pos"></span><button id="p-cero">Reiniciar</button></div></div><div class="p-notas"><div class="p-fila"><p id="p-cab"></p><span id="p-guardado"></span><button id="p-editar">Editar guion</button></div><div id="p-texto"></div></div></div>';
+  document.body.innerHTML = '<div id="pres"><div class="p-actual"><iframe id="f-actual" tabindex="-1"></iframe></div><div class="p-lado"><div class="p-sig"><p class="p-rot">Siguiente</p><iframe id="f-sig" tabindex="-1"></iframe></div><div class="p-reloj"><span id="p-tiempo">00:00</span><span id="p-pos"></span><button id="p-cero">Reiniciar</button></div></div><div class="p-notas"><div class="p-fila"><p id="p-cab"></p><span id="p-guardado"></span><button id="p-editar">Editar guion</button></div><div id="p-texto"></div></div></div>';
   const st = document.createElement("style");
   st.textContent = 'body{background:#141312;color:#F3EFEA;overflow:auto;font-family:var(--f)} #pres{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto 1fr;gap:18px;padding:18px;height:100vh;box-sizing:border-box}' +
-    '.p-actual iframe,.p-sig iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000;display:block}.p-lado{display:grid;gap:14px;align-content:start}.p-rot{font:600 13px var(--f);color:#A39D96;margin:0 0 6px;text-transform:uppercase;letter-spacing:.06em}' +
+    '.p-actual iframe,.p-sig iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000;display:block;pointer-events:none}.p-lado{display:grid;gap:14px;align-content:start}.p-rot{font:600 13px var(--f);color:#A39D96;margin:0 0 6px;text-transform:uppercase;letter-spacing:.06em}' +
     '.p-reloj{display:flex;align-items:center;gap:18px;font:600 46px var(--f);font-variant-numeric:tabular-nums}.p-reloj #p-pos{font:500 18px var(--f);color:#A39D96}.p-reloj button{margin-left:auto;font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:8px 14px;cursor:pointer}' +
     '.p-notas{grid-column:1/-1;overflow:auto;background:#1E1C1A;border-radius:12px;padding:22px 28px}#p-cab{margin:0 0 10px;font:600 14px var(--f);color:#A39D96;text-transform:uppercase;letter-spacing:.06em}#p-texto{font:400 27px/1.5 var(--f);max-width:1100px}#p-texto mark{background:none;color:#FFD54A;font-weight:600}' +
     '.alerta #p-tiempo{color:#F6A3CB}' +
@@ -2952,13 +3001,21 @@ function presentador() {
   caja.addEventListener("blur", () => { if (notaActual) caja.textContent = notaDe(ids[pos.i], pos.paso).texto; });
   addEventListener("pagehide", subirAlSalir);
   sincronizar(true);
-  addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos") { pos = { i: m.i, paso: m.paso }; if (t0 === null && (pos.i > 0 || pos.paso > 0)) t0 = Date.now(); pintar(); } });
-  if (principal) principal.postMessage({ tipo: "pide" }, "*");
+  addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos") { if (m.i === pos.i && m.paso === pos.paso) return; pos = { i: m.i, paso: m.paso }; if (pos.i === 0 && pos.paso === 0) t0 = null; else if (t0 === null) t0 = Date.now(); pintar(); } });
+  const pedir = () => { try { if (principal && !principal.closed) principal.postMessage({ tipo: "pide" }, "*"); } catch (x) {} };
+  pedir(); setInterval(pedir, 2000);
   const [n, p] = desdeHash(); pos = { i: n, paso: p }; pintar();
   addEventListener("keydown", (e) => {
     if (escribiendo(e.target)) { if (e.key === "Escape") e.target.blur(); return; }
     if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); principal && principal.postMessage({ tipo: "sig" }, "*"); }
     else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); principal && principal.postMessage({ tipo: "ant" }, "*"); }
+    else if (e.metaKey || e.ctrlKey || e.altKey) return;
+    else if (e.key === "b" || e.key === "B" || e.key === ".") principal && principal.postMessage({ tipo: "negro" }, "*");
+    else if (e.key === "r" || e.key === "R") principal && principal.postMessage({ tipo: "respaldo" }, "*");
+    else if (e.key === "Escape") principal && principal.postMessage({ tipo: "volver" }, "*");
+    else if (e.key === "Home") principal && principal.postMessage({ tipo: "inicio" }, "*");
+    else if (e.key === "End") principal && principal.postMessage({ tipo: "fin" }, "*");
+    else if (e.key === "F5") e.preventDefault();
   });
   document.getElementById("p-cero").onclick = () => { t0 = Date.now(); };
   setInterval(() => {

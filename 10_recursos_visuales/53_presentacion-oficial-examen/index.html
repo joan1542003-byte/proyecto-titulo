@@ -39,7 +39,7 @@
 html { background: var(--papel); }
 body { margin: 0; min-height: 100vh; min-height: 100dvh; font-family: var(--f); color: var(--tinta); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
 
-/* El mismo fondo de la portada: cuatro manchas de color que respiran despacio */
+/* El mismo fondo de la portada: cuatro manchas de color, quietas */
 .aura { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
 .aura::before { content: ""; position: absolute; inset: -6%;
   background:
@@ -47,8 +47,7 @@ body { margin: 0; min-height: 100vh; min-height: 100dvh; font-family: var(--f); 
     radial-gradient(40% 55% at 88% 14%, rgba(157,214,244,.52), rgba(157,214,244,0) 72%),
     radial-gradient(46% 58% at 86% 88%, rgba(197,178,246,.42), rgba(197,178,246,0) 72%),
     radial-gradient(40% 52% at 16% 90%, rgba(246,163,203,.42), rgba(246,163,203,0) 72%);
-  animation: respira 28s var(--suave) infinite alternate; will-change: transform; }
-@keyframes respira { 0% { transform: scale(1); } 50% { transform: scale(1.05) translate(-1.2%, .8%); } 100% { transform: scale(1.02) translate(1%, -1%); } }
+  transform: scale(1.02); }
 
 main { position: relative; z-index: 1; width: min(980px, 100% - 48px); margin: 0 auto; min-height: 100vh; min-height: 100dvh;
   display: flex; flex-direction: column; justify-content: center; padding: 64px 0 40px; }
@@ -59,7 +58,7 @@ header { margin-bottom: 44px; }
 
 .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .tarjeta.ancha { grid-column: 1 / -1; }
-.tarjeta { position: relative; display: grid; grid-template-columns: 56px 1fr 20px; gap: 18px; align-items: start;
+.tarjeta { position: relative; display: grid; grid-template-columns: 56px 1fr 20px; gap: 18px; align-items: center;
   padding: 26px 24px 26px 26px; border-radius: 28px; background: linear-gradient(180deg, #FFFFFF 0%, #FCFAF8 100%); box-shadow: var(--sombra);
   color: inherit; text-decoration: none; outline: none;
   transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out); }
@@ -78,6 +77,7 @@ header { margin-bottom: 44px; }
 .tarjeta:active { transform: scale(0.98); transition-duration: 120ms; }
 
 /* Estado en vivo, dentro de la tarjeta del control */
+.vivo:empty { display: none; }
 .vivo { display: inline-flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 15px !important; line-height: 1.3 !important; color: var(--gris) !important; }
 .vivo::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gris2); flex: none; transition: background-color 300ms ease; }
 .vivo[data-e="abierta"] { color: var(--tinta) !important; }
@@ -91,8 +91,6 @@ footer a svg { width: 17px; height: 17px; flex: none; }
 @media (hover: hover) { footer a:hover { color: var(--tinta); } }
 
 /* Entrada: una sola vez, al abrir el inicio */
-.entra { opacity: 0; transform: translateY(10px); animation: entra 480ms var(--ease-out) forwards; animation-delay: calc(40ms + var(--i, 0) * 50ms); }
-@keyframes entra { to { opacity: 1; transform: none; } }
 
 @media (max-width: 720px) {
   main { width: calc(100% - 32px); justify-content: flex-start; padding: calc(36px + env(safe-area-inset-top)) 0 calc(28px + env(safe-area-inset-bottom)); }
@@ -109,7 +107,6 @@ footer a svg { width: 17px; height: 17px; flex: none; }
   footer { margin-top: 28px; font-size: 15px; gap: 10px 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .aura::before, .entra { animation: none; opacity: 1; transform: none; }
   .tarjeta, .flecha { transition: none; }
 }
 </style>
@@ -117,44 +114,44 @@ footer a svg { width: 17px; height: 17px; flex: none; }
 <body>
 <div class="aura" aria-hidden="true"></div>
 <main>
-  <header class="entra" style="--i:0">
+  <header>
     <img class="logo" src="imagenes/relevo-logo-horizontal.svg" alt="Relevo">
-    <p class="sub">Examen de título · diciembre de 2026<br><b>En el computador, la presentación. En el celular, el control.</b></p>
+    <p class="sub">Examen de título · diciembre de 2026</p>
   </header>
 
   <nav class="tarjetas" aria-label="Entradas">
-    <a class="tarjeta entra" style="--i:1" href="laminas.html">
+    <a class="tarjeta" href="laminas.html">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span>
-      <span class="txt"><b>Presentación</b><span>Las 29 láminas y el respaldo para las preguntas. Con P se abre la vista con el guion.</span></span>
+      <span class="txt"><b>Presentación</b></span>
       <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
     </a>
-    <a class="tarjeta control entra" style="--i:2" href="laminas.html?control">
+    <a class="tarjeta control" href="laminas.html?control">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></span>
-      <span class="txt"><b>Control</b><span>Para el celular. Avanza las láminas y muestra el guion y el tiempo.</span><span class="vivo" id="vivo" aria-live="polite">Buscando la presentación</span></span>
+      <span class="txt"><b>Control</b><span class="vivo" id="vivo" aria-live="polite"></span></span>
       <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
     </a>
-    <a class="tarjeta entra" style="--i:3" href="laminas.html?editor">
+    <a class="tarjeta" href="laminas.html?editor">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg></span>
-      <span class="txt"><b>Editor</b><span>Cada lámina con su guion. Lo que cambies queda guardado en la nube.</span></span>
+      <span class="txt"><b>Editor</b></span>
       <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
     </a>
-    <a class="tarjeta entra" style="--i:4" href="video.html">
+    <a class="tarjeta" href="video.html">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span>
-      <span class="txt"><b>Video en loop</b><span>Las visuales del proyecto, a pantalla completa y sin fin.</span></span>
+      <span class="txt"><b>Video</b></span>
       <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
     </a>
-    <a class="tarjeta ancha entra" style="--i:5" href="laminas.html?configuracion">
+    <a class="tarjeta ancha" href="laminas.html?configuracion">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg></span>
-      <span class="txt"><b>Configuración</b><span>Elige qué láminas se muestran. Las que apagues no salen al avanzar ni en el PDF.</span></span>
+      <span class="txt"><b>Configuración</b></span>
       <span class="flecha" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
     </a>
   </nav>
 
-  <footer class="entra" style="--i:6">
-    <a href="presentacion-relevo-examen.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>PDF de la presentación</a>
-    <a href="respaldo-para-preguntas.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>PDF del respaldo</a>
-    <a href="laminas.html?original"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Láminas sin cambios</a>
-    <a href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Repaso Relevo</a>
+  <footer>
+    <a href="presentacion-relevo-examen.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>PDF</a>
+    <a href="respaldo-para-preguntas.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Respaldo en PDF</a>
+    <a href="laminas.html?original"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>Original</a>
+    <a href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Repaso</a>
   </footer>
 </main>
 
@@ -165,49 +162,61 @@ const SERVIDOR = { url: "https://vogqmiuhlgcajhhzvrws.supabase.co", publica: "sb
 const TOPIC = "realtime:relevo-presentacion-control";
 const vivo = document.getElementById("vivo");
 const vistas = new Map();
-let ws = null, ref = 0, unido = false, latido = null, espera = 800, tReabrir = null, desde = 0;
+let ws = null, ref = 0, unido = false, latido = null, espera = 800, tReabrir = null, desde = 0, ultimoMsj = 0, tUnir = null;
 
 function pintar() {
   const ahora = Date.now();
   for (const [id, v] of vistas) if (ahora - v.t > 22000) vistas.delete(id);
   const abiertas = [...vistas.values()];
-  let e = "nada", texto = "Buscando la presentación";
+  let e = "nada", texto = "";
   if (navigator.onLine === false) texto = "Sin internet";
-  else if (abiertas.length > 1) { e = "dos"; texto = "Hay dos presentaciones abiertas. Cierra una."; }
+  else if (abiertas.length > 1) { e = "dos"; texto = "Dos presentaciones abiertas"; }
   else if (abiertas.length === 1) {
     const v = abiertas[0]; e = "abierta";
-    texto = v.i >= v.prin ? "Presentación abierta, en el respaldo" : v.num === 0 ? "Presentación abierta, en una lámina oculta" : "Presentación abierta en la lámina " + (v.num || v.i + 1) + " de " + (v.vis || v.prin);
-    if (v.negro) texto += " · pantalla en negro";
-  } else if (unido && ahora - desde > 2500) texto = "La presentación aún no está abierta";
+    texto = v.i >= v.prin ? "En el respaldo" : v.num === 0 ? "En una lámina oculta" : "Lámina " + (v.num || v.i + 1) + " de " + (v.vis || v.prin);
+    if (v.negro) texto += " · negro";
+  } else if (unido && ahora - desde > 2500) texto = "Sin presentación abierta";
   if (vivo.dataset.e !== e) vivo.dataset.e = e;
   if (vivo.textContent !== texto) vivo.textContent = texto;
 }
 const enviar = (o) => { if (ws && ws.readyState === 1) try { ws.send(JSON.stringify(o)); } catch (x) {} };
 const preguntar = () => unido && enviar({ topic: TOPIC, event: "broadcast", payload: { type: "broadcast", event: "pregunta", payload: {} }, ref: String(++ref), join_ref: "1" });
-function soltar() { clearInterval(latido); if (ws) { ws.onopen = ws.onmessage = ws.onclose = ws.onerror = null; try { ws.close(); } catch (x) {} } ws = null; unido = false; }
+function soltar() { clearInterval(latido); clearTimeout(tUnir); if (ws) { ws.onopen = ws.onmessage = ws.onclose = ws.onerror = null; try { ws.close(); } catch (x) {} } ws = null; unido = false; }
 function reintentar() { soltar(); clearTimeout(tReabrir); tReabrir = setTimeout(abrir, espera); espera = Math.min(espera * 2, 8000); pintar(); }
 function abrir() {
   soltar(); ref = 0;
   try { ws = new WebSocket(SERVIDOR.url.replace(/^http/, "ws") + "/realtime/v1/websocket?apikey=" + encodeURIComponent(SERVIDOR.publica) + "&vsn=1.0.0"); } catch (x) { return reintentar(); }
   ws.onopen = () => {
+    ultimoMsj = Date.now();
     enviar({ topic: TOPIC, event: "phx_join", payload: { config: { broadcast: { self: false, ack: false }, presence: { key: "" }, postgres_changes: [], private: false } }, ref: String(++ref), join_ref: "1" });
-    latido = setInterval(() => enviar({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) }), 15000);
+    tUnir = setTimeout(() => { if (!unido) reintentar(); }, 6000);
+    /* Si el servidor deja de contestar (socket muerto sin cerrarse), se abre de nuevo */
+    latido = setInterval(() => { if (Date.now() - ultimoMsj > 32000) return reintentar(); enviar({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) }); }, 15000);
   };
   ws.onmessage = (ev) => {
     let m; try { m = JSON.parse(ev.data); } catch (x) { return; }
+    ultimoMsj = Date.now();
     if (m.topic !== TOPIC) return;
     if (m.event === "phx_reply" && m.ref === "1") {
       if (m.payload && m.payload.status === "ok") { unido = true; espera = 800; desde = Date.now(); preguntar(); pintar(); } else reintentar();
     } else if (m.event === "broadcast" && m.payload && m.payload.event === "estado") {
       const d = m.payload.payload || {};
       if (typeof d.id === "string" && Number.isInteger(d.i)) { vistas.set(d.id, { i: d.i, prin: Number.isInteger(d.prin) ? d.prin : 29, num: Number.isInteger(d.num) ? d.num : null, vis: Number.isInteger(d.vis) ? d.vis : null, negro: !!d.negro, t: Date.now() }); pintar(); }
+    } else if (m.event === "broadcast" && m.payload && m.payload.event === "chao") {
+      const d = m.payload.payload || {}; if (typeof d.id === "string" && vistas.delete(d.id)) pintar();
     } else if (m.event === "phx_error" || m.event === "phx_close") reintentar();
   };
   ws.onclose = reintentar;
 }
 abrir();
 setInterval(() => { if (document.visibilityState === "visible") { preguntar(); pintar(); } }, 8000);
-document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") return; if (!unido) { espera = 800; abrir(); } else preguntar(); });
+/* Al volver a la pestaña: si el canal parece abierto, se prueba con un latido; si no contesta en 2,5 s, se abre de nuevo */
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible") return;
+  if (!unido) { espera = 800; abrir(); return; }
+  const t = Date.now(); preguntar(); enviar({ topic: "phoenix", event: "heartbeat", payload: {}, ref: String(++ref) });
+  setTimeout(() => { if (ultimoMsj < t) { espera = 800; abrir(); } }, 2500);
+});
 addEventListener("online", () => { espera = 800; abrir(); });
 addEventListener("offline", pintar);
 

@@ -18,21 +18,21 @@ La estructura, el guion completo y la coreografía de cada lámina están en el 
 | Presentación | `laminas.html` | Proyectar las láminas desde el computador |
 | Control | `laminas.html?control` | Avanzar desde el celular, con el guion y el cronómetro |
 | Editor | `laminas.html?editor` | Ver todas las láminas con su guion y cambiar textos |
-| Video en loop | `video.html` | Las visuales del proyecto a pantalla completa, sin fin |
+| Video | `video.html` | Las visuales del proyecto a pantalla completa, sin fin |
 | Configuración | `laminas.html?configuracion` | Elegir qué láminas se muestran |
 
-En el celular, Control aparece primero. La tarjeta del control dice en vivo si hay una presentación abierta y en qué lámina va, o si hay dos abiertas. Abajo están los dos PDF, las láminas sin cambios (`laminas.html?original`) y Repaso Relevo.
+Las tarjetas llevan solo su nombre. En el celular, Control aparece primero, y bajo su nombre se ve en vivo en qué lámina va la presentación, o si hay dos abiertas. Abajo: PDF, Respaldo en PDF, Original (`laminas.html?original`, sin los textos cambiados) y Repaso.
 
 Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones de entonces siguen sirviendo: `index.html#5`, `?pdf` o `?control=…` pasan solas a `laminas.html`.
 
 ## Cómo presentar
 
 1. En el computador, abrir la dirección de internet en Chrome y tocar **Presentación**. También sirve abrir `laminas.html` con doble clic desde el disco: las letras, las imágenes y las grabaciones están en esta carpeta.
-2. Pulsar **F** para la pantalla completa.
-3. Pulsar **P** para abrir la vista del presentador en otra ventana. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance. A los 14 minutos el cronómetro se pone rosado.
+2. Pulsar **P** para abrir la vista del presentador en otra ventana y llevarla a la pantalla del computador. Muestra la lámina actual, la siguiente, el guion de cada lámina y un cronómetro que parte al primer avance y vuelve a cero en la portada. A los 14 minutos el cronómetro se pone rosado.
+3. Llevar la presentación al proyector y pulsar **F** para la pantalla completa.
 4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas o desde el celular.
 
-**Lo que se lee llega con la lámina.** Las figuras se mueven solas, una tras otra, y en menos de cuatro segundos la lámina está completa. La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: las tres palabras (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 15). Ahí cada pulsación pasa a la palabra o al momento siguiente.
+**Cada lámina llega completa y quieta.** La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: las tres palabras (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 15). Ahí cada pulsación pasa a la palabra o al momento siguiente.
 
 **Al volver con ←**, la lámina anterior aparece completa y quieta, como quedó.
 
@@ -45,13 +45,16 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 | F | Pantalla completa |
 | P | Vista del presentador |
 | R | Abre el respaldo; otra vez R, o Esc, vuelve |
-| G | Todas las láminas en una grilla; un clic abre una |
-| B | Pantalla negra; se vuelve con B |
+| G | Todas las láminas en una grilla; un clic abre una, y una flecha o Esc la cierra sin cambiar de lámina |
+| B o punto | Pantalla negra; B, o cualquier flecha, la devuelve sin avanzar |
+| F5 | Pantalla completa (es lo que manda el botón de inicio de un control de diapositivas); no recarga |
 | E | Cambiar los textos; otra vez E, o Esc, termina |
 | H | Muestra la ayuda de teclas |
 | Inicio y Fin | Primera y última lámina a la vista (“Gracias”, si no está oculta) |
 
-Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, así que no se ve mientras se presenta con el teclado o un control remoto.
+En la ventana del presentador funcionan las flechas, B, R, Esc, Inicio y Fin, y mueven la presentación, aunque se haya hecho clic en sus vistas. Mientras la presentación está abierta, la pantalla del computador no se apaga, tampoco durante las preguntas.
+
+Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, también después de un clic en sus botones, así que no se ve mientras se presenta con el teclado o un control remoto.
 
 Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#15` o `laminas.html#15.2` para el segundo momento de la lámina 15. Ese número es su lugar en el archivo: no cambia al ocultar otras láminas.
 
@@ -62,16 +65,16 @@ El celular sirve de control remoto, por internet. No hace falta que esté en la 
 1. En el computador, abrir la presentación.
 2. En el celular, abrir la misma dirección de internet y tocar **Control**. En el computador aparece “Celular conectado” y el punto de la barra se pone verde.
 3. En el celular se ve la lámina que está en pantalla, el número de lámina, cuál sigue, el guion y un cronómetro. **Siguiente** avanza y la flecha vuelve. También se puede deslizar el dedo sobre la lámina.
-4. **Láminas** abre la lista para saltar a cualquiera, también a las del respaldo. **Negro** deja la pantalla en negro. **Respaldo** abre el respaldo y, adentro, **Volver** regresa a donde se estaba.
+4. **Láminas** abre la lista para saltar a cualquiera, también a las del respaldo. **Negro** deja la pantalla en negro; con la pantalla en negro, Siguiente o la flecha solo la devuelven, sin avanzar. **Respaldo** abre el respaldo y, adentro, **Volver** regresa a donde se estaba.
 
-El cronómetro parte con el primer avance y se pone rosado a los 14 minutos. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del celular no se apaga.
+El cronómetro parte con el primer avance, se pone rosado a los 14 minutos y vuelve a cero cuando la presentación está en la portada, así no arrastra el tiempo de un ensayo. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del celular no se apaga.
 
 Cómo funciona:
 
 - El computador y el celular se hablan por Realtime de Supabase, en el mismo proyecto de los cambios de texto (`repaso-relevo`), siempre en el mismo canal (`relevo-presentacion-control`). No se guarda nada en el servidor.
 - Cada orden del celular dice desde qué lámina se mandó. Si la presentación ya estaba en otra, no se mueve. Así, un toque atrasado no salta dos láminas.
-- Si hay dos presentaciones abiertas, el celular y el inicio lo avisan, para cerrar una.
-- Si la presentación no responde en tres segundos y medio, el celular lo avisa. Si se corta internet, los dos se reconectan solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
+- Si hay dos presentaciones abiertas, el celular y el inicio lo avisan, para cerrar una. Recargar la página no cuenta como otra.
+- Si la presentación no responde en tres segundos y medio, el celular lo avisa y abre una conexión nueva, así el toque siguiente llega. Si se corta internet, los dos se reconectan solos, y al volver de bloqueados o dormidos abren una conexión nueva. Si la presentación se recarga, vuelve a la misma lámina y el celular y la ventana del presentador la encuentran solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
 - En el celular la lámina se ve sin las grabaciones, para no gastar datos.
 
 ## Cambiar textos
@@ -123,7 +126,7 @@ El video pesa 46 MB y va solo en el sitio publicado, no en la rama de trabajo. `
 
 ## Sin internet
 
-[`sw.js`](sw.js) guarda en el navegador el inicio, las láminas, la página del video, las letras, las imágenes y las grabaciones de la app la primera vez que se abre la dirección de internet en un computador. Si después falla la conexión, todo se abre igual en ese navegador. El video en loop se guarda solo con su botón, porque pesa más. Conviene abrir la dirección una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `laminas.html` desde el disco y el PDF.
+[`sw.js`](sw.js) guarda en el navegador el inicio, las láminas, la página del video, las letras, las imágenes y las grabaciones de la app la primera vez que se abre la dirección de internet en un computador. Si después falla la conexión, todo se abre igual en ese navegador. Si la red no contesta en 4 segundos, como pasa con un wifi conectado que no anda, o si el servidor responde con un error, se abre la copia guardada. El video en loop se guarda solo con su botón, porque pesa más. Conviene abrir la dirección una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `laminas.html` desde el disco y el PDF.
 
 ## Las grabaciones de la app
 
@@ -151,8 +154,7 @@ Los colores significan lo mismo en toda la presentación, como en el logo: amari
 ## Movimiento
 
 - La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro.
-- Lo que se lee (títulos, textos, cifras, tarjetas, fotos y tablas) llega con la lámina y no se anima.
-- Solo se mueven las figuras que explican algo: las líneas se dibujan, las barras crecen, los puntos se llenan, un punto recorre el camino de una intención y un anillo late sobre lo importante. La primera parte a los 0,35 segundos y las demás siguen cada 0,65, en el orden de lectura. Cada una dura cerca de un segundo y en menos de cuatro segundos la lámina está completa. Una lámina usa otro ritmo con `data-ritmo` (en milisegundos), y `data-figuras` suma pasos que se mueven solo con CSS.
+- Cada lámina llega completa y quieta, como en el PDF. Solo se mueven las tres palabras (lámina 2) y los cuatro momentos de la lámina 15, con la tecla; en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra. Las demás láminas llevan la clase `fija` (todas menos las de `MUEVE`, en `laminas.html`): sus `data-p`, `data-e`, `data-ritmo` y `data-figuras` ya no mueven nada.
 - Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
 - Nada se atenúa: todo queda a la vista. En la lámina 15, el momento actual lleva un anillo y su nombre en negrita. No hay subrayados ni desenfoques: lo importante va en negrita.
 - En el PDF y en el editor todo se ve completo y sin movimiento.
@@ -186,6 +188,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Menos movimiento, textos directos y controles a prueba
+
+- **Qué cambió:** “Movimiento” dice que solo se mueven las láminas 2 y 15. El inicio lleva solo los nombres. Para presentar, primero se abre el presentador (P) y después la pantalla completa (F). La tabla de teclas suma el punto, F5, la grilla y lo que funciona en la ventana del presentador. “Controlar desde el celular” dice qué pasa con la pantalla en negro, que el cronómetro vuelve a cero en la portada y cómo se recupera la conexión. “Sin internet” dice qué pasa si la red no contesta.
+- **Cómo estaba antes:** las figuras de casi todas las láminas se movían al llegar, cada tarjeta del inicio tenía una frase y B solo se apagaba con B. El cronómetro del celular podía arrastrar el tiempo de un ensayo, y al recargar la presentación el celular avisaba por 25 segundos que había dos abiertas.
+- **Por qué:** el autor pidió que no todo tuviera animación ni fuera tan descriptivo, y que todo, también los controles, funcionara sin errores el día del examen.
 
 ### 2026-12-09 — Se entiende con solo verla y leerla
 
