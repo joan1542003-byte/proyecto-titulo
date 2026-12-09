@@ -14,7 +14,7 @@ Esta carpeta publica [Repaso Relevo](../52_repaso-relevo.html), la herramienta d
 | `icono-180.png`, `icono-192.png`, `icono-512.png`, `icono-maskable-512.png` | El ícono de la app, hecho con el ícono oficial de Relevo ([`relevo-icono-app.svg`](../logo-relevo-2026-10-11/relevo-icono-app.svg)). |
 | `publicar.sh` | Sube la página y estos archivos a la rama `gh-pages`, que es la que muestra GitHub Pages. Desde el 8 de diciembre sube también la [presentación del examen](../53_presentacion-oficial-examen/README.md) a `presentacion/`. |
 | `servidor-supabase.sql` | Las tablas y funciones del servidor que guarda el avance. No se publica en el sitio. |
-| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 24 referencias en APA 7. No se publica en el sitio. |
+| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 63 referencias en APA 7. Desde el 9 de diciembre suma una sección para estudiar en tres días. No se publica en el sitio. |
 
 ## Cómo se publica un cambio
 
@@ -43,6 +43,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — La comisión nueva y el método de tres días
+
+- **Qué cambió:** las preguntas se filtran por integrante de la comisión nueva (Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco), y se suman 18 preguntas, la lección 16 sobre la comisión y tarjetas de cada integrante. Del 10 al 13 de diciembre, Hoy y El plan muestran el horario de cada día. En El plan, el horario ocupa el ancho de la fila y la columna de la hora se ajusta a su texto. Lo que vuelve después de mañana vuelve mañana, y todo vuelve antes del 13. Se suman seis ideas de la investigación y 14 referencias. La base de investigación pasa de 24 a 63 referencias.
+- **Cómo estaba antes:** las preguntas se filtraban por Aarón Montoya-Moraga y Sofía Suazo. El plan de los últimos días era de simulacros sueltos, sin horario, y los repasos volvían a los 1, 2, 4, 7 o 12 días, con todo de vuelta antes del 12.
+- **Por qué:** la comisión cambió el 9 de diciembre y el autor pidió un método para aprender todo lo necesario en tres días y un plan de estudio.
 
 ### 2026-12-08 — La presentación en el mismo sitio
 
