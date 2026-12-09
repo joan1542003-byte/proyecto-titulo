@@ -3,7 +3,7 @@
    más nueva de cada página. Los cambios de texto no pasan por aquí: viven en el navegador (localStorage) y en el
    servidor. El video en loop (46 MB) se guarda aparte y solo si se pide, con el botón de video.html; ese guardado no se
    borra al actualizar. */
-const CACHE = "relevo-presentacion-2026-12-09-claridad2";
+const CACHE = "relevo-presentacion-2026-12-09-directo";
 const ARCHIVOS = [
   "./", "./index.html", "./laminas.html", "./video.html",
   "./fuentes/InstrumentSans-Regular.ttf", "./fuentes/InstrumentSans-Medium.ttf", "./fuentes/InstrumentSans-SemiBold.ttf", "./fuentes/InstrumentSans-Italic.ttf", "./fuentes/InstrumentSans-SemiBoldItalic.ttf",
@@ -50,10 +50,23 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET" || url.origin !== location.origin) return;
   if (req.cache === "no-store") return; // "Guardar sin internet" del video: va directo a internet
   if (req.mode === "navigate") {
+    /* Con internet, la versión más nueva. Si la red no contesta en 4 segundos (un wifi conectado que no anda), falla o
+       el servidor responde con error, la copia guardada. Lo que llegue tarde de la red igual se guarda. */
     const clave = clavePagina(url);
-    e.respondWith(fetch(req)
-      .then((r) => { if (r.ok) { const copia = r.clone(); caches.open(CACHE).then((c) => c.put(clave, copia)); } return r; })
-      .catch(() => caches.match(clave).then((r) => r || caches.match("./"))));
+    const red = fetch(req).then((r) => {
+      if (!r.ok) return r;
+      const copia = r.clone();
+      return caches.open(CACHE).then((c) => c.put(clave, copia)).catch(() => {}).then(() => r);
+    });
+    e.waitUntil(red.catch(() => {}));
+    e.respondWith((async () => {
+      let r = null;
+      try { r = await Promise.race([red, new Promise((listo) => setTimeout(() => listo(null), 4000))]); } catch (x) { r = null; }
+      if (r && r.ok) return r;
+      const guardada = (await caches.match(clave)) || (await caches.match("./"));
+      if (guardada) return guardada;
+      return r || red;
+    })());
     return;
   }
   if (req.headers.get("range")) { e.respondWith(parte(req)); return; }
