@@ -3,7 +3,7 @@
    más nueva de cada página. Los cambios de texto no pasan por aquí: viven en el navegador (localStorage) y en el
    servidor. El video en loop (46 MB) se guarda aparte y solo si se pide, con el botón de video.html; ese guardado no se
    borra al actualizar. */
-const CACHE = "relevo-presentacion-2026-12-09-directo";
+const CACHE = "relevo-presentacion-2026-12-09-directo2";
 const ARCHIVOS = [
   "./", "./index.html", "./laminas.html", "./video.html",
   "./fuentes/InstrumentSans-Regular.ttf", "./fuentes/InstrumentSans-Medium.ttf", "./fuentes/InstrumentSans-SemiBold.ttf", "./fuentes/InstrumentSans-Italic.ttf", "./fuentes/InstrumentSans-SemiBoldItalic.ttf",
@@ -15,7 +15,8 @@ const ARCHIVOS = [
   "./videos/app-primera-vez.mp4", "./videos/app-actividades.mp4", "./videos/app-ayuda.mp4", "./videos/app-ajustes.mp4"
 ];
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
+  /* cache: "reload" va al servidor y no a la caché del navegador, que podría tener un archivo de hace minutos */
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS.map((u) => new Request(new URL(u, self.location.href).href, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys()
