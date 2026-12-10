@@ -2,52 +2,79 @@
 
 **Qué es:** un plan diario para aprender todo Relevo y responder a la comisión del examen, pensado para estudiar un poco cada día sin agobio.
 **Examen:** lunes 14 o martes 15 de diciembre de 2026. El día de esta presentación no está confirmado.
-**Fecha:** 26 de noviembre de 2026. El 9 de diciembre los últimos días pasaron al método de tres días.
+**Fecha:** 26 de noviembre de 2026. El 9 de diciembre los últimos días pasaron a un plan corto, solo con lo central.
 **Herramienta:** [Repaso Relevo](52_repaso-relevo.html), una página para usar cada día. Está publicada en https://joan1542003-byte.github.io/proyecto-titulo/ para abrirla en el teléfono, instalarla como app y usarla sin internet. En el computador también se abre con doble clic (hay una copia en Documentos, “Repaso Relevo.html”). El avance se guarda en un servidor propio de Supabase, que solo acepta la clave del autor, y también en el navegador de cada dispositivo. No hay cuentas ni contraseñas, y nada pasa por la nube de Claude.
 
 Todo el contenido sale de la [memoria v8](../08_memoria/borrador-memoria-v8-2026-11-21.md), el [guion](49_guion-presentacion-examen-2026-12.md), la [ficha de estudio](50_ficha-de-estudio-examen-2026-12.md), el [documento de la comisión](51_comision-del-examen-2026-12.md) y el [Anexo H](../08_memoria/anexos/anexo-h-identidad.md) (H.8, el objeto), al 26 de noviembre de 2026.
 
-## Plan vigente: tres días, del 10 al 13 de diciembre
+## Plan vigente: lo central, con calma (10 al 13 de diciembre)
 
-El 9 de diciembre cambió la comisión: Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco ([documento 51](51_comision-del-examen-2026-12.md)). Quedan tres días de estudio y uno de ensayo. Con tan poco plazo, repasar cada 2 a 12 días ya no sirve. El plan usa lo que la investigación muestra para plazos cortos. Las referencias están en la [base de investigación](52_repaso-relevo-sitio/como-estudiar-investigacion.md), sección “Tres días”.
+El 9 de diciembre cambió la comisión: Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco ([documento 51](51_comision-del-examen-2026-12.md)). Ese mismo día el autor pidió un plan más liviano. El anterior pedía unas seis horas al día. Este pide unas cinco horas en cuatro días, en sesiones cortas. Y trae solo lo central: el problema, el desafío, la pregunta de investigación, la hipótesis, el marco teórico y las preguntas más probables. Lo demás ya se estudió desde el 26 de noviembre y vuelve al ensayar la presentación.
 
-**El método en doce reglas**
+Las horas son un criterio práctico. La investigación no fija cuántas horas estudiar, pero sí muestra que rinde más volver a lo mismo en días distintos que sumar horas el mismo día (Rawson y Dunlosky, 2011; Kornell, 2009; Latimier et al., 2021). Las referencias están en la [base de investigación](52_repaso-relevo-sitio/como-estudiar-investigacion.md), secciones 4, 21 y 22.
 
-1. **Responder sin mirar, en voz alta y completo,** y después comprobar (Roediger y Karpicke, 2006; Yang et al., 2021).
-2. **Rondas cada 12 a 24 horas.** Cada tema se aprende hasta acertarlo tres veces. Después vuelve tres o cuatro veces, con un acierto por vuelta (Rawson y Dunlosky, 2011; Latimier et al., 2021).
-3. **Dormir entre rondas.** La última ronda del día termina 30 a 60 minutos antes de acostarse y la primera de la mañana repasa la de la noche (Mazza et al., 2016).
-4. **Mezclar solo al final.** Cada parte se aprende por separado. Desde el sábado, las preguntas van al azar, como las hará la comisión (Brunmair y Richter, 2019).
-5. **Decir por qué.** Después de cada idea, por qué es así y qué dato la sostiene (Bisra et al., 2018).
-6. **Enseñarlo sin apuntes** a alguien que no conoce el proyecto y que interrumpe con preguntas (Kobayashi, 2019; Koh et al., 2018).
-7. **Preguntar antes de estudiar.** El jueves parte con un diagnóstico, y el sábado se practican preguntas nuevas (Richland et al., 2009).
-8. **La presión, al final.** El jueves y el viernes se aprende sin presión. El sábado y el domingo vienen los simulacros con personas, grabados (Hinze y Rapp, 2014; Low et al., 2021).
-9. **Los nervios a favor.** Escribir lo que preocupa, respirar lento y decirse “estoy entusiasmado”. El efecto es pequeño, pero no cuesta nada (Brooks, 2014; Fincham et al., 2023; Bosshard y Gomez, 2024).
-10. **Bloques de 25 minutos** con 5 de pausa y el teléfono en otra pieza (Biwer et al., 2023).
-11. **No releer, no subrayar, no trasnochar** y no memorizar palabra por palabra. Solo la pregunta, la hipótesis, la primera frase y las cifras salen exactas (Callender y McDaniel, 2009; Yoo et al., 2007; Noice y Noice, 2006).
-12. **Responder con calma.** Una pausa de dos o tres segundos, después respuesta, dato y límite. Si no se sabe: “Eso no lo medí. Lo que sí vi fue… Para saberlo, haría…” (Tenney et al., 2007; Tobin, 1987).
+**Lo que hay que saber**
 
-**El horario.** Dormir de 23:00 a 07:30, siempre a la misma hora. Unas 6 horas de trabajo al día; es un criterio práctico, sin evidencia directa.
+| Qué | Dónde | Cómo debe salir |
+| --- | --- | --- |
+| El problema | Capítulo 5 | Exacto: “durante algunas sesiones de ocio digital, una actividad que la persona también quería realizar deja de estar presente y vuelve cuando la oportunidad ya pasó”. |
+| El desafío de diseño | Capítulo 5 | Exacto: “ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido”. En la presentación se puede decir más simple, porque la lámina lo muestra tal cual. |
+| La pregunta de investigación | Capítulo 10 | Exacta: “¿Cuál es el efecto de un sistema *phygital* que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?” |
+| La hipótesis | Capítulo 10 | Exacta: “Si se diseña un sistema *phygital* que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella”. Sus tres supuestos, con tus palabras: asociación, decisión y soporte. |
+| El recuerdo oportuno | Capítulo 10 | Con tus palabras: al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla. |
+| El marco teórico | Capítulo 4 | Con tus palabras: la tabla que sigue. |
+| Las preguntas probables | [Documento 51](51_comision-del-examen-2026-12.md) y Repaso Relevo | En voz alta: respuesta, dato y límite. |
 
-| Hora | Jueves 10: partes 1 y 2 | Viernes 11: partes 3 y 4 | Sábado 12: todo mezclado | Domingo 13: ensayar y descansar |
-| --- | --- | --- | --- | --- |
-| Mañana | 08:30 Diagnóstico: preguntas al azar en voz alta, un minuto cada una. 09:45 Partes 1 y 2: leer una lámina, taparla, decirla y revisar. | 08:30 Ronda de las partes 1 y 2. 09:30 Partes 3 y 4, igual que el jueves. | 08:30 Ronda de las partes 3 y 4. 09:30 Todas las preguntas al azar, con pausa. 11:15 Diez preguntas nuevas y la frase puente. | 09:00 Ronda final de tarjetas y cifras. 10:30 Simulacro 2 como en el examen. 11:45 Solo lo que falló. |
-| 12:30 | Almuerzo y descanso o siesta de hasta una hora. | Almuerzo y descanso. | Almuerzo y descanso. | Descanso. Nada nuevo. |
-| Tarde | 14:00 Preguntas de las partes 1 y 2. 15:45 Explicarlas a alguien. 16:45 Ensayo 1, grabado. | 14:00 Preguntas de las partes 3 y 4. 15:45 Explicarlas a alguien. 16:45 Ensayo 2, grabado. | 15:00 Simulacro 1 con una a tres personas, grabado. 16:30 Comentarios y corregir lo que falló. | Descanso. |
-| Noche | 21:30 Ronda de las partes 1 y 2. | 21:30 Ronda de las partes 3 y 4 y de las diez tarjetas más difíciles. | 21:30 Ronda de las partes 1 y 2 y de lo que falló en el simulacro. | 20:30 Las anclas: primera frase, pregunta, hipótesis, cifras y la casa. |
+**El marco teórico en una tabla**
 
-Si el examen es el martes 15, el lunes 14 repite el domingo sin el simulacro completo. Una mala noche antes del examen no es grave: cuenta más el sueño de la semana (Okano et al., 2019).
+| Ámbito | Qué dice | Autores clave | Qué le pide a una ayuda |
+| --- | --- | --- | --- |
+| La experiencia del ocio digital | El sentido de una sesión depende del motivo y del tipo de uso. El mismo uso puede servir para descansar o para postergar. El motivo con que se abrió una aplicación se pierde mientras se usa. | Lukoff et al. (2018); Reinecke y Hofmann (2016); de Segovia Vicente et al. (2024) | Mirar el sentido de cada sesión, más que su duración, y respetar el descanso. |
+| El diseño de la atención | Las interfaces quitan los finales, y eso debilita el sentido de agencia. Una fricción abre una ocasión de decidir, pero puede estorbar. Elegir fortalece la motivación. Un plan ayuda solo si vuelve a la mente a tiempo. | Montag et al. (2019); Moore (2016); Lukoff et al. (2021); Grüning et al. (2023); Haliburton et al. (2024); Ryan y Deci (2000); Gollwitzer y Sheeran (2006) | Una ocasión de decidir, sin una fricción que estorbe, que la persona pueda aceptar, ajustar o rechazar. |
+| Recordar con objetos y lugares | La memoria prospectiva: una intención vuelve porque se vigila o porque una señal la trae. Ayudan las señales que nombran la ocasión y la acción, y el lugar puede ser esa señal. Dejar algo en un lugar descarga la intención en el entorno. Un recordatorio ideal tiene señal y mensaje. La *calm technology* informa en segundo plano y pasa al primero solo cuando hace falta; un sonido tensiona ese ideal. | McDaniel y Einstein (2000); Guynn et al. (1998); O’Rear y Radvansky (2019); Risko y Gilbert (2016); Norman (1988/2002); Kirsh (1995); Ishii y Ullmer (1997); Weiser y Brown (1997) | Una señal en el momento oportuno, que remita a la acción y no solo a la ocasión, y que vuelva al segundo plano. |
+
+**La idea de diseño que dejan (Figura 5):** una ayuda podría devolver a tiempo lo que la persona quería hacer si llega desde fuera de la pantalla, desde el lugar donde la actividad comienza, y si deja la decisión en sus manos. El “porque” de la hipótesis sale del tercer ámbito: una intención vuelve cuando aparece una señal asociada a ella, y el lugar puede dar esa señal (McDaniel y Einstein, 2000; Kirsh, 1995; O’Rear y Radvansky, 2019).
+
+**El método en siete reglas**
+
+1. **Responder sin mirar, en voz alta,** y después comprobar (Roediger y Karpicke, 2006).
+2. **Volver cada día a lo mismo, aunque sea poco.** Lo que falla vuelve en la misma sesión. Lo que sale vuelve al día siguiente (Rawson y Dunlosky, 2011; Latimier et al., 2021).
+3. **Dormir entre una vuelta y otra.** La última del día, de 30 a 60 minutos antes de acostarse (Mazza et al., 2016).
+4. **Decir por qué.** Cada idea con su autor o su dato (Bisra et al., 2018).
+5. **Exactas, solo cuatro frases:** el problema, el desafío, la pregunta y la hipótesis. Lo demás, con tus palabras (Noice y Noice, 2006).
+6. **Mezclar al final.** El jueves y el viernes, cada parte por separado. Desde el sábado, todo al azar, como preguntará la comisión (Brunmair y Richter, 2019).
+7. **Responder con calma.** Una pausa de dos o tres segundos, después respuesta, dato y límite. Si no se sabe: “Eso no lo medí. Lo que sí vi fue… Para saberlo, haría…” (Tenney et al., 2007; Tobin, 1987).
+
+**El horario.** Dormir de 23:00 a 07:30, siempre a la misma hora. Lo que no está en la tabla es tiempo libre.
+
+| Día | Qué | Tiempo |
+| --- | --- | --- |
+| Jueves 10 · Desafío, pregunta e hipótesis | 10:00, Hoy en 1 hora: las lecciones 5 y 10, las 21 tarjetas del problema a la hipótesis y ocho preguntas. 18:00, Hoy en 15 minutos: lo que más costó. 22:00, Hoy en 5 minutos: las cuatro frases en voz alta. | 1 h 20 min |
+| Viernes 11 · Marco teórico | 10:00, Hoy en 5 minutos: las cuatro frases. 10:15, Hoy en 1 hora: la lección 4, las 24 tarjetas del marco y ocho preguntas. 18:00, Hoy en 15 minutos: lo que más costó. 22:00, la Figura 5 dibujada de memoria. | 1 h 25 min |
+| Sábado 12 · Las preguntas probables | 10:00, Hoy en 1 hora: las 15 tarjetas que más cuestan, diez preguntas probables y un simulacro de diez al azar. 17:00, la presentación una vez, de pie y con cronómetro, y cinco preguntas de otra persona, o grabadas. 22:00, Hoy en 5 minutos. | 1 h 35 min |
+| Domingo 13 · Liviano | 10:30, Hoy en 30 minutos: lo que más cuesta y un simulacro de seis preguntas. 12:00, la presentación una vez, tranquila. La tarde, libre. 21:30, Hoy en 5 minutos. | 50 min |
+
+Si el examen es el martes 15, el lunes 14 repite el domingo. Una mala noche antes del examen no es grave: cuenta más el sueño de la semana (Okano et al., 2019).
+
+**Las preguntas de cada día**
+
+- **Jueves, el problema, la pregunta y la hipótesis:** ¿Qué evidencia tienes de que el problema existe más allá de tu experiencia? ¿En qué se diferencia de la adicción o del uso problemático del celular? ¿No es paternalista una app que te recuerda lo que deberías hacer? ¿En qué se diferencia tu pregunta de diseño de tu pregunta de investigación? Si el fenómeno es una pérdida del sentido de agencia, ¿por qué la prueba mide el recuerdo? ¿Cómo mediste el recuerdo oportuno? ¿Por qué no nombraste a Relevo en la hipótesis? ¿El proyecto respondió la pregunta o la hipótesis?
+- **Viernes, el marco teórico:** ¿Por qué esos autores y cómo armaste el marco? ¿Por qué partir de la memoria prospectiva y no de la motivación o el autocontrol? ¿No esconde la teoría al objeto? El marco creció: dime el problema en una frase. Citas la *calm technology*, pero el Tag suena como una alarma, ¿no te contradices? ¿El pitido no es otra notificación más? ¿Qué tipo de signo es el pitido? ¿Qué aporta el diseño de la atención, no es culpa de las plataformas?
+- **Sábado, las más probables de la comisión:** ¿Qué cambió desde el Seminario? ¿Cómo corroboras una hipótesis con una evaluación formativa? ¿Cómo sabes que el recuerdo lo causó Relevo? Con el teléfono empezaron 13 de 21 veces y con el Tag 10, ¿no ayuda más el teléfono? ¿Qué puedes afirmar con 21 respuestas de tres personas? La carcasa no se imprimió, ¿qué probarías primero? ¿Por qué un objeto y no la ubicación del teléfono? Si recordar no fue la dificultad, ¿para qué sirve Relevo? ¿Por qué no basta con limitar el uso del teléfono? ¿Con qué licencia se podrían usar el código y el modelo?
+
+Cada una tiene en Repaso Relevo su respuesta, su dato y su límite.
 
 **La mañana del examen** (H es la hora del examen)
 
 | Cuándo | Qué |
 | --- | --- |
-| H − 2 h | 15 minutos de anclas en voz alta y una mirada a la ficha. |
+| H − 2 h | Las cuatro frases en voz alta y una mirada a la ficha, en 15 minutos. |
 | H − 30 min | Escribir de 5 a 10 minutos lo que preocupa. |
 | H − 10 min | Respirar lento, de 2 a 5 minutos. |
 | Al entrar | “Estoy entusiasmado. Esta activación me ayuda a rendir.” |
 | Durante | Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite. |
 
-**En Repaso Relevo.** Hoy y El plan muestran el horario de cada día. Desde el jueves 10, lo que vuelve después de mañana vuelve mañana, y todo vuelve antes del domingo 13. Las preguntas se filtran por integrante, y la lección 16 presenta a la comisión.
+**En Repaso Relevo.** Del 10 al 15 de diciembre, Hoy trae solo lo central: 45 tarjetas y 26 preguntas. Cada día muestra su horario, y el horario dice qué tiempo elegir: 1 hora, 15 o 5 minutos. Lo demás sigue en Aprender y en Practicar, por si sobra energía.
 
 ## El método del 26 de noviembre: estudiar Relevo como funciona Relevo
 
@@ -64,8 +91,8 @@ Relevo devuelve una intención con una señal en un lugar. El plan usa las misma
 
 ## Cómo se usa cada día
 
-1. **Hoy › Empezar.** Se elige cuánto tiempo hay: 5, 15 o 30 minutos. La sesión se arma sola con la frase de Relevo, la estación del día, las tarjetas, las cifras y las preguntas, y avanza paso a paso. Lo que quedó de días anteriores se suma si hay tiempo. Al terminar, el día queda marcado.
-2. **Tarjetas y cifras.** Las tarjetas se responden en voz alta y se marcan Sí, A medias o No. Las cifras son preguntas de cuatro opciones: las opciones falsas son otras cifras del proyecto, para aprender a no confundirlas. Todo lo aprendido vuelve al menos una vez antes del 13 de diciembre; desde el 10, al día siguiente.
+1. **Hoy › Empezar.** Se elige cuánto tiempo hay: 5, 15 o 30 minutos, o 1 hora. La sesión se arma sola con la frase de Relevo, la estación del día, las tarjetas, las cifras y las preguntas, y avanza paso a paso. Lo que quedó de días anteriores se suma si hay tiempo. Al terminar, el día queda marcado.
+2. **Tarjetas y cifras.** Las tarjetas se responden en voz alta y se marcan Sí, A medias o No. Las cifras son preguntas de cuatro opciones: las opciones falsas son otras cifras del proyecto, para aprender a no confundirlas. Desde el 10 de diciembre, Hoy trae solo lo central, y lo que sale bien vuelve al día siguiente.
 3. **Preguntas.** Cada una tiene cronómetro, una pista con tres claves (respuesta, dato y límite) y la respuesta completa. Se puede escuchar la respuesta y grabarse para oírse; la grabación no se guarda.
 4. **Escuchar.** Las tarjetas, la casa y las respuestas se pueden oír con la voz del dispositivo, para repasar en el camino.
 5. **Mi avance.** Muestra cómo vas y lo que más cuesta. Desde ahí se conecta cada dispositivo al servidor, se guarda una copia y se descargan recordatorios para el calendario.
@@ -100,7 +127,7 @@ La herramienta trae 120 preguntas con su respuesta en R-D-L, filtradas por integ
 
 ## El calendario hasta el 9 de diciembre
 
-La semana 3 se reemplazó por el plan vigente de tres días.
+La semana 3 se reemplazó por el plan vigente.
 
 | Semana | Días | Foco | Minutos al día |
 | --- | --- | --- | --- |
@@ -122,6 +149,12 @@ Cada día la herramienta muestra la misión y arma la sesión según el tiempo q
 - La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla. El avance no es público: sin la clave, el servidor no lo muestra.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Un plan liviano, solo con lo central
+
+- **Qué cambió:** el plan del 10 al 13 de diciembre baja de unas seis horas al día a unas cinco horas en total, en sesiones de 1 hora, 15 y 5 minutos. Se centra en el problema, el desafío, la pregunta, la hipótesis, el marco teórico y 26 preguntas probables. Se suman una tabla de lo que hay que saber, otra del marco teórico y las preguntas de cada día. Las reglas bajan de doce a siete. Repaso Relevo trae solo lo central en esos días.
+- **Cómo estaba antes:** el método de tres días pedía unas seis horas diarias, con las cuatro partes de la presentación, explicaciones a otra persona, dos ensayos, dos simulacros y doce reglas.
+- **Por qué:** el autor pidió calma, porque no puede estudiar veinte horas. Lo que más debe aprender es la hipótesis, la pregunta, el desafío, las posibles preguntas y el marco teórico.
 
 ### 2026-12-09 — Método de tres días y comisión nueva
 

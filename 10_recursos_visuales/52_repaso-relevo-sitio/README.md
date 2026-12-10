@@ -14,7 +14,7 @@ Esta carpeta publica [Repaso Relevo](../52_repaso-relevo.html), la herramienta d
 | `icono-180.png`, `icono-192.png`, `icono-512.png`, `icono-maskable-512.png` | El ícono de la app, hecho con el ícono oficial de Relevo ([`relevo-icono-app.svg`](../logo-relevo-2026-10-11/relevo-icono-app.svg)). |
 | `publicar.sh` | Sube la página y estos archivos a la rama `gh-pages`, que es la que muestra GitHub Pages. Desde el 8 de diciembre sube también la [presentación del examen](../53_presentacion-oficial-examen/README.md) a `presentacion/`. |
 | `servidor-supabase.sql` | Las tablas y funciones del servidor que guarda el avance. No se publica en el sitio. |
-| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 63 referencias en APA 7. Desde el 9 de diciembre suma una sección para estudiar en tres días. No se publica en el sitio. |
+| `como-estudiar-investigacion.md` | La investigación sobre cómo estudiar que usa la app, con 63 referencias en APA 7. Desde el 9 de diciembre suma una sección para estudiar en pocos días, con un plan liviano. No se publica en el sitio. |
 
 ## Cómo se publica un cambio
 
@@ -43,6 +43,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Solo lo central
+
+- **Qué cambió:** del 10 al 15 de diciembre, Hoy trae solo lo central: 45 tarjetas, del problema a la hipótesis y del marco teórico, y 26 preguntas probables. Con 1 hora, la sesión suma las lecciones del día (5 y 10 el jueves, 4 el viernes). Con 15 o 5 minutos trae lo que más cuesta, y con 5 parte por las cuatro frases exactas. El plan muestra el tiempo de cada día, de 50 minutos a 1 h 35 min. La tarjeta del desafío dice el desafío tal cual la memoria.
+- **Cómo estaba antes:** desde el 10 de diciembre, Hoy traía todo lo aprendido de vuelta cada día, con el horario de unas seis horas del método de tres días. La tarjeta del desafío decía “sin interrumpir cuando el celular sí tiene sentido”, una versión anterior.
+- **Por qué:** el autor pidió calma y centrarse en la hipótesis, la pregunta, el desafío, las preguntas probables y el marco teórico.
 
 ### 2026-12-09 — La comisión nueva y el método de tres días
 

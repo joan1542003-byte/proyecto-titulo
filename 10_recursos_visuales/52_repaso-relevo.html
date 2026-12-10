@@ -492,7 +492,7 @@ const ESTACIONES = [
       "Lo que se pierde no son horas, sino una decisión: el sentido de agencia.",
       "Nace de tres lados: mi experiencia, las entrevistas y la encuesta, y el contexto. En Chile, el 99,1 % de los hogares conectados tiene teléfono inteligente, y las apps están hechas para continuar.",
       "Tres causas: atención ocupada, continuidad sin final y ocio juzgado.",
-      "Desafío: que la persona recuerde a tiempo, sin bloquear lo que hace, sin decidir por ella y sin interrumpir cuando el teléfono sí tiene sentido.",
+      "Desafío: que la persona recuerde a tiempo, sin bloquear lo que hace, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.",
     ],
     mnemo: "Te ACOmodas en el sofá y se te pasa: Atención ocupada, Continuidad sin final, Ocio juzgado.",
     veinte: "El problema no es cuánto se usa el celular. Es que, mientras descansamos con él, una actividad que también queríamos hacer se nos pasa y vuelve cuando ya es tarde. Se pierde una decisión, no horas." },
@@ -598,7 +598,7 @@ const TARJETAS = [
   { id: "p-porque", tema: "problema", p: "¿Por qué plantearlo como un recuerdo y no como tiempo de uso?", r: "Plantearlo como tiempo lleva a medir y a bloquear. Plantearlo como un recuerdo que no llega a tiempo lo vuelve abordable desde el diseño." },
   { id: "p-nace", tema: "problema", p: "¿De dónde nace el problema? (tres lados)", r: "Mi experiencia, las entrevistas y la encuesta, y un contexto que lo facilita: en Chile, el 99,1 % de los hogares conectados tiene teléfono inteligente, y las apps están hechas para continuar." },
   { id: "p-causas", tema: "problema", p: "¿Cuáles son las tres causas de que una intención vuelva tarde?", r: "Atención ocupada, continuidad sin final y ocio juzgado.\nTe ACOmodas: Atención, Continuidad, Ocio." },
-  { id: "p-desafio", tema: "problema", p: "¿Cuál es el desafío de diseño?", r: "Ayudar a que la persona recuerde a tiempo lo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin interrumpir cuando el celular sí tiene sentido." },
+  { id: "p-desafio", tema: "problema", p: "Di el desafío de diseño tal cual.", r: "“Ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.”" },
   { id: "p-lukoff", tema: "problema", p: "¿Qué mostró el estudio de Lukoff et al. (2018)?", r: "Preguntaron a 45 personas si usaban la app para algo concreto. Al abrirla, sí en el 65,6 % de las veces; durante el uso, en el 51,4 %. El motivo con que se entra se va perdiendo." },
   // Lo que investigué
   { id: "i-ambitos", tema: "investigacion", p: "¿Cuáles son los tres ámbitos del marco teórico?", r: "La experiencia del ocio digital, el diseño de la atención y recordar con objetos y lugares, que se apoya en la memoria prospectiva." },
@@ -856,8 +856,21 @@ const PUENTES = [
   "¿Me repites la pregunta? Quiero responder justo lo que preguntas.",
 ];
 
-/* Plan diario: del jueves 26 de noviembre al examen. Desde el 10 de diciembre, el método de tres días del documento 52:
-   partes: partes de la presentación del día; horario: el día completo, en [hora, qué]. */
+/* Lo central para el examen (pedido del autor del 9 de diciembre): el problema, el desafío, la pregunta, la hipótesis,
+   el marco teórico y las preguntas más probables. Del 10 al 15 de diciembre, Hoy trae solo estas tarjetas.
+   Lo demás sigue en Aprender y en Practicar. */
+const ANCLAS = ["p-enunciado", "p-desafio", "f-pregunta", "f-hipotesis"];   // las cuatro frases que salen exactas
+const FOCO_COLUMNA = ["p-enunciado", "p-pierde", "na-no-perdio", "p-porque", "p-causas", "p-desafio", "nb-pregunta-diseno", "nb-tension", "nb-problema-diseno", "f-pregunta", "t-oportuno", "nb-que-se-prueba", "f-hipotesis", "f-xyz", "f-supuestos", "nb-fundamento", "f-general", "f-especificos", "f-indicador", "f-cumplidos", "nb-fig18"];
+const FOCO_MARCO = ["i-ambitos", "na-lukoff2018", "na-reinecke", "na-desegovia", "na-momento", "na-montag", "t-agencia", "na-lukoff2021", "na-friccion", "na-ryan", "na-gollwitzer", "t-prospectiva", "na-prospectiva-dif", "i-caminos", "na-multiproceso", "na-guynn", "na-risko", "na-norman", "na-kirsh", "na-ishii", "na-calm", "na-sonido-tension", "na-fig5", "na-idea"];
+const FOCO = [...FOCO_COLUMNA, ...FOCO_MARCO];
+const PREG_COLUMNA = ["qa9", "qa2", "qd13", "qb13", "c15", "j3", "qd26", "g13"];
+const PREG_MARCO = ["qa1", "qa4", "qa7", "qd3", "qa6", "qd10", "j6", "qa5"];
+const PREG_COMISION = ["c1", "qd4", "qd15", "qd16", "j1", "lu1", "c13", "qd22", "g2", "a1"];
+const PREG_FOCO = [...PREG_COLUMNA, ...PREG_MARCO, ...PREG_COMISION];
+const FOCO_DESDE = "2026-12-10", FOCO_HASTA = "2026-12-15";
+
+/* Plan diario: del jueves 26 de noviembre al examen. Desde el 10 de diciembre, lo central y con calma (documento 52):
+   foco: las tarjetas del día; lecciones: las que se releen con 1 hora; total: el tiempo del día; horario: el día, en [hora, qué]. */
 const PLAN = [
   { f: "2026-11-26", sem: 1, titulo: "La puerta: el problema", estacion: 1, temas: ["terminos", "problema"], preg: ["g1", "g3"], min: 15, nota: "Semana de entrega de la memoria: sesiones cortas." },
   { f: "2026-11-27", sem: 1, titulo: "El sillón: lo que investigué", estacion: 2, temas: ["investigacion"], preg: ["g2", "g5"], min: 15 },
@@ -873,14 +886,14 @@ const PLAN = [
   { f: "2026-12-07", sem: 2, titulo: "Factibilidad y costos · preguntas de la comisión (1)", estacion: null, temas: ["factibilidad"], preg: ["c8", "c9", "c10", "c11", "qc8", "qc11"], min: 60 },
   { f: "2026-12-08", sem: 2, titulo: "La comisión y la pauta · preguntas de la comisión (2)", estacion: null, temas: ["comision"], preg: ["c12", "c13", "c14", "c15", "qd2", "qd9"], min: 60 },
   { f: "2026-12-09", sem: 2, titulo: "La comisión nueva y las preguntas difíciles", estacion: null, temas: ["comision"], preg: ["qd4", "qd10", "qd13", "qd15", "qd16", "qd22", "qd25", "g4", "g8", "g9", "g11", "g17", "g18", "g21", "o2"], min: 60, nota: "La comisión cambió hoy: Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco. Lee la lección 16. Después, las repreguntas incómodas, con las frases puente si te trabas." },
-  { f: "2026-12-10", sem: 3, titulo: "Partes 1 y 2: el problema y lo que investigué", estacion: null, partes: [1, 2], temas: ["terminos", "problema", "antecedentes", "investigacion", "criterios", "estado"], preg: ["qa9", "qb1", "qb11", "j4", "qd8", "qa7", "qd3", "g5"], min: 60, nota: "Empieza el método de tres días: decir y revisar, sin presión. En la noche, una ronda corta y nada nuevo.", horario: [["08:30", "Diagnóstico: preguntas al azar en voz alta, un minuto cada una, sin mirar. Marca las que no salieron y lee la respuesta después."], ["09:45", "Partes 1 y 2: lee una lámina, tápala, dila y revisa. Di por qué es así. Bloques de 25 minutos y 5 de pausa, con el teléfono en otra pieza."], ["12:30", "Almuerzo y descanso quieto, o una siesta de hasta una hora."], ["14:00", "Preguntas de las partes 1 y 2 con cronómetro: respuesta, dato y límite."], ["15:45", "Explícale las partes 1 y 2 a alguien que no conoce el proyecto, sin apuntes. Que te interrumpa con preguntas."], ["16:45", "Ensayo 1, a solas y grabado. Anota el minuto en que termina cada parte."], ["21:30", "Ronda de las partes 1 y 2: solo decir y revisar. Nada nuevo."], ["23:00", "A dormir. El sueño fija lo de hoy."]] },
-  { f: "2026-12-11", sem: 3, titulo: "Partes 3 y 4: la propuesta y la prueba", estacion: null, partes: [3, 4], temas: ["formulacion", "relevo", "objeto", "metodo", "diseno", "factibilidad", "prueba", "personas", "respuesta", "decir"], preg: ["j3", "lu1", "lu2", "lu3", "a2", "c4", "j1", "j2", "j5", "qd15", "qd16"], min: 60, nota: "Parte con la ronda de las partes 1 y 2. Después, lo mismo de ayer con las partes 3 y 4.", horario: [["08:30", "Ronda de las partes 1 y 2, antes de mirar nada."], ["09:30", "Partes 3 y 4: lee, tapa, di y revisa, en bloques de 25 minutos."], ["12:30", "Almuerzo y descanso."], ["14:00", "Preguntas de las partes 3 y 4 con cronómetro."], ["15:45", "Explica cómo funciona Relevo y qué mostró la prueba a alguien que te interrumpa."], ["16:45", "Ensayo 2, grabado. Mira dónde te aceleraste y fija ahí una pausa."], ["21:30", "Ronda de las partes 3 y 4 y de las diez tarjetas que más cuestan."], ["23:00", "A dormir."]] },
-  { f: "2026-12-12", sem: 3, titulo: "Todo mezclado y simulacro 1", estacion: null, temas: [], preg: ["c1", "j6", "j7", "j8", "lu4", "lu5", "lu6", "lu7", "lu8", "a1", "c13", "c14", "qb9", "qd4"], simulacro: 10, min: 60, nota: "Las preguntas van al azar, como las hará la comisión. Antes de responder, una pausa de dos o tres segundos.", horario: [["08:30", "Ronda de las partes 3 y 4."], ["09:30", "Todas las preguntas al azar. Antes de cada respuesta, una pausa de dos o tres segundos."], ["11:15", "Diez preguntas nuevas, escritas por ti o por otra persona. Practica la frase puente."], ["12:30", "Almuerzo y descanso."], ["15:00", "Simulacro 1 con una a tres personas: 15 minutos de pie y 15 a 20 de preguntas, grabado."], ["16:30", "Pide comentarios. Vuelve a estudiar y a responder lo que falló."], ["21:30", "Ronda de las partes 1 y 2 y de lo que falló en el simulacro."], ["23:00", "A dormir."]] },
-  { f: "2026-12-13", sem: 3, titulo: "Simulacro 2 y descanso", estacion: null, temas: [], preg: [], debiles: true, simulacro: 10, min: 45, nota: "Nada nuevo. Una última ronda, el simulacro como en el examen y solo lo que falló. La tarde es para descansar.", horario: [["09:00", "Ronda final de todas las tarjetas y cifras: un acierto cada una."], ["10:30", "Simulacro 2 como en el examen: de pie, con el montaje, el Tag y el cronómetro."], ["11:45", "Solo lo que falló."], ["Tarde", "Descanso. Nada nuevo."], ["20:30", "Las anclas en voz alta: la primera frase, la pregunta, la hipótesis, las cifras y la casa."], ["23:00", "A dormir. Si duermes mal, no es grave: cuenta más el sueño de la semana que el de una noche."]] },
-  { f: "2026-12-14", sem: 4, titulo: "Examen", estacion: null, temas: [], preg: [], min: 5, nota: "H es la hora de tu examen. Si presentas el martes 15, hoy repite el domingo sin el simulacro completo.", examen: true, horario: [["H − 2 h", "15 minutos de anclas en voz alta y una mirada a la ficha."], ["H − 30 min", "Escribe de 5 a 10 minutos lo que te preocupa."], ["H − 10 min", "Respira lento, de 2 a 5 minutos."], ["Al entrar", "Dite: estoy entusiasmado, esta activación me ayuda a rendir."], ["Durante", "Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite."]] },
+  { f: "2026-12-10", sem: 3, titulo: "Desafío, pregunta e hipótesis", estacion: null, temas: ["problema", "formulacion"], foco: FOCO_COLUMNA, lecciones: ["l5", "l10"], preg: PREG_COLUMNA, min: 60, total: "1 h 20 min en el día", nota: "Desde hoy, solo lo central y con calma. El problema, el desafío, la pregunta y la hipótesis salen exactos; lo demás, con tus palabras.", horario: [["10:00", "Hoy, 1 hora: las lecciones 5 y 10, las tarjetas del problema a la hipótesis y ocho preguntas. En cada pantalla, léela, tápala, dila y revisa."], ["18:00", "Hoy, 15 minutos: las tarjetas que más te costaron."], ["22:00", "Hoy, 5 minutos: las cuatro frases exactas, en voz alta. Después, nada más."], ["23:00", "A dormir. El sueño fija lo de hoy."]] },
+  { f: "2026-12-11", sem: 3, titulo: "Marco teórico", estacion: null, temas: ["investigacion", "antecedentes"], foco: [...ANCLAS, ...FOCO_MARCO], lecciones: ["l4"], preg: PREG_MARCO, min: 60, total: "1 h 25 min en el día", nota: "Tres ámbitos. De cada uno, qué dice, sus autores y la condición que deja. Al final, la idea de diseño.", horario: [["10:00", "Hoy, 5 minutos: las cuatro frases de ayer, sin mirar."], ["10:15", "Hoy, 1 hora: la lección 4, las tarjetas del marco teórico y ocho preguntas."], ["18:00", "Hoy, 15 minutos: las tarjetas que más te costaron."], ["22:00", "Dibuja de memoria la Figura 5: los tres ámbitos, lo que pide cada uno y la idea de diseño. Cinco minutos."], ["23:00", "A dormir."]] },
+  { f: "2026-12-12", sem: 3, titulo: "Las preguntas probables", estacion: null, temas: [], foco: FOCO, mezclar: true, maxT: 15, preg: PREG_COMISION, simulacro: 10, pool: PREG_FOCO, min: 60, total: "1 h 35 min en el día", nota: "Las preguntas van al azar, como las hará la comisión. Antes de responder, una pausa de dos o tres segundos.", horario: [["10:00", "Hoy, 1 hora: las tarjetas que más cuestan, diez preguntas probables de la comisión y un simulacro de diez al azar."], ["17:00", "La presentación una vez, de pie y con cronómetro. Después, que alguien te haga cinco preguntas, o grábate. Media hora."], ["22:00", "Hoy, 5 minutos: las cuatro frases."], ["23:00", "A dormir."]] },
+  { f: "2026-12-13", sem: 3, titulo: "Liviano", estacion: null, temas: [], foco: FOCO, mezclar: true, maxT: 15, preg: [], simulacro: 6, pool: PREG_FOCO, min: 30, total: "50 min en el día", nota: "Nada nuevo. Lo que más cuesta, un simulacro corto y la presentación una vez. La tarde es para descansar.", horario: [["10:30", "Hoy, 30 minutos: las tarjetas que más cuestan y un simulacro de seis preguntas."], ["12:00", "La presentación una vez, tranquila. Quince minutos."], ["Tarde", "Descanso. Nada nuevo."], ["21:30", "Hoy, 5 minutos: las cuatro frases en voz alta."], ["23:00", "A dormir. Si duermes mal, no es grave: cuenta más el sueño de la semana que el de una noche."]] },
+  { f: "2026-12-14", sem: 4, titulo: "Examen", estacion: null, temas: [], preg: [], min: 5, nota: "H es la hora de tu examen. Si presentas el martes 15, hoy repite el domingo.", examen: true, horario: [["H − 2 h", "15 minutos de anclas en voz alta y una mirada a la ficha."], ["H − 30 min", "Escribe de 5 a 10 minutos lo que te preocupa."], ["H − 10 min", "Respira lento, de 2 a 5 minutos."], ["Al entrar", "Dite: estoy entusiasmado, esta activación me ayuda a rendir."], ["Durante", "Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite."]] },
   { f: "2026-12-15", sem: 4, titulo: "Examen (segundo día)", estacion: null, temas: [], preg: [], min: 5, nota: "H es la hora de tu examen.", examen: true, horario: [["H − 2 h", "15 minutos de anclas en voz alta y una mirada a la ficha."], ["H − 30 min", "Escribe de 5 a 10 minutos lo que te preocupa."], ["H − 10 min", "Respira lento, de 2 a 5 minutos."], ["Al entrar", "Dite: estoy entusiasmado, esta activación me ayuda a rendir."], ["Durante", "Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite."]] },
 ];
-const SEMANAS = { 1: "Semana 1 · Entender la historia", 2: "Semana 2 · Recordar sin mirar", 3: "Semana 3 · El método de tres días", 4: "El examen" };
+const SEMANAS = { 1: "Semana 1 · Entender la historia", 2: "Semana 2 · Recordar sin mirar", 3: "Semana 3 · Lo central, con calma", 4: "El examen" };
 
 
 /* ------------------------------------------------------------------ Contenido nuevo (26 de noviembre de 2026)
@@ -2475,7 +2488,7 @@ const INVESTIGA = [
   { t: "Explicar con tus palabras", dice: "Pedir que uno se explique lo que estudia mejoró el aprendizaje en 69 comparaciones (g = 0,55). Explicar en voz alta produjo más elaboración y mejor transferencia que hacerlo por escrito. Explicar un tema en video a un compañero imaginario superó a releer una semana después.", app: "Explícalo te pide contar una lección a alguien que no conoce tu proyecto. Es lo más parecido al examen.", cita: "Bisra et al. (2018); Lachner et al. (2018); Fiorella y Kuhlmann (2020)" },
   { t: "Recordar rinde más que esquematizar", dice: "Practicar el recuerdo produjo más aprendizaje que estudiar haciendo mapas conceptuales, también en preguntas de inferencia.", app: "Por eso la app no te pide resúmenes ni esquemas: te pide reconstruir lo que sabes.", cita: "Karpicke y Blunt (2011)" },
   { t: "Lo que más protege de los nervios", dice: "Bajo estrés, quienes estudiaron releyendo recordaron menos. Quienes estudiaron respondiendo de memoria rindieron igual que sin estrés.", app: "Los simulacros y las preguntas con cronómetro entrenan justo eso.", cita: "Smith et al. (2016)" },
-  { t: "Espaciar, también en pocos días", dice: "El mejor intervalo entre repasos depende de cuánto falta para la prueba: con una semana, ronda entre el 20 y el 40 % de ese plazo. Espaciar la práctica de recuerdo rindió más que juntarla (g = 0,74), con intervalos fijos o crecientes.", app: "Desde el jueves 10, lo que sabes vuelve al día siguiente, en la ronda de la noche o de la mañana. La app lo programa sola y todo vuelve antes del domingo 13.", cita: "Cepeda et al. (2008); Latimier et al. (2021)" },
+  { t: "Espaciar, también en pocos días", dice: "El mejor intervalo entre repasos depende de cuánto falta para la prueba: con una semana, ronda entre el 20 y el 40 % de ese plazo. Espaciar la práctica de recuerdo rindió más que juntarla (g = 0,74), con intervalos fijos o crecientes.", app: "Desde el jueves 10, lo central vuelve cada día: en la sesión, en la tarde y antes de dormir. Volver en días distintos rinde más que sumar horas el mismo día.", cita: "Cepeda et al. (2008); Latimier et al. (2021)" },
   { t: "Acertar en días distintos", dice: "Practicar hasta acertar y volver a hacerlo en sesiones espaciadas tuvo un efecto fuerte en el recuerdo meses después, con poco tiempo extra. Recomiendan 3 aciertos al aprender y 3 sesiones de repaso.", app: "Lo que fallas vuelve en la misma ronda hasta que sale bien. Queda en Mis errores hasta que lo aciertas en tres días distintos.", cita: "Rawson y Dunlosky (2011)" },
   { t: "Equivocarse, con corrección", dice: "Equivocarse y ver la respuesta correcta ayuda a aprender. Con corrección, el acierto a la semana subió de 31 % a entre 45 y 56 %, y las alternativas falsas se colaron menos.", app: "Cada respuesta muestra la correcta y por qué. Tu error queda guardado con lo que respondiste.", cita: "Butler y Roediger (2008); Metcalfe (2017)" },
   { t: "Mezclar lo que se parece", dice: "Intercalar temas ayuda en promedio, con un efecto moderado, sobre todo para distinguir ideas parecidas. Para aprender un texto la evidencia no es clara.", app: "La práctica mezclada junta temas que se confunden, como las cifras de la prueba, los objetivos y los criterios. Las lecciones se leen de a una.", cita: "Brunmair y Richter (2019)" },
@@ -2486,8 +2499,8 @@ const INVESTIGA = [
   { t: "Dormir completo", dice: "Mientras duermes, el cerebro reactiva lo aprendido en el día y lo consolida.", app: "Duerme todas las noches hasta el examen. No cambies horas de sueño por horas de estudio.", cita: "Diekelmann y Born (2010)" },
   { t: "Los nervios a tu favor", dice: "A quienes se les dijo que la activación ayuda a rendir les fue mejor en un examen real. Decirse “estoy entusiasmado” rindió más que intentar calmarse, y respirar lento baja el estrés. En un metaanálisis el efecto fue pequeño. Escribir las preocupaciones mejoró las notas en un estudio, pero una réplica no lo confirmó.", app: "Media hora antes, escribe lo que te preocupa. Diez minutos antes, respira lento. Al entrar, dite que estás entusiasmado.", cita: "Jamieson et al. (2010); Brooks (2014); Fincham et al. (2023); Bosshard y Gomez (2024); Ramirez y Beilock (2011); Myers et al. (2021)" },
   { t: "Dormir entre rondas", dice: "Aprender de noche y volver a practicar a la mañana siguiente pidió la mitad de práctica que hacerlo en un mismo día, y se recordó más a la semana y a los seis meses. Una siesta también ayuda (d = 0,38). Una noche sin dormir daña la memoria del día siguiente.", app: "Cada día termina con una ronda corta antes de dormir y empieza con otra al despertar. Nada de trasnochar.", cita: "Mazza et al. (2016); Leong et al. (2022); Yoo et al. (2007)" },
-  { t: "La presión, al final", dice: "Practicar con mucho en juego le quitó el beneficio a responder de memoria. Entrenar después bajo una presión simulada mejoró el rendimiento (g = 0,67), y ensayar ante público se asoció a mejores presentaciones.", app: "El jueves y el viernes se aprende sin presión. El sábado y el domingo vienen los simulacros con personas, grabados.", cita: "Hinze y Rapp (2014); Low et al. (2021); Smith y Frymier (2006)" },
-  { t: "Enseñarlo sin apuntes", dice: "Enseñar después de preparar mejoró el aprendizaje (g = 0,56), más si la otra persona pregunta. Enseñar sin notas ayudó y con notas no: el beneficio viene de recordar.", app: "Cada tarde, explícale el proyecto a alguien que no lo conoce y deja que te interrumpa.", cita: "Kobayashi (2019); Koh et al. (2018)" },
+  { t: "La presión, al final", dice: "Practicar con mucho en juego le quitó el beneficio a responder de memoria. Entrenar después bajo una presión simulada mejoró el rendimiento (g = 0,67), y ensayar ante público se asoció a mejores presentaciones.", app: "El jueves y el viernes se aprende sin presión. El sábado vienen las preguntas al azar y la presentación ante alguien.", cita: "Hinze y Rapp (2014); Low et al. (2021); Smith y Frymier (2006)" },
+  { t: "Enseñarlo sin apuntes", dice: "Enseñar después de preparar mejoró el aprendizaje (g = 0,56), más si la otra persona pregunta. Enseñar sin notas ayudó y con notas no: el beneficio viene de recordar.", app: "El sábado, presenta ante alguien y deja que te interrumpa con preguntas.", cita: "Kobayashi (2019); Koh et al. (2018)" },
   { t: "Responder con calma y sin inventar", dice: "Un error dicho con mucha seguridad daña más la credibilidad que uno dicho con duda. Anunciar la estructura de lo que se dice ayuda a quien escucha.", app: "Antes de responder, una pausa de dos o tres segundos. Después, respuesta, dato y límite. Si no lo sabes, la frase puente.", cita: "Tenney et al. (2007); Schneider et al. (2018)" },
 ];
 const REFERENCIAS = [
@@ -2531,13 +2544,13 @@ const REFERENCIAS = [
   "Yoo, S.-S., Hu, P. T., Gujar, N., Jolesz, F. A. y Walker, M. P. (2007). A deficit in the ability to form new human memories without sleep. *Nature Neuroscience*, *10*(3), 385–392. https://doi.org/10.1038/nn1851",
 ];
 const PLAN_FINAL = [
-  ["Jueves 10: partes 1 y 2", "Diagnóstico en voz alta. Después, cada lámina: léela, tápala, dila y revisa. En la tarde, las preguntas con respuesta, dato y límite, explicarlo a alguien y el ensayo 1 grabado."],
-  ["Viernes 11: partes 3 y 4", "Parte con una ronda de las partes 1 y 2. Lo mismo con las partes 3 y 4, y el ensayo 2."],
-  ["Sábado 12: todo mezclado", "Todas las preguntas al azar, con una pausa antes de responder. En la tarde, simulacro con una a tres personas, grabado, y corregir lo que falló."],
-  ["Domingo 13: liviano", "Una última ronda, un simulacro como en el examen y solo lo que falló. La tarde, descanso. En la noche, las anclas."],
-  ["Cada noche y cada mañana", "Una ronda corta de lo del día, 30 a 60 minutos antes de dormir y al despertar. Dormir entre rondas fija lo aprendido."],
-  ["Bloques de 25 minutos", "Con 5 de pausa y el teléfono en otra pieza. No releer ni subrayar: decir y revisar."],
-  ["Antes de entrar", "Dos horas antes, las anclas en voz alta. Media hora antes, escribe lo que te preocupa. Diez minutos antes, respira lento. Al entrar, dite que estás entusiasmado."],
+  ["Jueves 10: desafío, pregunta e hipótesis", "Una hora en Hoy: las lecciones 5 y 10, las tarjetas y ocho preguntas. En la tarde, 15 minutos de lo que más cuesta. En la noche, 5 minutos con las cuatro frases."],
+  ["Viernes 11: marco teórico", "Al despertar, las cuatro frases. Una hora con la lección 4, las tarjetas del marco y ocho preguntas. En la noche, la Figura 5 de memoria."],
+  ["Sábado 12: las preguntas probables", "Una hora de preguntas al azar, con una pausa antes de responder. En la tarde, la presentación una vez y cinco preguntas de alguien."],
+  ["Domingo 13: liviano", "Media hora con lo que más cuesta, la presentación una vez y la tarde libre."],
+  ["Exactas, solo cuatro frases", "El problema, el desafío, la pregunta y la hipótesis. Lo demás, con tus palabras."],
+  ["Cada noche", "Cinco minutos antes de dormir. Dormir entre una vuelta y otra fija lo aprendido."],
+  ["Antes de entrar", "Dos horas antes, las cuatro frases en voz alta. Media hora antes, escribe lo que te preocupa. Diez minutos antes, respira lento. Al entrar, dite que estás entusiasmado."],
 ];
 
 /* ------------------------------------------------------------------ Estado y guardado
@@ -2546,7 +2559,7 @@ const PLAN_FINAL = [
 const SITIO = "https://joan1542003-byte.github.io/proyecto-titulo/";
 const EN_WEB = location.protocol === "https:" || location.protocol === "http:";
 const ULTIMO_REPASO = "2026-12-13";       // todo lo aprendido vuelve al menos una vez antes del examen
-const TRAMO_FINAL = "2026-12-10";         // desde aquí, lo que vuelve después de mañana vuelve mañana (método de tres días)
+const TRAMO_FINAL = "2026-12-10";         // desde aquí, lo que vuelve después de mañana vuelve mañana
 const INTERVALO = [0, 1, 2, 4, 7, 12];   // días hasta volver a ver una tarjeta, según su caja
 const LS = "repaso-relevo-v1";
 const base = () => ({ v: 2, t: 0, lugares: {}, cards: {}, preg: {}, dias: {}, pasos: {}, cifras: {}, estaciones: {}, ajustes: {}, copia: 0, intro: false, xp: {}, vf: {}, co: {}, or: {}, lec: {}, rec: {}, err: {}, diag: null });
@@ -2932,9 +2945,9 @@ function pintarGrab(clave) { document.querySelectorAll(`[data-grab="${clave}"]`)
 
 /* ------------------------------------------------------------------ Tarjetas: repetición espaciada */
 function pendientes() {
-  const h = hoy(), abiertos = temasAbiertos(), vencidas = [], nuevas = [];
+  const h = hoy(), abiertos = temasAbiertos(), foco = h >= FOCO_DESDE && h <= FOCO_HASTA ? new Set(FOCO) : null, vencidas = [], nuevas = [];
   for (const c of TARJETAS) {
-    if (!abiertos.has(c.tema)) continue;
+    if (!abiertos.has(c.tema) || (foco && !foco.has(c.id))) continue;
     const st = S.cards[c.id];
     if (!st) nuevas.push(c); else if (st.d <= h) vencidas.push(c);
   }
@@ -2945,7 +2958,8 @@ const cardsDebiles = () => TARJETAS.filter((c) => S.cards[c.id] && S.cards[c.id]
 let sesion = null;
 function empezarSesion(op = {}) {
   let lista;
-  if (op.tema) lista = TARJETAS.filter((c) => c.tema === op.tema);
+  if (op.ids) lista = op.ids.map((id) => TARJETAS.find((c) => c.id === id)).filter(Boolean);
+  else if (op.tema) lista = TARJETAS.filter((c) => c.tema === op.tema);
   else if (op.debiles) lista = cardsDebiles();
   else { const p = pendientes(); lista = [...p.vencidas, ...p.nuevas]; }
   if (op.max) lista = lista.slice(0, op.max);
@@ -3037,6 +3051,7 @@ let guia = null, minHoy = null;
 const minutosSugeridos = (p) => (p.min <= 10 ? 5 : p.min <= 20 ? 15 : p.min < 60 ? 30 : 60);
 function planearSesion(p, min) {
   if (p.examen) return [{ tipo: "respirar" }, { tipo: "frase", k: "una" }, { tipo: "casa" }, { tipo: "puentes" }, { tipo: "cierre" }];
+  if (p.foco) return planearFoco(p, min);
   const pasos = [{ tipo: "frase", k: hoy() >= "2026-12-02" ? "tres" : "una" }];
   const est = [];
   if (p.estacion && min >= 15) est.push(p.estacion);
@@ -3063,13 +3078,32 @@ function planearSesion(p, min) {
   pasos.push({ tipo: "cierre" });
   return pasos;
 }
+/* Del 10 al 13 de diciembre, solo lo central (documento 52). Con 1 hora: las lecciones del día, todas sus tarjetas
+   en el orden de la memoria y sus preguntas. Con 15 o 5 minutos, lo que más cuesta; con 5, primero las cuatro frases.
+   Desde el sábado, todo mezclado y lo que más cuesta primero. */
+function planearFoco(p, min) {
+  const pasos = [{ tipo: "frase", k: "tres" }];
+  if (min >= 60) (p.lecciones || []).forEach((id) => pasos.push({ tipo: "leccion", id }));
+  pasos.push({ tipo: "tarjetas", ids: idsFoco(p, min), max: min <= 5 ? 8 : min <= 15 ? 15 : p.maxT || p.foco.length });
+  const preg = min <= 15 ? [] : min < 60 ? p.preg.slice(0, 4) : p.preg.slice();
+  if (preg.length) pasos.push({ tipo: "preguntas", ids: preg });
+  if (p.simulacro && min >= 30) pasos.push({ tipo: "simulacro", n: p.simulacro, pool: p.pool });
+  pasos.push({ tipo: "cierre" });
+  return pasos;
+}
+function idsFoco(p, min) {
+  const h = hoy(), peso = (id) => { const st = S.cards[id]; return !st ? 1 : st.l === "no" ? 0 : st.l === "medias" ? 0.5 : st.d > h ? 3 : 2; };
+  const porPeso = (ids) => ids.map((id) => ({ id, w: peso(id) + Math.random() * 0.5 })).sort((a, b) => a.w - b.w).map((x) => x.id);
+  if (min <= 5) return [...ANCLAS, ...porPeso(p.foco.filter((id) => !ANCLAS.includes(id)))];
+  return min <= 15 || p.mezclar ? porPeso(p.foco) : p.foco.slice();
+}
 function nombrePaso(ps) {
   const pend = () => { const p = pendientes(); return p.vencidas.length + p.nuevas.length; };
   switch (ps.tipo) {
     case "frase": return { t: ps.k === "una" ? "Relevo en una frase" : "Relevo en tres frases", d: "Dila en voz alta antes de mirarla." };
     case "estacion": { const e = ESTACIONES[ps.n - 1]; return { t: `Estación ${e.n}: ${tras(e.titulo)}`, d: `${nombreLugar(e)} · dila en 20 segundos sin mirar.` }; }
     case "debiles": return { t: "Lo que más cuesta", d: `Hasta ${ps.max} tarjetas que marcaste No o A medias.` };
-    case "tarjetas": { const n = Math.min(ps.max, pend()); return { t: "Tarjetas", d: n ? `${n} para hoy.` : "Estás al día: se salta." }; }
+    case "tarjetas": { const n = Math.min(ps.max, ps.ids ? ps.ids.length : pend()); return { t: "Tarjetas", d: n ? (ps.ids ? `${n} de lo central.` : `${n} para hoy.`) : "Estás al día: se salta." }; }
     case "cifras": { const p = cifrasPendientes(), n = Math.min(ps.n, p.venc.length + p.nuevas.length); return { t: "Cifras", d: n ? `${n} preguntas rápidas de números.` : "Estás al día: se salta." }; }
     case "preguntas": return { t: ps.ids.length > 1 ? `${ps.ids.length} preguntas de la comisión` : "Una pregunta de la comisión", d: "En voz alta, con cronómetro." };
     case "simulacro": return { t: `Simulacro de ${ps.n} preguntas`, d: "Al azar, 90 segundos cada una." };
@@ -3077,7 +3111,7 @@ function nombrePaso(ps) {
     case "respirar": return { t: "Antes de entrar", d: "Respira lento tres veces." };
     case "puentes": return { t: "Si te quedas en blanco", d: "Las frases puente." };
     case "errores": { const n = Math.min(ps.n, erroresPendientes().length); return { t: "Tus errores", d: n ? `${n} que fallaste antes. Vuelven hasta que salgan bien en tres días.` : "No quedan: se salta." }; }
-    case "leccion": { const l = (lector && lecDe(lector.id)) || lecSiguiente(); return l ? { t: `Lección ${l.cap}: ${l.titulo}`, d: "Léela y comprueba lo que aprendiste." } : { t: "Lección", d: "Ya hiciste todas: se salta." }; }
+    case "leccion": { const l = ps.id ? lecDe(ps.id) : (lector && lecDe(lector.id)) || lecSiguiente(); return l ? { t: `Lección ${l.cap}: ${l.titulo}`, d: ps.id ? "En cada pantalla, léela, tápala, dila y revisa." : "Léela y comprueba lo que aprendiste." } : { t: "Lección", d: "Ya hiciste todas: se salta." }; }
     case "explica": return { t: "Explícalo", d: ps.n === 1 ? "Cuenta una lección con tus palabras, sin mirar, y compárala." : `Cuenta ${ps.n} lecciones con tus palabras, sin mirar, y compáralas.` };
     case "mezcla": return { t: "Práctica mezclada", d: "Tarjetas, juegos y una pregunta de " + ps.temas.map((t) => TEMAS[t].nombre.toLowerCase()).join(", ") + "." };
     case "cierre": return { t: "Cierre", d: "Lo que hiciste y el repaso antes de dormir." };
@@ -3096,7 +3130,7 @@ function prepararPaso() {
   while (guia && guia.i < guia.pasos.length) {
     const ps = guia.pasos[guia.i];
     if (ps.tipo === "tarjetas" || ps.tipo === "debiles") {
-      empezarSesion({ max: ps.max, debiles: ps.tipo === "debiles", guia: true });
+      empezarSesion({ max: ps.max, debiles: ps.tipo === "debiles", guia: true, ids: ps.ids });
       if (sesion.cola.length) return; sesion = null; guia.i += 1; continue;
     }
     if (ps.tipo === "cifras") { empezarQuiz({ n: ps.n, guia: true }); if (quiz.cola.length) return; quiz = null; guia.i += 1; continue; }
@@ -3104,8 +3138,8 @@ function prepararPaso() {
       const ok = ps.tipo === "errores" ? empezarJuego("errores", { guia: true, dentro: true, n: ps.n }) : ps.tipo === "explica" ? empezarJuego("explica", { guia: true, dentro: true, n: ps.n }) : empezarJuego("tema", { guia: true, dentro: true, n: ps.n, temas: ps.temas, titulo: "Práctica mezclada" });
       if (ok) return; guia.i += 1; continue;
     }
-    if (ps.tipo === "leccion") { const l = lecSiguiente(); if (!l) { guia.i += 1; continue; } iniciarLector(l.id, true); return; }
-    if (ps.tipo === "simulacro") { if (!ps.ids) ps.ids = elegirSimulacro(ps.n); ps.j = ps.j || 0; return; }
+    if (ps.tipo === "leccion") { const l = ps.id ? lecDe(ps.id) : lecSiguiente(); if (!l) { guia.i += 1; continue; } iniciarLector(l.id, true); return; }
+    if (ps.tipo === "simulacro") { if (!ps.ids) ps.ids = elegirSimulacro(ps.n, ps.pool); ps.j = ps.j || 0; return; }
     if (ps.tipo === "preguntas") { ps.j = ps.j || 0; return; }
     if (ps.tipo === "cierre") { const pl = planDe(guia.f); if (pl && !pl.examen && !S.dias[guia.f]) { S.dias[guia.f] = true; cambio(); } return; }
     return;
@@ -3119,9 +3153,9 @@ function siguientePregunta() {
   if (ps.j >= ps.ids.length) { avanzarGuia(); return; }
   render(); window.scrollTo(0, 0);
 }
-function elegirSimulacro(n) {
+function elegirSimulacro(n, pool) {
   const peso = (q) => { const st = S.preg[q.id]; if (!st || !st.n) return 0; return { trabe: 1, medias: 2, bien: 3 }[st.nota] || 2; };
-  return PREGUNTAS.map((q) => ({ q, w: peso(q) + Math.random() })).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.q.id);
+  return PREGUNTAS.filter((q) => !pool || pool.includes(q.id)).map((q) => ({ q, w: peso(q) + Math.random() })).sort((a, b) => a.w - b.w).slice(0, n).map((x) => x.q.id);
 }
 
 /* ------------------------------------------------------------------ Recordatorios en el calendario (.ics) */
@@ -3758,7 +3792,7 @@ function bloqueFrase(clave, titulo) {
 const tile = (act, k, i, c, t, d, extra = "") => `<button type="button" class="tile${c === "oscuro" ? " oscuro" : ""}" style="--c:${c === "oscuro" ? "var(--ink)" : c}" data-act="${act}" data-k="${k}">${extra}<span class="ico">${ic(i, 22)}</span><span><b>${esc(t)}</b><span class="sub">${esc(d)}</span></span></button>`;
 
 /* Hoy: la sesión del día y los atajos. */
-/* El horario del día completo del método de tres días (documento 52). */
+/* El horario de cada día desde el 10 de diciembre (documento 52). */
 function uiHorario(p) {
   if (!p.horario) return "";
   return `<details class="mas"><summary>${ic("der", 16)}Horario del día (${p.horario.length} bloques)</summary><ol class="horario">${p.horario.map(([h, x]) => `<li><b class="num">${esc(h)}</b><span class="small">${esc(x)}</span></li>`).join("")}</ol></details>`;
@@ -4312,17 +4346,19 @@ function vPlan() {
     if (p.sem !== sem) { sem = p.sem; html += `<div class="semana">${esc(SEMANAS[sem])}</div>`; }
     const f = fmtCorto(p.f), tareas = [];
     if (p.estacion) tareas.push(`estación ${p.estacion}${S.estaciones[p.estacion] ? " (ya la sabes)" : ""}`);
-    if (p.partes) tareas.push("tarjetas de las partes " + p.partes.join(" y "));
+    if (p.lecciones) tareas.push((p.lecciones.length === 1 ? "lección " : "lecciones ") + p.lecciones.map((id) => lecDe(id).cap).join(" y "));
+    if (p.foco) tareas.push(p.maxT ? `las ${p.maxT} tarjetas que más cuestan` : `${p.foco.length} tarjetas de lo central`);
+    else if (p.partes) tareas.push("tarjetas de las partes " + p.partes.join(" y "));
     else if (p.temas.length) tareas.push("tarjetas: " + p.temas.map((t) => TEMAS[t].nombre.toLowerCase()).join(" y "));
     if (p.preg.length) tareas.push(`${p.preg.length} ${p.preg.length === 1 ? "pregunta" : "preguntas"}`);
     if (p.simulacro) tareas.push(`simulacro de ${p.simulacro}`);
     const atras = !p.examen && p.f < h && !S.dias[p.f];
     html += `<div class="dia${p.f === h ? " hoy" : ""}"><div class="fecha">${esc(f.dia)}<small class="num">${esc(f.num)}</small></div>
-      <div class="stack" style="gap:2px"><b>${esc(p.titulo)}</b><span class="small muted">${p.horario && !p.examen ? `Día completo · sesión de ${p.min} min` : `${p.min} min`}${tareas.length ? " · " + esc(tareas.join(" · ")) : ""}</span>${p.nota ? `<span class="small">${esc(p.nota)}</span>` : ""}${atras ? '<span class="small muted">Sin marcar. Lo que faltó vuelve en tus próximas sesiones.</span>' : ""}</div>
+      <div class="stack" style="gap:2px"><b>${esc(p.titulo)}</b><span class="small muted">${p.total || (p.horario && !p.examen ? `Día completo · sesión de ${p.min} min` : `${p.min} min`)}${tareas.length ? " · " + esc(tareas.join(" · ")) : ""}</span>${p.nota ? `<span class="small">${esc(p.nota)}</span>` : ""}${atras ? '<span class="small muted">Sin marcar. Lo que faltó vuelve en tus próximas sesiones.</span>' : ""}</div>
       ${p.examen ? "<span></span>" : `<button class="check" type="button" aria-pressed="${!!S.dias[p.f]}" aria-label="Marcar ${esc(f.dia + " " + f.num)} como hecho" data-act="dia" data-k="${p.f}">${S.dias[p.f] ? ICON.check : ""}</button>`}${p.horario ? `<div class="plan-horario">${uiHorario(p)}</div>` : ""}</div>`;
   }
   const hechos = PLAN.filter((p) => S.dias[p.f]).length;
-  return `<a class="volver" href="#yo">${ic("izq", 18)}Yo</a><section class="card"><h2>El plan</h2><p>Dieciocho días de estudio. La primera semana fue corta por la entrega y la segunda fue para recordar sin mirar. Desde el jueves 10 rige el método de tres días: decir y revisar, una ronda cada noche y cada mañana, y ensayar con alguien. Cada día trae su horario.</p>
+  return `<a class="volver" href="#yo">${ic("izq", 18)}Yo</a><section class="card"><h2>El plan</h2><p>Dieciocho días de estudio. La primera semana fue corta por la entrega y la segunda fue para recordar sin mirar. Desde el jueves 10, solo lo central y con calma: unas cinco horas en cuatro días. Cada día trae su horario.</p>
       <p class="num muted">${hechos} de ${PLAN.length - 2} días hechos.</p></section>
     <section class="card planbox">${html}</section>`;
 }

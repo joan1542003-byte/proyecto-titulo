@@ -216,6 +216,8 @@ Karpicke, J. D. y Blunt, J. R. (2011). Retrieval practice produces more learning
 
 El 9 de diciembre cambió la comisión y quedaban tres días de estudio. El autor pidió un método para aprender todo lo necesario en ese plazo. Claude buscó qué dice la investigación sobre plazos cortos: espaciar en horas, dormir entre repasos, enseñar, ensayar bajo presión, los nervios y cómo responder en voz alta. Se verificaron los datos de cada referencia en Crossref y los hallazgos en PubMed, OpenAlex o ERIC. De la mayoría de las referencias nuevas solo se leyó el resumen. El plan que sale de aquí está en el [documento 52](../52_plan-de-estudio-examen-2026-12.md).
 
+Ese mismo día el autor pidió un plan más liviano: unas cinco horas en cuatro días, solo con lo central. Los hallazgos no cambian; cambia cuánto se estudia y qué. Las sesiones cortas tienen respaldo: rinde más volver a lo mismo en días distintos que sumar horas el mismo día (secciones 4 y 21).
+
 Siguen valiendo las secciones 1 a 7, 10, 12, 13, 14 y 19: Dunlosky et al. (2013), Roediger y Karpicke (2006), Cepeda et al. (2008), Rawson y Dunlosky (2011), Brunmair y Richter (2019), Smith et al. (2016), Metcalfe (2017), Diekelmann y Born (2010), Ramirez y Beilock (2011), Jamieson et al. (2010), Richland et al. (2009) y Bisra et al. (2018). Las secciones que siguen suman lo nuevo.
 
 ## 21. Espaciar en horas, no en días
@@ -228,7 +230,7 @@ Kornell, N. (2009). Optimising learning using flashcards: Spacing is more effect
 
 **Hallazgo.** Latimier et al. (2021): espaciar la práctica de recuerdo frente a juntarla dio g = 0,74. Que el intervalo crezca o se mantenga igual no cambió el resultado (g = 0,034). Cepeda et al. (2006): con plazos de 2 a 28 días, un día entre repasos rindió más que unos minutos. Kornell (2009): estudiar un solo mazo grande ganó a varios mazos chicos para el 90 % de las personas, aunque el 72 % creía lo contrario.
 
-**Aplicación.** Desde el 10 de diciembre, lo que vuelve después de mañana vuelve mañana, y todo vuelve antes del 13. Cada tema tiene una ronda cada 12 a 24 horas, con un acierto por ronda.
+**Aplicación.** Desde el 10 de diciembre, Hoy trae solo lo central, y lo que sale bien vuelve al día siguiente. Cada día hay una sesión principal y dos vueltas cortas, en la tarde y en la noche.
 
 ## 22. Dormir entre rondas
 
@@ -250,7 +252,7 @@ Okano, K., Kaczmarzyk, J. R., Dave, N., Gabrieli, J. D. E. y Grossman, J. C. (20
 
 **Hallazgo.** Mazza et al. (2016): aprender de noche y volver a practicar a la mañana siguiente pidió la mitad de práctica que hacerlo en un mismo día, y se recordó más a la semana y a los seis meses. Gais et al. (2006): el recuerdo mejora si el sueño llega pocas horas después de aprender. Leong et al. (2022): la siesta mejoró la memoria declarativa (d = 0,38). Cousins et al. (2019): con una hora de siesta, el recuerdo a la semana fue mejor que con un descanso despierto, y usar esa hora para estudiar más no mostró ventaja a la semana. Yoo et al. (2007): una noche sin dormir dañó la capacidad de formar recuerdos nuevos al día siguiente. Lim y Dinges (2010): el mayor efecto de no dormir está en la atención (g = −0,78 en lapsos). Gillen-O'Neel et al. (2013): quitarle horas al sueño para estudiar trajo más problemas académicos al día siguiente, en adolescentes. Okano et al. (2019): el rendimiento se asoció al sueño de la semana y del mes, no al de la noche previa.
 
-**Aplicación.** Dormir de 23:00 a 07:30. La última ronda del día termina 30 a 60 minutos antes de acostarse y la primera de la mañana repasa la de la noche. Siesta de hasta una hora después de almorzar. Nada de trasnochar.
+**Aplicación.** Dormir de 23:00 a 07:30. Cada noche, una vuelta de 5 minutos, de 30 a 60 minutos antes de acostarse. Nada de trasnochar.
 
 ## 23. Responder en voz alta y como en el examen
 
@@ -266,7 +268,7 @@ Pan, S. C. y Rickard, T. C. (2018). Transfer of test-enhanced learning: Meta-ana
 
 **Hallazgo.** Yang et al. (2021): en clases reales, ponerse a prueba dio g = 0,50 en 222 estudios, y rinde más cuando la práctica tiene el formato de la prueba. Tauber et al. (2018): para aprender definiciones, responder en voz alta o por escrito superó a responder mentalmente (d = 0,43). Morris et al. (1977): rinde más practicar de la misma forma en que se va a usar lo aprendido. Ebersbach et al. (2020): inventar preguntas rindió igual que responderlas y más que releer. Pan y Rickard (2018): responder con elaboración ayuda a contestar preguntas nuevas (d = 0,40), pero lo que no se practicó se transfiere poco.
 
-**Aplicación.** Cada pregunta se responde en voz alta y completa, con cronómetro. El sábado se escriben y responden diez preguntas nuevas.
+**Aplicación.** Cada pregunta se responde en voz alta y completa, con cronómetro. Desde el sábado, van al azar.
 
 ## 24. Enseñarlo sin apuntes
 
@@ -276,7 +278,7 @@ Koh, A. W. L., Lee, S. C. y Lim, S. W. H. (2018). The learning benefits of teach
 
 **Hallazgo.** Kobayashi (2019): preparar para enseñar dio g = 0,35 y enseñar después de preparar, g = 0,56. El efecto fue mayor cuando la enseñanza era interactiva. Koh et al. (2018): enseñar sin notas ayudó y enseñar con notas no. El beneficio viene de recordar.
 
-**Aplicación.** Cada tarde, explicar el proyecto sin apuntes a una persona que no lo conoce y que interrumpe con preguntas. Si no hay nadie, a la cámara.
+**Aplicación.** El sábado, presentar ante una persona que interrumpe con preguntas. Si no hay nadie, a la cámara.
 
 ## 25. La presión, al final
 
@@ -294,7 +296,7 @@ Gallego, A., McHugh, L., Penttonen, M. y Lappalainen, R. (2022). Measuring publi
 
 **Hallazgo.** Hinze y Rapp (2014): con pruebas de práctica con mucho en juego se perdió el beneficio de recordar; sin nada en juego, recordar superó a releer. Low et al. (2021): entrenar bajo una presión simulada dio g = 0,67 en 14 estudios de deporte y policía. Smith y Frymier (2006): ensayar ante público se asoció a mejores notas, y más aún con más público. Menzel y Carrell (1994): la cantidad de ensayos ante público predijo la calidad del discurso. Los dos son correlacionales. van Ginkel et al. (2015): la práctica con retroalimentación es central en 52 publicaciones, y la mayor mejora suele darse entre la primera y la segunda presentación. Gallego et al. (2022): quienes tienen ansiedad juzgan su discurso peor que sus observadores.
 
-**Aplicación.** El jueves y el viernes se aprende sin presión. El sábado y el domingo, simulacros con una a tres personas, grabados, y sus comentarios.
+**Aplicación.** El jueves y el viernes se aprende sin presión. El sábado, preguntas al azar y la presentación ante alguien.
 
 ## 26. Los nervios, con herramientas baratas
 
@@ -322,7 +324,7 @@ Dewar, M., Alber, J., Butler, C., Cowan, N. y Della Sala, S. (2012). Brief wakef
 
 **Hallazgo.** Biwer et al. (2023): las pausas fijas, de 24 minutos de estudio y 6 de pausa, dieron menos fatiga que las pausas a voluntad, con el mismo avance. Dewar et al. (2012): diez minutos de descanso quieto después de aprender mejoraron el recuerdo a los siete días.
 
-**Aplicación.** Bloques de 25 minutos con 5 de pausa, con el teléfono en otra pieza.
+**Aplicación.** La sesión de 1 hora son dos bloques de 25 minutos con 5 de pausa, con el teléfono en otra pieza.
 
 ## 28. Qué evitar
 
@@ -334,7 +336,7 @@ Noice, H. y Noice, T. (2006). What studies of actors and acting can tell us abou
 
 **Hallazgo.** Callender y McDaniel (2009): en cuatro experimentos, releer no mejoró los resultados. Ponce et al. (2022): subrayar mejoró algo la memoria (g = 0,36), pero no la comprensión (g = 0,20). Noice y Noice (2006): los actores casi nunca aprenden por repetición. Decir el texto con la intención de comunicárselo a alguien se recordó mejor que memorizarlo.
 
-**Aplicación.** No releer, no subrayar, no trasnochar y no memorizar palabra por palabra. Solo la pregunta, la hipótesis, la primera frase y las cifras tienen que salir exactas, y se fijan diciéndoselas a alguien. Escuchar las tarjetas en la app es como releer: solo sirve si se responde antes de que hable la voz.
+**Aplicación.** No releer, no subrayar, no trasnochar y no memorizar palabra por palabra. Solo cuatro frases tienen que salir exactas: el problema, el desafío, la pregunta y la hipótesis. Se fijan diciéndolas en voz alta. Escuchar las tarjetas en la app es como releer: solo sirve si se responde antes de que hable la voz.
 
 ## 29. Responder a la comisión
 
@@ -378,6 +380,12 @@ El dictado usa el reconocimiento de voz del navegador. En Chrome, el audio puede
 - **Tres días: extrapolaciones y cálculos propios.** El tiempo de espera de Tobin (1987) lo da el docente, no quien responde, y las pausas de MacGregor et al. (2010) miden la memoria de quien escucha. Las rondas cada 12 a 24 horas salen de aplicar el 20 a 40 % de Cepeda et al. (2008) a dos o tres días: es un cálculo propio, y ese estudio usó un solo repaso y plazos de siete días o más. Las seis horas de trabajo al día y la estructura de respuesta, dato y límite no tienen evidencia directa.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Un plan liviano
+
+- **Qué cambió:** las aplicaciones de las secciones 21 a 25, 27 y 28 siguen el plan nuevo: unas cinco horas en cuatro días, solo con lo central. La introducción de “Tres días” lo explica. No cambian las referencias ni los hallazgos.
+- **Cómo estaba antes:** las aplicaciones describían el método de tres días, con unas seis horas diarias, rondas en la mañana y en la noche, explicaciones cada tarde y dos simulacros.
+- **Por qué:** el autor pidió un plan con calma, centrado en el problema, el desafío, la pregunta, la hipótesis, el marco teórico y las preguntas probables.
 
 ### 2026-12-09 — Tres días
 

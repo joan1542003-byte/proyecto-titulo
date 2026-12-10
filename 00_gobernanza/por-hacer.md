@@ -38,7 +38,7 @@ Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entreg
 
 7. **La presentación** y las respuestas a las preguntas probables de la comisión (tarea 7). Desde la noche del 24 de noviembre se trabaja en una copia del archivo de Figma del 23 de noviembre. Desde el 25 de noviembre tiene 26 láminas, con el sistema completo y un cierre que dice qué respondió el proyecto, y un guion de unos 14 minutos ([documentos 48](../10_recursos_visuales/48_presentacion-examen-2026-12.md) y [49](../10_recursos_visuales/49_guion-presentacion-examen-2026-12.md)). La versión de 46 láminas en PDF ([documento 47](../10_recursos_visuales/47_presentacion-examen-2026-11-23.md)) queda en el archivo original. Desde el 26 de noviembre la presentación oficial es una página animada con un PDF de respaldo ([documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), D-195).
 8. **El video de respaldo** del ciclo completo con el Tag, una pila nueva y un segundo Tag para la demostración (tarea 7). Los videos de la 4.8.2 son del emulador, que no tiene Bluetooth: muestran la app, pero no el Tag sonando.
-9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan de tres días del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): ensayos grabados el 10 y el 11, y simulacros con una a tres personas el 12 y el 13.
+9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan liviano del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): la presentación una vez el sábado 12, ante alguien que haga preguntas, y otra vez, tranquila, el domingo 13.
 10. **Las visuales de fondo** (D-197): hechas el 1 de diciembre, en [10_recursos_visuales/54_visuales-examen](../10_recursos_visuales/54_visuales-examen/README.md). Falta probarlas en la sala, con la pantalla secundaria y el proyector.
 
 **Después del examen:**
@@ -1060,6 +1060,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto (en Repaso Relevo, “Revísala y hazla tuya”).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Plan liviano
+
+- **Qué cambió:** el ensayo con cronómetro remite al plan liviano: la presentación el sábado 12 ante alguien y el domingo 13, tranquila.
+- **Cómo estaba antes:** remitía al plan de tres días, con ensayos grabados el 10 y el 11 y simulacros el 12 y el 13.
+- **Por qué:** el autor pidió un plan con calma, de unas cinco horas en total.
 
 ### 2026-12-09 — Comisión nueva y plan de tres días
 

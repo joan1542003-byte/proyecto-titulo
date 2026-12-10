@@ -9,7 +9,7 @@
 
 La comisión del examen es Aarón Montoya-Moraga, Jacob Bustamante Salazar y Luca Dalbosco. El autor lo informó el 9 de diciembre de 2026. Aarón Montoya-Moraga integró la comisión del Seminario. Jacob Bustamante y Luca Dalbosco no han evaluado antes el proyecto, hasta donde se sabe. Sofía Suazo ya no integra la comisión. Su feedback del Seminario queda al final como antecedente.
 
-Este documento reúne el perfil profesional público de cada integrante y lo que probablemente mirará. Ordena las preguntas probables en siete tipos. Las nuevas traen su respuesta en tres partes: respuesta, dato y límite. Después propone cómo orientar cada lámina hacia la comisión. El plan de estudio de los tres días está en el [documento 52](52_plan-de-estudio-examen-2026-12.md). Todas las preguntas, con su respuesta, están en [Repaso Relevo](52_repaso-relevo.html), con un filtro por integrante.
+Este documento reúne el perfil profesional público de cada integrante y lo que probablemente mirará. Ordena las preguntas probables en siete tipos. Las nuevas traen su respuesta en tres partes: respuesta, dato y límite. Después propone cómo orientar cada lámina hacia la comisión. El plan de estudio, liviano y solo con lo central, está en el [documento 52](52_plan-de-estudio-examen-2026-12.md). Todas las preguntas, con su respuesta, están en [Repaso Relevo](52_repaso-relevo.html), con un filtro por integrante.
 
 Solo usa información pública y profesional. No incluye datos de contacto, vida privada ni redes sociales personales. Habla del proyecto y no juzga a las personas. Usa una redacción neutra para las tres personas. Aarón Montoya-Moraga indica el pronombre elle, y de las otras dos no se conoce.
 
@@ -542,6 +542,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-09 — Enlace al plan liviano
+
+- **Qué cambió:** la introducción remite al plan liviano del documento 52.
+- **Cómo estaba antes:** remitía al plan de estudio de los tres días.
+- **Por qué:** el autor pidió un plan más corto, solo con lo central.
 
 ### 2026-12-09 — Fichas oficiales de la UDP
 
