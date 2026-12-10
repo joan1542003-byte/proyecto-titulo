@@ -255,6 +255,24 @@ Son siete tipos. Cada uno dice quién la haría con más probabilidad. Las pregu
 - L: La encuesta no es representativa. Describe a quienes respondieron, no a una población.
 - Dónde: cap. 7, nota de la Figura 10, y Anexo B (B.2 y Tabla B1). Lámina 9.
 
+**j9. Con el teléfono, el aviso traía escrita la actividad. ¿Qué mide entonces saber qué querías hacer?**
+- R: Con el teléfono mide menos, porque el aviso ya lo dice. Por eso que recordaran igual no favorece a ninguno de los dos soportes.
+- D: Con el teléfono supieron qué querían hacer y cómo empezar en las 21 respuestas, y empezaron en 13. Empezar no dependió del soporte. Lo que cambió fue el momento de notar el aviso: en 10 de 21 lo notaron tarde o no lo notaron.
+- L: La pregunta sobre el aviso se hizo solo con el teléfono. En la próxima prueba, las tres condiciones se miden con las mismas preguntas.
+- Dónde: cap. 13, Tabla 3 y Anexo I. Lámina 24.
+
+**j10. El relevo se preparaba poco antes de sonar. ¿No bastaba con prepararlo para recordar?**
+- R: Puede ser. Con esta prueba no lo puedo separar de la señal.
+- D: En ambas etapas las personas prepararon el relevo poco antes de que sonara. Por eso la hipótesis es compatible con los resultados, pero no está probada. Los profesores guía pidieron una comparación sin ese sesgo.
+- L: En la próxima prueba se suman algunos relevos en que el tiempo se cumple sin señal, para medir cuánto ayuda solo prepararlo.
+- Dónde: cap. 14 y Figura 40. Láminas 25 y 27.
+
+**j11. ¿Contaste todas las señales? ¿Qué pasó con los relevos que se borraron?**
+- R: Cuento las respuestas que la persona dio después de una señal.
+- D: No se cuentan los relevos eliminados antes de sonar, siete con el Tag y dos con el teléfono. Tampoco las señales que quedaron sin responder.
+- L: Eliminar un relevo también puede ser una decisión, y los conteos no la recogen. *Hazla tuya:* si sabes por qué se eliminaron, dilo.
+- Dónde: Anexo I, nota de la Tabla I7. Láminas 23 y 24.
+
 Ya estaban:
 
 - ¿Quiénes fueron las tres personas de la prueba y cómo llegaron? (c8)
@@ -339,6 +357,12 @@ Ya estaban:
 - L: No diseñé el fin de vida. La placa y la pila son residuos electrónicos y deben ir a reciclaje.
 - Dónde: Anexo H (H.8) y el documento del modelo.
 
+**lu9. En la grabación de Preparar, “¿Dónde suena?” ofrece más que el Tag. ¿El objeto es opcional?**
+- R: La propuesta es el objeto. La notificación sirvió para comparar y hoy es el respaldo.
+- D: Del 21 de octubre al 8 de noviembre la señal llegó solo como una notificación, para comparar los dos soportes. Después de la prueba, si el Tag no responde, suena el teléfono. Y a quien no tiene un Tag, la app le dice dónde conseguirlo y mientras tanto usa la notificación.
+- L: Que el lugar ayude no está probado, porque el Tag nunca estuvo lejos de la actividad. Es lo que compara la próxima prueba.
+- Dónde: cap. 12 y 13, Tabla 4 y Anexo D (Tabla D2). Láminas 15, 26 y 27.
+
 Ya estaban:
 
 - ¿Por qué Relevo es más grande que el Tag? (o2)
@@ -356,6 +380,12 @@ Ya estaban:
 - D: La rendija recorre todo el contorno y suma unos 41 mm² en Go y 46 mm² en Home. La versión anterior sumaba unos 52 mm² con una ranura y ocho agujeros.
 - L: Hay que medirlo a 1 m y compararlo con el Tag sin carcasa. Si se oye poco, se abre la junta o se suman salidas por debajo.
 - Dónde: Anexo H (H.8) y el documento del modelo.
+
+**a3. En la encuesta, 41 de 53 preferían un sonido de 15 segundos o menos. ¿Por qué suena unos 30?**
+- R: Para que alcance a quien está mirando otra cosa. La prueba mantuvo esa duración, y sugiere que una más breve bastaría.
+- D: Una señal que no se detiene insiste, y una de 3 segundos no se oiría. En la prueba, el sonido les pareció bueno o neutro en 19 de 21 respuestas, y en 14 de 23 ciclos lo callaron antes de que terminara.
+- L: La duración no se probó. Una señal más breve y más suave queda por probar con Relevo impreso.
+- Dónde: Figura 11, cap. 11 (“Señal”), cap. 13 y Anexo G (Tabla G4). Lámina 15 y respaldo R4.
 
 Ya estaban:
 
@@ -399,6 +429,14 @@ Ya estaban:
 
 ### 7. Lo que cambió y lo que sigue (Aarón Montoya-Moraga y cualquiera)
 
+**t1. ¿Qué hiciste con las prioridades que te dieron los profesores guía después del Pase?**
+- R: Las cinco quedaron en la presentación.
+- D: Lo que la prueba permite afirmar y lo que no, en la lámina 25. La comparación sin el sesgo de la preparación, en la 27. El indicador del objetivo 4, en cuántas respuestas empezaron la actividad, en las láminas 23 y 24. La línea de tiempo del giro, en la 14. Y cómo validar el objeto propio, en la 27.
+- L: La comparación y la validación del objeto son planes: todavía no se hacen.
+- Dónde: [documento 53](53_presentacion-oficial-examen-2026-12.md), “Qué se hizo con el feedback del Pase”.
+
+Ya estaban:
+
 - ¿Qué cambió desde el Seminario y qué hiciste con nuestras observaciones? (c1, Aarón)
 - En el Seminario pedí empezar mostrando qué es Relevo. ¿Por qué aparece recién en el capítulo 10? (qd1, Aarón)
 - ¿Cuál es tu aporte como diseñador? (qd9, Aarón)
@@ -409,21 +447,31 @@ Ya estaban:
 - ¿Descartaste toda mecánica lúdica? ¿Qué mecánica sí cabría? (c11, *hazla tuya*)
 - Si tuvieras seis meses más, ¿qué harías? (qd11) y si empezaras de nuevo, ¿qué harías distinto? (qd17)
 
+## Cómo responder
+
+Viene de una búsqueda del 10 de diciembre sobre exámenes de grado, láminas y ensayo. Varias fuentes son de otros contextos y se aplican por analogía.
+
+1. **En tres tiempos.** Una frase que responde, el dato o la lámina que la sostiene y el límite. Es el orden de R, D y L en este documento. Si no entendiste la pregunta, pide que la repitan (Murray, 2015).
+2. **Lo que no mediste, dilo firme.** “No lo medí. Lo que vi fue esto. Para saberlo haría esto otro.” En experimentos, quien sonaba inseguro fue peor evaluado, pero el contenido incierto no (Gaertig y Simmons, 2018). Admitir errores propios no restó credibilidad a quienes investigaban, y anunciar cómo corregirlos la subió (Altenmüller et al., 2021).
+3. **El aporte en 40 segundos.** Un artefacto: la app y el objeto. Un aporte empírico: tres personas durante cinco semanas. Y dos o tres pautas de diseño, dichas como candidatas (Wobbrock y Kientz, 2016; Zimmerman et al., 2007). Es la respuesta para qd9.
+4. **Las preguntas, en voz alta.** Cinco por integrante, sin mirar las respuestas. Practicar respondiendo deja más que releer (Adesope et al., 2017). En diseño, las comisiones esperan que se explique cómo evolucionó el proyecto y la intención de cada decisión (Dannels et al., 2008).
+5. **Antes de entrar.** Decir en voz alta “me entusiasma esto”, en vez de intentar calmarse, mejoró cómo se sintieron y cómo lo hicieron quienes participaron en un experimento (Brooks, 2014). Una réplica confirmó solo lo primero (Poynter y Smith Pasqualini, 2025).
+
 ## Cómo orientar la presentación
 
-Las láminas no cambian. Desde el 9 de diciembre solo se mueven las láminas 2 y 15, y cada lámina se entiende sola. Lo que cambia es lo que se dice y lo que se tiene a mano.
+El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la memoria y respondan las prioridades de los profesores guía ([documento 53](53_presentacion-oficial-examen-2026-12.md)). Solo se mueven las láminas 2 y 15, y cada lámina se entiende sola.
 
 **Dos frases nuevas en el guion.** Están en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Suman unos 8 segundos.
 
-- Lámina 17, para Luca Dalbosco y Aarón Montoya-Moraga: “Está modelado en 3D con un programa paramétrico. Si cambia la placa, las piezas se recalculan. Todavía no se imprime.”
+- Lámina 17, para Luca Dalbosco y Aarón Montoya-Moraga: “Está modelado en 3D con un programa paramétrico: si cambia la placa, las piezas se recalculan. Todavía no se imprime.”
 - Lámina 23, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.”
 
 **Lámina por lámina**
 
 | Lámina | Para quién | Qué decir o tener listo |
 | --- | --- | --- |
-| 1 y 2. Portada y tres palabras | Jacob Bustamante y Luca Dalbosco | No conocen el proyecto. Decir sin apuro que Relevo es una app y un objeto. Es también lo que pidió Aarón Montoya-Moraga en el Seminario. |
-| 9. La encuesta | Jacob Bustamante | Cada cifra se cuenta sobre quienes respondieron esa pregunta. Si pregunta por los totales, la respuesta es j4. |
+| 1 y 2. Portada y tres conceptos | Jacob Bustamante y Luca Dalbosco | No conocen el proyecto. Decir sin apuro que Relevo es una app y un objeto. Es también lo que pidió Aarón Montoya-Moraga en el Seminario. |
+| 9. La encuesta | Jacob Bustamante | Cada cifra se cuenta sobre quienes respondieron esa pregunta. Si pregunta por los totales, la respuesta es j4. El 21 de 43 se cuenta sobre los mismos 43 episodios que el 42 de 43. |
 | 12 y 13. Pregunta, hipótesis y método | Jacob Bustamante | Decir “recuerdo oportuno” con su definición, sin apurarse. Es lo que la prueba mide (j3). Tener R2 y R3 listos: objetivos y método. |
 | 14. Proceso | Aarón Montoya-Moraga | Es el puente con el Seminario: del lugar donde dejar el teléfono a la señal. Tener R1 listo para c1. |
 | 15. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. |
@@ -431,9 +479,9 @@ Las láminas no cambian. Desde el 9 de diciembre solo se mueven las láminas 2 y
 | 18. Sistema completo | Aarón Montoya-Moraga y Jacob Bustamante | Dos órdenes por Bluetooth, sonar y callar. Sin correo ni contraseña, y cada teléfono ve solo sus datos. Tener R9 listo. |
 | 19 y 20. Criterios y decisiones | Jacob Bustamante | Cada decisión tiene un fundamento y una alternativa descartada. Es metodología proyectual. |
 | 21. Identidad | Jacob Bustamante | Si pregunta, el logo dibuja el traspaso y cada color nombra una parte (qc2 y j6). |
-| 22 a 24. La prueba | Jacob Bustamante | La frase nueva sobre conteos. En la lámina 24, decir “mediana” con claridad (j2). |
-| 25 y 26. Qué respondió y límites | Toda la comisión | Compatible con la hipótesis, no probada. Es la frase que más cuida el método. |
-| 27. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
+| 22 a 24. La prueba | Jacob Bustamante | La frase nueva sobre conteos. En la lámina 24, decir “mediana” con claridad (j2) y tener lista j9: el aviso traía escrita la actividad. |
+| 25 y 26. Qué respondió y límites | Toda la comisión | Compatible con los resultados, pero no probada, con sus tres razones: tres personas, el teléfono siempre después y el relevo preparado poco antes de sonar (j10). Es la frase que más cuida el método. |
+| 27. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Con Relevo impreso se prueban su forma, su sonido y su ubicación, y algunos relevos se cumplen sin señal (j10). Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
 
 ## Lo que conviene cerrar antes del examen
 
@@ -442,6 +490,7 @@ Las láminas no cambian. Desde el 9 de diciembre solo se mueven las láminas 2 y
 3. **Cinco respuestas que son tuyas:** el pitido como signo (j6), la licencia (a1), el fin de vida del objeto (lu8), el precio (c6) y si el sueño queda fuera del alcance (c9). Decídelas y dilas con tus palabras.
 4. **Lo que cambió desde el Seminario** (c1), en un minuto, con R1 a la vista. Es la apertura más probable de Aarón Montoya-Moraga.
 5. **El montaje:** R1, R4, R6 y R9 a mano, el Tag con pila nueva y el Tag de repuesto.
+6. **Las preguntas que abrió la revisión del 10 de diciembre** (j9 a j11, lu9, a3 y t1), sobre todo j10: la preparación poco antes de sonar es el límite más probable de toda la comisión. Y la respuesta del aporte en 40 segundos, de “Cómo responder”.
 
 ## Antecedente: Sofía Suazo y el Seminario
 
@@ -531,6 +580,18 @@ Consultadas y descartadas
 - Portafolio: https://www.sofialuisa.xyz/
 - ITP Spring Show 2018: https://itp.nyu.edu/shows/spring2018/category/student/sofia-suazo/
 
+**Para responder** (búsqueda del 10 de diciembre de 2026, verificada en Crossref o en el original)
+
+- Adesope, O. O., Trevisan, D. A. y Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. *Review of Educational Research, 87*(3), 659–701. https://doi.org/10.3102/0034654316689306
+- Altenmüller, M. S., Nuding, S. y Gollwitzer, M. (2021). No harm in being self-corrective: Self-criticism and reform intentions increase researchers’ epistemic trustworthiness and credibility in the eyes of the public. *Public Understanding of Science, 30*(8), 962–976. https://doi.org/10.1177/09636625211022181
+- Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. *Journal of Experimental Psychology: General, 143*(3), 1144–1158. https://doi.org/10.1037/a0035325
+- Dannels, D., Gaffney, A. H. y Martin, K. N. (2008). Beyond content, deeper than delivery: What critique feedback reveals about communication expectations in design education. *International Journal for the Scholarship of Teaching and Learning, 2*(2), Artículo 12. https://doi.org/10.20429/ijsotl.2008.020212
+- Gaertig, C. y Simmons, J. P. (2018). Do people inherently dislike uncertain advice? *Psychological Science, 29*(4), 504–520. https://doi.org/10.1177/0956797617739369
+- Murray, R. (2015). *How to survive your viva: Defending a thesis in an oral examination* (3.ª ed.). Open University Press.
+- Poynter, M. y Smith Pasqualini, M. (2025). Getting excited about public speaking: A replication. *Psychology of Language and Communication, 29*(1), 254–265. https://doi.org/10.58734/plc-2025-0011
+- Wobbrock, J. O. y Kientz, J. A. (2016). Research contributions in human-computer interaction. *Interactions, 23*(3), 38–44. https://doi.org/10.1145/2907069
+- Zimmerman, J., Forlizzi, J. y Evenson, S. (2007). Research through design as a method for interaction design research in HCI. En *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems* (pp. 493–502). Association for Computing Machinery. https://doi.org/10.1145/1240624.1240704
+
 **Archivos del repositorio, leídos sin modificarlos**
 
 - `01_contexto_y_fuentes/feedback-e15.md` y `01_contexto_y_fuentes/criterios-oficiales-memoria-proyecto-titulo.md`
@@ -542,6 +603,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Preguntas de la revisión crítica y cómo responder
+
+- **Qué cambió:** se suman seis preguntas con respuesta, que abre la revisión crítica de la presentación del 10 de diciembre: j9 (el aviso del teléfono traía escrita la actividad), j10 (el relevo se preparaba poco antes de sonar), j11 (los relevos eliminados), lu9 (si el objeto es opcional), a3 (por qué suena unos 30 segundos) y t1 (las prioridades de los profesores guía). Se suma la sección “Cómo responder”, con cinco hábitos y sus fuentes en APA 7. “Cómo orientar la presentación” dice que cambiaron los textos de 19 láminas, la lámina 2 se llama “tres conceptos” y la tabla suma lo nuevo de las láminas 9, 24, 25 y 27. “Lo que conviene cerrar” suma un sexto punto.
+- **Cómo estaba antes:** el documento decía que las láminas no cambiaban, no tenía estas seis preguntas ni una guía para responder, y la frase de la lámina 17 tenía otra puntuación que el guion.
+- **Por qué:** el autor pidió revisar la presentación completa con ojo crítico. Los cambios de las láminas abren preguntas probables, y la búsqueda sobre exámenes de grado dio pautas para responderlas. Todos los datos se comprobaron en la memoria entregada.
 
 ### 2026-12-10 — Números de Repaso Relevo
 

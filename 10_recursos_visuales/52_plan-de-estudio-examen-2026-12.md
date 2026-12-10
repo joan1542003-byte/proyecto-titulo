@@ -60,7 +60,7 @@ Si el examen es el martes 15, el lunes 14 repite el domingo. Una mala noche ante
 
 - **Jueves, el problema, la pregunta y la hipótesis:** ¿Qué evidencia tienes de que el problema existe más allá de tu experiencia? ¿En qué se diferencia de la adicción o del uso problemático del celular? ¿No es paternalista una app que te recuerda lo que deberías hacer? ¿En qué se diferencia tu pregunta de diseño de tu pregunta de investigación? Si el fenómeno es una pérdida del sentido de agencia, ¿por qué la prueba mide el recuerdo? ¿Cómo mediste el recuerdo oportuno? ¿Por qué no nombraste a Relevo en la hipótesis? ¿El proyecto respondió la pregunta o la hipótesis?
 - **Viernes, el marco teórico:** ¿Por qué esos autores y cómo armaste el marco? ¿Por qué partir de la memoria prospectiva y no de la motivación o el autocontrol? ¿No esconde la teoría al objeto? El marco creció: dime el problema en una frase. Citas la *calm technology*, pero el Tag suena como una alarma, ¿no te contradices? ¿El pitido no es otra notificación más? ¿Qué tipo de signo es el pitido? ¿Qué aporta el diseño de la atención, no es culpa de las plataformas?
-- **Sábado, las más probables de la comisión:** ¿Qué cambió desde el Seminario? ¿Cómo corroboras una hipótesis con una evaluación formativa? ¿Cómo sabes que el recuerdo lo causó Relevo? Con el teléfono empezaron 13 de 21 veces y con el Tag 10, ¿no ayuda más el teléfono? ¿Qué puedes afirmar con 21 respuestas de tres personas? La carcasa no se imprimió, ¿qué probarías primero? ¿Por qué un objeto y no la ubicación del teléfono? Si recordar no fue la dificultad, ¿para qué sirve Relevo? ¿Por qué no basta con limitar el uso del teléfono? ¿Con qué licencia se podrían usar el código y el modelo?
+- **Sábado, las más probables de la comisión:** ¿Qué cambió desde el Seminario? ¿Cómo corroboras una hipótesis con una evaluación formativa? ¿Cómo sabes que el recuerdo lo causó Relevo? Con el teléfono empezaron 13 de 21 veces y con el Tag 10, ¿no ayuda más el teléfono? ¿Qué puedes afirmar con 21 respuestas de tres personas? La carcasa no se imprimió, ¿qué probarías primero? ¿Por qué un objeto y no la ubicación del teléfono? Si recordar no fue la dificultad, ¿para qué sirve Relevo? ¿Por qué no basta con limitar el uso del teléfono? ¿Con qué licencia se podrían usar el código y el modelo? El relevo se preparaba poco antes de sonar, ¿no bastaba con prepararlo para recordar?
 
 Cada una tiene en Repaso Relevo su respuesta, su dato y su límite.
 
@@ -102,7 +102,7 @@ Desde el 10 de diciembre:
 5. **Preguntas.** Cada una trae respuesta, dato y límite. Se filtran por integrante de la comisión y se buscan por palabra o por número, como j4. El Simulacro saca cinco al azar con cronómetro, primero las que aún no salen bien.
 6. **Ficha.** En una página: las cuatro frases, la hipótesis por partes, los objetivos, el marco teórico, los ocho criterios, Relevo, las cifras, qué se puede afirmar, frases seguras, cómo responder, la comisión y la mañana del examen.
 
-**Contenido:** 68 tarjetas y 94 preguntas en seis temas. Los dos primeros son lo principal.
+**Contenido:** 68 tarjetas y 100 preguntas en seis temas. Los dos primeros son lo principal.
 
 | Tema | Tarjetas | Preguntas |
 | --- | --- | --- |
@@ -139,7 +139,7 @@ Cada respuesta sigue tres pasos:
 
 Antes de responder, una pausa de dos o tres segundos. Si no hay respuesta preparada, una frase puente: “Eso no lo medí en esta prueba. Lo que sí vi fue… Para saberlo, haría…”.
 
-Desde el 10 de diciembre la herramienta trae 94 preguntas con su respuesta en R-D-L: 19 de Aarón Montoya-Moraga, 26 de Jacob Bustamante, 12 de Luca Dalbosco y 37 que puede hacer cualquiera. Las del guion pasaron a Cualquiera. Quién podría hacer cada una es una suposición a partir de los perfiles públicos. Las respuestas están en primera persona. Las que dependen de una decisión del autor, como el precio (c6), el sueño (c9), Relevo Go (lu7) y el producto (c14), hay que hacerlas propias.
+Desde el 10 de diciembre la herramienta trae 100 preguntas con su respuesta en R-D-L: 20 de Aarón Montoya-Moraga, 29 de Jacob Bustamante, 13 de Luca Dalbosco y 38 que puede hacer cualquiera. Seis salieron de la revisión crítica de la presentación, ese mismo día, y la forma de responder está también en el [documento 51](51_comision-del-examen-2026-12.md#cómo-responder). Las del guion pasaron a Cualquiera. Quién podría hacer cada una es una suposición a partir de los perfiles públicos. Las respuestas están en primera persona. Las que dependen de una decisión del autor, como el precio (c6), el sueño (c9), Relevo Go (lu7) y el producto (c14), hay que hacerlas propias.
 
 ## El calendario hasta el 9 de diciembre
 
@@ -165,6 +165,12 @@ Hasta el 9 de diciembre, la herramienta mostraba cada día la misión y armaba l
 - La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla. Como la clave va en la página, el avance tampoco es secreto. Solo guarda notas de repaso, sin datos personales.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Seis preguntas de la revisión de la presentación
+
+- **Qué cambió:** Repaso Relevo pasa de 94 a 100 preguntas: j9, j10, j11, lu9, a3 y t1, del [documento 51](51_comision-del-examen-2026-12.md). Las preguntas del sábado suman j10, la de la preparación poco antes de sonar. “Cómo responder a la comisión” enlaza la sección nueva del documento 51.
+- **Cómo estaba antes:** la herramienta tenía 94 preguntas, y el sábado no preguntaba por la preparación.
+- **Por qué:** el autor pidió revisar la presentación completa con ojo crítico. Esa revisión abrió preguntas probables que debían estar donde estudia. El plan sigue igual de liviano.
 
 ### 2026-12-10 — Repaso Relevo, hecho de nuevo
 

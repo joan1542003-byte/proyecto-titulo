@@ -11,7 +11,7 @@ La página se rehízo desde cero para el [plan liviano](../52_plan-de-estudio-ex
 
 - **Hoy:** cuántos días faltan, el horario del día y Empezar, que arma la sesión sola. Más Las cuatro frases, un Simulacro de cinco preguntas y Lo que más cuesta.
 - **Temas:** seis temas. Lo principal: Problema, desafío, pregunta e hipótesis, y Marco teórico. El resto: La investigación, Relevo: cómo funciona, El objeto y la factibilidad, y La prueba y lo que sigue. Cada uno trae un resumen, sus tarjetas y sus preguntas.
-- **Preguntas:** 94 preguntas con respuesta, dato y límite. Las 26 más probables van primero. Se filtran por integrante y se buscan por palabra o número.
+- **Preguntas:** 100 preguntas con respuesta, dato y límite. Las 26 más probables van primero. Se filtran por integrante y se buscan por palabra o número.
 - **Ficha:** lo que hay que tener a mano antes de entrar, en una página.
 
 Las preguntas conservan su número, para que el [documento 51](../51_comision-del-examen-2026-12.md) siga sirviendo. Solo qd18, qd19 y qd20 se unieron a c9, c11 y c10, que preguntaban lo mismo. No hay verdadero o falso, completar, ordenar, cifras sueltas, voz, grabación ni copias.
@@ -56,6 +56,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Seis preguntas más
+
+- **Qué cambió:** la página suma seis preguntas de la revisión crítica de la presentación (j9, j10, j11, lu9, a3 y t1) y tiene 100. Las 26 más probables siguen siendo las mismas.
+- **Cómo estaba antes:** tenía 94 preguntas.
+- **Por qué:** el autor pidió revisar la presentación con ojo crítico, y esas preguntas debían estar donde estudia.
 
 ### 2026-12-10 — Hecha de nuevo
 

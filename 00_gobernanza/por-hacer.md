@@ -36,7 +36,7 @@ Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entreg
 
 **Hasta el examen:**
 
-7. **La presentación** y las respuestas a las preguntas probables de la comisión (tarea 7). Desde la noche del 24 de noviembre se trabaja en una copia del archivo de Figma del 23 de noviembre. Desde el 25 de noviembre tiene 26 láminas, con el sistema completo y un cierre que dice qué respondió el proyecto, y un guion de unos 14 minutos ([documentos 48](../10_recursos_visuales/48_presentacion-examen-2026-12.md) y [49](../10_recursos_visuales/49_guion-presentacion-examen-2026-12.md)). La versión de 46 láminas en PDF ([documento 47](../10_recursos_visuales/47_presentacion-examen-2026-11-23.md)) queda en el archivo original. Desde el 26 de noviembre la presentación oficial es una página animada con un PDF de respaldo ([documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), D-195).
+7. **La presentación** y las respuestas a las preguntas probables de la comisión (tarea 7). Desde la noche del 24 de noviembre se trabaja en una copia del archivo de Figma del 23 de noviembre. Desde el 25 de noviembre tiene 26 láminas, con el sistema completo y un cierre que dice qué respondió el proyecto, y un guion de unos 14 minutos ([documentos 48](../10_recursos_visuales/48_presentacion-examen-2026-12.md) y [49](../10_recursos_visuales/49_guion-presentacion-examen-2026-12.md)). La versión de 46 láminas en PDF ([documento 47](../10_recursos_visuales/47_presentacion-examen-2026-11-23.md)) queda en el archivo original. Desde el 26 de noviembre la presentación oficial es una página animada con un PDF de respaldo ([documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), D-195). Desde el 10 de diciembre tiene 29 láminas, textos revisados contra la memoria y un guion de unos 14 min 8 s, con puntos de control por si el tiempo aprieta.
 8. **El video de respaldo** del ciclo completo con el Tag, una pila nueva y un segundo Tag para la demostración (tarea 7). Los videos de la 4.8.2 son del emulador, que no tiene Bluetooth: muestran la app, pero no el Tag sonando.
 9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan liviano del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): la presentación una vez el sábado 12, ante alguien que haga preguntas, y otra vez, tranquila, el domingo 13.
 10. **Las visuales de fondo** (D-197): hechas el 1 de diciembre, en [10_recursos_visuales/54_visuales-examen](../10_recursos_visuales/54_visuales-examen/README.md). Falta probarlas en la sala, con la pantalla secundaria y el proyector.
@@ -155,7 +155,7 @@ Estado de cada tarea al 21 de noviembre de 2026:
 | 4. Objeto propio | Cerrada: queda como propuesta (D-178) | — |
 | 5. Costos y presupuesto | Hecha | — |
 | 6. Semana solo con notificaciones | Cerrada | — |
-| 7. Presentación del examen | En curso: 26 láminas y 22 de respaldo en Figma, con un guion de unos 14 minutos; por ensayar (25 de noviembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
+| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria, con un guion de unos 14 min 8 s; por ensayar (10 de diciembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
 | 8. Datos, portada y entrega | En curso | Entrega final el 2 de diciembre (entregar el 1) |
 | 9. Pendientes menores | Por hacer | Sin fecha |
 | 10. Revisión del 28 de octubre | Cerrada, salvo un punto que pasa a la tarea 9 | — |
@@ -1039,7 +1039,7 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [x] Sumar los GIF de la app a 1,2 veces su velocidad (pedido del 26 de noviembre). *Hecho: ocho grabaciones de la app 4.8.2, una en cada momento de la lámina 14 y cuatro en la lámina 15.*
 - [x] Que todo se reproduzca solo, más suave y lento, con un diseño a nivel de Apple, y que la presentación termine en “Gracias” (pedido del 26 de noviembre). *Hecho: la tecla solo cambia de lámina; el respaldo se abre con R y va en un PDF aparte.*
 - [x] Llevar al guion la lámina 24 nueva, con la pregunta y la hipótesis tal cual y lo que se cumplió y lo que no. *Hecho el 25 de noviembre: el guion dura unos 13 min 59 s.*
-- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *El guion de la presentación oficial dura unos 13 min 59 s, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta.*
+- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 10 de diciembre el guion de la presentación oficial dura unos 14 min 8 s, con puntos de control por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta.*
 
 ### C. Montaje y demostración
 
@@ -1056,10 +1056,16 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 
 ### E. Estudio
 
-- [ ] Aprender el problema, la pregunta, la hipótesis, los objetivos y los supuestos, y practicar con las preguntas probables. La [ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md) los reúne tal como están en la memoria. Desde el 25 de noviembre hay un [plan de estudio](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) diario hasta el examen, con su herramienta, [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html). Desde el 10 de diciembre está rehecha para el plan liviano: Hoy, Temas, Preguntas y Ficha, con 68 tarjetas y 94 preguntas en seis temas y lo central primero. Está en GitHub Pages (https://joan1542003-byte.github.io/proyecto-titulo/) para usarla en el teléfono, con el avance en un servidor de Supabase.
+- [ ] Aprender el problema, la pregunta, la hipótesis, los objetivos y los supuestos, y practicar con las preguntas probables. La [ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md) los reúne tal como están en la memoria. Desde el 25 de noviembre hay un [plan de estudio](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) diario hasta el examen, con su herramienta, [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html). Desde el 10 de diciembre está rehecha para el plan liviano: Hoy, Temas, Preguntas y Ficha, con 68 tarjetas y 100 preguntas en seis temas y lo central primero. Está en GitHub Pages (https://joan1542003-byte.github.io/proyecto-titulo/) para usarla en el teléfono, con el avance en un servidor de Supabase.
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Revisión crítica de la presentación
+
+- **Qué cambió:** el resumen, la tabla de estado y la tarea de ajustar al tiempo dicen cómo quedó la presentación tras la revisión crítica: 29 láminas, textos revisados contra la memoria y un guion de 14 min 8 s con puntos de control. Repaso Relevo tiene 100 preguntas.
+- **Cómo estaba antes:** la tabla de estado describía la versión de Figma del 25 de noviembre, la tarea de ajustar al tiempo decía 13 min 59 s y Repaso Relevo tenía 94 preguntas.
+- **Por qué:** el autor pidió revisar la presentación completa con ojo crítico, y los documentos de estado deben decir lo que hay hoy.
 
 ### 2026-12-10 — Repaso Relevo, hecho de nuevo
 

@@ -469,6 +469,7 @@
 | 9 dic. | Pregunta | Preguntó si se habían revisado los perfiles de la comisión en los sitios oficiales de la universidad. | No por completo: se habían usado la página del equipo docente de Diseño UDP y la ficha de Jacob Bustamante. Se revisaron completos los tres sitios oficiales: Diseño UDP (305 páginas y sus fichas), la Facultad y el directorio general de la UDP. Aarón Montoya-Moraga tiene ficha en los tres, con la línea de diseño computacional paramétrico de fuente abierta; Jacob Bustamante, solo en Diseño UDP; Luca Dalbosco, en ninguno. Una nota oficial de la UAI de 2023 suma su taller de fachada para TECHO. El [documento 51](../10_recursos_visuales/51_comision-del-examen-2026-12.md) y Repaso Relevo suman estos datos y tres tarjetas. | — |
 | 9 dic. | Pedido | Pidió un plan de estudio con calma, no de 20 horas, centrado en la hipótesis, la pregunta de investigación, el desafío, las posibles preguntas y el marco teórico. | El [plan](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) baja a unas cinco horas en cuatro días, con siete reglas, una tabla de lo que hay que saber, otra del marco teórico y 26 preguntas probables. Repaso Relevo trae solo lo central del 10 al 15 de diciembre: 45 tarjetas, las lecciones 4, 5 y 10 y esas preguntas. La tarjeta del desafío pasó a decirlo tal cual la memoria. | — |
 | 10 dic. | Pedido | Pidió actualizar desde cero la página de GitHub para estudiar: fácil, bien ordenada y por categorías, y sin preguntas tontas u obvias. | [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html) se rehízo desde cero. Tiene cuatro secciones: Hoy, Temas, Preguntas y Ficha. Trae 68 tarjetas y 94 preguntas en seis temas, con lo central y el marco teórico primero, y 26 preguntas marcadas como las más probables. Se quitaron verdadero o falso, completar, ordenar, cifras sueltas y preguntas repetidas. Cada cifra se revisó contra la memoria. El avance anterior se conserva. Los documentos [51](../10_recursos_visuales/51_comision-del-examen-2026-12.md) y [52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) se actualizaron. | — |
+| 10 dic. | Pedido | Pidió volver a revisar la presentación completa, perfeccionarla y ser crítico, ir más allá de lo que se sabe, porque es la presentación de su vida. | Una revisión independiente leyó la presentación como lo haría la comisión, y una búsqueda reunió 26 fuentes sobre exámenes de grado, láminas y ensayo. Cambiaron los textos de 19 láminas y el guion, cada cambio contrastado con la memoria: la lámina 2 pasa a Tres conceptos, la 25 nombra los tres límites de la prueba, la 24 suma 21 de 21 y 13 de 21, y la 27 dice cómo se probará Relevo impreso y cuánto ayuda solo preparar un relevo. El guion dura 14 min 8 s y trae puntos de control por si el tiempo aprieta. Los controles no cambiaron y su prueba de punta a punta pasó completa. Se rehicieron los dos PDF y se actualizaron los documentos [53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), [51](../10_recursos_visuales/51_comision-del-examen-2026-12.md) y [52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md), con seis preguntas nuevas en Repaso Relevo y una guía para responder. | — |
 
 ## Lo que muestra el registro
 
@@ -479,6 +480,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Revisión crítica de la presentación
+
+- **Qué cambió:** se suma el pedido de revisar la presentación completa con ojo crítico.
+- **Cómo estaba antes:** el registro llegaba hasta el pedido de rehacer Repaso Relevo.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-10 — Repaso Relevo desde cero
 
