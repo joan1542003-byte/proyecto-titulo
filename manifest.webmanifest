@@ -1,7 +1,7 @@
 {
   "name": "Repaso Relevo",
   "short_name": "Repaso Relevo",
-  "description": "Plan diario para estudiar Relevo hasta el examen de título.",
+  "description": "Estudiar Relevo para el examen de título: lo central, el marco teórico y las preguntas de la comisión.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
