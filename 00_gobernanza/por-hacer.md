@@ -1056,10 +1056,16 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 
 ### E. Estudio
 
-- [ ] Aprender el problema, la pregunta, la hipótesis, los objetivos y los supuestos, y practicar con las preguntas probables. La [ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md) los reúne tal como están en la memoria. Desde el 25 de noviembre hay un [plan de estudio](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) diario hasta el examen, con su herramienta, [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html): la historia en siete lugares de la casa, una sesión guiada para cada día, 100 tarjetas de repaso espaciado, 39 cifras, las 39 preguntas con pista y respuesta, voz y simulacros. Desde el 26 de noviembre está en GitHub Pages (https://joan1542003-byte.github.io/proyecto-titulo/) para usarla en el teléfono, con el avance en un servidor de Supabase.
-- [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto (en Repaso Relevo, “Revísala y hazla tuya”).
+- [ ] Aprender el problema, la pregunta, la hipótesis, los objetivos y los supuestos, y practicar con las preguntas probables. La [ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md) los reúne tal como están en la memoria. Desde el 25 de noviembre hay un [plan de estudio](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) diario hasta el examen, con su herramienta, [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html). Desde el 10 de diciembre está rehecha para el plan liviano: Hoy, Temas, Preguntas y Ficha, con 68 tarjetas y 94 preguntas en seis temas y lo central primero. Está en GitHub Pages (https://joan1542003-byte.github.io/proyecto-titulo/) para usarla en el teléfono, con el avance en un servidor de Supabase.
+- [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Repaso Relevo, hecho de nuevo
+
+- **Qué cambió:** la tarea 18, E, describe la versión nueva de Repaso Relevo, y la tarea de las cuatro respuestas del autor dice dónde están: c6, c9, lu7 y c14.
+- **Cómo estaba antes:** describía la versión con la casa de Relevo, 100 tarjetas, 39 cifras y 39 preguntas, y remitía a la marca “Revísala y hazla tuya”, que ya no existe.
+- **Por qué:** el autor pidió rehacer la herramienta desde cero, fácil, ordenada por categorías y sin preguntas obvias.
 
 ### 2026-12-09 — Plan liviano
 

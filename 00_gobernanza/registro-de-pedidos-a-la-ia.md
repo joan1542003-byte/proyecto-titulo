@@ -468,6 +468,7 @@
 | 9 dic. | Pedido | Informó que la comisión cambió: Aarón Montoya-Moraga, Jacob Bustamante y Luca Dalbosco. Pidió investigar a cada integrante en relación con la UDP, ordenar qué tipo de preguntas podrían hacer, un método para aprender todo lo necesario en tres días, dirigir la presentación un poco más a la comisión y un plan de estudio. | El [documento 51](../10_recursos_visuales/51_comision-del-examen-2026-12.md) se rehízo con el perfil profesional público de cada integrante, sus fuentes y su nivel de confianza, siete tipos de preguntas y dieciocho preguntas nuevas en R-D-L. Se aclaró que Jacob Bustamante fue docente guía, no autor, de una memoria que un buscador le atribuía. De Luca Dalbosco no se encontró un vínculo público con la UDP. El [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) trae el plan del 10 al 13 de diciembre en doce reglas, con horario y la mañana del examen, y la [base de investigación](../10_recursos_visuales/52_repaso-relevo-sitio/como-estudiar-investigacion.md) suma 39 referencias verificadas en Crossref. Repaso Relevo suma la lección 16, el filtro por integrante en sus 120 preguntas, el horario de cada día y rondas al día siguiente desde el 10. El guion de la presentación suma dos frases, en las láminas 17 y 23, y dura 13 min 38 s; las láminas no cambian y la prueba de controles pasó sin errores. [Documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md) | — |
 | 9 dic. | Pregunta | Preguntó si se habían revisado los perfiles de la comisión en los sitios oficiales de la universidad. | No por completo: se habían usado la página del equipo docente de Diseño UDP y la ficha de Jacob Bustamante. Se revisaron completos los tres sitios oficiales: Diseño UDP (305 páginas y sus fichas), la Facultad y el directorio general de la UDP. Aarón Montoya-Moraga tiene ficha en los tres, con la línea de diseño computacional paramétrico de fuente abierta; Jacob Bustamante, solo en Diseño UDP; Luca Dalbosco, en ninguno. Una nota oficial de la UAI de 2023 suma su taller de fachada para TECHO. El [documento 51](../10_recursos_visuales/51_comision-del-examen-2026-12.md) y Repaso Relevo suman estos datos y tres tarjetas. | — |
 | 9 dic. | Pedido | Pidió un plan de estudio con calma, no de 20 horas, centrado en la hipótesis, la pregunta de investigación, el desafío, las posibles preguntas y el marco teórico. | El [plan](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) baja a unas cinco horas en cuatro días, con siete reglas, una tabla de lo que hay que saber, otra del marco teórico y 26 preguntas probables. Repaso Relevo trae solo lo central del 10 al 15 de diciembre: 45 tarjetas, las lecciones 4, 5 y 10 y esas preguntas. La tarjeta del desafío pasó a decirlo tal cual la memoria. | — |
+| 10 dic. | Pedido | Pidió actualizar desde cero la página de GitHub para estudiar: fácil, bien ordenada y por categorías, y sin preguntas tontas u obvias. | [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html) se rehízo desde cero. Tiene cuatro secciones: Hoy, Temas, Preguntas y Ficha. Trae 68 tarjetas y 94 preguntas en seis temas, con lo central y el marco teórico primero, y 26 preguntas marcadas como las más probables. Se quitaron verdadero o falso, completar, ordenar, cifras sueltas y preguntas repetidas. Cada cifra se revisó contra la memoria. El avance anterior se conserva. Los documentos [51](../10_recursos_visuales/51_comision-del-examen-2026-12.md) y [52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) se actualizaron. | — |
 
 ## Lo que muestra el registro
 
@@ -478,6 +479,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Repaso Relevo desde cero
+
+- **Qué cambió:** se suma el pedido de rehacer Repaso Relevo desde cero.
+- **Cómo estaba antes:** el registro llegaba hasta el pedido del plan liviano.
+- **Por qué:** cada pedido del autor se registra el mismo día.
 
 ### 2026-12-09 — Plan liviano
 

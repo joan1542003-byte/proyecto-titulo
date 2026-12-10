@@ -24,7 +24,7 @@ Solo usa información pública y profesional. No incluye datos de contacto, vida
 
 **La rúbrica.** Formulación pesa 20 %, Desarrollo de la investigación 40 % y Propuesta de diseño 40 %. La pauta del Pase marcó Ajustar en cuatro criterios: análisis bibliográfico (D5), usuario y contexto de aplicación (D6), memoria y presentación (1.1) y solución de diseño (P1).
 
-Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 29 láminas y nueve de respaldo, R1 a R9. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2.
+Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 29 láminas y nueve de respaldo, R1 a R9. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2. Desde el 10 de diciembre, qd18, qd19 y qd20 están dentro de c9, c11 y c10, que ya preguntaban lo mismo.
 
 ## La comisión en una mirada
 
@@ -346,7 +346,7 @@ Ya estaban:
 - ¿Por qué un objeto y no la ubicación del teléfono, o una notificación que nombre el lugar? (c13)
 - Si Relevo fuera un producto, ¿quién lo usaría, cómo le llegaría y cómo sabrías que funciona? (c14, *hazla tuya*)
 - ¿Investigaste el mercado o solo lo académico? (qb12)
-- Si una persona no oye, ¿Relevo la deja fuera? ¿Por qué no sumaste vibración o luz al objeto? (qd20)
+- Si una persona no oye, ¿Relevo la deja fuera? ¿Por qué no sumaste vibración o luz al objeto? (c10)
 - Para escalar, ¿por qué no diseñas tu propia electrónica? (qc7, Aarón)
 
 ### 5. Sonido, conexión y sistema (Aarón Montoya-Moraga)
@@ -405,8 +405,8 @@ Ya estaban:
 - Te pedí definir el fracaso de la experiencia. Si una persona prefirió el teléfono por el ruido, ¿fracasó? (qd23, Aarón)
 - ¿Cuánto costaría Relevo para una persona y cómo lo instala? (c6, Aarón, *hazla tuya*)
 - ¿Qué te observaron en el Pase y qué cambiaste? (qd21)
-- ¿Qué pasa de noche? ¿Relevo cuida el sueño? (c9 y qd18, *hazla tuya*)
-- ¿Descartaste toda mecánica lúdica? ¿Qué mecánica sí cabría? (c11 y qd19, *hazla tuya*)
+- ¿Qué pasa de noche? ¿Relevo cuida el sueño? (c9, *hazla tuya*)
+- ¿Descartaste toda mecánica lúdica? ¿Qué mecánica sí cabría? (c11, *hazla tuya*)
 - Si tuvieras seis meses más, ¿qué harías? (qd11) y si empezaras de nuevo, ¿qué harías distinto? (qd17)
 
 ## Cómo orientar la presentación
@@ -462,9 +462,9 @@ Sus observaciones siguen siendo útiles. Aarón Montoya-Moraga estuvo en esa com
 | Aclarar cómo funciona la app y que una app detecta otra (E15-09). | Resuelto. | Figuras 21 a 24 y 31, cap. 12 y Anexos F y G. |
 | Separar el flujo técnico, el recorrido de usuario y el flujo de diseño (E15-08). | Resuelto. | Figuras 19 a 23 y 31 (c12). |
 | Dibujar entradas, salidas y escenarios, incluso si se ignora la señal (E15-09). | Resuelto. | Figura 23 y Anexos F y G. |
-| Profundizar por qué no gamificar. No todo lo lúdico es punitivo (E15-12). | En parte. | Criterio 4, cap. 8 y cap. 7 (c11 y qd19). |
+| Profundizar por qué no gamificar. No todo lo lúdico es punitivo (E15-12). | En parte. | Criterio 4, cap. 8 y cap. 7 (c11). |
 | Justificar cada modalidad sensorial sin usar “simple” como argumento (E15-10). | Resuelto como argumento. | Cap. 11, “Señal”, y Tabla 1 (c10). |
-| Considerar la accesibilidad y comparar luz, sonido y vibración (E15-11). | En parte. | Cap. 11, “Accesibilidad” (qd20). |
+| Considerar la accesibilidad y comparar luz, sonido y vibración (E15-11). | En parte. | Cap. 11, “Accesibilidad” (c10). |
 | Mostrar una maqueta o un video en la presentación (E15-22). | Resuelto. | Láminas 15 y 16, con la app funcionando en video. |
 
 ## Fuentes
@@ -542,6 +542,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Números de Repaso Relevo
+
+- **Qué cambió:** las preguntas de la noche, de la mecánica lúdica y de la accesibilidad remiten a c9, c11 y c10. Una nota al inicio lo explica.
+- **Cómo estaba antes:** remitían también a qd18, qd19 y qd20.
+- **Por qué:** Repaso Relevo se rehízo desde cero el 10 de diciembre y unió cada pregunta repetida con la que ya preguntaba lo mismo. Los demás números siguen iguales.
 
 ### 2026-12-09 — Enlace al plan liviano
 

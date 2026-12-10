@@ -2,7 +2,7 @@
 
 **Qué es:** un plan diario para aprender todo Relevo y responder a la comisión del examen, pensado para estudiar un poco cada día sin agobio.
 **Examen:** lunes 14 o martes 15 de diciembre de 2026. El día de esta presentación no está confirmado.
-**Fecha:** 26 de noviembre de 2026. El 9 de diciembre los últimos días pasaron a un plan corto, solo con lo central.
+**Fecha:** 26 de noviembre de 2026. El 9 de diciembre los últimos días pasaron a un plan corto, solo con lo central. El 10 de diciembre Repaso Relevo se rehízo desde cero para ese plan.
 **Herramienta:** [Repaso Relevo](52_repaso-relevo.html), una página para usar cada día. Está publicada en https://joan1542003-byte.github.io/proyecto-titulo/ para abrirla en el teléfono, instalarla como app y usarla sin internet. En el computador también se abre con doble clic (hay una copia en Documentos, “Repaso Relevo.html”). El avance se guarda en un servidor propio de Supabase, que solo acepta la clave del autor, y también en el navegador de cada dispositivo. No hay cuentas ni contraseñas, y nada pasa por la nube de Claude.
 
 Todo el contenido sale de la [memoria v8](../08_memoria/borrador-memoria-v8-2026-11-21.md), el [guion](49_guion-presentacion-examen-2026-12.md), la [ficha de estudio](50_ficha-de-estudio-examen-2026-12.md), el [documento de la comisión](51_comision-del-examen-2026-12.md) y el [Anexo H](../08_memoria/anexos/anexo-h-identidad.md) (H.8, el objeto), al 26 de noviembre de 2026.
@@ -49,10 +49,10 @@ Las horas son un criterio práctico. La investigación no fija cuántas horas es
 
 | Día | Qué | Tiempo |
 | --- | --- | --- |
-| Jueves 10 · Desafío, pregunta e hipótesis | 10:00, Hoy en 1 hora: las lecciones 5 y 10, las 21 tarjetas del problema a la hipótesis y ocho preguntas. 18:00, Hoy en 15 minutos: lo que más costó. 22:00, Hoy en 5 minutos: las cuatro frases en voz alta. | 1 h 20 min |
-| Viernes 11 · Marco teórico | 10:00, Hoy en 5 minutos: las cuatro frases. 10:15, Hoy en 1 hora: la lección 4, las 24 tarjetas del marco y ocho preguntas. 18:00, Hoy en 15 minutos: lo que más costó. 22:00, la Figura 5 dibujada de memoria. | 1 h 25 min |
-| Sábado 12 · Las preguntas probables | 10:00, Hoy en 1 hora: las 15 tarjetas que más cuestan, diez preguntas probables y un simulacro de diez al azar. 17:00, la presentación una vez, de pie y con cronómetro, y cinco preguntas de otra persona, o grabadas. 22:00, Hoy en 5 minutos. | 1 h 35 min |
-| Domingo 13 · Liviano | 10:30, Hoy en 30 minutos: lo que más cuesta y un simulacro de seis preguntas. 12:00, la presentación una vez, tranquila. La tarde, libre. 21:30, Hoy en 5 minutos. | 50 min |
+| Jueves 10 · Problema, desafío, pregunta e hipótesis | 10:00, 1 hora: el resumen del tema y Empezar. 18:00, 15 minutos: Lo que más cuesta. 22:00, 5 minutos: Las cuatro frases en voz alta. | 1 h 20 min |
+| Viernes 11 · Marco teórico | 10:00, 5 minutos: Las cuatro frases. 10:15, 1 hora: el resumen del tema y Empezar. 18:00, 15 minutos: Lo que más cuesta. 22:00, la Figura 5 dibujada de memoria. | 1 h 25 min |
+| Sábado 12 · Las preguntas probables | 10:00, 1 hora: Empezar, que trae las 26 preguntas más probables, y un Simulacro. 17:00, la presentación una vez, de pie y con cronómetro, y cinco preguntas de otra persona, o grabadas. 22:00, 5 minutos: Las cuatro frases. | 1 h 35 min |
+| Domingo 13 · Liviano | 10:30, 30 minutos: Empezar, que trae las cuatro frases y lo que más cuesta, y un Simulacro. 12:00, la presentación una vez, tranquila. La tarde, libre. 21:30, 5 minutos: Las cuatro frases. | 50 min |
 
 Si el examen es el martes 15, el lunes 14 repite el domingo. Una mala noche antes del examen no es grave: cuenta más el sueño de la semana (Okano et al., 2019).
 
@@ -74,9 +74,11 @@ Cada una tiene en Repaso Relevo su respuesta, su dato y su límite.
 | Al entrar | “Estoy entusiasmado. Esta activación me ayuda a rendir.” |
 | Durante | Una pausa antes de empezar y en cada cambio de parte. Respuesta, dato y límite. |
 
-**En Repaso Relevo.** Del 10 al 15 de diciembre, Hoy trae solo lo central: 45 tarjetas y 26 preguntas. Cada día muestra su horario, y el horario dice qué tiempo elegir: 1 hora, 15 o 5 minutos. Lo demás sigue en Aprender y en Practicar, por si sobra energía.
+**En Repaso Relevo.** El 10 de diciembre la herramienta se rehízo desde cero para este plan. Tiene cuatro secciones. **Hoy** muestra el horario del día y un botón, Empezar, que arma la sesión sola. **Temas** ordena todo en seis temas: primero lo central y el marco teórico, después el resto del proyecto. **Preguntas** reúne las 94 preguntas, con las 26 más probables primero. **Ficha** junta en una página lo que hay que tener a mano antes de entrar. Ya no trae verdadero o falso, completar, ordenar ni cifras sueltas: solo lo que la comisión podría preguntar.
 
 ## El método del 26 de noviembre: estudiar Relevo como funciona Relevo
+
+Desde el 10 de diciembre Repaso Relevo ya no usa este método ni la casa de Relevo. Quedan aquí como antecedente.
 
 Relevo devuelve una intención con una señal en un lugar. El plan usa las mismas ideas:
 
@@ -91,13 +93,27 @@ Relevo devuelve una intención con una señal en un lugar. El plan usa las misma
 
 ## Cómo se usa cada día
 
-1. **Hoy › Empezar.** Se elige cuánto tiempo hay: 5, 15 o 30 minutos, o 1 hora. La sesión se arma sola con la frase de Relevo, la estación del día, las tarjetas, las cifras y las preguntas, y avanza paso a paso. Lo que quedó de días anteriores se suma si hay tiempo. Al terminar, el día queda marcado.
-2. **Tarjetas y cifras.** Las tarjetas se responden en voz alta y se marcan Sí, A medias o No. Las cifras son preguntas de cuatro opciones: las opciones falsas son otras cifras del proyecto, para aprender a no confundirlas. Desde el 10 de diciembre, Hoy trae solo lo central, y lo que sale bien vuelve al día siguiente.
-3. **Preguntas.** Cada una tiene cronómetro, una pista con tres claves (respuesta, dato y límite) y la respuesta completa. Se puede escuchar la respuesta y grabarse para oírse; la grabación no se guarda.
-4. **Escuchar.** Las tarjetas, la casa y las respuestas se pueden oír con la voz del dispositivo, para repasar en el camino.
-5. **Mi avance.** Muestra cómo vas y lo que más cuesta. Desde ahí se conecta cada dispositivo al servidor, se guarda una copia y se descargan recordatorios para el calendario.
+Desde el 10 de diciembre:
 
-**Contenido:** 100 tarjetas en once temas, 39 cifras y 39 preguntas. El 26 de noviembre se sumaron tres temas: el objeto (medidas, piezas, material y por qué es más grande que el Tag), las tres personas de la prueba y cómo decir los resultados sin exagerar.
+1. **Hoy › Empezar.** La sesión se arma sola. Primero vienen las cuatro frases, después lo que costó y vuelve ese día, luego lo nuevo del tema del día y al final lo que ya salía bien. Son 15 por vuelta. Al terminar se puede seguir con 15 más.
+2. **Responder antes de mirar.** Cada tarjeta y cada pregunta se responde en voz alta. Después se toca Ver respuesta y se marca No la sabía, Más o menos o La sabía. Cada botón dice cuándo vuelve. Lo que no salió vuelve en la misma sesión. Lo que salió más o menos vuelve al día siguiente. Lo que salió bien vuelve en dos días, o en cuatro si ya había salido bien. Hasta el 13 nada se aleja más allá de ese día.
+3. **Las cuatro frases, tal cual.** Se dicen en voz alta. También se pueden escribir, o dictar con el micrófono del teclado, y la página marca las palabras que faltaron.
+4. **Temas.** Cada tema tiene un resumen de unos tres minutos, sus tarjetas y las preguntas de la comisión sobre él. Se puede practicar un tema solo.
+5. **Preguntas.** Cada una trae respuesta, dato y límite. Se filtran por integrante de la comisión y se buscan por palabra o por número, como j4. El Simulacro saca cinco al azar con cronómetro, primero las que aún no salen bien.
+6. **Ficha.** En una página: las cuatro frases, la hipótesis por partes, los objetivos, el marco teórico, los ocho criterios, Relevo, las cifras, qué se puede afirmar, frases seguras, cómo responder, la comisión y la mañana del examen.
+
+**Contenido:** 68 tarjetas y 94 preguntas en seis temas. Los dos primeros son lo principal.
+
+| Tema | Tarjetas | Preguntas |
+| --- | --- | --- |
+| Problema, desafío, pregunta e hipótesis | 20 | 11 |
+| Marco teórico | 22 | 10 |
+| La investigación | 9 | 14 |
+| Relevo: cómo funciona | 6 | 18 |
+| El objeto y la factibilidad | 2 | 20 |
+| La prueba y lo que sigue | 9 | 21 |
+
+Todo sale de la memoria entregada, del [documento 51](51_comision-del-examen-2026-12.md) y de este plan, y cada cifra se revisó contra la memoria.
 
 ## La casa de Relevo
 
@@ -123,11 +139,11 @@ Cada respuesta sigue tres pasos:
 
 Antes de responder, una pausa de dos o tres segundos. Si no hay respuesta preparada, una frase puente: “Eso no lo medí en esta prueba. Lo que sí vi fue… Para saberlo, haría…”.
 
-La herramienta trae 120 preguntas con su respuesta en R-D-L, filtradas por integrante: 20 de Aarón Montoya-Moraga, 25 de Jacob Bustamante, 13 de Luca Dalbosco, 41 que puede hacer cualquiera y 21 del guion. Catorce dependen de una decisión del autor y lo dicen, como el precio, la licencia o el pitido como signo.
+Desde el 10 de diciembre la herramienta trae 94 preguntas con su respuesta en R-D-L: 19 de Aarón Montoya-Moraga, 26 de Jacob Bustamante, 12 de Luca Dalbosco y 37 que puede hacer cualquiera. Las del guion pasaron a Cualquiera. Quién podría hacer cada una es una suposición a partir de los perfiles públicos. Las respuestas están en primera persona. Las que dependen de una decisión del autor, como el precio (c6), el sueño (c9), Relevo Go (lu7) y el producto (c14), hay que hacerlas propias.
 
 ## El calendario hasta el 9 de diciembre
 
-La semana 3 se reemplazó por el plan vigente.
+La semana 3 y el día del examen se reemplazaron por el plan vigente.
 
 | Semana | Días | Foco | Minutos al día |
 | --- | --- | --- | --- |
@@ -136,19 +152,25 @@ La semana 3 se reemplazó por el plan vigente.
 | 3 · Ensayar como en el examen | 10 al 13 de diciembre | Simulacro completo con otra persona, lo que más cuesta, un simulacro con el montaje y un día liviano. | 15 a 45 |
 | El examen | 14 y 15 de diciembre | Antes de entrar: respirar, decir la frase de Relevo y recorrer la casa en un minuto. | 5 |
 
-Cada día la herramienta muestra la misión y arma la sesión según el tiempo que haya.
+Hasta el 9 de diciembre, la herramienta mostraba cada día la misión y armaba la sesión según el tiempo que hubiera.
 
 ## Dónde se guarda el avance
 
-- **En el servidor.** Un proyecto propio de Supabase, repaso-relevo, guarda el avance para que esté en el teléfono y en el computador. Cada dispositivo se conecta una vez en Mi avance con la clave de sincronización, que está en Documentos, en “Repaso Relevo - clave del servidor”. El servidor solo acepta esa clave y guarda su huella, no la clave.
+- **En el servidor.** Un proyecto propio de Supabase, repaso-relevo, guarda el avance para que esté en el teléfono y en el computador. Desde el 6 de diciembre cada dispositivo se conecta solo: la clave de sincronización va en la página, por decisión del autor. El servidor solo acepta esa clave y guarda su huella, no la clave.
 - **En el navegador.** Además queda en cada dispositivo, para que funcione sin internet. Lo que se estudia sin conexión se sube al volver.
-- **Cómo se unen.** Al abrir la página, trae lo del servidor y lo une con lo del dispositivo: de cada tarjeta queda la versión más repasada. Nada se pierde si se estudia en los dos.
-- **Copias.** En Mi avance también se descarga una copia, un archivo .json, o se crea un código. Sirven de respaldo.
+- **Cómo se unen.** Al abrir la página, trae lo del servidor y lo une con lo del dispositivo: de cada tarjeta y cada pregunta queda la nota más reciente. Nada se pierde si se estudia en los dos.
+- **El avance anterior.** Lo que se marcó en la versión anterior queda guardado tal cual, en el navegador y en el servidor. La versión del 10 de diciembre parte de cero, porque sus tarjetas y preguntas son otras.
 - En el teléfono conviene instalarla (Agregar a la pantalla principal, o Agregar a inicio en el iPhone): funciona sin internet.
-- El servidor gratuito de Supabase se pausa tras una semana sin uso. Estudiando a diario no pasa; si pasara, se reactiva en supabase.com.
-- La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla. El avance no es público: sin la clave, el servidor no lo muestra.
+- El servidor gratuito de Supabase se pausa tras una semana sin uso. Un trabajo de GitHub lo consulta cada dos días para que no pase.
+- La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla. Como la clave va en la página, el avance tampoco es secreto. Solo guarda notas de repaso, sin datos personales.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Repaso Relevo, hecho de nuevo
+
+- **Qué cambió:** Repaso Relevo se rehízo desde cero para el plan liviano. Tiene cuatro secciones: Hoy, Temas, Preguntas y Ficha. Trae 68 tarjetas y 94 preguntas en seis temas, con lo central y el marco teórico primero, y 26 preguntas marcadas como las más probables. El horario de cada día y las secciones “En Repaso Relevo”, “Cómo se usa cada día”, “Cómo responder a la comisión” y “Dónde se guarda el avance” describen la versión nueva. El método del 26 de noviembre y su casa quedan como antecedente.
+- **Cómo estaba antes:** la herramienta tenía 16 lecciones, 382 tarjetas, 102 cifras y 120 preguntas, con verdadero o falso, completar, ordenar, cifras de cuatro opciones, la casa de Relevo, voz, grabación, copias y códigos. Hoy pedía elegir el tiempo de la sesión.
+- **Por qué:** el autor pidió rehacerla desde cero: fácil, bien ordenada y por categorías, y sin preguntas obvias.
 
 ### 2026-12-09 — Un plan liviano, solo con lo central
 

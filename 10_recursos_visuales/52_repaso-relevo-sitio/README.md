@@ -1,9 +1,22 @@
 # Repaso Relevo en GitHub Pages
 
 **Dirección:** https://joan1542003-byte.github.io/proyecto-titulo/
-**Fecha:** 26 de noviembre de 2026
+**Fecha:** 26 de noviembre de 2026. Rehecha desde cero el 10 de diciembre de 2026.
 
 Esta carpeta publica [Repaso Relevo](../52_repaso-relevo.html), la herramienta del [plan de estudio](../52_plan-de-estudio-examen-2026-12.md), como un sitio de GitHub Pages. Así se abre en el teléfono, se instala como app y funciona sin internet. La página es la misma que se abre con doble clic: no hay otra copia que mantener.
+
+## La versión del 10 de diciembre
+
+La página se rehízo desde cero para el [plan liviano](../52_plan-de-estudio-examen-2026-12.md). Tiene cuatro pestañas:
+
+- **Hoy:** cuántos días faltan, el horario del día y Empezar, que arma la sesión sola. Más Las cuatro frases, un Simulacro de cinco preguntas y Lo que más cuesta.
+- **Temas:** seis temas. Lo principal: Problema, desafío, pregunta e hipótesis, y Marco teórico. El resto: La investigación, Relevo: cómo funciona, El objeto y la factibilidad, y La prueba y lo que sigue. Cada uno trae un resumen, sus tarjetas y sus preguntas.
+- **Preguntas:** 94 preguntas con respuesta, dato y límite. Las 26 más probables van primero. Se filtran por integrante y se buscan por palabra o número.
+- **Ficha:** lo que hay que tener a mano antes de entrar, en una página.
+
+Las preguntas conservan su número, para que el [documento 51](../51_comision-del-examen-2026-12.md) siga sirviendo. Solo qd18, qd19 y qd20 se unieron a c9, c11 y c10, que preguntaban lo mismo. No hay verdadero o falso, completar, ordenar, cifras sueltas, voz, grabación ni copias.
+
+El avance de esta versión va en `r2` dentro del mismo `localStorage` (`repaso-relevo-v1`): por tarjeta y por pregunta, la última nota, cuándo vuelve, cuántas veces se vio, el último día y la hora exacta. Lo de la versión anterior (`cards`, `preg`, `err` y lo demás) se conserva tal cual. Al unir con el servidor, de cada tarjeta y pregunta gana la nota más reciente. Si una pestaña antigua sube el avance sin `r2`, la página nueva lo repone en la siguiente sincronización.
 
 ## Qué hay
 
@@ -31,7 +44,7 @@ El script arma la rama `gh-pages` con `index.html` (la página), estos archivos 
 - **Servidor:** un proyecto de Supabase propio, `repaso-relevo` (`vogqmiuhlgcajhhzvrws`, plan gratuito, región de América), en la cuenta de Supabase del autor a la que se entra con GitHub. Está aparte del proyecto de la app y de la prueba. Lo creó Claude el 26 de noviembre, a pedido del autor.
 - **Qué guarda:** una fila con el avance (`repaso_avance`) por cada clave registrada (`repaso_claves`). Nadie lee ni escribe las tablas directo: solo las funciones `repaso_leer` y `repaso_guardar`, y solo con una clave registrada. Se guarda la huella SHA-256 de la clave, nunca la clave. Lo instala [`servidor-supabase.sql`](servidor-supabase.sql), que se corre una vez en el editor SQL de Supabase.
 - **La clave:** desde el 6 de diciembre va fija en la página (`CLAVE_FIJA`), por decisión del autor: el sitio es de uso personal y así cada dispositivo se sincroniza solo, sin escribir nada. También está en Documentos, “Repaso Relevo - clave del servidor”. La página guarda aparte solo la hora de la última sincronización (`localStorage`, clave `repaso-relevo-servidor`).
-- **En el navegador:** el avance también queda en cada dispositivo (`localStorage`, clave `repaso-relevo-v1`), para usarlo sin internet. Al abrir la página, se une lo del servidor con lo del dispositivo: de cada tarjeta queda la versión más repasada.
+- **En el navegador:** el avance también queda en cada dispositivo (`localStorage`, clave `repaso-relevo-v1`), para usarlo sin internet. Al abrir la página, se une lo del servidor con lo del dispositivo: de cada tarjeta y pregunta queda la nota más reciente.
 - **La clave publicable** del proyecto va en la página, como la de la app (D-161): sin una clave registrada no da acceso a nada.
 - **Cambiar la clave o borrar todo:** el final de `servidor-supabase.sql` lo explica. El servidor gratuito se pausa tras una semana sin uso; se reactiva en supabase.com.
 - **Comprobado el 26 de noviembre:** una clave falsa recibe 403, la tabla no se puede leer directo y el avance de dos navegadores se unió en el servidor.
@@ -43,6 +56,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-10 — Hecha de nuevo
+
+- **Qué cambió:** la página se rehízo desde cero, con cuatro pestañas (Hoy, Temas, Preguntas y Ficha), 68 tarjetas y 94 preguntas en seis temas. El avance nuevo va en `r2` y lo anterior se conserva. La caché de `sw.js` pasa a `repaso-relevo-2026-12-10`, para que cada teléfono traiga la versión nueva. El manifiesto describe la app nueva. Se probó sin red, con fechas del 9 al 16 de diciembre, y se comprobó que el avance real del servidor se conserva al unir.
+- **Cómo estaba antes:** tenía 16 lecciones, 382 tarjetas, 102 cifras y 120 preguntas, con ejercicios de verdadero o falso, completar, ordenar y cifras, la casa de Relevo, voz, grabación, copias y códigos.
+- **Por qué:** el autor pidió rehacerla desde cero: fácil, bien ordenada y por categorías, y sin preguntas obvias.
 
 ### 2026-12-09 — Solo lo central
 
