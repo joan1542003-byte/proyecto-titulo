@@ -1,0 +1,85 @@
+# Suma a claves-final.json lo general (método, control, tal cual, preguntas y fuentes), los títulos que faltan y cuánto
+# ahorra cada versión corta. Uso: python3 general.py <datos.json> <claves.json>
+import json, sys
+
+D = json.load(open(sys.argv[1], encoding="utf-8"))
+C = json.load(open(sys.argv[2], encoding="utf-8"))
+L = {l["id"]: l for l in D["laminas"]}
+mm = lambda x: f"{int(round(x)) // 60}:{int(round(x)) % 60:02d}"
+pal = lambda t: len(t.split())
+
+for k, t in {"portada": "Portada", "definiciones": "Tres conceptos", "aporte": "Aporte", "gracias": "Gracias"}.items():
+    C[k]["titulo"] = t
+
+# Lo que ahorra cada versión corta, a 2,7 palabras por segundo
+C["app"]["ahorra"] = round((pal(L["app"]["notas"][0]) - pal(C["app"]["corto"])) / 2.7)
+C["objeto"]["ahorra"] = round(pal("Son paramétricos: si cambia la placa, las piezas se recalculan.") / 2.7)
+ini_id = L["identidad"]["notas"][0]
+C["identidad"]["ahorra"] = round((pal(ini_id) - pal(C["identidad"]["corto"])) / 2.7)
+C["sigue"]["ahorra"] = round((pal(L["sigue"]["notas"][0]) - pal(C["sigue"]["corto"])) / 2.7)
+a15 = C["app"]["ahorra"] + C["objeto"]["ahorra"] + C["identidad"]["ahorra"]
+
+t15, t22, t28 = L["como"]["inicio"], L["prueba"]["inicio"], L["aporte"]["inicio"]
+r = lambda x: mm(round(x / 10) * 10)  # a la decena de segundos, para recordarlo fácil
+
+G = {}
+G["metodo"] = """<details class="caja" open>
+<summary>Cómo ensayarlo</summary>
+<p>No se aprende palabra por palabra. Se aprende el orden de las láminas, la idea de cada una y unas pocas frases fijas. Lo demás se dice con las palabras de la lámina, como contándoselo a alguien. Así aprenden sus textos los actores, y así se recuerda mejor (Noice y Noice, 2006).</p>
+<p><b>Tres formas de ver el guion, de más ayuda a menos:</b></p>
+<ol>
+<li><b>Texto.</b> Todo el guion. Sirve para entender cada lámina y decirla en voz alta. Decir un texto se recuerda mejor que leerlo en silencio (MacLeod et al., 2010).</li>
+<li><b>Claves.</b> La primera frase y las ideas en orden. Di la lámina completa y después abre el texto para ver qué faltó.</li>
+<li><b>Solo lámina.</b> Mira la lámina y dila entera, sin ayuda. Si te trabas, abre las claves. Intentar recordar antes de mirar fija más que releer (Roediger y Karpicke, 2006).</li>
+</ol>
+<p>Marca “La digo sin mirar” cuando digas una lámina entera sin abrir nada. Las que fallan se repiten ese mismo día y las que salen, al día siguiente. Lo marcado queda guardado en este navegador.</p>
+<p><b>Cuándo,</b> junto al plan de estudio:</p>
+<ul>
+<li><b>Viernes 11 en la noche o sábado 12 en la mañana (30 min):</b> Texto. Una vuelta entera, de pie y en voz alta, con la presentación abierta.</li>
+<li><b>Sábado 12, antes de las 17:00 (30 min):</b> Claves, parte por parte. A las 17:00, el ensayo del plan: completo, de pie, con cronómetro y ante otra persona.</li>
+<li><b>Domingo 13, antes de las 12:00 (20 min):</b> Solo lámina. A las 12:00, el ensayo del plan, tranquilo.</li>
+<li><b>Si el examen es el martes 15,</b> el lunes 14 repite el domingo.</li>
+<li><b>El día del examen:</b> solo lo de “Tal cual” y las frases fijas, en voz alta. Nada nuevo.</li>
+</ul>
+<p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
+</details>"""
+G["control"] = [["La lámina 15 parte a los", r(t15)], ["La lámina 22 parte a los", r(t22)], ["La lámina 28 parte a los", r(t28)]]
+G["aprieta"] = (f"Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16, la 17 y la 21: ahorras unos {a15} segundos. "
+                f"Si en la 27 pasa de los 13 minutos, di la versión corta de la 27: ahorras unos {C['sigue']['ahorra']} segundos. "
+                f"El cronómetro se pone rosado a los 14:00, y la exposición dura 15 minutos. A tu ritmo del guion, unas 2,7 palabras por segundo, terminas en {mm(D['total'])}.")
+G["literal"] = """<p>La barra / marca una pausa breve. Lo demás se dice con tus palabras.</p>
+<ol class="literal-lista">
+<li><b>Apertura, lámina 1.</b> “Hola. Soy Johan Yantén / y les presento Relevo, / un sistema phygital / para recuperar intenciones personales durante el ocio digital.”</li>
+<li><b>La pregunta, lámina 12, en cuatro partes.</b> “¿Cuál es el efecto de un sistema phygital / que vincula una actividad pendiente con su lugar de inicio / sobre el recuerdo oportuno de esa actividad / durante el ocio digital?”</li>
+<li><b>El cierre, lámina 28.</b> “Para cerrar, este proyecto convirtió una tensión cotidiana, / entre descansar con el celular y hacer lo que uno quería, / en decisiones de diseño que se pueden comprobar.”</li>
+</ol>
+<p><b>Cuatro frases fijas.</b> Son los puntos de apoyo del recorrido: si pierdes el hilo, retomas desde la siguiente.</p>
+<ol class="literal-lista">
+<li><b>Lámina 3.</b> “Lo que se pierde no son horas, sino una decisión.”</li>
+<li><b>Lámina 9.</b> “Aunque lo sabían, en 21 de 43 casos no empezaron la actividad. Por eso cada relevo se prepara con su primer paso.”</li>
+<li><b>Lámina 15.</b> “Es una aplicación para Android y un objeto que suena junto al primer paso de una actividad.”</li>
+<li><b>Lámina 25.</b> “La hipótesis es compatible con los resultados, pero no está probada.”</li>
+</ol>"""
+G["preguntas"] = """<p>Lo que las láminas invitan a preguntar, con la respuesta corta. Las 101 preguntas, con su dato y su límite, están en <a href="../">Repaso Relevo</a>.</p>
+<dl class="preguntas">
+<dt>¿Por qué suena el teléfono en las grabaciones? ¿No era el Tag?</dt>
+<dd>Son del emulador de Android, con un perfil sin Tag. Con el Tag, suena el Tag, y el celular vibra una vez y muestra una notificación. <span>Láminas 15 y 19 · a4</span></dd>
+<dt>Con el teléfono, ¿la actividad no estaba escrita?</dt>
+<dd>La notificación de esa semana era genérica: solo “Relevo” y “Es momento de volver a elegir”. La actividad estaba en la pantalla de la app que suena. Por eso se preguntó si supo qué quería hacer antes de leerlo en la pantalla. <span>Lámina 24 · j9</span></dd>
+<dt>¿Por qué la hipótesis no está probada?</dt>
+<dd>No se puede atribuir al Tag, porque con el celular recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad. Además fueron tres personas, el relevo se preparaba poco antes de sonar y el celular vino siempre después. <span>Lámina 25 · j10</span></dd>
+<dt>¿Cuál es el indicador del objetivo 4?</dt>
+<dd>La proporción de respuestas con recuerdo oportuno: supo qué quería hacer antes de leerlo en la pantalla y recordó cómo empezar. También se registró en cuántas empezó la actividad. <span>Láminas 13, 23 y 24</span></dd>
+<dt>Si dos de tres prefirieron que sonara el teléfono, ¿fracasó el objeto?</dt>
+<dd>No fracasó, pero el soporte se cumplió solo en parte. La segunda persona, la única que dijo que el objeto la ayudó más, prefirió el celular por el ruido en su casa. La señal que alcanza a alguien absorto también alcanza a los demás. <span>Lámina 25 · qd23</span></dd>
+<dt>¿Cómo sabrías si ayuda el lugar?</dt>
+<dd>Con la próxima prueba: seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Así se comparan sin que pese el orden. <span>Lámina 27</span></dd>
+<dt>¿Qué cambió desde el Seminario?</dt>
+<dd>El rumbo: en el Seminario el objeto era un lugar donde dejar el celular, y ahora hace que la intención vuelva a tiempo. Y pasé de mostrar un prototipo en HTML a diseñar y probar un sistema con tres personas en sus casas. <span>Lámina 14 y R1 · c1</span></dd>
+<dt>¿Qué hizo Claude y qué hiciste tú?</dt>
+<dd>Los modelos 3D del objeto se hicieron con ayuda de Claude, a partir de mis bocetos. El uso de inteligencia artificial está declarado en el capítulo 10 y en el Anexo E. <span>Lámina 17</span></dd>
+</dl>"""
+G["fuentes"] = "<p>MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, <i>36</i>(3), 671–685. <a href=\"https://doi.org/10.1037/a0018785\">https://doi.org/10.1037/a0018785</a></p>\n<p>Noice, H. y Noice, T. (2006). What studies of actors and acting can tell us about memory and cognitive functioning. <i>Current Directions in Psychological Science</i>, <i>15</i>(1), 14–18. <a href=\"https://doi.org/10.1111/j.0963-7214.2006.00398.x\">https://doi.org/10.1111/j.0963-7214.2006.00398.x</a></p>\n<p>Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <i>Psychological Science</i>, <i>17</i>(3), 249–255. <a href=\"https://doi.org/10.1111/j.1467-9280.2006.01693.x\">https://doi.org/10.1111/j.1467-9280.2006.01693.x</a></p>\n<p>Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches before an audience improve performance? <i>Communication Quarterly</i>, <i>54</i>(1), 111–125. <a href=\"https://doi.org/10.1080/01463370500270538\">https://doi.org/10.1080/01463370500270538</a></p>\n<p>van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. <i>Educational Research Review</i>, <i>14</i>, 62–80. <a href=\"https://doi.org/10.1016/j.edurev.2015.02.002\">https://doi.org/10.1016/j.edurev.2015.02.002</a></p>"
+C["_general"] = G
+json.dump(C, open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("ahorra", {k: C[k]["ahorra"] for k in ("app", "objeto", "identidad", "sigue")}, "a15", a15, "control", G["control"], "total", mm(D["total"]))

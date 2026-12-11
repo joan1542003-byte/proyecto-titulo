@@ -38,7 +38,7 @@ Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entreg
 
 7. **La presentación** y las respuestas a las preguntas probables de la comisión (tarea 7). Desde la noche del 24 de noviembre se trabaja en una copia del archivo de Figma del 23 de noviembre. Desde el 25 de noviembre tiene 26 láminas, con el sistema completo y un cierre que dice qué respondió el proyecto, y un guion de unos 14 minutos ([documentos 48](../10_recursos_visuales/48_presentacion-examen-2026-12.md) y [49](../10_recursos_visuales/49_guion-presentacion-examen-2026-12.md)). La versión de 46 láminas en PDF ([documento 47](../10_recursos_visuales/47_presentacion-examen-2026-11-23.md)) queda en el archivo original. Desde el 26 de noviembre la presentación oficial es una página animada con un PDF de respaldo ([documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), D-195). Desde el 10 de diciembre tiene 29 láminas, textos revisados contra la memoria y un guion de unos 14 min 8 s, con puntos de control por si el tiempo aprieta.
 8. **El video de respaldo** del ciclo completo con el Tag, una pila nueva y un segundo Tag para la demostración (tarea 7). Los videos de la 4.8.2 son del emulador, que no tiene Bluetooth: muestran la app, pero no el Tag sonando.
-9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan liviano del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): la presentación una vez el sábado 12, ante alguien que haga preguntas, y otra vez, tranquila, el domingo 13.
+9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan liviano del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): la presentación una vez el sábado 12, ante alguien que haga preguntas, y otra vez, tranquila, el domingo 13. Para aprender el guion está el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).
 10. **Las visuales de fondo** (D-197): hechas el 1 de diciembre, en [10_recursos_visuales/54_visuales-examen](../10_recursos_visuales/54_visuales-examen/README.md). Falta probarlas en la sala, con la pantalla secundaria y el proyector.
 
 **Después del examen:**
@@ -155,7 +155,7 @@ Estado de cada tarea al 21 de noviembre de 2026:
 | 4. Objeto propio | Cerrada: queda como propuesta (D-178) | — |
 | 5. Costos y presupuesto | Hecha | — |
 | 6. Semana solo con notificaciones | Cerrada | — |
-| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria, con un guion de unos 14 min 8 s; por ensayar (10 de diciembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
+| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 52 s y un guion para ensayar (documento 55); por ensayar (11 de diciembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
 | 8. Datos, portada y entrega | En curso | Entrega final el 2 de diciembre (entregar el 1) |
 | 9. Pendientes menores | Por hacer | Sin fecha |
 | 10. Revisión del 28 de octubre | Cerrada, salvo un punto que pasa a la tarea 9 | — |
@@ -1039,14 +1039,14 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [x] Sumar los GIF de la app a 1,2 veces su velocidad (pedido del 26 de noviembre). *Hecho: ocho grabaciones de la app 4.8.2, una en cada momento de la lámina 14 y cuatro en la lámina 15.*
 - [x] Que todo se reproduzca solo, más suave y lento, con un diseño a nivel de Apple, y que la presentación termine en “Gracias” (pedido del 26 de noviembre). *Hecho: la tecla solo cambia de lámina; el respaldo se abre con R y va en un PDF aparte.*
 - [x] Llevar al guion la lámina 24 nueva, con la pregunta y la hipótesis tal cual y lo que se cumplió y lo que no. *Hecho el 25 de noviembre: el guion dura unos 13 min 59 s.*
-- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 10 de diciembre el guion de la presentación oficial dura unos 14 min 8 s, con puntos de control por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta.*
+- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 11 de diciembre el guion de la presentación oficial dura unos 13 min 52 s, con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
 
 ### C. Montaje y demostración
 
 - [ ] Decidir la segunda proyección. La propuesta es el panel en vivo, con un modo de demostración o una grabación como respaldo ([notas del autor](../01_contexto_y_fuentes/feedback-pase-2026-11-25/notas-del-autor.md#montaje-y-demostración)).
 - [ ] Armar una estación con el primer paso de una actividad, el Tag y un celular con Relevo, y preparar un relevo de un minuto para la comisión.
 - [ ] Resolver los riesgos: el Bluetooth, la pila, el tiempo mínimo de la app, internet en la sala y el ruido.
-- [ ] Ensayar el evento completo con un guion de tiempos.
+- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Falta el ensayo.*
 
 ### D. Comisión
 
@@ -1060,6 +1060,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — Dos revisiones y guion para ensayar
+
+- **Qué cambió:** el resumen, la tabla de estado y las tareas de ajustar al tiempo y de ensayar dicen que la presentación pasó por dos revisiones independientes, que el guion dura 13 min 52 s y que hay un guion para ensayar (documento 55).
+- **Cómo estaba antes:** decían 14 min 8 s y no había un guion pensado para aprender la presentación.
+- **Por qué:** el autor pidió dos revisiones de la presentación, ajustarla y un guion para aprenderla y practicarla.
 
 ### 2026-12-10 — Revisión crítica de la presentación
 

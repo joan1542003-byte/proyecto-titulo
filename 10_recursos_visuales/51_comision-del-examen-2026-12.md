@@ -245,7 +245,7 @@ Son siete tipos. Cada uno dice quién la haría con más probabilidad. Las pregu
 
 **j3. ¿Cómo mediste el recuerdo oportuno? ¿No es solo lo que la persona dice?**
 - R: Sí. Es lo que la persona declara justo después de la señal.
-- D: Recuerdo oportuno es que, al sonar la señal, la persona sepa qué quería hacer y cómo empezar antes de mirar la pantalla. Después de cada señal la app lo preguntaba, con sí, a medias o no. Además registraba sola la hora, si sonó, cómo se calló y cuánto tardó la respuesta.
+- D: Recuerdo oportuno es que, al sonar la señal, la persona sepa qué quería hacer y cómo empezar antes de leerlo en la pantalla, como dice la definición del capítulo 10. En otras partes la memoria dice “antes de mirar la pantalla”: es lo mismo. Después de cada señal la app lo preguntaba, con sí, a medias o no. Además registraba sola la hora, si sonó, cómo se calló y cuánto tardó la respuesta.
 - L: Es autorreporte, y la cercanía con quien diseña puede inflarlo. No hubo una medición previa con que comparar.
 - Dónde: cap. 10 (definición), cap. 13 (Alcance) y Figura 35. Lámina 12.
 
@@ -255,11 +255,11 @@ Son siete tipos. Cada uno dice quién la haría con más probabilidad. Las pregu
 - L: La encuesta no es representativa. Describe a quienes respondieron, no a una población.
 - Dónde: cap. 7, nota de la Figura 10, y Anexo B (B.2 y Tabla B1). Lámina 9.
 
-**j9. Con el teléfono, el aviso traía escrita la actividad. ¿Qué mide entonces saber qué querías hacer?**
-- R: Con el teléfono mide menos, porque el aviso ya lo dice. Por eso que recordaran igual no favorece a ninguno de los dos soportes.
-- D: Con el teléfono supieron qué querían hacer y cómo empezar en las 21 respuestas, y empezaron en 13. Empezar no dependió del soporte. Lo que cambió fue el momento de notar el aviso: en 10 de 21 lo notaron tarde o no lo notaron.
-- L: La pregunta sobre el aviso se hizo solo con el teléfono. En la próxima prueba, las tres condiciones se miden con las mismas preguntas.
-- Dónde: cap. 13, Tabla 3 y Anexo I. Lámina 24.
+**j9. Con el teléfono, la actividad ya estaba escrita en la pantalla. ¿Qué mide entonces saber qué querías hacer?**
+- R: Mide si la persona lo sabía antes de leerlo. Con el teléfono mide menos, porque la pantalla de la app, que aparece al sonar, ya muestra la actividad. Por eso que recordaran igual no favorece a ninguno de los dos soportes.
+- D: La notificación de esa semana era genérica: decía solo “Relevo” y “Es momento de volver a elegir”, como pedía el protocolo. La actividad y su primer paso estaban en la pantalla de la app que suena, sin el lugar. Con el Tag, el teléfono también vibraba una vez y mostraba una notificación con la actividad, salvo con la pantalla bloqueada. Con el teléfono supieron qué querían hacer y cómo empezar en las 21 respuestas, y empezaron en 13, frente a 10 con el Tag. Empezar dependió del momento más que de la señal. Lo que cambió fue notar el aviso: en 10 de 21 lo notaron tarde o no lo notaron.
+- L: La pregunta sobre el aviso se hizo solo con el teléfono. En la próxima prueba, la condición C es una notificación genérica y las tres condiciones se miden con las mismas preguntas.
+- Dónde: cap. 13 (“aunque el aviso ya trae escrita la actividad”, que vale para la pantalla de la app), Tabla 3, Anexo G.3 y Anexo I; textos de la app 3.3 (T0774 a T0782 y T0413 a T0416). Lámina 24.
 
 **j10. El relevo se preparaba poco antes de sonar. ¿No bastaba con prepararlo para recordar?**
 - R: Puede ser. Con esta prueba no lo puedo separar de la señal.
@@ -296,7 +296,7 @@ Ya estaban:
 
 **j6. ¿Qué tipo de signo es el pitido? ¿Cómo llega a significar la actividad?** *Hazla tuya.*
 - R: Funciona como índice: señala un lugar porque suena desde ahí, junto al primer paso.
-- D: Y se vuelve símbolo por convención: la persona aprende que ese pitido es su relevo, porque lo preparó. La pregunta de la app, si supo qué quería hacer antes de mirar la pantalla, revisa justo si el signo se interpretó: 19 de 21 con el Tag. El logo, en cambio, es un ícono: dibuja el traspaso.
+- D: Y se vuelve símbolo por convención: la persona aprende que ese pitido es su relevo, porque lo preparó. La pregunta de la app, si supo qué quería hacer antes de leerlo en la pantalla, revisa justo si el signo se interpretó: 19 de 21 con el Tag. El logo, en cambio, es un ícono: dibuja el traspaso.
 - L: La memoria no usa estos términos. Es una lectura posterior, con la semiótica de Peirce.
 - Dónde: cap. 11 (“Señal” e “Identidad”) y cap. 13. Láminas 15 y 21.
 
@@ -387,6 +387,12 @@ Ya estaban:
 - L: La duración no se probó. Una señal más breve y más suave queda por probar con Relevo impreso.
 - Dónde: Figura 11, cap. 11 (“Señal”), cap. 13 y Anexo G (Tabla G4). Lámina 15 y respaldo R4.
 
+**a4. En las grabaciones suena el teléfono. ¿No era el Tag?**
+- R: Son del emulador de Android, con un perfil sin Tag: por eso suena en el teléfono. Lo dice la nota de las láminas 15 y 19.
+- D: Por defecto suena el Tag, y la persona también puede elegir un parlante o una notificación. Con el Tag, el Tag suena y el teléfono vibra una vez y muestra una notificación. Si el Tag no responde, suena el teléfono.
+- L: Las grabaciones son de la 4.8.2, posterior a la prueba. La pantalla “Todo listo” de la lámina 19 es de la 4.7.2, la versión de la prueba.
+- Dónde: nota de la Figura 22, Anexo G.3 y cap. 12. Láminas 15, 16 y 19.
+
 Ya estaban:
 
 - ¿Por qué la prueba usó un Tag comercial y no Relevo? ¿Qué falta para fabricarlo? (c2)
@@ -431,7 +437,7 @@ Ya estaban:
 
 **t1. ¿Qué hiciste con las prioridades que te dieron los profesores guía después del Pase?**
 - R: Las cinco quedaron en la presentación.
-- D: Lo que la prueba permite afirmar y lo que no, en la lámina 25. La comparación sin el sesgo de la preparación, en la 27. El indicador del objetivo 4, en cuántas respuestas empezaron la actividad, en las láminas 23 y 24. La línea de tiempo del giro, en la 14. Y cómo validar el objeto propio, en la 27.
+- D: Lo que la prueba permite afirmar y lo que no, en la lámina 25. La comparación sin el sesgo de la preparación, en la 27. El indicador del objetivo 4, la proporción de respuestas con recuerdo oportuno, bajo ese objetivo en la lámina 13; su resultado, y en cuántas empezaron la actividad, en las láminas 23 y 24. La línea de tiempo del giro, en la 14. Y cómo validar el objeto propio, en la 27.
 - L: La comparación y la validación del objeto son planes: todavía no se hacen.
 - Dónde: [documento 53](53_presentacion-oficial-examen-2026-12.md), “Qué se hizo con el feedback del Pase”.
 
@@ -459,11 +465,11 @@ Viene de una búsqueda del 10 de diciembre sobre exámenes de grado, láminas y 
 
 ## Cómo orientar la presentación
 
-El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la memoria y respondan las prioridades de los profesores guía ([documento 53](53_presentacion-oficial-examen-2026-12.md)). Solo se mueven las láminas 2 y 15, y cada lámina se entiende sola.
+El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la memoria y respondan las prioridades de los profesores guía ([documento 53](53_presentacion-oficial-examen-2026-12.md)). El 11 de diciembre, después de dos revisiones, cambiaron otras frases y tres grabaciones; el guion dura 13 min 52 s. Solo se mueven las láminas 2 y 15, y cada lámina se entiende sola.
 
 **Dos frases nuevas en el guion.** Están en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Suman unos 8 segundos.
 
-- Lámina 17, para Luca Dalbosco y Aarón Montoya-Moraga: “Está modelado en 3D con un programa paramétrico: si cambia la placa, las piezas se recalculan. Todavía no se imprime.”
+- Lámina 17, para Luca Dalbosco y Aarón Montoya-Moraga: “Los modelos 3D se hicieron con ayuda de Claude, a partir de mis bocetos. Son paramétricos: si cambia la placa, las piezas se recalculan. Todavía no se imprimen.”
 - Lámina 23, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.”
 
 **Lámina por lámina**
@@ -474,12 +480,12 @@ El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la m
 | 9. La encuesta | Jacob Bustamante | Cada cifra se cuenta sobre quienes respondieron esa pregunta. Si pregunta por los totales, la respuesta es j4. El 21 de 43 se cuenta sobre los mismos 43 episodios que el 42 de 43. |
 | 12 y 13. Pregunta, hipótesis y método | Jacob Bustamante | Decir “recuerdo oportuno” con su definición, sin apurarse. Es lo que la prueba mide (j3). Tener R2 y R3 listos: objetivos y método. |
 | 14. Proceso | Aarón Montoya-Moraga | Es el puente con el Seminario: del lugar donde dejar el teléfono a la señal. Tener R1 listo para c1. |
-| 15. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. |
+| 15. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. Si preguntan por qué suena el teléfono en las grabaciones, a4. |
 | 17. El objeto | Luca Dalbosco y Aarón Montoya-Moraga | La frase nueva sobre el modelo paramétrico. Tener R6 listo: planos y piezas (lu1 a lu3). |
 | 18. Sistema completo | Aarón Montoya-Moraga y Jacob Bustamante | Dos órdenes por Bluetooth, sonar y callar. Sin correo ni contraseña, y cada teléfono ve solo sus datos. Tener R9 listo. |
 | 19 y 20. Criterios y decisiones | Jacob Bustamante | Cada decisión tiene un fundamento y una alternativa descartada. Es metodología proyectual. |
 | 21. Identidad | Jacob Bustamante | Si pregunta, el logo dibuja el traspaso y cada color nombra una parte (qc2 y j6). |
-| 22 a 24. La prueba | Jacob Bustamante | La frase nueva sobre conteos. En la lámina 24, decir “mediana” con claridad (j2) y tener lista j9: el aviso traía escrita la actividad. |
+| 22 a 24. La prueba | Jacob Bustamante | La frase nueva sobre conteos. En la lámina 24, decir “mediana” con claridad (j2) y tener lista j9: la notificación de esa semana era genérica, pero la pantalla de la app mostraba la actividad. |
 | 25 y 26. Qué respondió y límites | Toda la comisión | Compatible con los resultados, pero no probada, con sus tres razones: tres personas, el teléfono siempre después y el relevo preparado poco antes de sonar (j10). Es la frase que más cuida el método. |
 | 27. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Con Relevo impreso se prueban su forma, su sonido y su ubicación, y algunos relevos se cumplen sin señal (j10). Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
 
@@ -490,7 +496,7 @@ El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la m
 3. **Cinco respuestas que son tuyas:** el pitido como signo (j6), la licencia (a1), el fin de vida del objeto (lu8), el precio (c6) y si el sueño queda fuera del alcance (c9). Decídelas y dilas con tus palabras.
 4. **Lo que cambió desde el Seminario** (c1), en un minuto, con R1 a la vista. Es la apertura más probable de Aarón Montoya-Moraga.
 5. **El montaje:** R1, R4, R6 y R9 a mano, el Tag con pila nueva y el Tag de repuesto.
-6. **Las preguntas que abrió la revisión del 10 de diciembre** (j9 a j11, lu9, a3 y t1), sobre todo j10: la preparación poco antes de sonar es el límite más probable de toda la comisión. Y la respuesta del aporte en 40 segundos, de “Cómo responder”.
+6. **Las preguntas que abrió la revisión del 10 de diciembre** (j9 a j11, lu9, a3 y t1) y la del 11 (a4), sobre todo j10: la preparación poco antes de sonar es el límite más probable de toda la comisión. Y la respuesta del aporte en 40 segundos, de “Cómo responder”.
 
 ## Antecedente: Sofía Suazo y el Seminario
 
@@ -603,6 +609,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — La notificación genérica y el emulador
+
+- **Qué cambió:** j9 dice qué mostraba cada etapa: con el teléfono, la notificación era genérica y la actividad estaba en la pantalla de la app que suena; con el Tag, el teléfono también vibraba y mostraba una notificación. Se suma a4, por qué suena el teléfono en las grabaciones. j3 y j6 dicen “antes de leerlo en la pantalla”, como la definición del capítulo 10 y la pregunta de la app. t1 dice dónde está el indicador del objetivo 4. “Cómo orientar la presentación” suma lo del 11 de diciembre y la frase nueva de la lámina 17.
+- **Cómo estaba antes:** j9 decía que con el teléfono el aviso traía escrita la actividad, sin distinguir la notificación de la pantalla de la app. No había respuesta para las grabaciones que suenan en el teléfono. t1 ponía el indicador en las láminas 23 y 24.
+- **Por qué:** dos revisiones de la presentación pidieron precisar qué vio cada persona al sonar la señal y explicar las grabaciones. Los datos se comprobaron en la memoria y en los textos de la app 3.3.
 
 ### 2026-12-10 — Preguntas de la revisión crítica y cómo responder
 

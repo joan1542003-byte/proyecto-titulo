@@ -21,7 +21,7 @@ Las horas son un criterio práctico. La investigación no fija cuántas horas es
 | El desafío de diseño | Capítulo 5 | Exacto: “ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido”. En la presentación se puede decir más simple, porque la lámina lo muestra tal cual. |
 | La pregunta de investigación | Capítulo 10 | Exacta: “¿Cuál es el efecto de un sistema *phygital* que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?” |
 | La hipótesis | Capítulo 10 | Exacta: “Si se diseña un sistema *phygital* que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella”. Sus tres supuestos, con tus palabras: asociación, decisión y soporte. |
-| El recuerdo oportuno | Capítulo 10 | Con tus palabras: al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla. |
+| El recuerdo oportuno | Capítulo 10 | Con tus palabras: al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla. |
 | El marco teórico | Capítulo 4 | Con tus palabras: la tabla que sigue. |
 | Las preguntas probables | [Documento 51](51_comision-del-examen-2026-12.md) y Repaso Relevo | En voz alta: respuesta, dato y límite. |
 
@@ -54,7 +54,7 @@ Las horas son un criterio práctico. La investigación no fija cuántas horas es
 | Sábado 12 · Las preguntas probables | 10:00, 1 hora: Empezar, que trae las 26 preguntas más probables, y un Simulacro. 17:00, la presentación una vez, de pie y con cronómetro, y cinco preguntas de otra persona, o grabadas. 22:00, 5 minutos: Las cuatro frases. | 1 h 35 min |
 | Domingo 13 · Liviano | 10:30, 30 minutos: Empezar, que trae las cuatro frases y lo que más cuesta, y un Simulacro. 12:00, la presentación una vez, tranquila. La tarde, libre. 21:30, 5 minutos: Las cuatro frases. | 50 min |
 
-Si el examen es el martes 15, el lunes 14 repite el domingo. Una mala noche antes del examen no es grave: cuenta más el sueño de la semana (Okano et al., 2019).
+Si el examen es el martes 15, el lunes 14 repite el domingo. Para los dos ensayos de la presentación, el sábado a las 17:00 y el domingo a las 12:00, está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md): el guion de cada lámina con su imagen, sus claves, las frases fijas y los puntos de control. Una mala noche antes del examen no es grave: cuenta más el sueño de la semana (Okano et al., 2019).
 
 **Las preguntas de cada día**
 
@@ -102,7 +102,7 @@ Desde el 10 de diciembre:
 5. **Preguntas.** Cada una trae respuesta, dato y límite. Se filtran por integrante de la comisión y se buscan por palabra o por número, como j4. El Simulacro saca cinco al azar con cronómetro, primero las que aún no salen bien.
 6. **Ficha.** En una página: las cuatro frases, la hipótesis por partes, los objetivos, el marco teórico, los ocho criterios, Relevo, las cifras, qué se puede afirmar, frases seguras, cómo responder, la comisión y la mañana del examen.
 
-**Contenido:** 68 tarjetas y 100 preguntas en seis temas. Los dos primeros son lo principal.
+**Contenido:** 68 tarjetas y 101 preguntas en seis temas. Los dos primeros son lo principal.
 
 | Tema | Tarjetas | Preguntas |
 | --- | --- | --- |
@@ -139,7 +139,7 @@ Cada respuesta sigue tres pasos:
 
 Antes de responder, una pausa de dos o tres segundos. Si no hay respuesta preparada, una frase puente: “Eso no lo medí en esta prueba. Lo que sí vi fue… Para saberlo, haría…”.
 
-Desde el 10 de diciembre la herramienta trae 100 preguntas con su respuesta en R-D-L: 20 de Aarón Montoya-Moraga, 29 de Jacob Bustamante, 13 de Luca Dalbosco y 38 que puede hacer cualquiera. Seis salieron de la revisión crítica de la presentación, ese mismo día, y la forma de responder está también en el [documento 51](51_comision-del-examen-2026-12.md#cómo-responder). Las del guion pasaron a Cualquiera. Quién podría hacer cada una es una suposición a partir de los perfiles públicos. Las respuestas están en primera persona. Las que dependen de una decisión del autor, como el precio (c6), el sueño (c9), Relevo Go (lu7) y el producto (c14), hay que hacerlas propias.
+Desde el 10 de diciembre la herramienta trae 101 preguntas con su respuesta en R-D-L: 21 de Aarón Montoya-Moraga, 29 de Jacob Bustamante, 13 de Luca Dalbosco y 38 que puede hacer cualquiera. Seis salieron de la revisión crítica de la presentación, ese mismo día, y la forma de responder está también en el [documento 51](51_comision-del-examen-2026-12.md#cómo-responder). Las del guion pasaron a Cualquiera. Quién podría hacer cada una es una suposición a partir de los perfiles públicos. Las respuestas están en primera persona. Las que dependen de una decisión del autor, como el precio (c6), el sueño (c9), Relevo Go (lu7) y el producto (c14), hay que hacerlas propias.
 
 ## El calendario hasta el 9 de diciembre
 
@@ -165,6 +165,12 @@ Hasta el 9 de diciembre, la herramienta mostraba cada día la misión y armaba l
 - La página es pública para quien tenga el enlace, como el repositorio, y pide a los buscadores no mostrarla. Como la clave va en la página, el avance tampoco es secreto. Solo guarda notas de repaso, sin datos personales.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — Guion para ensayar
+
+- **Qué cambió:** el plan enlaza el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md) para los dos ensayos de la presentación. Repaso Relevo suma a4, por qué suena el teléfono en las grabaciones: son 101 preguntas. El recuerdo oportuno dice “antes de leerlo en la pantalla”, como la definición del capítulo 10.
+- **Cómo estaba antes:** los ensayos se hacían con la vista del presentador, sin una página para aprender el guion. Decía “antes de mirar la pantalla”, otra forma de la memoria.
+- **Por qué:** el autor pidió un guion para aprenderlo y practicarlo, y las láminas dicen “antes de leerlo en la pantalla”.
 
 ### 2026-12-10 — Seis preguntas de la revisión de la presentación
 

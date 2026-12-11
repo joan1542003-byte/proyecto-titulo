@@ -1,0 +1,81 @@
+# Guion para ensayar el examen
+
+**Para:** aprender y ensayar la presentación del examen de título, el 14 o el 15 de diciembre de 2026. **Hecho:** 11 de diciembre de 2026. **Acompaña a:** la [presentación oficial](53_presentacion-oficial-examen-2026-12.md) (documento 53) y el [plan de estudio](52_plan-de-estudio-examen-2026-12.md) (documento 52).
+
+Es el guion de la presentación ordenado para aprenderlo. Está en dos formatos, en la carpeta de la presentación:
+
+- **Página** ([`guion.html`](53_presentacion-oficial-examen/guion.html)): para el computador o el celular. Se abre desde el inicio de la presentación, en “Guion para ensayar”, o en https://joan1542003-byte.github.io/proyecto-titulo/presentacion/guion.html. Es un solo archivo con las imágenes adentro, así que funciona sin internet.
+- **PDF** ([`guion-para-ensayar.pdf`](53_presentacion-oficial-examen/guion-para-ensayar.pdf)): la misma página en 17 hojas A4, para imprimir y rayar.
+
+## Qué trae
+
+1. **Cómo ensayarlo:** el método y cuándo usar cada forma, junto al horario del plan de estudio.
+2. **Puntos de control:** la lámina 15 parte a los 6:40, la 22 a los 10:20 y la 28 a los 13:30, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
+3. **Tal cual:** lo único que se aprende palabra por palabra. Son la apertura, la pregunta de investigación en cuatro partes y el cierre, con una barra donde va una pausa. Debajo van las cuatro frases fijas, de las láminas 3, 9, 15 y 25.
+4. **Esqueleto:** una idea por lámina, con su minuto de inicio.
+5. **Las 29 láminas,** en sus cuatro partes. Cada una trae su imagen, el minuto en que parte, cuánto dura, su idea, su primera frase y el guion completo, con las claves en negrita y numeradas abajo. La lámina 2 va por concepto y la 15 por momento, cada uno con su imagen. Donde corresponde, suma la frase fija, la versión corta con los segundos que ahorra y una nota, como la de las seis claves que hacen saltar la grabación de Preparar.
+6. **Si preguntan por lo que se ve:** ocho preguntas que las láminas invitan a hacer, con la respuesta corta, la lámina y su código en Repaso Relevo.
+7. **Fuentes del método,** en APA 7.
+
+## Cómo se usa
+
+Arriba hay tres botones, de más ayuda a menos:
+
+- **Texto:** todo el guion, para entender cada lámina y decirla en voz alta.
+- **Claves:** la primera frase y las claves en orden. Se dice la lámina completa y después se abre el texto para ver qué faltó.
+- **Solo lámina:** la imagen y nada más. Se dice la lámina entera. Si se traba, “Ver el texto” abre las claves y el guion.
+
+“La digo sin mirar” marca la lámina dicha entera sin abrir nada, y la barra cuenta cuántas van. Las marcas y la forma elegida quedan en ese navegador y no se suben a ninguna parte. “Empezar de nuevo” las borra.
+
+El horario es el del plan de estudio. El viernes 11 en la noche o el sábado 12 en la mañana, Texto. El sábado antes de las 17:00, Claves, y a las 17:00 el ensayo completo ante otra persona. El domingo antes de las 12:00, Solo lámina, y a las 12:00 el ensayo tranquilo. Si el examen es el martes 15, el lunes 14 repite el domingo. El día del examen, solo lo de “Tal cual” y las frases fijas, en voz alta.
+
+## Por qué así
+
+- **Por ideas, no palabra por palabra.** Los actores aprenden el sentido de cada parte y su orden, y las palabras salen de ahí (Noice y Noice, 2006). Por eso solo la apertura, la pregunta, el cierre y cuatro frases van tal cual. Esas frases son también donde se retoma si se pierde el hilo.
+- **En voz alta.** Lo que se dice se recuerda mejor que lo que se lee en silencio (MacLeod et al., 2010).
+- **Recordar antes de mirar.** Intentar decir la lámina antes de ver el texto fija más que releerla (Roediger y Karpicke, 2006). Por eso las formas van de más ayuda a menos.
+- **Ante otra persona.** Ensayar ante público se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015).
+- **Con el reloj.** En el Pase se pasó un minuto y medio. Por eso hay tres puntos de control y versiones cortas: unos 20 segundos entre las láminas 16, 17 y 21, y unos 18 en la 27. Si en un ensayo completo pasa de 14:30, desde ese día se usan las versiones cortas.
+
+## De dónde sale
+
+El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2151 palabras, unos 13 min 52 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina a un cuarto de su tamaño.
+
+Si el guion se cambia en el editor de la presentación, el cambio queda en la nube y tapa el de `laminas.html` en la presentación, pero no llega a este guion. Para que llegue hay que pasarlo a `laminas.html` y generar de nuevo.
+
+## Cómo generarlo de nuevo
+
+Los programas están en [`55_guion-para-ensayar`](55_guion-para-ensayar/). Desde la raíz del repositorio:
+
+```bash
+bash 10_recursos_visuales/55_guion-para-ensayar/armar.sh
+```
+
+Necesita Google Chrome, Node 22 o más nuevo y Python 3 con Pillow. Reescribe `guion.html` y `guion-para-ensayar.pdf` en la carpeta de la presentación. Después se publican con `publicar.sh`, como el resto del sitio. Los pasos son estos:
+
+1. `datos.js` saca de `laminas.html` cada lámina con su parte, su título, su guion y sus tiempos.
+2. `claves.py` escribe la idea, las claves, las frases fijas, las versiones cortas y las notas de cada lámina, y comprueba que estén en el guion.
+3. `general.py` suma el método, los puntos de control, lo de “Tal cual”, las preguntas y las fuentes, y calcula cuánto ahorra cada versión corta.
+4. `miniaturas.sh` saca con Chrome, sin internet, una foto de cada lámina y de cada paso de las láminas 2 y 15, 35 en total, con `foto.js`.
+5. `armar.js` arma la página con las fotos adentro.
+6. Chrome imprime la página con `?imprimir` en el PDF.
+
+## Fuentes
+
+MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. *Journal of Experimental Psychology: Learning, Memory, and Cognition*, *36*(3), 671–685. https://doi.org/10.1037/a0018785
+
+Noice, H. y Noice, T. (2006). What studies of actors and acting can tell us about memory and cognitive functioning. *Current Directions in Psychological Science*, *15*(1), 14–18. https://doi.org/10.1111/j.0963-7214.2006.00398.x
+
+Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science*, *17*(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x
+
+Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches before an audience improve performance? *Communication Quarterly*, *54*(1), 111–125. https://doi.org/10.1080/01463370500270538
+
+van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
+
+## Registro de cambios (disclaimer)
+
+### 2026-12-11 — Creación
+
+- **Qué cambió:** se crea el guion para ensayar, en página y en PDF, con su generador en `55_guion-para-ensayar`. El inicio de la presentación lo enlaza, y la página queda guardada para usarla sin internet.
+- **Cómo estaba antes:** el guion estaba en la vista del presentador, en el celular y en el documento 53, hecho para leerlo y no para aprenderlo.
+- **Por qué:** el autor pidió, después de las dos revisiones de la presentación y sus ajustes, un guion para aprendérsela y practicarla.

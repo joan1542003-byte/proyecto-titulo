@@ -130,14 +130,14 @@ El video pesa 46 MB y va solo en el sitio publicado, no en la rama de trabajo. `
 
 ## Las grabaciones de la app
 
-Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md). Están aceleradas a 1,2 veces dentro del mismo archivo, así que se ven igual en cualquier navegador. Cada una parte desde el comienzo cuando aparece. La de Preparar avanza con el guion y se detiene al final. Las demás se repiten sin fin.
+Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md). Están aceleradas a 1,2 veces dentro del mismo archivo, así que se ven igual en cualquier navegador. Cada una parte desde el comienzo cuando aparece. La de Preparar avanza con el guion y se detiene al final, y la de Decidir se detiene en la decisión sin elegir. Las demás se repiten sin fin.
 
 | Lámina | Archivo | Tramo de la grabación original | Duración |
 | --- | --- | --- | --- |
 | 15 · Preparar | [`videos/app-preparar.mp4`](videos/app-preparar.mp4) | `01-primera-vez`, de 0:33,4 a 1:20,8: las seis preguntas para leer | 41 s |
-| 15 · Seguir en el teléfono | [`videos/app-seguir.mp4`](videos/app-seguir.mp4) | `02-cuando-suena`, de 0:00 a 0:09,9: Inicio cuenta el tiempo y la persona usa otra app | 9 s |
-| 15 · Oír la señal | [`videos/app-oir.mp4`](videos/app-oir.mp4) | `04-relevo-activo-y-aviso-sonando`, de 0:25,6 a 0:33,6: el aviso suena y se silencia | 7 s |
-| 15 · Decidir | [`videos/app-decidir.mp4`](videos/app-decidir.mp4) | `02-cuando-suena`, de 0:16,2 al final: las preguntas breves y la decisión | 16 s |
+| 15 · Seguir en el teléfono | [`videos/app-seguir.mp4`](videos/app-seguir.mp4) | `02-cuando-suena`: Inicio cuenta el tiempo, la persona pasa a la pantalla de inicio del teléfono y vuelve | 7 s |
+| 15 · Oír la señal | [`videos/app-oir.mp4`](videos/app-oir.mp4) | `04-relevo-activo-y-aviso-sonando`, de 0:26,3 a 0:33,6: la pantalla que suena, sin la cortina de notificaciones | 6 s |
+| 15 · Decidir | [`videos/app-decidir.mp4`](videos/app-decidir.mp4) | `02-cuando-suena`, de 0:20,2 a 0:32,4: las preguntas breves y la decisión, sin elegir | 10 s |
 | 16 · La primera vez | [`videos/app-primera-vez.mp4`](videos/app-primera-vez.mp4) | `01-primera-vez`, de 0:03 a 0:27,5: la bienvenida, el consentimiento y el permiso | 21 s |
 | 16 · Actividades | [`videos/app-actividades.mp4`](videos/app-actividades.mp4) | `06-actividades-y-nueva-actividad`, de 0:05,5 al final | 27 s |
 | 16 · Ayuda | [`videos/app-ayuda.mp4`](videos/app-ayuda.mp4) | `07-perfil-y-ayuda`, de 0:13,6 a 0:53,8: cómo funciona Relevo y cómo usar el Tag | 35 s |
@@ -145,7 +145,7 @@ Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../.
 
 En Preparar, cuando el guion nombra una pregunta, la lista de la izquierda la marca y la grabación salta a esa pantalla. En el PDF, cada grabación es una captura de la misma versión, y la nota de la lámina 16 dice “Capturas” en vez de “Grabaciones” (clases `no-pdf` y `solo-pdf`).
 
-Las grabaciones se hicieron en el emulador de Android, así que los textos del sistema salen en inglés y el aviso suena por notificación (ver las [notas de la grabación](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md#lo-que-hay-que-saber)). La lámina 16 lo dice abajo. La pantalla de “Todo listo” en Criterios (lámina 19) sigue siendo de la 4.7.2, la versión de la prueba, porque dice “15 min en Chrome”, el mismo ejemplo del dibujo de la lámina 15.
+Las grabaciones se hicieron en el emulador de Android, así que los textos del sistema salen en inglés y el aviso suena en el teléfono, porque el perfil de prueba no tiene Tag (ver las [notas de la grabación](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md#lo-que-hay-que-saber)). Las láminas 15, 16 y 19 lo dicen abajo. La pantalla de “Todo listo” en Criterios (lámina 19) sigue siendo de la 4.7.2, la versión de la prueba, porque dice “15 min en Chrome”, el mismo ejemplo del dibujo de la lámina 15.
 
 ## Color
 
@@ -188,6 +188,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — Grabaciones recortadas y guion para ensayar
+
+- **Qué cambió:** las grabaciones de Seguir (7 s), Oír (6 s) y Decidir (10 s) tienen tramos nuevos, y la de Decidir se detiene al final. “Las grabaciones de la app” dice que las láminas 15, 16 y 19 explican el emulador. La carpeta suma `guion.html` y `guion-para-ensayar.pdf`, el [guion para ensayar](../55_guion-para-ensayar-examen-2026-12.md), con un enlace desde el inicio.
+- **Cómo estaba antes:** Seguir terminaba en la app Reloj, Oír mostraba la cortina de notificaciones y Decidir partía y terminaba en Inicio y se repetía. Solo la lámina 16 hablaba del emulador.
+- **Por qué:** el autor pidió asegurarse de que las grabaciones se vean bien y un guion para aprenderlo y practicarlo; el detalle está en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
 
 ### 2026-12-10 — Revisión crítica completa
 

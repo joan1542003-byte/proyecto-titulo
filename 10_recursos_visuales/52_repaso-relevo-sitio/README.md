@@ -11,7 +11,7 @@ La página se rehízo desde cero para el [plan liviano](../52_plan-de-estudio-ex
 
 - **Hoy:** cuántos días faltan, el horario del día y Empezar, que arma la sesión sola. Más Las cuatro frases, un Simulacro de cinco preguntas y Lo que más cuesta.
 - **Temas:** seis temas. Lo principal: Problema, desafío, pregunta e hipótesis, y Marco teórico. El resto: La investigación, Relevo: cómo funciona, El objeto y la factibilidad, y La prueba y lo que sigue. Cada uno trae un resumen, sus tarjetas y sus preguntas.
-- **Preguntas:** 100 preguntas con respuesta, dato y límite. Las 26 más probables van primero. Se filtran por integrante y se buscan por palabra o número.
+- **Preguntas:** 101 preguntas con respuesta, dato y límite. Las 26 más probables van primero. Se filtran por integrante y se buscan por palabra o número.
 - **Ficha:** lo que hay que tener a mano antes de entrar, en una página.
 
 Las preguntas conservan su número, para que el [documento 51](../51_comision-del-examen-2026-12.md) siga sirviendo. Solo qd18, qd19 y qd20 se unieron a c9, c11 y c10, que preguntaban lo mismo. No hay verdadero o falso, completar, ordenar, cifras sueltas, voz, grabación ni copias.
@@ -56,6 +56,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — Una pregunta más
+
+- **Qué cambió:** Preguntas suma a4, por qué suena el teléfono en las grabaciones de la presentación. j9 dice qué mostraba cada etapa al sonar, y el recuerdo oportuno dice “antes de leerlo en la pantalla”, como la definición del capítulo 10.
+- **Cómo estaba antes:** había 100 preguntas, y j9 decía que con el teléfono el aviso traía escrita la actividad.
+- **Por qué:** lo pidieron dos revisiones de la presentación; el detalle está en el [documento 51](../51_comision-del-examen-2026-12.md).
 
 ### 2026-12-10 — Seis preguntas más
 
