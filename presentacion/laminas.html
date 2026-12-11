@@ -88,8 +88,8 @@ b, strong { font-weight: 600; }
 .circ { display: grid; place-items: center; border-radius: 50%; }
 .ic { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; display: block; }
 i.icono { display: inline-block; width: 1em; height: 1em; vertical-align: -0.12em; }
-.fuente { font-size: 20px; line-height: 1.36; letter-spacing: 0.01em; color: var(--gris2); }
-.nota { position: absolute; left: 96px; bottom: 40px; width: 1500px; font-size: 20px; line-height: 1.36; letter-spacing: 0.01em; color: var(--gris2); }
+.fuente { font-size: 20px; line-height: 1.36; letter-spacing: 0.01em; color: var(--gris); }
+.nota { position: absolute; left: 96px; bottom: 40px; width: 1500px; font-size: 20px; line-height: 1.36; letter-spacing: 0.01em; color: var(--gris); }
 
 /* Teléfonos: la captura dentro de un marco */
 .fono { position: absolute; border-radius: 52px; background: #0E0E10; padding: 10px;
@@ -194,6 +194,7 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
   transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 #definiciones[data-paso="0"] .def.d0, #definiciones[data-paso="1"] .def.d1, #definiciones[data-paso="2"] .def.d2 { opacity: 1; transform: none;
   transition: opacity 480ms var(--ease-out) 140ms, transform 640ms var(--ease-out) 140ms; }
+#definiciones .def.d2 { top: 390px; }
 
 /* Una intención que vuelve tarde: la barra celeste (lo que quería hacer) y un cursor que marca el momento */
 #ejemplo .barra-int { position: absolute; left: 96px; top: 470px; width: 1728px; height: 30px; }
@@ -245,7 +246,7 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 #como .mom { position: absolute; width: 240px; text-align: center; transition: transform 760ms var(--resorte), opacity 420ms var(--ease-out); }
 #como .mom .bola { width: 240px; height: 240px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto; transition: transform 760ms var(--resorte); box-shadow: inset 0 -10px 24px -14px rgba(20,19,18,.18); }
 #como .mom .bola .ic { width: 96px; height: 96px; stroke-width: 1.5; }
-#como .mom .nombre { margin-top: 26px; font-size: 32px; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
+#como .mom .nombre { margin-top: 26px; font-size: 32px; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; white-space: nowrap; }
 #como .mom .nro { position: absolute; left: 50%; top: -54px; transform: translateX(-50%); font-size: 26px; font-weight: 600; color: var(--gris); }
 /* Al entrar, las cuatro llegan una tras otra; luego cada una se adelanta cuando se nombra, como si recibiera el turno */
 
@@ -366,7 +367,7 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 #respuesta .estado .si, #respuesta .estado .parte { display: inline-flex; align-items: center; gap: 12px; font-size: 24px; color: var(--tinta); }
 #respuesta .estado .parte { color: var(--gris); }
 #respuesta .estado svg { width: 28px; height: 28px; flex: none; }
-#respuesta .estado small { font-size: 22px; line-height: 1.3; color: var(--gris); }
+#respuesta .estado small { font-size: 24px; line-height: 1.3; color: var(--tinta); }
 
 /* Dos límites: la señal fuera de casa late; el cuadrante fácil se pinta */
 #hallazgos .fuera circle { transform-box: fill-box; transform-origin: center; transition: stroke 300ms var(--ease-out); }
@@ -648,7 +649,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="c2" style="color:var(--tinta); font-weight:600;">El problema</p>
     <p class="t2" style="margin-top:18px; font-size:42px;">Durante algunas sesiones de ocio digital, una actividad que la persona también quería realizar deja de estar presente y vuelve cuando la oportunidad ya pasó.</p>
   </div>
-  <p class="abs c1" data-p="4" style="left:1150px; top:838px; width:674px; color:var(--tinta);">No se trata de cuánto se usa el teléfono, sino de <b>lo que se deja de hacer</b>.</p>
+  <p class="abs c1" data-p="4" style="left:1150px; top:838px; width:674px; color:var(--tinta);">Lo que se pierde no son horas, sino <b>una decisión</b>.</p>
 </section>
 
 <section class="lam" id="ejemplo" data-ritmo="700" data-figuras="1 2 3" data-cab="Parte 1 · El problema" data-tema="Problema">
@@ -692,7 +693,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <div class="abs circ video" style="left:408px;"><i class="icono" data-ic="circle-play" style="width:46px;height:46px"></i></div>
       <div class="abs circ video" style="left:544px;"><i class="icono" data-ic="circle-play" style="width:46px;height:46px"></i></div>
     </div>
-    <p class="t3" style="margin-top:30px;">Continuidad sin final</p>
+    <p class="t3" style="margin-top:30px;">Continuidad sostenida por la interfaz</p>
     <p class="c1" style="margin-top:10px;">El contenido sigue solo.</p>
     <p class="fuente" style="margin-top:12px;">Montag et al. (2019)</p>
   </div>
@@ -729,13 +730,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div style="display:flex; align-items:baseline; gap:20px;"><p class="t2">Mientras la usaban</p><p class="c1" style="color:var(--gris);">sí, 1 de cada 2 veces</p><p class="t2 num" style="margin-left:auto; font-size:48px;">51,4 %</p></div>
     <div style="margin-top:16px; height:32px; border-radius:16px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:51.4%; height:100%; background:var(--g-tinta); border-radius:16px;"></div></div>
   </div>
-  <p class="abs fuente" style="left:96px; top:880px;">Lukoff et al. (2018, p. 22:16)</p>
+  <p class="abs fuente" style="left:96px; top:880px;">Lukoff et al. (2018, p. 22:16). Mide el propósito del propio uso, no otra actividad fuera del teléfono.</p>
 </section>
 
 <section class="lam" id="ambito2" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 2 de 3">
   <h1 class="t">El diseño de la atención</h1>
   <p class="b" style="top:200px;">Elegir fortalece la motivación; las órdenes la debilitan (Ryan y Deci, 2000, p. 70).</p>
-  <div class="abs circ" data-p="1" style="left:96px; top:460px; width:150px; height:150px; background:var(--g-blanco); box-shadow:var(--sombra);"><span class="t3" style="font-size:28px;">Una ayuda</span></div>
+  <div class="abs circ" data-p="1" style="left:96px; top:460px; width:150px; height:150px; background:var(--g-blanco); box-shadow:var(--sombra);"><span class="t3" style="font-size:24px;">Una ayuda</span></div>
   <svg class="abs" style="left:246px; top:330px;" width="420" height="410" viewBox="0 0 420 410" fill="none">
     <path class="traza" data-p="1" d="M0 205 C 150 205, 150 60, 400 60" stroke="#A39D96" stroke-width="3" style="--d:300ms"/>
     <path class="traza" data-p="2" d="M0 205 C 150 205, 150 350, 400 350" stroke="#141312" stroke-width="4"/>
@@ -801,7 +802,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="grande" style="margin-top:28px; font-size:104px; color:#2F7BAA;"><span class="cuenta">42</span><small>de 43</small></p>
     <p class="c1" style="margin-top:14px;">sabían cuál habría sido su <b>primer paso</b></p>
   </div>
-  <p class="abs c1" data-p="5" style="left:96px; top:900px; width:1600px;"><b>Primer paso:</b> la acción breve con que empieza una actividad, como abrir un libro. Aunque lo sabían, en 21 de 43 casos no empezaron la actividad. Relevo recuerda ese paso a tiempo.</p>
+  <p class="abs c1" data-p="5" style="left:96px; top:900px; width:1600px;"><b>Primer paso:</b> la acción breve con que empieza una actividad, como abrir un libro. Aunque lo sabían, <b>en 21 de 43 casos no empezaron la actividad</b>. Por eso cada relevo se prepara con su primer paso.</p>
 </section>
 
 <section class="lam" id="situaciones" data-cab="Parte 2 · Lo que investigué" data-tema="Personas">
@@ -845,7 +846,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     </div>
     <p class="t3" style="margin-top:28px;">Necesita poder no activar o ignorar la señal.</p>
   </div>
-  <p class="abs c1" style="left:96px; top:888px; width:1700px;">Una misma persona puede estar en una u otra según el día.</p>
+  <p class="abs c1" style="left:96px; top:868px; width:1700px;"><b>Público:</b> personas de 19 a 30 años que usan el teléfono para descansar y a veces quieren hacer otra cosa, en su casa.<br>Una misma persona puede estar en una u otra situación según el día.</p>
 </section>
 
 <section class="lam" id="referentes" data-cab="Parte 2 · Lo que investigué" data-tema="Estado del arte">
@@ -879,10 +880,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <!-- =========================================================== PARTE 3 · LA PROPUESTA -->
 <section class="lam" id="pregunta" data-cab="Parte 3 · La propuesta" data-tema="Formulación">
   <h1 class="t">Pregunta e hipótesis</h1>
-  <div class="abs preg" data-p="0" style="left:96px; top:236px; width:1728px; padding:40px 48px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
+  <div class="abs preg" data-p="0" style="left:96px; top:236px; width:1728px; padding:30px 48px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
     <p class="t3">Pregunta</p>
     <p class="t2" style="margin-top:12px; font-size:40px;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
-    <p class="c2 def-ro" data-p="1" style="margin-top:22px; padding-top:20px; border-top:1px solid var(--linea2); --d:200ms;"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla.</p>
+    <p class="c2 def-ro" data-p="1" style="margin-top:22px; padding-top:20px; border-top:1px solid var(--linea2); --d:200ms;"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.</p>
   </div>
   <p class="abs t3" data-p="2" style="left:96px; top:556px;">Hipótesis</p>
   <div class="abs" data-p="2" style="left:96px; top:604px; width:540px; --d:150ms;">
@@ -898,13 +899,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="c1" style="margin-top:10px;">una intención se recupera cuando aparece una señal asociada a ella.</p>
   </div>
   <svg class="abs" style="left:596px; top:607px;" width="1240" height="40" viewBox="0 0 1240 40" fill="none"><g data-p="3"><path class="traza" d="M0 20 H70 M58 8 L70 20 L58 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g data-p="4"><path class="traza" d="M594 20 H664 M652 8 L664 20 L652 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-  <div class="abs" style="left:96px; top:888px; width:1728px; display:grid; grid-template-columns: repeat(3, 1fr); gap:54px;">
-    <div data-p="5" class="sup"><p class="t3">Asociación</p><p class="c2" style="margin-top:6px; font-size:24px;">Al oír la señal, recuerda qué hacer y cómo empezar.</p></div>
-    <div data-p="6" class="sup"><p class="t3">Decisión</p><p class="c2" style="margin-top:6px; font-size:24px;">Elige con libertad qué hacer.</p></div>
-    <div data-p="7" class="sup"><p class="t3">Soporte</p><p class="c2" style="margin-top:6px; font-size:24px;">El objeto ayuda al menos tanto como una notificación, sin más molestia.</p></div>
+  <div class="abs" style="left:96px; top:904px; width:1728px; display:grid; grid-template-columns: repeat(3, 1fr); gap:54px;">
+    <div data-p="5" class="sup"><p class="t3">Asociación</p><p class="c2" style="margin-top:6px; font-size:24px; color:var(--tinta);">Al oír la señal, recuerda qué hacer y cómo empezar.</p></div>
+    <div data-p="6" class="sup"><p class="t3">Decisión</p><p class="c2" style="margin-top:6px; font-size:24px; color:var(--tinta);">Elige con libertad qué hacer.</p></div>
+    <div data-p="7" class="sup"><p class="t3">Soporte</p><p class="c2" style="margin-top:6px; font-size:24px; color:var(--tinta);">El objeto ayuda al menos tanto como una notificación, sin más molestia.</p></div>
   </div>
-  <p class="abs t3" data-p="5" style="left:96px; top:839px; line-height:38px;">Supuestos</p>
-  <div class="abs linea-sup" data-p="5" style="left:284px; top:858px; width:1540px; height:2px; background:var(--g-tinta);"></div>
+  <p class="abs t3" data-p="5" style="left:96px; top:855px; line-height:38px;">Supuestos</p>
+  <div class="abs linea-sup" data-p="5" style="left:284px; top:874px; width:1540px; height:2px; background:var(--g-tinta);"></div>
 </section>
 
 <section class="lam" id="objetivos" data-cab="Parte 3 · La propuesta" data-tema="Objetivos y método">
@@ -914,11 +915,11 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div data-p="2" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="eye" style="width:28px;height:28px"></i></div><p class="t2">1 · Entender</p></div><p class="c1" style="margin-top:12px;">cuándo el uso del teléfono desplaza algo que la persona quería hacer.</p></div>
     <div data-p="3" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="pencil-line" style="width:28px;height:28px"></i></div><p class="t2">2 · Diseñar</p></div><p class="c1" style="margin-top:12px;">una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza.</p></div>
     <div data-p="4" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="arrow-right-left" style="width:28px;height:28px"></i></div><p class="t2">3 · Comparar</p></div><p class="c1" style="margin-top:12px;">el sonido del objeto junto al primer paso con una notificación en el teléfono.</p></div>
-    <div data-p="5" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="house" style="width:28px;height:28px"></i></div><p class="t2">4 · Probar</p></div><p class="c1" style="margin-top:12px;">en hogares si las personas reconocen la señal y si les resulta cómoda.</p></div>
+    <div data-p="5" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="house" style="width:28px;height:28px"></i></div><p class="t2">4 · Probar</p></div><p class="c1" style="margin-top:12px;">en hogares si las personas reconocen la señal y si les resulta cómoda.</p><p class="c2" style="margin-top:10px; font-size:22px; line-height:1.3;">Indicador: la proporción de respuestas con recuerdo oportuno.</p></div>
   </div>
   <div class="abs metodo" data-p="6" style="left:96px; top:628px; width:1728px; height:350px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
     <p class="abs t3" style="left:48px; top:40px; width:420px;">Investigación a través del diseño</p>
-    <p class="abs c2" style="left:48px; top:132px; width:420px; font-size:24px;">Diseñar la aplicación y el objeto fue también una forma de investigar (Zimmerman et al., 2007).</p>
+    <p class="abs c2" style="left:48px; top:132px; width:420px; font-size:22px; line-height:1.3;">Diseñar la aplicación y el objeto fue también una forma de investigar (Zimmerman et al., 2007). La prueba es formativa: busca problemas para mejorar el diseño (Nielsen, 1993).</p>
     <svg class="abs" style="left:520px; top:0;" width="1180" height="350" viewBox="0 0 1180 350" fill="none">
       <path class="traza" d="M70 170 H1130" stroke="#D3CCC2" stroke-width="3" style="--largo:1060; --d:200ms"/>
       <path class="traza" d="M1110 200 C 1110 292, 1050 300, 900 300 H 470 C 370 300, 330 284, 330 206" stroke="#141312" stroke-width="2.5" stroke-linecap="round" style="--largo:1100; --d:600ms"/>
@@ -947,7 +948,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <section class="lam" id="como" data-estados="5" data-cab="Parte 3 · La propuesta" data-tema="Relevo">
   <div class="general">
     <h1 class="t">Cómo funciona Relevo</h1>
-    <p class="b" style="top:200px;">Una aplicación para Android y un objeto que suena junto al primer paso de una actividad. Cada actividad preparada se llama un relevo.</p>
+    <p class="b" style="top:200px;">Una aplicación para Android y un objeto que suena junto al primer paso de una actividad.<br>Cada actividad preparada se llama un relevo.</p>
   </div>
   <div class="linea-paso"></div>
   <svg class="abs flecha-g" style="left:96px; top:470px;" width="1728" height="420" viewBox="0 0 1728 420" fill="none">
@@ -973,11 +974,12 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <li data-t="7.54"><span class="n">2</span><span class="q">¿Cómo empiezas la actividad?</span><span class="r">Abrir el libro</span></li>
       <li data-t="11.29"><span class="n">3</span><span class="q">¿En qué lugar empieza?</span><span class="r">En el velador</span></li>
       <li data-t="15.46"><span class="n">4</span><span class="q">¿Cuándo suena?</span><span class="r">15 min en las aplicaciones elegidas (de 1 min a 6 h)</span></li>
-      <li data-t="30.04"><span class="n">5</span><span class="q">¿Dónde suena?</span><span class="r">El Tag, un parlante o una notificación</span></li>
+      <li data-t="30.04"><span class="n">5</span><span class="q">¿Dónde suena?</span><span class="r">El Tag (por defecto), un parlante o una notificación</span></li>
       <li data-t="37.13"><span class="n">6</span><span class="q">Todo listo</span><span class="r">Activar el relevo</span></li>
     </ol>
     <p class="abs c1" style="left:96px; top:900px; width:1180px;">Y deja el objeto junto al primer paso: al lado del libro.</p>
     <div class="fono" style="left:1400px; top:290px; width:340px;"><video class="clip" id="clip-preparar" data-en="1" src="videos/app-preparar.mp4" poster="imagenes/app-preparar-inicio.jpg" data-pdf="imagenes/app-preparar-pdf.jpg" muted playsinline preload="auto" aria-label="Grabación de la app: preparar un relevo para leer"></video></div>
+    <p class="nota" style="width:580px;"><span class="no-pdf">Grabación</span><span class="solo-pdf">Captura</span> en el emulador de Android, sin Tag: por eso suena en el teléfono.</p>
   </div>
 
   <div class="panel p2">
@@ -986,7 +988,8 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <p class="c1" style="margin-top:22px;">Usa el teléfono como siempre. La aplicación suma solo el tiempo en las aplicaciones elegidas, con un permiso de Android.</p>
       <p class="c2" style="margin-top:24px;">Nunca ve lo que pasa dentro de ellas.</p>
     </div>
-    <div class="fono" style="left:770px; top:290px; width:340px;"><video class="clip" data-en="2" src="videos/app-seguir.mp4" poster="imagenes/app-seguir-inicio.jpg" data-pdf="imagenes/app-seguir-pdf.jpg" muted loop playsinline preload="auto" aria-label="Grabación de la app: el relevo cuenta el tiempo mientras se usa otra app"></video></div>
+    <div class="fono" style="left:770px; top:290px; width:340px;"><video class="clip" data-en="2" src="videos/app-seguir.mp4" poster="imagenes/app-seguir-inicio.jpg" data-pdf="imagenes/app-seguir-pdf.jpg" muted loop playsinline preload="auto" aria-label="Grabación de la app: Inicio cuenta el tiempo y la persona sigue en su teléfono"></video></div>
+    <p class="nota" style="width:580px;"><span class="no-pdf">Grabación</span><span class="solo-pdf">Captura</span> en el emulador de Android, sin Tag: por eso suena en el teléfono.</p>
     <div class="abs uso" style="left:1230px; top:420px; width:594px;">
       <p class="c2" style="color:var(--tinta); font-weight:600;">Por ejemplo, un relevo de 15 minutos en Chrome</p>
       <div style="margin-top:30px; display:grid; grid-template-columns: 200px 1fr; row-gap:22px; align-items:center;">
@@ -1004,7 +1007,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div class="abs" style="left:96px; top:300px; width:540px;">
       <p class="t2" style="font-size:52px;">Oír la señal</p>
       <p class="c1" style="margin-top:22px;">Cuando se cumple el tiempo, el objeto suena unos 30 segundos desde el lugar de la actividad.</p>
-      <p class="c2" style="margin-top:24px;">El sonido avisa. El lugar y el primer paso dicen qué hacer (Norman, 1988/2002, p. 73).</p>
+      <p class="c2" style="margin-top:24px; color:var(--tinta);"><b>El sonido avisa. El lugar y el primer paso dicen qué hacer</b> (Norman, 1988/2002, p. 73).</p>
       <p class="c2" style="margin-top:14px;">Se puede callar con el botón del objeto o desde la aplicación, a la derecha.</p>
     </div>
     <div class="abs" style="left:700px; top:300px; width:620px; height:640px; border-radius:32px; overflow:hidden; box-shadow:var(--sombra);">
@@ -1013,6 +1016,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     </div>
     <p class="abs c3" style="left:700px; top:960px; width:620px;">El Tag, un llavero Bluetooth comercial, en un hogar de la prueba.</p>
     <div class="fono" style="left:1400px; top:290px; width:340px;"><video class="clip" data-en="3" src="videos/app-oir.mp4" poster="imagenes/app-oir-inicio.jpg" data-pdf="imagenes/app-oir-pdf.jpg" muted loop playsinline preload="auto" aria-label="Grabación de la app: el aviso suena y se puede silenciar"></video></div>
+    <p class="nota" style="width:580px;"><span class="no-pdf">Grabación</span><span class="solo-pdf">Captura</span> en el emulador de Android, sin Tag: por eso suena en el teléfono.</p>
   </div>
 
   <div class="panel p4">
@@ -1020,7 +1024,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <p class="t2" style="font-size:52px;">Decidir</p>
       <p class="c1" style="margin-top:22px;">Después de la señal vienen unas preguntas breves, que se pueden saltar.</p>
     </div>
-    <div class="fono" style="left:720px; top:290px; width:340px;"><video class="clip" data-en="4" src="videos/app-decidir.mp4" poster="imagenes/app-decidir-inicio.jpg" data-pdf="imagenes/app-decidir-pdf.jpg" muted loop playsinline preload="auto" aria-label="Grabación de la app: después de la señal, las preguntas breves y la decisión"></video></div>
+    <div class="fono" style="left:720px; top:290px; width:340px;"><video class="clip" data-en="4" src="videos/app-decidir.mp4" poster="imagenes/app-decidir-inicio.jpg" data-pdf="imagenes/app-decidir-pdf.jpg" muted playsinline preload="auto" aria-label="Grabación de la app: después de la señal, las preguntas breves y la decisión"></video></div>
     <div class="abs" style="left:1170px; top:330px; width:654px;">
       <p class="c1">Al final, elige qué hacer:</p>
       <div class="opciones">
@@ -1030,6 +1034,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       </div>
       <p class="c2 iguales" style="margin-top:30px;">Las tres tienen el mismo tamaño y color, y ninguna viene marcada: “Ninguna respuesta es mejor que otra”.</p>
     </div>
+    <p class="nota" style="width:580px;"><span class="no-pdf">Grabación</span><span class="solo-pdf">Captura</span> en el emulador de Android, sin Tag: por eso suena en el teléfono.</p>
   </div>
 </section>
 
@@ -1109,6 +1114,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <h1 class="t">Cada decisión responde a un criterio</h1>
   <p class="b" style="top:200px;">Ocho criterios, salidos de lo investigado (Kolko, 2011, p. 40).</p>
   <div class="fono" style="left:780px; top:300px; width:340px;"><img src="imagenes/app-todo-listo.jpg" alt="Todo listo: el resumen del relevo"></div>
+  <p class="nota" style="width:580px;">Captura en el emulador de Android, sin Tag: por eso suena en el teléfono.</p>
   <svg class="abs" style="left:0; top:0;" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
     <g data-p="1"><path class="traza" d="M708 403 H 794" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="796" cy="403" r="5" fill="#141312"/></g>
     <g data-p="1" style="--d:120ms"><path class="traza" d="M708 456 H 830" stroke="#141312" stroke-width="2.5"/><circle class="toque" cx="832" cy="456" r="5" fill="#141312"/></g>
@@ -1201,14 +1207,14 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="c1" style="margin-top:20px;">Dibujar en su croquera.</p>
     <p class="c2" style="margin-top:12px;">Tag en el escritorio.<br>25 min en TikTok.</p>
   </div>
-  <p class="abs c1" data-p="5" style="left:96px; top:880px; width:1728px;">Después de cada señal, la aplicación preguntó: ¿supiste qué querías hacer antes de leerlo en la pantalla?, ¿recordaste cómo empezar? y ¿qué decidiste?</p>
+  <p class="abs c1" data-p="5" style="left:96px; top:880px; width:1728px;">Después de cada señal, la aplicación preguntó: <b>¿supiste qué querías hacer antes de leerlo en la pantalla?</b>, <b>¿recordaste cómo empezar?</b> y <b>¿qué decidiste?</b></p>
 </section>
 
 <section class="lam" id="resultados-tag" data-ritmo="500" data-cab="Parte 4 · La prueba" data-tema="Resultados">
   <h1 class="t">Con el Tag, casi siempre recordaron a tiempo</h1>
   <p class="b" style="top:200px;">Cada punto es una respuesta después de una señal.</p>
   <div class="abs" data-p="1" style="left:96px; top:300px; width:1000px;">
-    <div style="display:flex; align-items:baseline; gap:18px;"><p class="t2 num" style="width:190px;"><span class="cuenta">19</span> <span class="c2">de 21</span></p><p class="c1">supieron qué querían hacer antes de mirar la pantalla</p></div>
+    <div style="display:flex; align-items:baseline; gap:18px;"><p class="t2 num" style="width:190px;"><span class="cuenta">19</span> <span class="c2">de 21</span></p><p class="c1">supieron qué querían hacer antes de leerlo en la pantalla</p></div>
     <svg class="puntos" data-total="21" data-llenos="19" data-cols="21" data-r="15" data-sep="44" width="930" height="34" style="margin-top:14px;"></svg>
   </div>
   <div class="abs" data-p="2" style="left:96px; top:460px; width:1000px;">
@@ -1231,7 +1237,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 </section>
 
 <section class="lam" id="resultados-telefono" data-cab="Parte 4 · La prueba" data-tema="Resultados">
-  <h1 class="t">Con el teléfono recordaron igual, pero dos de tres personas respondieron más tarde</h1>
+  <h1 class="t">Con el teléfono recordaron igual,<br>pero dos de tres personas respondieron más tarde</h1>
   <p class="b" style="top:268px;">En la segunda etapa, la señal llegó solo como notificación.</p>
   <div class="abs" data-p="1" style="left:96px; top:370px; width:1040px;">
     <p class="t3">Segundos hasta responder <span style="font-weight:500; color:var(--gris);">(mediana de cada persona)</span></p>
@@ -1247,9 +1253,9 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="t3" style="font-weight:500; font-style:italic;">“con el celu veia el aviso, decia ya voy y seguia viendo el video”</p>
     <p class="c2" style="margin-top:10px;">Segunda persona de la prueba, por escrito</p>
   </div>
-  <div class="abs" data-p="5" style="left:96px; top:866px; width:1728px; padding-top:26px; border-top:1px solid var(--linea2); display:grid; grid-template-columns:1124px 1fr;">
-    <p class="c1" style="padding-right:56px;"><b>21 de 21</b> supieron qué hacer y cómo empezar, aunque el aviso ya traía escrita la actividad.</p>
-    <p class="c1"><b>13 de 21</b> empezaron la actividad.</p>
+  <div class="abs" data-p="5" style="left:96px; top:866px; width:1728px; padding-top:26px; border-top:1px solid var(--linea2); display:grid; grid-template-columns:720px 1fr;">
+    <p class="c1" style="padding-right:56px;"><b>21 de 21</b> supieron qué hacer y cómo empezar.</p>
+    <p class="c1"><b>13 de 21</b> empezaron la actividad, frente a 10 de 21 con el Tag. Empezar dependió del momento más que de la señal.</p>
   </div>
 </section>
 
@@ -1257,14 +1263,14 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <h1 class="t">Qué respondió el proyecto</h1>
   <div class="abs" style="left:96px; top:228px; width:1728px; display:grid; grid-template-columns: 1fr 1fr; gap:44px; align-items:stretch;">
     <div data-p="0" style="padding:34px 40px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
-      <p class="c2" style="font-weight:600;">La pregunta, en simple</p>
-      <p class="c1" style="margin-top:10px;">¿Una señal desde el lugar de la actividad ayuda a recordarla a tiempo?</p>
-      <p class="t2" data-p="1" style="margin-top:24px;">Casi siempre recordaron a tiempo.</p>
-      <p class="c2" data-p="2" style="margin-top:12px; color:var(--tinta);">Pero no se puede atribuir al Tag, porque con el teléfono recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad.</p>
+      <p class="c2" style="font-weight:600;">La pregunta</p>
+      <p class="c1" style="margin-top:10px;">¿Qué efecto tiene vincular una actividad con su lugar de inicio sobre el recuerdo oportuno?</p>
+      <p class="t2" data-p="1" style="margin-top:24px;">Con el Tag hubo recuerdo oportuno<br>en 19 de 21 respuestas.</p>
+      <p class="c2" data-p="2" style="margin-top:12px; color:var(--tinta);">Pero no se puede atribuir al Tag: con el teléfono recordaron igual. Tampoco al lugar: el Tag nunca estuvo lejos de la actividad.</p>
     </div>
     <div data-p="0" style="padding:34px 40px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra); --d:120ms;">
-      <p class="c2" style="font-weight:600;">La hipótesis, en simple</p>
-      <p class="c1" style="margin-top:10px;">Si la señal está en el lugar, la persona recordará a tiempo.</p>
+      <p class="c2" style="font-weight:600;">La hipótesis</p>
+      <p class="c1" style="margin-top:10px;">Si la actividad se vincula con el lugar donde comienza, la persona la recordará a tiempo.</p>
       <p class="t2" data-p="3" style="margin-top:24px;">Compatible con los resultados, pero no probada.</p>
       <p class="c2" data-p="3" style="margin-top:12px; color:var(--tinta); --d:300ms;">Fueron tres personas, la etapa con el teléfono vino siempre después de la del Tag y el relevo se preparaba poco antes de sonar.</p>
     </div>
@@ -1272,8 +1278,8 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <div class="abs" data-p="4" style="left:96px; top:676px; width:842px;">
     <p class="t3">Supuestos</p>
     <ul class="estado">
-      <li><b>Asociación</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
-      <li><b>Decisión</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
+      <li><b>Asociación</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se sostiene</span></li>
+      <li><b>Decisión</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se sostiene</span></li>
       <li><b>Soporte</b><small>El Tag molestó más a quienes estaban cerca.</small><span class="parte"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff" stroke="#141312" stroke-width="2"/><path d="M14 2a12 12 0 0 0 0 24z" fill="#141312"/></svg>En parte</span></li>
     </ul>
   </div>
@@ -1283,7 +1289,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <li><b>Entender</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
       <li><b>Diseñar</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
       <li><b>Comparar</b><small>El teléfono vino siempre después.</small><span class="parte"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff" stroke="#141312" stroke-width="2"/><path d="M14 2a12 12 0 0 0 0 24z" fill="#141312"/></svg>En parte</span></li>
-      <li><b>Probar</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
+      <li><b>Probar</b><small>La reconocieron en 19 de 21.</small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
     </ul>
   </div>
 </section>
@@ -1304,7 +1310,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   </div>
   <div class="abs" data-p="3" style="left:980px; top:240px; width:844px;">
     <p class="t2">Recordar no obliga a empezar</p>
-    <p class="c1" style="margin-top:14px;">Una señal lleva a actuar solo si coincide con la motivación y la facilidad del momento (Fogg, 2009, p. 1).</p>
+    <p class="c1" style="margin-top:14px;">Una señal lleva a actuar solo si coincide con la motivación y la capacidad del momento (Fogg, 2009, p. 1).</p>
     <div class="abs fogg" style="left:70px; top:220px; width:760px; height:420px;">
       <div class="abs" style="left:0; top:0; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:26px;">Quiere hacerlo, pero el primer paso cuesta.</p></div>
       <div class="abs facil" data-e="4" style="left:380px; top:0; width:380px; height:210px; border:1px solid var(--linea2); padding:22px;"><p class="c2" style="color:var(--tinta); font-size:26px; font-weight:600;">La señal basta para empezar.</p></div>
@@ -1331,7 +1337,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <p class="t3">Factibilidad en tres etapas</p>
     <div class="etapa" style="margin-top:32px;"><div class="circ n hecha">1</div><div><p class="t3">Prototipo académico</p><p class="c2">Ya existen la aplicación y el Tag. Se desembolsaron unos 138 000 pesos.</p></div></div>
     <div class="puerta"><div class="circ"><i class="icono" data-ic="check" style="width:18px;height:18px"></i></div><p class="c3">si hay evidencia</p></div>
-    <div class="etapa"><div class="circ n">2</div><div><p class="t3">Piloto en seis hogares</p><p class="c2">La próxima prueba, con Relevo impreso. Puede postular a Fondart Nacional.</p></div></div>
+    <div class="etapa"><div class="circ n">2</div><div><p class="t3">Piloto en seis hogares</p><p class="c2">La próxima prueba, con Relevo impreso: de 60&nbsp;600 a 72&nbsp;900 pesos. Puede postular a Fondart Nacional.</p></div></div>
     <div class="puerta"><div class="circ"><i class="icono" data-ic="check" style="width:18px;height:18px"></i></div><p class="c3">si hay evidencia</p></div>
     <div class="etapa"><div class="circ n">3</div><div><p class="t3">Producto</p><p class="c2">Puede postular a Semilla Inicia de Corfo o Capital Semilla de Sercotec.</p></div></div>
   </div>
@@ -1342,10 +1348,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <div class="abs cuatro" style="left:240px; top:460px; width:1440px;">
     <div><div class="circ bola" style="background:var(--g-celeste);"><i class="icono" data-ic="book-open"></i></div><p class="t3">Qué se recuerda</p><p class="c2 resp">La actividad elegida y su primer paso.</p></div>
     <div><div class="circ bola" style="background:var(--g-amarillo);"><i class="icono" data-ic="timer"></i></div><p class="t3">Cuándo</p><p class="c2 resp">Al cumplirse el tiempo que la persona se dio.</p></div>
-    <div><div class="circ bola" style="background:var(--g-verde);"><i class="icono" data-ic="map-pin"></i></div><p class="t3">Dónde y con qué objeto</p><p class="c2 resp">Junto al primer paso, con un objeto que suena.</p></div>
-    <div><div class="circ bola" style="background:var(--g-rosa);"><i class="icono" data-ic="flag"></i></div><p class="t3">Con qué opciones decidir</p><p class="c2 resp">Tres opciones del mismo peso.</p></div>
+    <div><div class="circ bola" style="background:var(--g-verde);"><i class="icono" data-ic="map-pin"></i></div><p class="t3">Dónde y<br>con qué objeto</p><p class="c2 resp">Junto al primer paso,<br>con un objeto que suena.</p></div>
+    <div><div class="circ bola" style="background:var(--g-rosa);"><i class="icono" data-ic="flag"></i></div><p class="t3">Con qué opciones<br>decidir</p><p class="c2 resp">Tres opciones del mismo peso.</p></div>
   </div>
-  <p class="abs c1" style="left:200px; top:872px; width:1520px; text-align:center;">Sin reducirlo a una cuestión de disciplina.</p>
+  <p class="abs c1" style="left:200px; top:872px; width:1520px; text-align:center;">Sin reducirla a una cuestión de disciplina.</p>
 </section>
 
 <section class="lam aura" id="gracias" data-sin-folio>
@@ -1364,7 +1370,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <p><b>Android frente a iOS.</b> En el iPhone, medir otras aplicaciones exige una autorización especial de Apple (cap. 12).</p>
       <p><b>Precio, instalación y costos.</b> Prototipo, piloto y producto, y lo que vale el trabajo de diseño (cap. 12, Tabla 2).</p>
       <p><b>El rol del diseñador frente a la IA.</b> Lo que hice y lo que hicieron las herramientas (cap. 10 y Anexo E).</p>
-      <p><b>Que el objeto no solo moleste.</b> Tres condiciones del ciclo; el pitido molestó en 2 de 21 respuestas (cap. 13).</p>
+      <p><b>Que el objeto no solo moleste.</b> El sonido cayó mal en 2 de 21 respuestas, pero al cierre dos de tres prefirieron que sonara el teléfono (cap. 13 y Tabla I8).</p>
       <p><b>Mostrar primero qué es Relevo.</b> Aparece en la definición de <em>phygital</em> y en “Cómo funciona Relevo”.</p>
     </div>
   </div>
@@ -1451,13 +1457,12 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <img class="abs" src="imagenes/relevo-planos.png" alt="Planos de Relevo Home y Relevo Go" style="left:96px; top:220px; width:1180px;">
   <img class="abs" src="imagenes/relevo-piezas.png" alt="Piezas de Relevo Home" style="left:1340px; top:210px; height:640px;">
   <p class="abs c2" style="left:1340px; top:870px; width:484px; color:var(--tinta);">Cúpula con el logo, pulsador, base, chasis y tapa. Adentro, la placa y la pila del Tag.</p>
-  <p class="nota">Se imprime en 3D en PLA, sin soportes: a lo más 20 g en Home y 13 g en Go. Medidas en milímetros; la placa del Tag es supuesta (Anexo H).</p>
+  <p class="nota">Modelado para imprimirse en 3D en PLA, sin soportes: a lo más 20 g en Home y 13 g en Go. Aún no se imprime. Medidas en milímetros; la placa del Tag es supuesta (Anexo H).</p>
 </section>
 
 <section class="lam" id="r-chile" data-respaldo data-cab="Respaldo" data-tema="Contexto">
   <h1 class="t">En Chile, el teléfono es la puerta a internet</h1>
-  <div class="abs" style="left:96px; top:300px; width:780px;"><p class="grande">96,6 %</p><p class="c1" style="margin-top:20px;">de los hogares tiene internet propio y pagado.</p></div>
-  <div class="abs" style="left:980px; top:300px; width:780px;"><p class="grande">99,1 %</p><p class="c1" style="margin-top:20px;">de los hogares conectados tiene un teléfono inteligente.</p></div>
+  <div class="abs" style="left:96px; top:300px; width:780px;"><p class="grande">99,1 %</p><p class="c1" style="margin-top:20px;">de los hogares conectados tiene un teléfono inteligente.</p></div>
   <p class="abs t3" style="left:96px; top:720px; width:1700px;">Pero las cifras no dicen si cada momento frente a la pantalla fue elegido.</p>
   <p class="nota">Subsecretaría de Telecomunicaciones (2025).</p>
 </section>
@@ -1475,7 +1480,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <thead><tr><th style="width:200px;"></th><th>1 · Preparar</th><th>2 · Seguir en el teléfono</th><th>3 · Oír la señal</th><th>4 · Decidir</th></tr></thead>
     <tbody>
       <tr><td>Persona</td><td>Anota la actividad y deja el Tag.</td><td>Usa el teléfono como siempre.</td><td>Oye la señal y puede callarla.</td><td>Responde qué decidió.</td></tr>
-      <tr><td>Aplicación</td><td>Guarda el relevo y prueba el sonido.</td><td>Suma el tiempo de las aplicaciones elegidas.</td><td>Ordena sonar; si el Tag no responde, suena el teléfono.</td><td>Guarda la respuesta y, con permiso, la envía.</td></tr>
+      <tr><td>Aplicación</td><td>Guarda el relevo y prueba el sonido.</td><td>Suma el tiempo de las aplicaciones elegidas.</td><td>Ordena sonar, hace vibrar el teléfono una vez y muestra una notificación. Si el Tag no responde, suena el teléfono.</td><td>Guarda la respuesta y, con permiso, la envía.</td></tr>
       <tr><td>Tag</td><td>Queda junto al primer paso.</td><td>Espera conectado por Bluetooth.</td><td>Suena unos 30 segundos.</td><td></td></tr>
     </tbody>
   </table>
@@ -1509,44 +1514,44 @@ const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5
 /* ------------------------------------------------------------------ Guion: lo que se dice en cada lámina.
    Español hablado, simple y directo. Se lee en la vista del presentador (tecla P). */
 const NOTAS = {
-  portada: "Hola. Soy Johan Yantén y les presento Relevo, un sistema phygital para recuperar intenciones personales durante el ocio digital. Primero, tres conceptos que van a escuchar todo el rato.",
+  portada: "Hola. Soy Johan Yantén y les presento Relevo, un sistema phygital para recuperar intenciones personales durante el ocio digital. Primero, tres conceptos.",
   definiciones: [
     "El primero es ocio digital. Es lo que hacemos con el celular en nuestro tiempo disponible, para descansar, entretenernos o hablar con otros. Su valor depende de para qué lo usamos, no solo de cuánto dura.",
     "El segundo es intenciones personales. Es lo que uno se propone hacer, como leer o dibujar, y quiere tener presente mientras descansa con el celular.",
     "Y el tercero es phygital, que junta lo físico y lo digital. En Relevo es una aplicación para Android y un objeto."
   ],
-  origen: "Les voy a contar el problema, lo que investigué, la propuesta y la prueba. El problema nace de mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile el 99,1 % de los hogares conectados tiene celular. A la derecha, el problema. Una actividad que la persona también quería hacer deja de estar presente y vuelve cuando la oportunidad ya pasó. No importa cuánto se usa el celular, sino lo que se deja de hacer.",
+  origen: "Les voy a contar el problema, lo que investigué, la propuesta y la prueba. El problema nace de mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile el 99,1 % de los hogares conectados tiene celular. A la derecha, el problema. Una actividad que la persona también quería hacer deja de estar presente y vuelve cuando la oportunidad ya pasó. Lo que se pierde no son horas, sino una decisión.",
   ejemplo: "Un ejemplo. Antes, alguien quiere dibujar en la tarde. Es la barra celeste. Durante, abre una aplicación para descansar y la intención se va apagando. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
-  causas: "¿Por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sin final, porque el contenido sigue solo. Y el ocio juzgado, porque si el descanso se vive como tiempo perdido, se disfruta menos. De ahí sale el desafío de diseño. Ayudar a recordar a tiempo, sin bloquear, sin decidir por la persona y sin interrumpir cuando el celular sí tiene sentido.",
-  ambito1: "Para entenderlo revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Abajo, un estudio con 45 personas. Al abrir una aplicación, tenían un motivo concreto 2 de cada 3 veces. Y mientras la usaban, solo 1 de cada 2.",
+  causas: "¿Por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado, porque si el descanso se vive como tiempo perdido, se disfruta menos. De ahí sale el desafío de diseño. Ayudar a recordar a tiempo, sin bloquear, sin decidir por la persona y sin intervenir cuando el ocio digital conserva sentido.",
+  ambito1: "Para entender el problema revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Abajo, un estudio con 45 personas. Al abrir una aplicación, tenían un motivo concreto 2 de cada 3 veces. Y mientras la usaban, solo 1 de cada 2.",
   ambito2: "El segundo es el diseño de la atención. Cuando una ayuda da órdenes, como bloquear, la motivación se debilita. Cuando deja elegir, se fortalece. Por eso la ayuda tiene que dejar aceptar, ajustar o rechazar. A la derecha, dos herramientas. Una fricción hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda si vuelve a la mente a tiempo. Relevo arma ese plan.",
-  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar algo que uno quiere hacer cuando llega la ocasión. Una intención puede volver por dos caminos. Arriba, vigilarla todo el rato, que cuesta mucho si otra cosa nos absorbe. Abajo, que una señal del entorno, como un objeto en un lugar, la traiga de vuelta. Relevo usa este segundo camino.",
-  encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían en la última semana. 43 de 47 querían hacer otra cosa. Y 44 de 47 estaban en la casa. Lo más importante está en celeste. 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir el libro. Aun así, en 21 de 43 casos no la empezaron. Relevo recuerda ese paso a tiempo.",
-  situaciones: "Con eso definí dos situaciones de uso. A la izquierda, el usuario principal, que quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. A la derecha, el usuario límite, que usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal. Una misma persona puede estar en las dos.",
-  referentes: "Después revisé lo que existe. A la izquierda, lo que limita el uso del celular. A la derecha, lo que recuerda lo que la persona quería hacer. Arriba, lo que funciona fuera de la pantalla. Casi todo queda a la izquierda o abajo. Arriba a la derecha hay solo dos, y ahí está Relevo. Esas dos dependen del reloj. Relevo, del tiempo que la persona se dio en el celular, y suena junto al primer paso.",
-  pregunta: "Con esto formulé la pregunta. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de mirar la pantalla. La hipótesis dice que, si se vincula la actividad con su lugar, la persona la recordará a tiempo, porque una intención vuelve cuando aparece una señal asociada a ella. Y supone tres cosas. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos como una notificación, sin molestar más.",
-  objetivos: "El objetivo general fue diseñar y evaluar Relevo, con una señal junto al primer paso y la decisión en manos de la persona. Tiene cuatro objetivos. Entender cuándo el celular desplaza algo que la persona quería hacer. Diseñar una aplicación y un objeto que lleven esa intención al lugar donde empieza. Comparar el sonido del objeto con una notificación. Y probar en hogares si reconocen la señal y si les resulta cómoda. Abajo, el método. Investigué a través del diseño: diseñar también fue una forma de investigar.",
-  proceso: "El proyecto cambió de rumbo. En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En vez de alejar el celular, hacer que la intención vuelva a tiempo. En septiembre llegaron la señal sonora, el Tag y la primera aplicación, y en octubre, la prueba.",
+  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar algo que uno quiere hacer cuando llega la ocasión. Una intención puede volver por dos caminos. Arriba, vigilarla todo el rato, que cuesta mucho si otra cosa nos absorbe. Abajo, que una señal del entorno, como un objeto en un lugar, la traiga de vuelta. Relevo usa este segundo camino. Juntos, los tres ámbitos piden una ayuda fuera de la pantalla, en el lugar de la actividad y que deje decidir.",
+  encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. Casi todos querían hacer otra cosa y estaban en la casa. Lo más importante está en celeste. 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir el libro. Aunque lo sabían, en 21 de 43 casos no empezaron la actividad. Por eso cada relevo se prepara con su primer paso.",
+  situaciones: "Con eso definí el público, personas de 19 a 30 años que usan el celular para descansar, en su casa, y dos situaciones de uso. A la izquierda, el usuario principal, que quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. A la derecha, el usuario límite, que usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal.",
+  referentes: "Después revisé lo que existe. A la izquierda, lo que limita el uso del celular. A la derecha, lo que recuerda lo que la persona quería hacer. Arriba, lo que funciona fuera de la pantalla. Arriba a la derecha hay solo dos, y ahí está Relevo. Esas dos dependen del reloj. Relevo, del tiempo que la persona se dio en el celular, y suena junto al primer paso.",
+  pregunta: "Con esto formulé la pregunta. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla. La hipótesis dice que, si se vincula la actividad con su lugar, la persona la recordará a tiempo, porque una intención se recupera cuando aparece una señal asociada a ella. Y supone tres cosas. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin molestar más.",
+  objetivos: "El objetivo general fue diseñar y evaluar Relevo, con una señal junto al primer paso y la decisión en manos de la persona. Los específicos son cuatro. Entender cuándo el celular desplaza algo que la persona quería hacer. Diseñar una aplicación y un objeto que lleven esa intención al lugar donde empieza. Comparar el sonido del objeto con una notificación. Y probar en hogares si reconocen la señal y si les resulta cómoda. Abajo, el método. Investigué a través del diseño: diseñar también fue una forma de investigar. Y la prueba fue formativa: buscaba problemas para mejorar el diseño.",
+  proceso: "El proyecto cambió de rumbo. En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En vez de alejar el celular, hacer que la intención vuelva a tiempo. En septiembre llegaron la señal sonora, el Tag, un llavero Bluetooth comercial, y la primera aplicación. En octubre, la prueba.",
   como: [
     "Entonces, ¿cómo funciona Relevo? Es una aplicación para Android y un objeto que suena junto al primer paso de una actividad. Cada actividad preparada se llama un relevo y pasa por cuatro momentos. Preparar, seguir en el celular, oír la señal y decidir.",
-    "Primero, preparar. A la derecha está la aplicación funcionando. Qué quiere hacer, por ejemplo leer. Cómo empieza, abriendo el libro. En qué lugar, el velador. Cuánto tiempo se da en ciertas aplicaciones y dónde suena. Todo con opciones, para que cueste poco. Al final deja el objeto al lado del libro.",
-    "Segundo, seguir en el celular. La persona usa su celular como siempre, y la aplicación suma solo el tiempo en las aplicaciones que eligió. A la derecha, si se dio quince minutos en Chrome, solo cuenta lo amarillo. Y nunca ve lo que pasa dentro de ellas.",
-    "Tercero, oír la señal. Cuando se cumple el tiempo, el objeto suena unos treinta segundos desde el lugar de la actividad, como este Tag, un llavero Bluetooth comercial, al lado de los libros. El sonido avisa y el lugar dice qué hacer. Se calla con su botón o desde la aplicación.",
+    "Primero, preparar. A la derecha está la aplicación funcionando. Qué quiere hacer, por ejemplo leer. Cómo empieza, abriendo el libro. En qué lugar, el velador. Cuándo suena, a los quince minutos en ciertas aplicaciones. Y dónde suena, el Tag por defecto. Todo con opciones, para que cueste poco. Al final deja el objeto al lado del libro.",
+    "Segundo, seguir en el celular. La persona usa su celular como siempre, y la aplicación suma solo el tiempo en las aplicaciones que eligió. Nunca ve lo que pasa dentro de ellas. A la derecha, si se dio quince minutos en Chrome, solo cuenta lo amarillo.",
+    "Tercero, oír la señal. Cuando se cumple el tiempo, el objeto suena unos treinta segundos desde el lugar de la actividad, como este Tag, al lado de los libros. El sonido avisa. El lugar y el primer paso dicen qué hacer. Se calla con su botón o desde la aplicación.",
     "Y cuarto, decidir. Después vienen unas preguntas breves que se pueden saltar. Al final elige entre comencé la actividad, la dejé para después o cambié de idea. Las tres tienen el mismo tamaño y ninguna viene marcada, porque ninguna respuesta es mejor que otra."
   ],
   app: "La aplicación tiene más que el relevo. La primera vez pide consentimiento y explica cada permiso. Después están las actividades, la ayuda para usar el Tag y los ajustes, donde se borran los datos.",
-  objeto: "En la prueba usé el Tag comercial. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, para actividades que cambian de lugar. En los dos, toda la cara es el botón para callarlo, porque en la prueba una persona nunca encontró el botón del Tag. Es más grande que el Tag para encontrarlo, controlarlo y fabricarlo. Está modelado en 3D con un programa paramétrico: si cambia la placa, las piezas se recalculan. Todavía no se imprime.",
-  sistema: "Así se conecta todo. Arriba, lo que ve la persona. La aplicación hace sonar el Tag por Bluetooth, con solo dos órdenes, sonar y callar. Abajo, lo que no ve. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. A la izquierda, la privacidad. Sin correo ni contraseña, y cada celular ve solo sus datos.",
-  criterios: "¿Por qué la aplicación es así? Cada decisión responde a uno de ocho criterios salidos de lo investigado. Aquí, sobre la pantalla que resume un relevo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena. Los demás cuidan el esfuerzo, la privacidad y la decisión.",
-  decisiones: "La tabla junta cada decisión con su fundamento y lo que descarté. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla. Y un código en vez del nombre, porque lo que la persona escribe es privado.",
-  identidad: "La identidad sale del nombre. Un relevo es pasar algo de una mano a otra, aquí de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión. A la derecha, la tipografía, seis colores pastel de igual peso y los íconos.",
-  prueba: "Para probarlo, tres personas usaron Relevo cinco semanas en sus casas. Arriba, las etapas. Primero con el Tag y después solo con una notificación en el celular. Abajo, cada persona y lo que quería hacer, como tocar guitarra o dibujar. Después de cada señal, la aplicación preguntaba si supo qué quería hacer, si recordó cómo empezar y qué decidió. Así medí el recuerdo oportuno.",
-  "resultados-tag": "¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. Son tres personas, así que muestro conteos y no porcentajes. En 19 de 21 supieron qué querían hacer antes de mirar la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Las demás la dejaron para después o cambiaron de idea. A la derecha, lo que decidió cada persona.",
-  "resultados-telefono": "Con el celular recordaron igual, pero cambió el momento de notar el aviso. A la izquierda, la mediana de segundos que tardó cada persona en responder. La segunda y la tercera tardaron tres o cuatro veces más. A la derecha, en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Una persona lo escribió así. Con el celu veía el aviso, decía ya voy y seguía viendo el video. Abajo, en las 21 supieron qué hacer y cómo empezar, aunque el aviso traía escrita la actividad. Y en 13 empezaron.",
-  respuesta: "Entonces, ¿qué respondió el proyecto? Casi siempre recordaron a tiempo. Pero no puedo atribuirlo al Tag, porque con el celular recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad. Por eso la hipótesis es compatible con los resultados, pero no está probada. Fueron tres personas, y el relevo se preparaba poco antes de sonar. De los supuestos, la asociación y la decisión se cumplieron, y el soporte en parte, porque el Tag molestó más a quienes estaban cerca. Y de los objetivos, comparar se cumplió en parte, porque el celular vino siempre después.",
-  hallazgos: "Quedan dos límites para el diseño. A la izquierda, la señal depende del objeto. Con el Tag, el único relevo que no sonó ocurrió fuera de la casa. Ahora, si el Tag no responde, suena el celular. A la derecha, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con la motivación y con la facilidad para empezar. Relevo actúa sobre la facilidad, porque deja la señal junto a un primer paso.",
-  sigue: "¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Así se comparan sin que pese el orden. Con Relevo impreso se prueban su forma, su sonido y su ubicación. Y algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo. A la derecha, la factibilidad en tres etapas. El prototipo, con unos 138 mil pesos desembolsados. El piloto, esa próxima prueba, que puede postular a un Fondart. Y el producto. Cada etapa parte solo si la anterior da evidencia.",
-  aporte: "Para cerrar, este proyecto convirtió una tensión cotidiana, entre descansar con el celular y hacer lo que uno quería, en decisiones de diseño que se pueden comprobar. Qué se recuerda, la actividad elegida y su primer paso. Cuándo, al cumplirse el tiempo que la persona se dio. Dónde, junto al primer paso, con un objeto que suena. Y con qué opciones, tres del mismo peso. Sin reducirlo a una cuestión de disciplina.",
+  objeto: "En la prueba usé el Tag comercial. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D se hicieron con ayuda de Claude, a partir de mis bocetos. Son paramétricos: si cambia la placa, las piezas se recalculan. Todavía no se imprimen.",
+  sistema: "Arriba, lo que ve la persona. La aplicación hace sonar el Tag por Bluetooth, con solo dos órdenes, sonar y callar. Abajo, lo que no ve. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. A la izquierda, la privacidad. Sin correo ni contraseña, y cada celular ve solo sus datos.",
+  criterios: "¿Por qué la aplicación es así? Cada decisión responde a uno de ocho criterios salidos de lo investigado. Aquí, sobre la pantalla que resume un relevo. Prepararlo toma poco esfuerzo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena.",
+  decisiones: "La tabla junta cada decisión con su fundamento y lo que descarté. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla.",
+  identidad: "La identidad sale del nombre. Un relevo es pasar algo de una mano a otra, aquí de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión.",
+  prueba: "Para probarlo, tres personas usaron Relevo cinco semanas en sus casas. Arriba, las etapas. Primero con el Tag y después solo con una notificación en el celular. Abajo, cada persona y lo que quería hacer, como tocar guitarra o dibujar. Después de cada señal, la aplicación preguntaba si supo qué quería hacer, si recordó cómo empezar y qué decidió. Así medí el recuerdo oportuno, el indicador del objetivo 4.",
+  "resultados-tag": "¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. Son tres personas, así que muestro conteos y no porcentajes. En 19 de 21 supieron qué querían hacer antes de leerlo en la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. A la derecha, lo que decidió cada persona.",
+  "resultados-telefono": "Con el celular recordaron igual, pero dos de tres personas respondieron más tarde. A la izquierda, la mediana de segundos que tardó cada persona en responder. La segunda y la tercera tardaron tres o cuatro veces más. A la derecha, en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Una persona lo escribió así. Con el celu veía el aviso, decía ya voy y seguía viendo el video. Abajo, en las 21 supieron qué hacer y cómo empezar. Y en 13 empezaron, frente a 10 con el Tag. Empezar dependió del momento más que de la señal.",
+  respuesta: "Entonces, ¿qué respondió el proyecto? Con el Tag hubo recuerdo oportuno en 19 de 21 respuestas. Pero no puedo atribuirlo al Tag: con el celular recordaron igual. Tampoco al lugar: el Tag nunca estuvo lejos de la actividad. La hipótesis es compatible con los resultados, pero no está probada. Fueron tres personas y el relevo se preparaba poco antes de sonar. Abajo, la asociación y la decisión se sostienen. El soporte, solo en parte, porque el Tag molestó más a quienes estaban cerca. Y comparar se cumplió en parte, porque el celular vino siempre después.",
+  hallazgos: "Quedan dos límites para el diseño. A la izquierda, la señal depende del objeto. Con el Tag, el único relevo que no sonó ocurrió fuera de la casa. Ahora, si el Tag no responde, suena el celular. A la derecha, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con la motivación y la capacidad del momento. Relevo actúa sobre la facilidad, porque deja la señal junto a un primer paso.",
+  sigue: "¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Así se comparan sin que pese el orden. Con Relevo impreso se prueban su forma, su sonido y su ubicación. Y algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo. A la derecha, la factibilidad en tres etapas: prototipo, piloto y producto. Cada etapa parte solo si la anterior da evidencia.",
+  aporte: "Para cerrar, este proyecto convirtió una tensión cotidiana, entre descansar con el celular y hacer lo que uno quería, en decisiones de diseño que se pueden comprobar. Abajo, las cuatro decisiones: qué se recuerda, cuándo, dónde y con qué objeto, y con qué opciones decidir. Sin reducirla a una cuestión de disciplina.",
   gracias: "Muchas gracias. Quedo atento a sus preguntas.",
   "r-seminario": "Respaldo para la pregunta de apertura: ¿qué cambió desde el Seminario? Recorrer dos o tres puntos de cada integrante, sin leer todo.",
   "r-objetivos": "Respaldo: los objetivos y si se cumplieron. El 3, comparar, se cumplió en parte por el orden de las etapas.",
@@ -1565,7 +1570,7 @@ const NOTAS = {
    para que la grabación llegue justo antes de nombrarla. Las figuras de cada lámina se mueven solas (ver animarEntrada). */
 const VEL = 3.0, RITMO = 1200;
 const ANCLAS = {
-  "como.1": ["Qué quiere hacer", "Cómo empieza", "En qué lugar", "Cuánto tiempo", "dónde suena", "Al final deja"]
+  "como.1": ["Qué quiere hacer", "Cómo empieza", "En qué lugar", "Cuándo suena", "dónde suena", "Al final deja"]
 };
 
 /* ------------------------------------------------------------------ Datos de los dibujos */
@@ -2218,7 +2223,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-10 17:35"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-11 18:50"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
