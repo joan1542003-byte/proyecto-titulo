@@ -44,7 +44,7 @@ G["metodo"] = """<details class="caja" open>
 <p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
 </details>"""
 G["control"] = [["La lámina 15 parte a los", r(t15)], ["La lámina 22 parte a los", r(t22)], ["La lámina 28 parte a los", r(t28)]]
-G["aprieta"] = (f"Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16, la 17 y la 21: ahorras unos {a15} segundos. "
+G["aprieta"] = (f"Los tres tiempos van redondeados para recordarlos. Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16, la 17 y la 21: ahorras unos {a15} segundos. "
                 f"Si en la 27 pasa de los 13 minutos, di la versión corta de la 27: ahorras unos {C['sigue']['ahorra']} segundos. "
                 f"El cronómetro se pone rosado a los 14:00, y la exposición dura 15 minutos. A tu ritmo del guion, unas 2,7 palabras por segundo, terminas en {mm(D['total'])}.")
 G["literal"] = """<p>La barra / marca una pausa breve. Lo demás se dice con tus palabras.</p>
