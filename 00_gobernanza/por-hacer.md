@@ -155,7 +155,7 @@ Estado de cada tarea al 21 de noviembre de 2026:
 | 4. Objeto propio | Cerrada: queda como propuesta (D-178) | — |
 | 5. Costos y presupuesto | Hecha | — |
 | 6. Semana solo con notificaciones | Cerrada | — |
-| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 52 s y un guion para ensayar (documento 55), además de un teleprompter que sigue a las láminas; por ensayar (11 de diciembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
+| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 52 s y un guion para ensayar (documento 55), además de un teleprompter que sigue a las láminas. Desde el 12 de diciembre la letra se ajusta, todo lo editado se guarda en la nube y cinco láminas más se mueven al llegar; por ensayar | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
 | 8. Datos, portada y entrega | En curso | Entrega final el 2 de diciembre (entregar el 1) |
 | 9. Pendientes menores | Por hacer | Sin fecha |
 | 10. Revisión del 28 de octubre | Cerrada, salvo un punto que pasa a la tarea 9 | — |
@@ -1060,6 +1060,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 — Letra, nube y algunas animaciones
+
+- **Qué cambió:** la tabla de estado dice que la letra se ajusta, que todo lo editado se guarda en la nube y que cinco láminas más se mueven al llegar.
+- **Cómo estaba antes:** la tabla terminaba en el teleprompter, con fecha 11 de diciembre.
+- **Por qué:** el autor pidió agrandar o achicar la letra, que todo se guarde en la nube y en todos lados, y alguna que otra animación.
 
 ### 2026-12-11 — Teleprompter
 

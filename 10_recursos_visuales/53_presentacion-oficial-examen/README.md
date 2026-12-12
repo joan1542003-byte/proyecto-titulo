@@ -3,7 +3,7 @@
 La presentación del examen de título vive en un sitio con cinco entradas y en dos PDF:
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cinco entradas: la presentación, el control para el celular, el editor, el video en loop y la configuración. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
-- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina; solo las figuras se mueven, con calma, y cada lámina queda completa en menos de cuatro segundos.
+- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
 - **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,8 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
@@ -69,8 +69,8 @@ Pulsar **T** abre el teleprompter en otra ventana: el guion en letra grande, una
 - El texto de la lámina actual parte en la marca amarilla y sube solo, a 2,7 palabras por segundo, el ritmo con que se calculó el tiempo del guion. Al terminar la lámina se detiene: nunca se adelanta a la presentación. Con **−** y **+**, a los lados de **Velocidad**, se cambia entre 2 y 3,6 palabras por segundo, y **Avanza solo** lo apaga.
 - En la lámina 15, las seis frases que hacen saltar la grabación de Preparar van en amarillo.
 - Arriba se ve en qué lámina va, el cronómetro y si se llegó a la lámina antes o después de lo que dice el guion. El cronómetro funciona como el del presentador: parte al dejar la portada y a los 14 minutos se pone rosado. Cada ventana nueva del teleprompter parte de cero, así no arrastra el tiempo de un ensayo, y un clic en el cronómetro lo pone en cero.
-- Mover el texto a mano lo detiene hasta tocar **Volver al ritmo** o hasta la lámina siguiente. **A−** y **A+**, a los lados de **Tamaño**, cambian la letra entre 60 y 180 %. Los ajustes quedan guardados en ese aparato.
-- **Editar guion** deja cambiar el texto de la lámina actual. Se guarda al escribir, en ese navegador y en la nube, igual que en el presentador. Mientras se edita, el texto no avanza y ninguna tecla mueve la presentación. Si la presentación cambia de lámina, la vista se queda en el texto hasta tocar **Listo** o Esc. El control remoto (AvPág y RePág) tampoco hace nada hasta terminar, y si se sigue tecleando justo al terminar, esas teclas no cuentan. Con `?original` no aparece.
+- Mover el texto a mano lo detiene hasta tocar **Volver al ritmo** o hasta la lámina siguiente. **A−** y **A+**, a los lados de **Tamaño**, cambian la letra entre 60 y 180 %. El tamaño, la velocidad y **Avanza solo** se guardan en ese aparato y en la nube: un teleprompter abierto en otro aparato los toma en dos o tres segundos, y uno nuevo abre con ellos. Si ese teleprompter se está editando, no se mueve: los toma al terminar.
+- **Editar guion** deja cambiar el texto de la lámina actual. Se guarda al escribir, en ese navegador y en la nube, igual que en el presentador, y aparece en uno o dos segundos en los otros aparatos abiertos. Mientras se edita, el texto no avanza y ninguna tecla mueve la presentación. Si la presentación cambia de lámina, la vista se queda en el texto hasta tocar **Listo** o Esc. El control remoto (AvPág y RePág) tampoco hace nada hasta terminar, y si se sigue tecleando justo al terminar, esas teclas no cuentan. Con `?original` no aparece.
 - Abierto con T, sus teclas mueven la presentación, como las del presentador. Desde otro aparato solo la sigue por internet: no la mueve ni cuenta como celular, y las flechas ↑ y ↓ mueven el texto. En la barra dice si la sigue en este computador o por internet, o si hay dos presentaciones abiertas; en ese caso sigue a la que se movió último, y abrir otra sin moverla no se lo quita. Antes de presentar conviene cerrar la que sobra. Si la que sigue se corta, como en un corte de wifi, la espera 25 segundos antes de pasar a otra. Si se recarga, o se cierra y se abre de nuevo, la sigue igual.
 - Las láminas ocultas no aparecen. El respaldo aparece solo mientras está abierto.
 
@@ -95,24 +95,28 @@ Cómo funciona:
 
 ## Cambiar textos
 
-Los textos de las láminas y el guion se pueden cambiar sin tocar el código. Los cambios se guardan en la nube y aparecen en cualquier computador o celular que abra la presentación, también en el que se use el día del examen. Hay dos maneras:
+Los textos de las láminas y el guion se pueden cambiar sin tocar el código. Los cambios se guardan en la nube y aparecen en cualquier computador o celular que abra la presentación, también en el que se use el día del examen. Si otro aparato ya la tiene abierta, el cambio le llega en uno o dos segundos, sin recargar. Hay dos maneras:
 
-- **El editor** (`laminas.html?editor`, desde el inicio). Muestra cada lámina y cada estado en una columna, con su guion al lado. Arriba dice cuánto dura el guion completo y en qué minuto parte cada parte. Debajo de cada guion dice cuántos segundos dura esa lámina a 2,7 palabras por segundo. Los textos de las láminas se cambian con un clic, como con la tecla E. **Volver al guion original** deshace el cambio de un guion. **Versiones** permite volver a una versión anterior y **Presentar** abre la presentación.
+- **El editor** (`laminas.html?editor`, desde el inicio). Muestra cada lámina y cada estado en una columna, con su guion al lado. Arriba dice cuánto dura el guion completo y en qué minuto parte cada parte. Debajo de cada guion dice cuántos segundos dura esa lámina a 2,7 palabras por segundo. Los textos de las láminas se cambian con un clic, como con la tecla E. La barra de arriba queda fija al bajar por la página, y sus botones **A−** y **A+** cambian la letra del texto elegido, también la de un texto dentro de un dibujo. **Volver al guion original** deshace el cambio de un guion. **Versiones** permite volver a una versión anterior y **Presentar** abre la presentación.
 - **Dentro de la presentación**, con **E** o el botón **Editar** de la barra:
   1. Cada texto que se puede cambiar se marca en celeste al pasar el mouse, y la lámina se muestra completa.
   2. Hacer clic en un texto y escribir. **Enter** termina; **Mayúscula + Enter** hace un salto de línea. Los textos dentro de un dibujo, como los de la línea de la lámina 4, se cambian en un cuadro que aparece encima.
-  3. La barra dice si el cambio quedó guardado en la nube o solo en este equipo, cuando no hay internet. Lo que quedó en el equipo se sube solo al volver la conexión.
-  4. **Original** deja el texto elegido como estaba. **Versiones** muestra las últimas 30 versiones guardadas, para volver a una, y permite quitar todos los cambios.
-  5. **Listo**, **E** o **Esc** terminan. Los textos cambiados quedan con un borde rosado mientras se edita.
+  3. Con un texto elegido, **A−** y **A+** cambian su letra de 5 en 5 %, entre 60 y 160 %, y la barra dice el tamaño. Lo que va dentro con otra letra, como el “de 45” junto a una cifra, crece con ella. El tamaño se guarda igual que el texto.
+  4. La barra dice si el cambio quedó guardado en la nube o solo en este equipo, cuando no hay internet. Lo que quedó en el equipo se sube solo al volver la conexión.
+  5. **Original** deja el texto elegido como estaba, también su tamaño. **Versiones** muestra el día y la hora de las últimas 30 versiones guardadas, para volver a una, y permite quitar todos los cambios.
+  6. **Listo**, **E** o **Esc** terminan. Los textos cambiados quedan con un borde rosado mientras se edita.
 
-El guion también se cambia en la vista del presentador (P), con el botón **Editar guion**. Si cambia el guion de una lámina, el momento en que aparece cada cosa se calcula con el texto nuevo.
+El guion también se cambia en la vista del presentador (P), con el botón **Editar guion**, y ahí **A−** y **A+** cambian el tamaño de su letra, entre 60 y 220 %. Si cambia el guion de una lámina, el momento en que aparece cada cosa se calcula con el texto nuevo.
 
 Cómo funciona:
 
-- Se guarda solo lo que cambió. El texto original sigue en `laminas.html`, y la dirección `laminas.html?original` muestra la presentación sin ningún cambio.
+- Se guarda solo lo que cambió. El texto original sigue en `laminas.html`, y la dirección `laminas.html?original` muestra la presentación sin ningún cambio. Ahí no se puede editar nada, ni el guion, y no se guarda nada.
 - Cada cambio queda en el navegador (`localStorage`, clave `relevo-presentacion-cambios`) y en el servidor de Supabase de Repaso Relevo (`repaso-relevo`), con la misma clave fija de esa página. Si dos equipos cambian el mismo texto, queda el cambio más reciente.
+- El tamaño de un texto se guarda en la misma sección que los textos (`t`), con la llave del texto y `|tam`. La letra del presentador y la del teleprompter, su velocidad y si avanza solo van en la sección del guion (`n`), con llaves que empiezan con `ajuste|`: no cuentan como cambios de la presentación y volver a una versión no las toca.
+- Quien guarda en la nube avisa por el canal en tiempo real (evento `cambios`, sin textos), y los aparatos abiertos traen los cambios al tiro. Si el aviso no llega, cada uno revisa la nube cada uno o dos minutos y al volver a la pestaña.
+- La página del guion para ensayar ([`guion.html`](guion.html)) también muestra el guion cambiado, marcado “Cambiado en la presentación”, y las claves que siguen en el texto quedan en negrita. El PDF del guion no cambia: es el del archivo.
 - Las funciones del servidor están en [`servidor-supabase.sql`](servidor-supabase.sql). Cada vez que se guarda, la versión anterior pasa a un historial con las últimas 200.
-- Solo se aceptan negritas, cursivas y saltos de línea. Lo demás que se pegue se guarda como texto simple.
+- Solo se aceptan negritas, cursivas y saltos de línea. Lo que se pega entra como texto simple, con la letra de la parte donde se pega.
 - El PDF de la barra se arma con los cambios. Los PDF de esta carpeta se hicieron sin cambios. Para que un cambio quede para siempre en el archivo, se puede pedir a Claude que lo pase a `laminas.html`.
 
 ## Mostrar u ocultar láminas
@@ -170,7 +174,9 @@ Los colores significan lo mismo en toda la presentación, como en el logo: amari
 ## Movimiento
 
 - La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro.
-- Cada lámina llega completa y quieta, como en el PDF. Solo se mueven los tres conceptos (lámina 2) y los cuatro momentos de la lámina 15, con la tecla; en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra. Las demás láminas llevan la clase `fija` (todas menos las de `MUEVE`, en `laminas.html`): sus `data-p`, `data-e`, `data-ritmo` y `data-figuras` ya no mueven nada.
+- Casi todas las láminas llegan completas y quietas, como en el PDF. Los tres conceptos (lámina 2) y los cuatro momentos de la lámina 15 cambian con la tecla; en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra.
+- Desde el 12 de diciembre, cinco figuras se arman solas al llegar, en unos tres segundos, mientras los textos ya están: la intención que vuelve tarde (4), la señal del entorno que lleva a la intención (8), las conexiones del sistema completo (18), las piezas del logo que se pasan el turno (21) y las dos fases de la prueba (22). Al volver atrás, la lámina aparece completa.
+- Las demás láminas llevan la clase `fija` (todas menos las de `MUEVE`, en `laminas.html`): sus `data-p`, `data-e`, `data-ritmo` y `data-figuras` no mueven nada.
 - Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
 - Nada se atenúa: todo queda a la vista. En la lámina 15, el momento actual lleva un anillo y su nombre en negrita. No hay subrayados ni desenfoques: lo importante va en negrita.
 - En el PDF y en el editor todo se ve completo y sin movimiento.
@@ -204,6 +210,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 — Letra ajustable, todo en la nube y algunas animaciones
+
+- **Qué cambió:** al editar las láminas, A− y A+ cambian la letra del texto elegido. El presentador tiene A− y A+ para la letra del guion. Los ajustes del teleprompter se guardan también en la nube. Los cambios llegan en uno o dos segundos a los aparatos abiertos. La página del guion para ensayar muestra el guion cambiado. Cinco láminas más se mueven al llegar (4, 8, 18, 21 y 22). “Teleprompter”, “Cambiar textos” y “Movimiento” lo explican. Una revisión independiente encontró ocho fallas, y se corrigieron: pegar sobre un texto agrandado dejaba el tamaño dentro del texto; la barra del editor no quedaba fija; `?original` dejaba escribir el guion y borraba los cambios del navegador; un texto con el cursor no tomaba el tamaño de otro aparato; apagar “Avanza solo” movía los otros teleprompter; la lista de versiones contaba los ajustes de lectura; lo hecho sin internet tardaba un minuto en subir, y la página del guion juntaba los párrafos.
+- **Cómo estaba antes:** la letra de las láminas y la del presentador no se podían cambiar. Los ajustes del teleprompter quedaban solo en ese aparato. Un cambio llegaba a otro aparato abierto recién en su revisión de cada uno o dos minutos. La página del guion no mostraba los cambios, y solo se movían las láminas 2 y 15.
+- **Por qué:** el autor pidió poder editar el texto y agrandar o achicar la letra, que todo se guarde en la nube y en todos lados, y alguna que otra animación en la presentación.
 
 ### 2026-12-11 — Teleprompter: portada sola, vista chica y ajustes
 

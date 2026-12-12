@@ -16,7 +16,7 @@ for (const m of secs) {
   const notas = [].concat(NOTAS[id] || []);
   const palabras = notas.map((x) => x.split(/\s+/).filter(Boolean).length);
   const dur = palabras.reduce((a, b) => a + b, 0) / 2.7 + notas.length;
-  out.push({ n, id, cab: at("data-cab"), tema: at("data-tema"), titulo: h1 ? limpiar(h1[1]) : null, estados: +(at("data-estados") || 0), notas, palabras, inicio: t, dur });
+  out.push({ n, id, cab: at("data-cab"), tema: at("data-tema"), titulo: h1 ? limpiar(h1[1]) : null, estados: +(at("data-estados") || 0), notas, arr: Array.isArray(NOTAS[id]), palabras, inicio: t, dur });
   t += dur;
 }
 console.log(JSON.stringify({ total: t, palabras: out.reduce((a, l) => a + l.palabras.reduce((x, y) => x + y, 0), 0), laminas: out }, null, 1));

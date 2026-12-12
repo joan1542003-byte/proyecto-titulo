@@ -33,7 +33,7 @@ function tarjeta(l) {
   const pasos = l.notas.map((t, k) => {
     const ck = (l.notas.length > 1 ? C[l.id + "." + k] : c) || {};
     const claves = ck.claves || [];
-    return `<div class="paso">
+    return `<div class="paso" data-llave="${esc(l.arr ? l.id + "." + k : l.id)}">
       <img class="mini" src="${imgData(l, k)}" alt="Lámina ${l.n}${l.notas.length > 1 ? ", " + (ck.paso || "paso " + (k + 1)) : ""}" width="480" height="270">
       <div class="dice">
         ${l.notas.length > 1 ? `<p class="pulsa">${k === 0 ? "Al llegar" : "Pulsa"} · ${esc(ck.paso || "")}</p>` : ""}
@@ -126,7 +126,7 @@ details.caja[open] summary { margin-bottom: 10px; }
 .claves { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; counter-reset: c; }
 .claves li { counter-increment: c; font-size: 16px; line-height: 1.3; padding: 6px 10px; border-radius: 10px; background: var(--papel); }
 .claves li::before { content: counter(c) " "; font-weight: 600; color: var(--gris2); }
-.texto { margin: 0; }
+.texto { margin: 0; white-space: pre-line; } /* un guion cambiado puede traer párrafos */
 .fija { margin: 10px 0 0; padding: 8px 12px; border-left: 3px solid var(--tinta); border-radius: 0 12px 12px 0; background: var(--papel); font-weight: 500; }
 .fija span { display: block; font-size: 13px; font-weight: 600; color: var(--gris); }
 .nota-g { margin: 8px 0 0; font-size: 15px; color: var(--gris); }
@@ -136,6 +136,7 @@ details.caja[open] summary { margin-bottom: 10px; }
 .preguntas dd { margin: 4px 0 0; }
 .preguntas dd span { display: block; font-size: 15px; color: var(--gris); }
 .texto b { font-weight: 600; }
+.paso.editado .texto::before { content: "Cambiado en la presentación · "; font-weight: 600; color: var(--rosa-o); }
 .acciones { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--linea); }
 .ver { font: inherit; font-size: 16px; font-weight: 500; border: 0; border-radius: 12px; padding: 9px 14px; background: var(--papel2); color: var(--tinta); cursor: pointer; }
 .ver:active { transform: scale(0.97); }
@@ -254,9 +255,49 @@ body.m-lamina .mini { max-width: 560px; }
     c.addEventListener("change", () => { est.sabidas = est.sabidas || {}; est.sabidas[c.dataset.k] = c.checked; c.closest(".lam").classList.toggle("ok", c.checked); guardar(); avance(); });
   });
   document.getElementById("borrar").addEventListener("click", (e) => { e.preventDefault(); est.sabidas = {}; document.querySelectorAll(".sabida input").forEach((c) => { c.checked = false; c.closest(".lam").classList.remove("ok"); }); guardar(); avance(); });
-  if (new URLSearchParams(location.search).has("imprimir")) { document.querySelectorAll("details").forEach((d) => (d.open = true)); modo("texto"); }
+  const imprimir = new URLSearchParams(location.search).has("imprimir");
+  if (imprimir) { document.querySelectorAll("details").forEach((d) => (d.open = true)); modo("texto"); }
   else modo(est.modo || "texto");
   avance();
+
+  /* El guion cambiado en el editor, el presentador o el teleprompter (11-12-2026). Se lee de este navegador y de la nube,
+     de la misma forma que la presentación, y reemplaza el texto de esa parte. Las claves que sigan en el texto quedan en
+     negrita. Solo lee: nunca guarda. Al imprimir sale el guion del archivo, el mismo del PDF. */
+  if (imprimir) return;
+  const LS = "relevo-presentacion-cambios", NUBE = { url: "https://vogqmiuhlgcajhhzvrws.supabase.co", publica: "sb_publishable_KOupW-UYx-x0xwxRFABlqw_UfuQyl2m", clave: "MAXIMO" };
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const primera = (t) => { const m = /^.*?[.?!](?=\\s|$)/.exec(t); return m ? m[0] : t; };
+  function marcar(texto, claves) {
+    let html = esc(texto);
+    for (const c of claves) {
+      const pura = esc(c.replace(/^[^:]*: /, "")), i = html.toLowerCase().indexOf(pura.toLowerCase());
+      if (i >= 0 && !/<b>[^<]*$/.test(html.slice(0, i))) html = html.slice(0, i) + "<b>" + html.slice(i, i + pura.length) + "</b>" + html.slice(i + pura.length);
+    }
+    return html;
+  }
+  const pasos = [...document.querySelectorAll(".paso[data-llave]")].map((p) => {
+    const t = p.querySelector(".texto"), a = p.querySelector(".ancla");
+    return { p, t, a, html: t.innerHTML, plano: t.textContent, ancla: a ? a.textContent : "", claves: [...p.querySelectorAll(".claves li")].map((li) => li.textContent) };
+  });
+  const notas = (o) => { const n = o && typeof o === "object" && o.n && typeof o.n === "object" ? o.n : {}, r = {}; for (const [k, v] of Object.entries(n)) if (v && typeof v.t === "number" && (v.h === null || (typeof v.h === "string" && v.h.length <= 6000))) r[k] = v; return r; };
+  const unir = (a, b) => { const r = { ...a }; for (const [k, v] of Object.entries(b)) if (!r[k] || v.t > r[k].t) r[k] = v; return r; };
+  const deAqui = () => { try { return notas(JSON.parse(localStorage.getItem(LS) || "{}")); } catch (e) { return {}; } };
+  let nube = {}, firma = "";
+  function aplicar() {
+    const n = unir(deAqui(), nube), f = JSON.stringify(n); if (f === firma) return; firma = f;
+    pasos.forEach((x) => {
+      const c = n[x.p.dataset.llave], nuevo = c && typeof c.h === "string" ? c.h : null;
+      x.p.classList.toggle("editado", !!nuevo);
+      x.t.innerHTML = nuevo ? marcar(nuevo, x.claves) : x.html;
+      if (x.a) x.a.textContent = nuevo && primera(nuevo) !== primera(x.plano) ? primera(nuevo) : x.ancla;
+    });
+  }
+  const traer = () => fetch(NUBE.url + "/rest/v1/rpc/presentacion_leer", { method: "POST", headers: { "Content-Type": "application/json", apikey: NUBE.publica }, body: JSON.stringify({ clave: NUBE.clave }) })
+    .then((r) => (r.ok ? r.json() : null)).then((r) => { if (r) { nube = notas(r.datos); aplicar(); } }).catch(() => {});
+  aplicar(); traer();
+  addEventListener("storage", (e) => { if (e.key === LS) aplicar(); });
+  addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") traer(); });
+  setInterval(() => { if (document.visibilityState === "visible") traer(); }, 60000);
 })();
 </script>
 </body>
