@@ -13,7 +13,7 @@ for k, t in {"portada": "Portada", "definiciones": "Tres conceptos", "aporte": "
 
 # Lo que ahorra cada versión corta, a 2,7 palabras por segundo
 C["app"]["ahorra"] = round((pal(L["app"]["notas"][0]) - pal(C["app"]["corto"])) / 2.7)
-C["objeto"]["ahorra"] = round(pal("Son paramétricos: si cambia la placa, las piezas se recalculan.") / 2.7)
+C["objeto"]["ahorra"] = round(pal("Son paramétricos. O sea, si la placa mide otra cosa, las piezas se recalculan.") / 2.7)
 ini_id = L["identidad"]["notas"][0]
 C["identidad"]["ahorra"] = round((pal(ini_id) - pal(C["identidad"]["corto"])) / 2.7)
 C["sigue"]["ahorra"] = round((pal(L["sigue"]["notas"][0]) - pal(C["sigue"]["corto"])) / 2.7)
@@ -76,8 +76,8 @@ G["preguntas"] = """<p>Lo que las láminas invitan a preguntar, con la respuesta
 <dd>Con la próxima prueba: seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Así se comparan sin que pese el orden. <span>Lámina 27</span></dd>
 <dt>¿Qué cambió desde el Seminario?</dt>
 <dd>El rumbo: en el Seminario el objeto era un lugar donde dejar el celular, y ahora hace que la intención vuelva a tiempo. Y pasé de mostrar un prototipo en HTML a diseñar y probar un sistema con tres personas en sus casas. <span>Lámina 14 y R1 · c1</span></dd>
-<dt>¿Qué hizo Claude y qué hiciste tú?</dt>
-<dd>Los modelos 3D del objeto se hicieron con ayuda de Claude, a partir de mis bocetos. El uso de inteligencia artificial está declarado en el capítulo 10 y en el Anexo E. <span>Lámina 17</span></dd>
+<dt>¿Qué hizo Claude Code y qué hiciste tú?</dt>
+<dd>El código de la aplicación lo escribieron herramientas de IA, sobre todo Claude Code, desde mis prototipos. Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. El problema, la investigación, los criterios y la identidad son trabajo propio. Está declarado en el capítulo 10 y en el Anexo E. <span>Lámina 17 y respaldo R11</span></dd>
 </dl>"""
 G["fuentes"] = "<p>MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, <i>36</i>(3), 671–685. <a href=\"https://doi.org/10.1037/a0018785\">https://doi.org/10.1037/a0018785</a></p>\n<p>Noice, H. y Noice, T. (2006). What studies of actors and acting can tell us about memory and cognitive functioning. <i>Current Directions in Psychological Science</i>, <i>15</i>(1), 14–18. <a href=\"https://doi.org/10.1111/j.0963-7214.2006.00398.x\">https://doi.org/10.1111/j.0963-7214.2006.00398.x</a></p>\n<p>Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <i>Psychological Science</i>, <i>17</i>(3), 249–255. <a href=\"https://doi.org/10.1111/j.1467-9280.2006.01693.x\">https://doi.org/10.1111/j.1467-9280.2006.01693.x</a></p>\n<p>Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches before an audience improve performance? <i>Communication Quarterly</i>, <i>54</i>(1), 111–125. <a href=\"https://doi.org/10.1080/01463370500270538\">https://doi.org/10.1080/01463370500270538</a></p>\n<p>van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. <i>Educational Research Review</i>, <i>14</i>, 62–80. <a href=\"https://doi.org/10.1016/j.edurev.2015.02.002\">https://doi.org/10.1016/j.edurev.2015.02.002</a></p>"
 C["_general"] = G

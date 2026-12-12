@@ -155,7 +155,7 @@ Estado de cada tarea al 21 de noviembre de 2026:
 | 4. Objeto propio | Cerrada: queda como propuesta (D-178) | — |
 | 5. Costos y presupuesto | Hecha | — |
 | 6. Semana solo con notificaciones | Cerrada | — |
-| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 52 s y un guion para ensayar (documento 55), además de un teleprompter que sigue a las láminas, con la lámina proyectada de fondo. Desde el 12 de diciembre la letra se ajusta, todo lo editado se guarda en la nube y cinco láminas más se mueven al llegar; por ensayar | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
+| 7. Presentación del examen | En curso: 29 láminas y 11 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 54 s y un guion para ensayar (documento 55), además de un teleprompter que sigue a las láminas, con la lámina proyectada de fondo. Desde el 12 de diciembre la letra se ajusta, todo lo editado se guarda en la nube y cinco láminas más se mueven al llegar; por ensayar | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
 | 8. Datos, portada y entrega | En curso | Entrega final el 2 de diciembre (entregar el 1) |
 | 9. Pendientes menores | Por hacer | Sin fecha |
 | 10. Revisión del 28 de octubre | Cerrada, salvo un punto que pasa a la tarea 9 | — |
@@ -1039,7 +1039,7 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [x] Sumar los GIF de la app a 1,2 veces su velocidad (pedido del 26 de noviembre). *Hecho: ocho grabaciones de la app 4.8.2, una en cada momento de la lámina 14 y cuatro en la lámina 15.*
 - [x] Que todo se reproduzca solo, más suave y lento, con un diseño a nivel de Apple, y que la presentación termine en “Gracias” (pedido del 26 de noviembre). *Hecho: la tecla solo cambia de lámina; el respaldo se abre con R y va en un PDF aparte.*
 - [x] Llevar al guion la lámina 24 nueva, con la pregunta y la hipótesis tal cual y lo que se cumplió y lo que no. *Hecho el 25 de noviembre: el guion dura unos 13 min 59 s.*
-- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 11 de diciembre el guion de la presentación oficial dura unos 13 min 52 s, con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
+- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 12 de diciembre el guion de la presentación oficial dura unos 13 min 54 s, con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
 
 ### C. Montaje y demostración
 
@@ -1060,6 +1060,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 — Láminas para la comisión
+
+- **Qué cambió:** la tabla de estado dice 11 láminas de respaldo y un guion de unos 13 min 54 s, y la tarea de ajustar al tiempo, 13 min 54 s.
+- **Cómo estaba antes:** decían 9 láminas de respaldo y 13 min 52 s.
+- **Por qué:** el respaldo suma el modelo paramétrico y el uso de IA, y el guion de las láminas 17 y 23 cambió, pensando en la comisión.
 
 ### 2026-12-12 — Teleprompter con la lámina de fondo
 

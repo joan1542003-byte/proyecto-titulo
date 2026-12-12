@@ -3,9 +3,9 @@
 La presentación del examen de título vive en un sitio con cinco entradas y en dos PDF:
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cinco entradas: la presentación, el control para el celular, el editor, el video en loop y la configuración. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
-- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 9 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
+- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 11 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
 - **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,8 MB, bajo los 15 MB pedidos.
-- **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 9 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
+- **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 11 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
 La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
 
@@ -210,6 +210,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 — Láminas para la comisión
+
+- **Qué cambió:** el respaldo pasa de 9 a 11 láminas: R10, el modelo paramétrico, y R11, lo que hizo el autor y lo que hicieron las herramientas de IA. La lámina 17 dice que el modelo 3D es paramétrico, y la 23, por qué hay conteos y no porcentajes. El guion de esas dos láminas cambió un poco y dura unos 13 min 54 s, y la nota de R3 dice Claude Code. Se generaron de nuevo los dos PDF, `guion.html` y `guion-para-ensayar.pdf`. La versión de la página pasa a `2026-12-12 17:10` y la caché del sitio a `relevo-presentacion-2026-12-12-comision`.
+- **Cómo estaba antes:** había 9 láminas de respaldo, y esas dos ideas de las láminas 17 y 23 solo estaban en el guion.
+- **Por qué:** el autor preguntó si la presentación estaba pensada para su comisión y pidió, si era válido, alguna lámina adaptada a sus integrantes.
 
 ### 2026-12-12 — Teleprompter: la lámina de fondo
 

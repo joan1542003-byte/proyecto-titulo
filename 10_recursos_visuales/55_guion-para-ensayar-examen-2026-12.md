@@ -41,7 +41,7 @@ Para los ensayos completos sirven también la vista del presentador (tecla P) y 
 
 ## De dónde sale
 
-El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2151 palabras, unos 13 min 52 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina a un cuarto de su tamaño.
+El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2156 palabras, unos 13 min 54 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina a un cuarto de su tamaño.
 
 Si el guion se cambia en la presentación (en el editor, el presentador o el teleprompter), el cambio queda en la nube y tapa el de `laminas.html`. Desde el 12 de diciembre la página también lo trae: al abrirse, al volver a la pestaña y cada minuto. Muestra el texto nuevo en lugar del guion del archivo, con sus párrafos, la marca “Cambiado en la presentación” y su primera frase arriba. Las claves que siguen en el texto nuevo quedan en negrita. La idea de la lámina, las claves de abajo, el minuto y la duración siguen siendo los del archivo. La página solo lee la nube: nunca guarda nada. El PDF y la página impresa (`guion.html?imprimir`) llevan el guion del archivo; para que un cambio llegue al PDF hay que pasarlo a `laminas.html` y generar de nuevo.
 
@@ -75,6 +75,12 @@ Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches befo
 van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 — Láminas para la comisión
+
+- **Qué cambió:** el guion tiene 2156 palabras y dura unos 13 min 54 s. La página y el PDF se generaron de nuevo, con las láminas 17 y 23 nuevas.
+- **Cómo estaba antes:** tenía 2151 palabras y duraba unos 13 min 52 s.
+- **Por qué:** la frase de la lámina 17 nombra a Claude Code y dice “si la placa mide otra cosa”, y la de la lámina 23 pasó al final de esa lámina, donde se lee.
 
 ### 2026-12-12 — La página muestra el guion cambiado
 
