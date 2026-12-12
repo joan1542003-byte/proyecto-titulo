@@ -63,7 +63,7 @@ body { font-family: var(--f); color: var(--tinta); -webkit-font-smoothing: antia
   opacity: 0; visibility: hidden; transition: opacity 0s linear 460ms, visibility 0s linear 460ms; }
 /* La lámina nueva entra sobre la anterior, que se queda quieta debajo hasta que la nueva termina de aparecer */
 .lam.activa { opacity: 1; visibility: visible; transition: opacity 460ms var(--ease-out); z-index: 2; }
-.lam.sin-anim, .lam.sin-anim * { transition: none !important; animation: none !important; }
+.lam.sin-anim, .lam.sin-anim *, .lam.sin-anim *::before, .lam.sin-anim *::after { transition: none !important; animation: none !important; }
 .abs { position: absolute; }
 .cab { position: absolute; left: 96px; top: 46px; font-size: 24px; color: var(--gris); }
 .tema { position: absolute; right: 96px; top: 46px; font-size: 24px; font-weight: 600; }
@@ -472,7 +472,7 @@ body.pdf .no-pdf { display: none; }
 
 /* Láminas fijas (todas menos la 2 y la 15): llegan completas y nada se mueve, igual que en el PDF */
 .lam.fija *, .lam.fija *::before, .lam.fija *::after { transition: none !important; animation: none !important; }
-.lam.fija .viajero, #ejemplo.fija .ahora { display: none; }
+.lam.fija .viajero, #ejemplo .ahora { display: none; } /* la marca de “ahora” de la lámina 4 no se usa: la lámina termina igual que en el PDF */
 
 /* Aura de marca: respira muy lento */
 .aura::before { transform: scale(1.04); }
@@ -510,13 +510,15 @@ body.ver-controles #controles, body.editando #controles, #controles:hover { opac
   transition: background-color 160ms ease, transform 160ms var(--ease-out); white-space: nowrap; }
 #controles button:hover { background: rgba(255,255,255,.10); }
 #controles button:active { transform: scale(.97); }
-#controles button:disabled { opacity: .38; cursor: default; background: transparent; }
+#controles button:disabled, #controles button.tam[aria-disabled="true"] { opacity: .38; cursor: default; background: transparent; transform: none; }
 #controles i.icono { width: 18px; height: 18px; vertical-align: 0; }
 #controles button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 #controles button.solo { width: 36px; padding: 0; justify-content: center; }
 #controles button.activo { background: #F3EFEA; color: #141312; }
 #controles .pos { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; color: rgba(243,239,234,.7); }
 #controles .sep { width: 1px; height: 20px; margin: 0 6px; background: rgba(255,255,255,.14); }
+#controles button.tam { font-weight: 600; font-size: 15px; }
+#controles .tam-v { min-width: 92px; text-align: center; font-variant-numeric: tabular-nums; color: rgba(243,239,234,.75); }
 body:not(.editando) #controles .ed { display: none !important; }
 body.editando #controles .no-ed { display: none; }
 #controles .estado { display: inline-flex; align-items: center; gap: 8px; padding: 0 10px 0 6px; color: rgba(243,239,234,.75); min-width: 210px; }
@@ -1504,7 +1506,10 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <span class="tel no-ed" id="c-tel" title="Sin conexión con el celular"><i data-ic="smartphone"></i></span>
   <button class="no-ed" data-a="editar" title="Cambiar los textos (E)"><i data-ic="pencil"></i><span class="lbl">Editar</span></button>
   <span class="ed estado" id="c-estado" data-e="">Haz clic en un texto para cambiarlo</span>
-  <button class="ed" data-a="original" title="Deja el texto elegido como estaba" disabled><i data-ic="rotate-ccw"></i><span class="lbl">Original</span></button>
+  <button class="ed solo tam" data-a="menor" data-tam-d="-1" title="Letra más chica" aria-label="Letra más chica" aria-disabled="true">A−</button>
+  <span class="ed tam-v" data-tam-v>Letra</span>
+  <button class="ed solo tam" data-a="mayor" data-tam-d="1" title="Letra más grande" aria-label="Letra más grande" aria-disabled="true">A+</button>
+  <button class="ed" data-a="original" title="Deja el texto elegido como estaba, con su tamaño" disabled><i data-ic="rotate-ccw"></i><span class="lbl">Original</span></button>
   <button class="ed" data-a="versiones" title="Versiones guardadas"><i data-ic="history"></i><span class="lbl">Versiones</span></button>
   <button class="ed activo" data-a="listo" title="Terminar de editar (E o Esc)"><i data-ic="check"></i><span class="lbl">Listo</span></button>
 </nav>
@@ -1716,8 +1721,8 @@ function cabeceras() {
 }
 
 /* ------------------------------------------------------------------ Navegación
-   La tecla cambia de lámina. Lo que se lee llega con ella. Solo se mueve lo que cambia con la tecla: los tres conceptos y los
-   cuatro momentos (ver MUEVE). Las demás láminas llegan completas y quietas. La rueda de los tres conceptos y los cuatro momentos de Relevo cambian con la tecla,
+   La tecla cambia de lámina. Lo que se lee llega con ella. Se mueven pocas láminas (ver MUEVE): los tres conceptos y los
+   cuatro momentos, que cambian con la tecla, y cinco figuras que se arman solas al llegar. Las demás llegan completas y quietas. La rueda de los tres conceptos y los cuatro momentos de Relevo cambian con la tecla,
    porque cada estado es como una lámina.
    La presentación se detiene en “Gracias”: el respaldo se abre con R y se vuelve con R o Esc. */
 let i = 0, paso = 0, antesDelRespaldo = null;
@@ -1828,8 +1833,10 @@ function aplicar(l, p, inmediato) {
   }
   l.dataset.paso = p;
 }
-/* Láminas que se mueven: las demás llevan la clase fija y llegan completas (9-12-2026) */
-const MUEVE = new Set(["definiciones", "como"]);
+/* Láminas que se mueven: las demás llevan la clase fija y llegan completas (9-12-2026). El 11-12 se pidió “alguna que
+   otra” animación más: vuelven las figuras que cuentan algo que pasa en el tiempo o un recorrido. La intención que vuelve
+   tarde (4), la señal del entorno (8), el sistema completo (18), el relevo del logo (21) y las fases de la prueba (22). */
+const MUEVE = new Set(["definiciones", "ejemplo", "ambito3", "como", "sistema", "identidad", "prueba"]);
 lams.forEach((l) => l.classList.toggle("fija", !MUEVE.has(l.id)));
 /* Cuándo se movió por última vez: el teleprompter de otro aparato sigue a la presentación que se movió último.
    Abrirla no cuenta como moverla; al recargarla, conserva el dato de esa pestaña. */
@@ -1842,7 +1849,8 @@ function ir(n, p, modo) {
   if ((n !== i || p !== paso) && modo !== "inicio") { movido = Date.now(); if (!VISTA) try { sessionStorage.setItem("relevo-movido", String(movido)); } catch (e) {} }
   pararRelojes();
   if (n !== i || modo === "inicio") {
-    const completa = modo === "atras" || QUIETO || editando || nueva.classList.contains("fija");
+    /* Con “Reducir movimiento” en el computador, también llega completa: nada aparece por partes */
+    const completa = modo === "atras" || QUIETO || editando || nueva.classList.contains("fija") || matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (editando && document.activeElement && document.activeElement.blur) document.activeElement.blur();
     lams[i].classList.remove("activa");
     nueva.classList.add("sin-anim");
@@ -2044,21 +2052,81 @@ const normal = (s) => String(s).replace(/&nbsp;| /g, " ").replace(/\s+/g, " ").
 function aplicarCambios() {
   if (SIN_CAMBIOS) return;
   document.querySelectorAll("[data-ed]").forEach((el) => {
-    if (el === document.activeElement) return;
+    /* Al que se está escribiendo no se le cambia el texto, pero sí el tamaño, si llegó otro de otro aparato */
+    if (el === document.activeElement) { const k = el.dataset.ed; if (originales[k] !== undefined && !esSvg(el)) { aplicarTam(el, tamDe(k)); el.classList.toggle("cambiado", textoCambiado(k)); } return; }
     const k = el.dataset.ed, c = CAMBIOS.t[k], orig = originales[k];
     if (orig === undefined) return;
-    const cambiado = !!(c && typeof c.h === "string");
-    if (esSvg(el)) { const v = cambiado ? c.h : orig; if (el.textContent !== v) el.textContent = v; }
-    else { const v = cambiado ? limpiarHTML(c.h) : orig; if (el.innerHTML !== v) el.innerHTML = v; }
-    el.classList.toggle("cambiado", cambiado);
+    const cambiado = !!(c && typeof c.h === "string"), f = tamDe(k);
+    let nuevo = false;
+    if (esSvg(el)) { const v = cambiado ? c.h : orig; if (el.textContent !== v) { el.textContent = v; nuevo = true; } }
+    else { const v = cambiado ? limpiarHTML(c.h) : orig; if (htmlSinTam(el) !== v) { el.innerHTML = v; nuevo = true; } }
+    aplicarTam(el, f, nuevo);
+    el.classList.toggle("cambiado", cambiado || f !== 1);
   });
   aplicarOcultas();
+  pintarTam();
 }
 function notaDe(id, paso) {
   const base = NOTAS[id], orig = Array.isArray(base) ? (base[paso] || "") : (base || "");
   const c = SIN_CAMBIOS ? null : CAMBIOS.n[Array.isArray(base) ? id + "." + paso : id];
   return { texto: c && typeof c.h === "string" ? c.h : orig, orig, llave: Array.isArray(base) ? id + "." + paso : id };
 }
+
+/* Ajustes que también van a la nube (11-12-2026): el tamaño de la letra de un texto de las láminas y cómo se lee el
+   guion (la letra del presentador; la letra, la velocidad y el avance del teleprompter). Van en las mismas secciones,
+   con llaves que llevan “|”, que los textos y las láminas nunca llevan: así una versión anterior abierta en otro equipo
+   los conserva al guardar. El tamaño de un texto es un cambio de la presentación. Lo de cómo se lee (llaves “ajuste|”)
+   no cuenta como cambio ni se toca al volver a una versión. */
+const esPreferencia = (k) => k.startsWith("ajuste|");
+function valorNube(sec, k) { const c = SIN_CAMBIOS ? null : CAMBIOS[sec][k]; return c && typeof c.h === "string" ? c.h : null; }
+function guardarNube(sec, k, v) {
+  if (SIN_CAMBIOS) return;
+  CAMBIOS[sec][k] = { h: v === null ? null : String(v), t: Date.now() };
+  /* Los ajustes de lectura esperan 2 s: varios clics seguidos hacen una sola versión guardada */
+  guardarLocal(); programarSubida(esPreferencia(k) ? 2000 : 1200); nube.estado = "subiendo"; pintarEstado();
+}
+const TAM = { min: 0.6, max: 1.6, paso: 0.05 };
+function tamDe(k) { const v = parseFloat(valorNube("t", k + "|tam")); return Number.isFinite(v) && v >= TAM.min && v <= TAM.max ? v : 1; }
+/* Cambia la letra de un texto de las láminas. Lo que lleva dentro con un tamaño propio (el “de 45” junto a una cifra
+   grande) y el interlineado fijo crecen con ella. Cada nodo tocado guarda su estilo de antes, para deshacerlo, y ese
+   estilo nunca se guarda con el texto (ver htmlSinTam). */
+function quitarTam(raiz, conRaiz) {
+  const lista = [...raiz.querySelectorAll("[data-tam0]")]; if (conRaiz && raiz.dataset.tam0 !== undefined) lista.push(raiz);
+  lista.forEach((n) => { n.style.fontSize = n.dataset.tam0; n.style.lineHeight = n.dataset.lh0 || ""; if (!n.getAttribute("style")) n.removeAttribute("style"); delete n.dataset.tam0; delete n.dataset.lh0; });
+}
+function aplicarTam(el, f, forzar) {
+  if (!forzar && (el.dataset.tam || "1") === String(f)) return;
+  quitarTam(el, true); delete el.dataset.tam;
+  if (f === 1) return;
+  const nodos = [el, ...el.querySelectorAll("*")];
+  const antes = nodos.map((n) => { const c = getComputedStyle(n); return [parseFloat(c.fontSize), parseFloat(c.lineHeight)]; });
+  nodos.forEach((n, j) => {
+    const [fs0, lh0] = antes[j];
+    const fs1 = parseFloat(getComputedStyle(n).fontSize), cambiaFs = n === el || (fs0 > 0 && Math.abs(fs1 - fs0 * f) > 0.3);
+    if (cambiaFs) { n.dataset.tam0 = n.style.fontSize; n.dataset.lh0 = n.style.lineHeight; n.style.fontSize = (fs0 * f).toFixed(2) + "px"; }
+    const lh1 = parseFloat(getComputedStyle(n).lineHeight);
+    if (lh0 > 0 && Math.abs(lh1 - lh0 * f) > 0.3) {
+      if (n.dataset.tam0 === undefined) { n.dataset.tam0 = n.style.fontSize; n.dataset.lh0 = n.style.lineHeight; }
+      n.style.lineHeight = (lh0 * f).toFixed(2) + "px";
+    }
+  });
+  el.dataset.tam = String(f);
+}
+function htmlSinTam(el) { if (!el.querySelector("[data-tam0]")) return el.innerHTML; const c = el.cloneNode(true); quitarTam(c, false); return c.innerHTML; }
+
+/* Aviso de cambios (11-12-2026): quien guarda en la nube avisa por el canal en tiempo real y los demás aparatos traen
+   los cambios al tiro, sin esperar su revisión de cada minuto. El aviso no lleva textos: solo dice que hay algo nuevo. */
+let canalNube = null, tAvisoNube = null, avisosNube = [];
+/* Freno: si por algo dos aparatos se avisaran sin parar, a los 20 avisos en 30 s este se calla. La revisión de cada
+   minuto sigue igual, así que nada se pierde. */
+function avisarNube() {
+  const ahora = Date.now(); avisosNube = avisosNube.filter((x) => ahora - x < 30000);
+  if (avisosNube.length >= 20) return;
+  avisosNube.push(ahora);
+  try { if (canalNube) canalNube.enviar("cambios", { id: INSTANCIA }); } catch (e) {}
+}
+function alAvisoNube(d) { if (d && d.id === INSTANCIA) return; clearTimeout(tAvisoNube); tAvisoNube = setTimeout(() => sincronizar(true), 200 + Math.random() * 400); }
+const canalSoloNube = () => { canalNube = canalRT(CANAL, (ev, d) => { if (ev === "cambios") alAvisoNube(d); }, () => {}); };
 
 /* Guardado en este navegador */
 function validos(o) {
@@ -2076,14 +2144,19 @@ function validos(o) {
   return r;
 }
 function leerLocal() { try { CAMBIOS = validos(JSON.parse(localStorage.getItem(LS_CAMBIOS) || "{}")); } catch (e) { CAMBIOS = { t: {}, n: {}, l: {} }; } }
-function guardarLocal() { try { localStorage.setItem(LS_CAMBIOS, JSON.stringify(CAMBIOS)); } catch (e) {} }
+function guardarLocal() { if (SIN_CAMBIOS) return; try { localStorage.setItem(LS_CAMBIOS, JSON.stringify(CAMBIOS)); } catch (e) {} } /* ?original nunca escribe: borraría los cambios de este navegador */
 /* De cada texto, y de cada lámina oculta o a la vista, queda el cambio más reciente, venga de este equipo o de otro. */
 function unir(a, b) {
   const r = { t: { ...a.t }, n: { ...a.n }, l: { ...a.l } };
-  for (const sec of ["t", "n", "l"]) for (const [k, v] of Object.entries(b[sec])) if (!r[sec][k] || v.t > r[sec][k].t) r[sec][k] = v;
+  /* Con la misma hora gana siempre el mismo, en todos los aparatos: si no, cada uno subiría el suyo para siempre */
+  const pesa = (x) => (x.h === null ? "" : "\u0001" + x.h);
+  for (const sec of ["t", "n", "l"]) for (const [k, v] of Object.entries(b[sec])) { const o = r[sec][k]; if (!o || v.t > o.t || (v.t === o.t && pesa(v) > pesa(o))) r[sec][k] = v; }
   return r;
 }
-const igual = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+/* Compara sin mirar el orden de las llaves. La nube (jsonb) las devuelve en su propio orden, y si eso contara, dos
+   aparatos abiertos se avisarían y subirían lo mismo sin fin (12-12-2026). */
+const canonico = (o) => JSON.stringify(o, (k, v) => (v && typeof v === "object" && !Array.isArray(v) ? Object.keys(v).sort().reduce((r, x) => { r[x] = v[x]; return r; }, {}) : v));
+const igual = (a, b) => canonico(a) === canonico(b);
 
 /* Servidor */
 async function rpc(fn, cuerpo, keepalive) {
@@ -2091,12 +2164,13 @@ async function rpc(fn, cuerpo, keepalive) {
   if (!r.ok) { const e = new Error("servidor " + r.status); e.status = r.status; throw e; }
   const t = await r.text(); return t ? JSON.parse(t) : null;
 }
-let tSubida = null, tReintento = null, sincronizando = null, pendiente = false;
-function programarSubida() { pendiente = true; clearTimeout(tSubida); tSubida = setTimeout(sincronizar, 1200); }
+let tSubida = null, tReintento = null, sincronizando = null, pendiente = false, releer = false;
+if (!VISTA && !PDF) addEventListener("online", () => setTimeout(() => sincronizar(), 600)); /* al volver internet, sube lo que quedó aquí y trae lo de otros */
+function programarSubida(ms) { pendiente = true; clearTimeout(tSubida); tSubida = setTimeout(sincronizar, ms || 1200); }
 /* Trae lo del servidor, lo une con lo de aquí y, si aquí había algo más nuevo, lo sube. */
 function sincronizar(soloTraer) {
   if (SIN_CAMBIOS || PDF) return Promise.resolve();
-  if (sincronizando) { if (!soloTraer) pendiente = true; return sincronizando; }
+  if (sincronizando) { if (!soloTraer) pendiente = true; else releer = true; return sincronizando; }
   clearTimeout(tSubida); clearTimeout(tReintento);
   if (navigator.onLine === false) { nube.estado = "offline"; pintarEstado(); return Promise.resolve(); }
   const subir = pendiente; pendiente = false;
@@ -2105,11 +2179,11 @@ function sincronizar(soloTraer) {
     try {
       const r = await rpc("presentacion_leer", { clave: CLAVE_FIJA });
       const remoto = validos(r && r.datos);
-      const unido = unir(CAMBIOS, remoto);
+      const unido = validos(unir(CAMBIOS, remoto));
       const trajo = !igual(unido, CAMBIOS);
       CAMBIOS = unido;
       if (trajo) { guardarLocal(); aplicarCambios(); if (window.pintarNotas) window.pintarNotas(); }
-      if (!igual(unido, remoto)) await rpc("presentacion_guardar", { clave: CLAVE_FIJA, datos: CAMBIOS });
+      if (!igual(unido, remoto)) { await rpc("presentacion_guardar", { clave: CLAVE_FIJA, datos: CAMBIOS }); avisarNube(); }
       nube.estado = "ok"; nube.hora = Date.now();
     } catch (e) {
       nube.estado = navigator.onLine === false ? "offline" : "error";
@@ -2118,6 +2192,7 @@ function sincronizar(soloTraer) {
     } finally {
       sincronizando = null; pintarEstado();
       if (pendiente && nube.estado === "ok") programarSubida();
+      else if (releer) { releer = false; setTimeout(() => sincronizar(true), 300); }
     }
   })();
   return sincronizando;
@@ -2133,27 +2208,71 @@ function pintarEstado() {
 
 /* Cambiar un texto */
 function registrar(sec, k, valor, orig) {
+  if (SIN_CAMBIOS) return;
   const igualOrig = sec === "t" ? normal(limpiarHTML(valor)) === normal(limpiarHTML(orig)) : normal(valor) === normal(orig);
   CAMBIOS[sec][k] = { h: igualOrig ? null : valor, t: Date.now() };
   guardarLocal(); programarSubida(); nube.estado = "subiendo"; pintarEstado();
 }
 function alEscribir(el) {
   const k = el.dataset.ed;
-  registrar("t", k, esSvg(el) ? el.textContent : limpiarHTML(el.innerHTML), originales[k]);
-  el.classList.toggle("cambiado", typeof CAMBIOS.t[k].h === "string");
-  document.querySelectorAll('[data-ed="' + k + '"]').forEach((o) => { if (o !== el) { if (esSvg(o)) o.textContent = el.textContent; else o.innerHTML = el.innerHTML; } });
+  registrar("t", k, esSvg(el) ? el.textContent : limpiarHTML(htmlSinTam(el)), originales[k]);
+  el.classList.toggle("cambiado", typeof CAMBIOS.t[k].h === "string" || tamDe(k) !== 1);
+  document.querySelectorAll('[data-ed="' + k + '"]').forEach((o) => { if (o !== el) { if (esSvg(o)) o.textContent = el.textContent; else { o.innerHTML = htmlSinTam(el); aplicarTam(o, tamDe(k), true); } } });
   botonOriginal();
 }
+/* Pegar como texto simple. No usa execCommand("insertText"): Chrome copiaba en un span el estilo calculado de lo que
+   se reemplazaba, y con la letra agrandada ese tamaño quedaba guardado dentro del texto. Si lo elegido es todo el
+   texto de una parte, como el “de 45”, lo pegado queda dentro de esa parte, con su estilo. */
+function pegarTexto(el, texto) {
+  const s = getSelection(); if (!s.rangeCount) return;
+  const r = s.getRangeAt(0); if (!el.contains(r.commonAncestorContainer)) return;
+  if (r.startContainer === r.endContainer && r.startContainer.nodeType === 1 && r.endOffset - r.startOffset === 1) {
+    const n = r.startContainer.childNodes[r.startOffset]; if (n && n.nodeType === 1 && n !== el) r.selectNodeContents(n);
+  }
+  r.deleteContents();
+  const t = document.createTextNode(texto); r.insertNode(t);
+  s.collapse(t, t.length);
+  el.normalize();
+  el.dispatchEvent(new Event("input", { bubbles: true }));
+}
+/* Escribir sobre algo elegido pasa por el mismo camino que pegar. Si no, Chrome borraba la parte elegida (el “de 45”) y
+   copiaba su estilo calculado en un span, con el tamaño agrandado incluido. */
+function escribirSobreSeleccion(e) {
+  if (e.inputType !== "insertText" || e.isComposing || !e.data) return;
+  const el = e.target && e.target.closest && e.target.closest("[contenteditable]"); if (!el || !el.dataset.ed) return;
+  const s = getSelection(); if (!s.rangeCount || s.isCollapsed || !el.contains(s.getRangeAt(0).commonAncestorContainer)) return;
+  e.preventDefault(); pegarTexto(el, e.data);
+}
+/* El texto que se está editando: el que tiene el cursor o, en un dibujo, el del cuadro flotante */
+function textoActivo() { const a = document.activeElement; if (a && a.id === "editor-svg") return editorSvg ? editorSvg._el : null; return a && a.dataset && a.dataset.ed ? a : null; }
+const textoCambiado = (k) => !!(k && ((CAMBIOS.t[k] && typeof CAMBIOS.t[k].h === "string") || tamDe(k) !== 1));
 function botonOriginal() {
-  const b = document.querySelector('#controles [data-a="original"]'); if (!b) return;
-  const el = document.activeElement && document.activeElement.dataset ? document.activeElement : null;
-  b.disabled = !(el && el.dataset.ed && CAMBIOS.t[el.dataset.ed] && typeof CAMBIOS.t[el.dataset.ed].h === "string");
+  const b = document.querySelector('#controles [data-a="original"]');
+  if (b) { const el = textoActivo(); b.disabled = !(el && textoCambiado(el.dataset.ed)); }
+  pintarTam();
+}
+/* Tamaño de la letra del texto elegido: A− y A+ al editar, de 5 en 5 % */
+function pintarTam() {
+  const el = textoActivo(), f = el ? tamDe(el.dataset.ed) : null;
+  document.querySelectorAll("[data-tam-v]").forEach((s) => { s.textContent = f === null ? "Letra" : "Letra " + Math.round(f * 100) + " %"; });
+  /* aria-disabled y no disabled: un clic en un botón apagado no debe sacar el cursor del texto */
+  document.querySelectorAll("[data-tam-d]").forEach((b) => { b.setAttribute("aria-disabled", String(f === null || (+b.dataset.tamD < 0 ? f <= TAM.min + 1e-9 : f >= TAM.max - 1e-9))); });
+}
+function cambiarTam(d) {
+  const el = textoActivo(); if (!el || SIN_CAMBIOS) return;
+  const k = el.dataset.ed, f = Math.round(Math.min(TAM.max, Math.max(TAM.min, tamDe(k) + d * TAM.paso)) * 100) / 100;
+  if (f === tamDe(k)) return;
+  guardarNube("t", k + "|tam", f === 1 ? null : f);
+  document.querySelectorAll('[data-ed="' + k + '"]').forEach((o) => { aplicarTam(o, f); o.classList.toggle("cambiado", textoCambiado(k)); });
+  botonOriginal();
 }
 function volverAlOriginal() {
-  const el = document.activeElement; if (!el || !el.dataset || !el.dataset.ed) return;
-  const k = el.dataset.ed;
-  CAMBIOS.t[k] = { h: null, t: Date.now() }; guardarLocal(); programarSubida();
-  el.blur(); aplicarCambios(); botonOriginal();
+  const el = textoActivo(); if (!el) return;
+  const k = el.dataset.ed, ahora = Date.now();
+  CAMBIOS.t[k] = { h: null, t: ahora };
+  CAMBIOS.t[k + "|tam"] = { h: null, t: ahora }; /* siempre: si otro aparato acaba de agrandarlo y aún no llega, no debe ganar */
+  guardarLocal(); programarSubida();
+  (document.activeElement || el).blur(); aplicarCambios(); botonOriginal();
 }
 function editar(on) {
   if (SIN_CAMBIOS || PRESENTADOR || VISTA || PDF) return;
@@ -2179,9 +2298,11 @@ function abrirEditorSvg(el) {
   inp.addEventListener("input", () => { el.textContent = inp.value; alEscribir(el); });
   inp.addEventListener("keydown", (e) => { e.stopPropagation(); if (e.key === "Enter" || e.key === "Escape") cerrarEditorSvg(); });
   inp.addEventListener("blur", () => setTimeout(cerrarEditorSvg, 0));
-  document.body.appendChild(inp); inp.focus(); inp.select(); editorSvg = inp;
+  inp._el = el; document.body.appendChild(inp); inp.focus(); inp.select(); editorSvg = inp; pintarTam();
 }
 function cerrarEditorSvg() { if (editorSvg) { const e = editorSvg; editorSvg = null; e.remove(); } }
+/* En el editor la página se desplaza: el cuadro sigue a su texto en vez de cerrarse */
+function ubicarEditorSvg() { if (!editorSvg) return; const r = editorSvg._el.getBoundingClientRect(); editorSvg.style.left = Math.max(8, r.left - 12) + "px"; editorSvg.style.top = r.top - 10 + "px"; }
 
 /* Versiones guardadas en el servidor, por si hay que volver atrás */
 function cerrarVersiones() { const v = document.getElementById("versiones"); if (v) v.hidden = true; }
@@ -2189,12 +2310,13 @@ async function abrirVersiones() {
   const v = document.getElementById("versiones");
   if (!v.hidden) { cerrarVersiones(); return; }
   v.hidden = false; v.innerHTML = "<h2>Versiones guardadas</h2><p>Cargando…</p>";
-  const cuantos = (d) => ["t", "n", "l"].reduce((s, sec) => s + Object.values(d[sec] || {}).filter((x) => typeof x.h === "string").length, 0);
-  const fmt = (s) => new Intl.DateTimeFormat("es-CL", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(s));
+  const cuantos = (d) => ["t", "n", "l"].reduce((s, sec) => s + Object.entries(d[sec] || {}).filter(([k, x]) => !esPreferencia(k) && typeof x.h === "string").length, 0);
+  const fmt = (s) => new Intl.DateTimeFormat("es-CL", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(new Date(s));
   try {
     const lista = (await rpc("presentacion_versiones", { clave: CLAVE_FIJA })) || [];
     let html = "<h2>Versiones guardadas</h2><ol>";
-    lista.forEach((x) => { html += '<li><span>' + fmt(x.guardado) + " · " + x.cambios + " cambio" + (x.cambios === 1 ? "" : "s") + '</span><button data-v="' + x.id + '">Volver a esta</button></li>'; });
+    /* Solo la hora: la cuenta que da el servidor suma también la letra y la velocidad de lectura, que aquí no son cambios */
+    lista.forEach((x) => { html += '<li><span>' + fmt(x.guardado) + '</span><button data-v="' + x.id + '">Volver a esta</button></li>'; });
     if (!lista.length) html += "<li><span>Sin versiones anteriores.</span></li>";
     html += '</ol><button class="todo" data-v="0">Quitar todos los cambios (' + cuantos(CAMBIOS) + ")</button>";
     v.innerHTML = html;
@@ -2208,7 +2330,10 @@ async function volverAVersion(id) {
   const ahora = Date.now(), nuevo = { t: {}, n: {}, l: {} };
   for (const sec of ["t", "n", "l"]) {
     const llaves = new Set([...Object.keys(CAMBIOS[sec]), ...Object.keys(datos[sec])]);
-    llaves.forEach((k) => { const v = datos[sec][k]; nuevo[sec][k] = { h: v && typeof v.h === "string" ? v.h : null, t: ahora }; });
+    llaves.forEach((k) => {
+      if (esPreferencia(k)) { if (CAMBIOS[sec][k]) nuevo[sec][k] = CAMBIOS[sec][k]; return; }
+      const v = datos[sec][k]; nuevo[sec][k] = { h: v && typeof v.h === "string" ? v.h : null, t: ahora };
+    });
   }
   CAMBIOS = nuevo; guardarLocal(); aplicarCambios(); programarSubida(); cerrarVersiones();
   if (window.pintarNotas) window.pintarNotas();
@@ -2225,6 +2350,8 @@ function accion(a) {
   else if (a === "pdf") window.open(location.href.split("#")[0].split("?")[0] + "?pdf&imprimir" + (SIN_CAMBIOS ? "&original" : ""), "_blank");
   else if (a === "editar" || a === "listo") editar();
   else if (a === "original") volverAlOriginal();
+  else if (a === "menor") cambiarTam(-1);
+  else if (a === "mayor") cambiarTam(1);
   else if (a === "versiones") abrirVersiones();
   else if (a === "config") window.open(location.href.split("#")[0].split("?")[0] + "?configuracion", "configuracion");
 }
@@ -2248,7 +2375,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-11 23:20"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-12 02:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
@@ -2319,7 +2446,7 @@ function canalRT(nombre, alMensaje, alEstado) {
 let canal = null, telUltimo = 0, tEstadoCtl = null;
 const telVivo = () => Date.now() - telUltimo < 25000;
 addEventListener("pagehide", () => { if (canal) canal.enviar("chao", { id: INSTANCIA }); if (bcPos) try { bcPos.postMessage({ chao: INSTANCIA }); } catch (x) {} });
-function conectarControl() { canal = canalRT(CANAL, alOrden, (e) => { if (e === "unido") avisarControl(); pintarTelefono(); }); }
+function conectarControl() { canal = canalNube = canalRT(CANAL, alOrden, (e) => { if (e === "unido") avisarControl(); pintarTelefono(); }); }
 function avisarControl() {
   if (document.body.classList.contains("negro") !== negroAvisado) avisar(); /* la pantalla negra también llega al teleprompter */
   if (!canal) return;
@@ -2327,6 +2454,7 @@ function avisarControl() {
   tEstadoCtl = setTimeout(() => canal.enviar("estado", { i, paso, total: lams.length, prin: principales.length, negro: document.body.classList.contains("negro"), quieto: Date.now() - movido, id: INSTANCIA, v: VERSION_PRES, tel: telVivo(), oc: principales.map((l, k) => (vis.includes(l) ? -1 : k)).filter((k) => k >= 0), num: i < principales.length && vis.includes(lams[i]) ? delante(i) : 0, vis: vis.length }), 30);
 }
 function alOrden(ev, d) {
+  if (ev === "cambios") { alAvisoNube(d); return; }
   if (ev === "pregunta") { avisarControl(); return; }
   if (ev === "hola") { telVisto(); avisarControl(); return; }
   if (ev !== "orden" || !d || typeof d.a !== "string") return;
@@ -2555,6 +2683,7 @@ body.rm-negro .rm-velo { opacity: 1; }
   const vistas = new Map(); let avisoDos = 0;
   const abiertas = () => { const ahora = Date.now(); let n = 0; vistas.forEach((t) => { if (ahora - t < 25000) n++; }); return n; };
   function alMensaje(ev, d) {
+    if (ev === "cambios") { alAvisoNube(d); return; }
     if (ev === "chao") { if (typeof d.id === "string" && vistas.delete(d.id)) pintarEstado(); return; }
     if (ev !== "estado" || !Number.isInteger(d.i)) return;
     if (typeof d.id === "string") vistas.set(d.id, Date.now());
@@ -2572,7 +2701,7 @@ body.rm-negro .rm-velo { opacity: 1; }
     pintar(); pintarEstado();
   }
   const saludar = () => cn && cn.enviar("hola", {});
-  cn = canalRT(CANAL, alMensaje, (e) => { pintarEstado(); if (e === "unido") saludar(); });
+  cn = canalNube = canalRT(CANAL, alMensaje, (e) => { pintarEstado(); if (e === "unido") saludar(); });
   setInterval(() => { if (cn && cn.unido) saludar(); }, 10000);
   setInterval(pintarEstado, 1000);
 
@@ -2700,7 +2829,7 @@ if (PDF) {
     addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) (dx < 0 ? siguiente : anterior)(); x0 = null; });
     addEventListener("mousemove", mostrarControles);
     document.getElementById("controles").addEventListener("click", (e) => { const b = e.target.closest("button[data-a]"); if (b && !b.disabled) { e.stopPropagation(); if (e.detail) b.blur(); accion(b.dataset.a); } });
-    document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"]')) e.preventDefault(); });
+    document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"], [data-tam-d]')) e.preventDefault(); });
     document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
     conectarControl();
     try { bcPos = new BroadcastChannel("relevo-presentacion-pos"); bcPos.onmessage = (e) => { if (e.data && e.data.pide) avisar(); }; } catch (x) {}
@@ -2710,8 +2839,8 @@ if (PDF) {
       const el = e.target; if (!editando || !escribiendo(el) || el.tagName === "INPUT") return;
       if (e.key === "Enter") { e.preventDefault(); if (e.shiftKey) document.execCommand("insertLineBreak"); else el.blur(); }
     });
-    document.addEventListener("paste", (e) => { const el = e.target.closest && e.target.closest("[contenteditable]"); if (!el) return; e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text/plain").replace(/\s+/g, " ")); });
-    document.addEventListener("focusin", botonOriginal); document.addEventListener("focusout", () => setTimeout(botonOriginal, 0));
+    document.addEventListener("paste", (e) => { const el = e.target.closest && e.target.closest("[contenteditable]"); if (!el) return; e.preventDefault(); pegarTexto(el, (e.clipboardData || window.clipboardData).getData("text/plain").replace(/\s+/g, " ")); }); document.addEventListener("beforeinput", escribirSobreSeleccion);
+    document.addEventListener("focusin", botonOriginal); document.addEventListener("focusout", () => setTimeout(() => { if (editando && !textoActivo()) aplicarCambios(); botonOriginal(); }, 0));
     addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sincronizar(true); else subirAlSalir(); });
     addEventListener("pagehide", subirAlSalir);
     setInterval(() => { if (!editando && document.visibilityState === "visible") sincronizar(true); }, 90000);
@@ -2734,6 +2863,7 @@ function modoEditor() {
   const st = document.createElement("style");
   st.textContent = `
 html, body.editor { overflow: auto; height: auto; background: #EFEAE3; }
+body.editor { overflow: visible; } /* si el body recorta, la cabecera no queda fija arriba (y A− y A+ quedan lejos del texto) */
 body.editor #escenario { display: none; }
 #ed-cab { position: sticky; top: 0; z-index: 40; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 28px; background: rgba(247,244,240,.88); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); box-shadow: 0 1px 0 #E4DED6; font: 500 15px var(--f); }
 #ed-cab a, #ed-cab button { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border: 0; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 500 15px var(--f); text-decoration: none; cursor: pointer; transition: transform 140ms var(--ease-out), background-color 160ms ease; }
@@ -2744,6 +2874,10 @@ body.editor #escenario { display: none; }
 #ed-cab .ed-dur { margin: 0; color: #6E6964; }
 #ed-cab .ed-dur b { color: #141312; }
 #ed-cab .estado { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; color: #6E6964; }
+#ed-cab .ed-tam { display: inline-flex; align-items: center; gap: 6px; }
+#ed-cab .ed-tam button { width: 40px; padding: 0; justify-content: center; font: 600 15px var(--f); }
+#ed-cab .ed-tam button[aria-disabled="true"] { opacity: .4; cursor: default; background: #fff; transform: none; }
+#ed-cab .ed-tam span { min-width: 92px; text-align: center; color: #6E6964; font-variant-numeric: tabular-nums; }
 #ed-cab .estado::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #A39D96; }
 #ed-cab .estado[data-e="ok"]::before { background: #4E9A2E; }
 #ed-cab .estado[data-e="subiendo"]::before { background: #C99A00; }
@@ -2790,6 +2924,7 @@ body.editor [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 3px rgba(201,85,1
 
   const cab = document.createElement("header"); cab.id = "ed-cab";
   cab.innerHTML = '<a href="./"><i data-ic="chevron-left"></i>Inicio</a><h1>Editor</h1><p class="ed-dur" id="ed-dur"></p>' +
+    '<span class="ed-tam" title="Tamaño de la letra del texto elegido"><button type="button" data-tam-d="-1" aria-label="Letra más chica" aria-disabled="true">A−</button><span data-tam-v>Letra</span><button type="button" data-tam-d="1" aria-label="Letra más grande" aria-disabled="true">A+</button></span>' +
     '<span class="estado" id="c-estado" data-e=""></span>' +
     '<a href="laminas.html?configuracion"><i data-ic="sliders-horizontal"></i>Configuración</a><button type="button" id="ed-versiones"><i data-ic="history"></i>Versiones</button><a href="laminas.html" target="_blank" rel="noopener"><i data-ic="presentation"></i>Presentar</a>';
   const main = document.createElement("main"); main.id = "ed";
@@ -2810,7 +2945,7 @@ body.editor [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 3px rgba(201,85,1
     const nombre = resp ? "R" + (n - N + 1) : String(n + 1);
     const est = base.dataset.estados ? " · estado " + (k + 1) + " de " + base.dataset.estados : "";
     lado.innerHTML = '<p class="ed-tit"><span class="n"></span><span><span class="ed-nom"></span><small></small></span><a target="_blank" rel="noopener">Ver</a></p>' +
-      '<textarea class="ed-guion" spellcheck="true" aria-label="Guion"></textarea><p class="ed-pie"><span class="dur"></span><button type="button" hidden>Volver al guion original</button></p>';
+      '<textarea class="ed-guion" spellcheck="true" aria-label="Guion"' + (SIN_CAMBIOS ? " readonly" : "") + '></textarea><p class="ed-pie"><span class="dur"></span><button type="button" hidden>Volver al guion original</button></p>';
     lado.querySelector(".n").textContent = nombre;
     lado.querySelector(".ed-nom").textContent = titulo;
     lado.querySelector("small").textContent = est;
@@ -2886,9 +3021,13 @@ body.editor [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 3px rgba(201,85,1
     if (el && el.isContentEditable && e.key === "Enter") { e.preventDefault(); if (e.shiftKey) document.execCommand("insertLineBreak"); else el.blur(); }
     if (el && el.isContentEditable && e.key === "Escape") el.blur();
   });
-  document.addEventListener("paste", (e) => { const el = e.target.closest && e.target.closest("[contenteditable]"); if (!el) return; e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text/plain").replace(/\s+/g, " ")); });
-  addEventListener("scroll", cerrarEditorSvg, { passive: true });
+  document.addEventListener("paste", (e) => { const el = e.target.closest && e.target.closest("[contenteditable]"); if (!el) return; e.preventDefault(); pegarTexto(el, (e.clipboardData || window.clipboardData).getData("text/plain").replace(/\s+/g, " ")); }); document.addEventListener("beforeinput", escribirSobreSeleccion);
+  addEventListener("scroll", ubicarEditorSvg, { passive: true });
   document.getElementById("ed-versiones").onclick = abrirVersiones;
+  cab.addEventListener("mousedown", (e) => { if (e.target.closest("[data-tam-d]")) e.preventDefault(); });
+  cab.addEventListener("click", (e) => { const b = e.target.closest("[data-tam-d]"); if (b && b.getAttribute("aria-disabled") !== "true") cambiarTam(+b.dataset.tamD); });
+  document.addEventListener("focusin", pintarTam); document.addEventListener("focusout", () => setTimeout(() => { if (!textoActivo()) aplicarCambios(); pintarTam(); }, 0));
+  canalSoloNube();
   document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
   addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sincronizar(true); else subirAlSalir(); });
   addEventListener("pagehide", subirAlSalir);
@@ -2911,6 +3050,7 @@ function modoConfiguracion() {
   const st = document.createElement("style");
   st.textContent = `
 html, body.config { overflow: auto; height: auto; background: #EFEAE3; }
+body.config { overflow: visible; }
 body.config #escenario { display: none; }
 #cf-cab { position: sticky; top: 0; z-index: 40; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 28px; background: rgba(247,244,240,.97); box-shadow: 0 1px 0 #E4DED6; font: 500 15px var(--f); color: #141312; }
 #cf-cab a, #cf-cab button { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border: 0; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 500 15px var(--f); text-decoration: none; cursor: pointer; transition: transform 140ms cubic-bezier(.23, 1, .32, 1), background-color 160ms ease; }
@@ -3010,6 +3150,7 @@ body.config .lam { position: absolute; left: 0; top: 0; opacity: 1; visibility: 
   };
   window.alOcultas = pintarConfig;
   window.pintarNotas = pintarConfig;
+  canalSoloNube();
   addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sincronizar(true); else subirAlSalir(); });
   addEventListener("pagehide", subirAlSalir);
   setInterval(() => { if (document.visibilityState === "visible") sincronizar(true); }, 60000);
@@ -3020,7 +3161,7 @@ body.config .lam { position: absolute; left: 0; top: 0; opacity: 1; visibility: 
 
 function presentador() {
   document.title = "Presentador · Relevo";
-  document.body.innerHTML = '<div id="pres"><div class="p-actual"><iframe id="f-actual" tabindex="-1"></iframe></div><div class="p-lado"><div class="p-sig"><p class="p-rot">Siguiente</p><iframe id="f-sig" tabindex="-1"></iframe></div><div class="p-reloj"><span id="p-tiempo">00:00</span><span id="p-pos"></span><button id="p-cero">Reiniciar</button></div></div><div class="p-notas"><div class="p-fila"><p id="p-cab"></p><span id="p-guardado"></span><button id="p-editar">Editar guion</button></div><div id="p-texto"></div></div></div>';
+  document.body.innerHTML = '<div id="pres"><div class="p-actual"><iframe id="f-actual" tabindex="-1"></iframe></div><div class="p-lado"><div class="p-sig"><p class="p-rot">Siguiente</p><iframe id="f-sig" tabindex="-1"></iframe></div><div class="p-reloj"><span id="p-tiempo">00:00</span><span id="p-pos"></span><button id="p-cero">Reiniciar</button></div></div><div class="p-notas"><div class="p-fila"><p id="p-cab"></p><span id="p-guardado"></span><button id="p-menos" class="p-tam" title="Letra más chica" aria-label="Letra más chica">A−</button><span id="p-tam"></span><button id="p-mas" class="p-tam" title="Letra más grande" aria-label="Letra más grande">A+</button><button id="p-editar">Editar guion</button></div><div id="p-texto"></div></div></div>';
   const st = document.createElement("style");
   st.textContent = 'body{background:#141312;color:#F3EFEA;overflow:auto;font-family:var(--f)} #pres{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto 1fr;gap:18px;padding:18px;height:100vh;box-sizing:border-box}' +
     '.p-actual iframe,.p-sig iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000;display:block;pointer-events:none}.p-lado{display:grid;gap:14px;align-content:start}.p-rot{font:600 13px var(--f);color:#A39D96;margin:0 0 6px;text-transform:uppercase;letter-spacing:.06em}' +
@@ -3029,6 +3170,7 @@ function presentador() {
     '.alerta #p-tiempo{color:#F6A3CB}' +
     '.p-fila{display:flex;align-items:center;gap:14px;margin:0 0 10px}.p-fila #p-cab{margin:0}#p-guardado{margin-left:auto;font:500 13px var(--f);color:#A39D96}' +
     '#p-editar{font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:8px 14px;cursor:pointer}#p-editar.activo{background:#F3EFEA;color:#141312}' +
+    '.p-tam{font:600 15px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;width:40px;height:34px;cursor:pointer}.p-tam[aria-disabled="true"]{opacity:.4;cursor:default}#p-tam{font:500 14px var(--f);color:#A39D96;min-width:96px;text-align:center;font-variant-numeric:tabular-nums}' +
     '#p-texto[contenteditable]{outline:none;border-radius:8px;box-shadow:0 0 0 2px #3E8FBF;padding:10px 14px;margin:-10px -14px;background:#26231F;white-space:pre-wrap}';
   document.head.appendChild(st);
   const base = location.href.split("#")[0].split("?")[0] + "?vista";
@@ -3053,8 +3195,22 @@ function presentador() {
     notaActual = n;
     if ((otra || document.activeElement !== caja) && caja.textContent !== n.texto) caja.textContent = n.texto;
   }
-  window.pintarNotas = pintarNotas;
+  /* Letra del guion: A− y A+, de 10 en 10 %. Se guarda aquí y en la nube, como el guion (11-12-2026) */
+  const LS_PRES = "relevo-pres-tam", TAM_PRES = "ajuste|pres-tam", limP = (f) => Math.min(2.2, Math.max(0.6, Math.round(f * 10) / 10));
+  let tamP = 1; try { tamP = limP(+localStorage.getItem(LS_PRES) || 1); } catch (e) {}
+  function pintarTamP() {
+    const f = parseFloat(valorNube("n", TAM_PRES)); if (Number.isFinite(f)) tamP = limP(f);
+    caja.style.fontSize = Math.round(27 * tamP) + "px";
+    document.getElementById("p-tam").textContent = "Letra " + Math.round(tamP * 100) + " %";
+    document.getElementById("p-menos").setAttribute("aria-disabled", String(tamP <= 0.6)); document.getElementById("p-mas").setAttribute("aria-disabled", String(tamP >= 2.2));
+  }
+  const tamPres = (d) => { if (limP(tamP + d) === tamP) return; tamP = limP(tamP + d); try { localStorage.setItem(LS_PRES, String(tamP)); } catch (e) {} guardarNube("n", TAM_PRES, tamP); pintarTamP(); };
+  [["p-menos", -0.1], ["p-mas", 0.1]].forEach(([id, d]) => { const b = document.getElementById(id); b.onmousedown = (e) => e.preventDefault(); b.onclick = () => { tamPres(d); b.blur(); }; });
+  pintarTamP();
+  window.pintarNotas = () => { pintarNotas(); pintarTamP(); };
   window.alOcultas = pintar;
+  canalSoloNube();
+  if (SIN_CAMBIOS) botonEd.hidden = true; /* ?original muestra el guion sin cambios: ahí no se edita */
   botonEd.onclick = () => {
     const on = !caja.hasAttribute("contenteditable");
     if (on) { caja.setAttribute("contenteditable", "plaintext-only"); if (caja.contentEditable !== "plaintext-only") caja.setAttribute("contenteditable", "true"); caja.focus(); sincronizar(true); }
@@ -3157,6 +3313,14 @@ function teleprompter() {
   try { aj = Object.assign(aj, JSON.parse(localStorage.getItem(LS_TP)) || {}); } catch (e) {}
   aj.escala = Math.min(1.8, Math.max(0.6, +aj.escala || 1)); aj.ritmo = Math.min(3.6, Math.max(2, +aj.ritmo || 2.7)); aj.auto = aj.auto !== false;
   const guardarAj = () => { try { localStorage.setItem(LS_TP, JSON.stringify(aj)); } catch (e) {} };
+  /* Los ajustes también van a la nube (11-12-2026): el teleprompter de otro aparato abre con la letra, la velocidad y el
+     avance que se dejaron aquí, y al revés. Vale lo último que se cambió, en cualquier aparato. */
+  const AJ_NUBE = { escala: "ajuste|tp-tam", ritmo: "ajuste|tp-vel", auto: "ajuste|tp-auto" };
+  const ajDeNube = () => {
+    const e = parseFloat(valorNube("n", AJ_NUBE.escala)), r = parseFloat(valorNube("n", AJ_NUBE.ritmo)), a = valorNube("n", AJ_NUBE.auto);
+    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no" };
+  };
+  aj = ajDeNube(); guardarAj();
 
   /* Láminas ocultas: las del computador si llegan por el canal; si no, las de este navegador */
   let ocPC = null;
@@ -3434,7 +3598,8 @@ function teleprompter() {
   /* 3. Otro aparato, por el canal del control. Solo pregunta y escucha. */
   let cn = null;
   const preguntar = () => { if (cn && cn.unido && !local() && !esperandoAbridor()) cn.enviar("pregunta", {}); };
-  cn = canalRT(CANAL, (ev, d) => {
+  cn = canalNube = canalRT(CANAL, (ev, d) => {
+    if (ev === "cambios") { alAvisoNube(d); return; }
     if (ev === "chao") { if (d && typeof d.id === "string") adios("internet", d.id); return; }
     if (ev !== "estado" || !d || !Number.isInteger(d.i) || typeof d.id !== "string") return;
     if (Array.isArray(d.oc) && !local() && (!activa.internet || activa.internet === d.id)) {
@@ -3494,16 +3659,28 @@ function teleprompter() {
 
   /* Botones. Tras un clic sueltan el foco, para que la barra espaciadora siga moviendo la presentación. */
   const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; };
-  const boton = (id, f) => { $(id).onclick = () => { f(); guardarAj(); pintarAj(); $(id).blur(); }; };
+  const boton = (id, f, cual) => { $(id).onclick = () => { f(); guardarAj(); guardarNube("n", AJ_NUBE[cual], cual === "auto" ? (aj.auto ? "si" : "no") : aj[cual]); pintarAj(); $(id).blur(); }; };
   const ritmo = (d) => { const p = progreso(); aj.ritmo = Math.min(3.6, Math.max(2, +(aj.ritmo + d).toFixed(1))); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo; };
-  boton("tp-menos", () => { aj.escala = Math.max(0.6, +(aj.escala - 0.1).toFixed(2)); medir(); });
-  boton("tp-mas", () => { aj.escala = Math.min(1.8, +(aj.escala + 0.1).toFixed(2)); medir(); });
-  boton("tp-lento", () => ritmo(-0.1));
-  boton("tp-rapido", () => ritmo(0.1));
-  boton("tp-auto", () => {
-    aj.auto = !aj.auto; manual = false; seguir.hidden = true;
+  boton("tp-menos", () => { aj.escala = Math.max(0.6, +(aj.escala - 0.1).toFixed(2)); medir(); }, "escala");
+  boton("tp-mas", () => { aj.escala = Math.min(1.8, +(aj.escala + 0.1).toFixed(2)); medir(); }, "escala");
+  boton("tp-lento", () => ritmo(-0.1), "ritmo");
+  boton("tp-rapido", () => ritmo(0.1), "ritmo");
+  const cambiarAuto = () => {
+    manual = false; seguir.hidden = true;
     if (aj.auto) { const p = y1 > y0 ? Math.min(1, Math.max(0, (rollo.scrollTop - y0) / (y1 - y0))) : 0; inicioRitmo = Date.now() - p * durRitmo; } else saltar(y0, 300);
-  });
+  };
+  boton("tp-auto", () => { aj.auto = !aj.auto; cambiarAuto(); }, "auto");
+  /* Ajustes que llegan de otro aparato: la letra se vuelve a medir y la velocidad sigue desde el mismo punto */
+  function ajustesDeOtro() {
+    if (editando) return; /* se aplica al terminar de editar */
+    const n = ajDeNube(); if (n.escala === aj.escala && n.ritmo === aj.ritmo && n.auto === aj.auto) return;
+    const p = progreso(), tam = n.escala !== aj.escala, auto = n.auto !== aj.auto;
+    aj = n; guardarAj();
+    durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo;
+    if (tam) medir();
+    if (auto) cambiarAuto();
+    pintarAj();
+  }
   $("tp-completa").onclick = () => { completa(); $("tp-completa").blur(); };
   if (SIN_CAMBIOS) { botonEd.hidden = true; $("tp-sep-ed").hidden = true; } /* ?original muestra el guion sin cambios: ahí no se edita */
   /* Mientras se edita, un clic fuera del texto no le quita el cursor: los botones funcionan igual */
@@ -3535,6 +3712,9 @@ function teleprompter() {
     const ed = editando; editando = null;
     ed.t.removeAttribute("contenteditable"); ed.t.blur();
     actualizar();
+    /* Lo que se cambió en otro aparato mientras se editaba se aplica ahora */
+    const n = ajDeNube();
+    if (n.escala !== aj.escala || n.ritmo !== aj.ritmo || n.auto !== aj.auto) { const tam = n.escala !== aj.escala; aj = n; guardarAj(); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); if (tam) medir(); }
     const ahora = Date.now();
     if (pos && ed.k === pos[0] + "." + pos[1]) {
       inicioRitmo = ahora + 320 - ed.progreso * durRitmo;
@@ -3553,7 +3733,7 @@ function teleprompter() {
   if (window.ResizeObserver) new ResizeObserver(medirBarra).observe(barra);
 
   /* El guion trae los cambios guardados en la nube, como el presentador */
-  window.pintarNotas = actualizar;
+  window.pintarNotas = () => { ajustesDeOtro(); actualizar(); };
   window.alOcultas = () => { if (local() || !reciente("internet")) ocPC = null; actualizar(); };
   sincronizar(true);
   setInterval(() => { if (document.visibilityState === "visible") sincronizar(true); }, 90000);
