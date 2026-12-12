@@ -2073,7 +2073,7 @@ function notaDe(id, paso) {
 }
 
 /* Ajustes que también van a la nube (11-12-2026): el tamaño de la letra de un texto de las láminas y cómo se lee el
-   guion (la letra del presentador; la letra, la velocidad y el avance del teleprompter). Van en las mismas secciones,
+   guion (la letra del presentador; la letra, la velocidad, el avance y el negro del teleprompter). Van en las mismas secciones,
    con llaves que llevan “|”, que los textos y las láminas nunca llevan: así una versión anterior abierta en otro equipo
    los conserva al guardar. El tamaño de un texto es un cambio de la presentación. Lo de cómo se lee (llaves “ajuste|”)
    no cuenta como cambio ni se toca al volver a una versión. */
@@ -2375,7 +2375,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-12 02:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-12 03:10"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
@@ -3251,8 +3251,9 @@ function presentador() {
    sigue a la presentación de otra pestaña. Desde otro aparato la sigue por el canal del control, sin mandar órdenes: no
    cuenta como celular. La lámina 1 es solo la portada, tal cual, sin texto. En las demás, el texto de la lámina actual
    queda a la altura de los ojos y sube al ritmo del guion (2,7 palabras por segundo, se puede cambiar); se detiene al
-   final de la lámina y nunca se adelanta a la presentación. Arriba a la derecha, una vista chica de lo que se proyecta.
-   Se pueden cambiar la letra, la velocidad y el guion. Arriba, el cronómetro y si se llegó a la lámina a tiempo. */
+   final de la lámina y nunca se adelanta a la presentación. Detrás del texto, la lámina que se proyecta, con un negro
+   encima para que el texto se lea. Se pueden cambiar la letra, la velocidad, el negro y el guion. Arriba, el cronómetro
+   y si se llegó a la lámina a tiempo. */
 function teleprompter() {
   document.title = "Teleprompter · Relevo";
   const vp = document.querySelector('meta[name="viewport"]'); if (vp) vp.content = "width=device-width, initial-scale=1, viewport-fit=cover";
@@ -3264,32 +3265,41 @@ function teleprompter() {
     '<div id="tp-botones"><button id="tp-menos" title="Letra más chica" aria-label="Letra más chica">A−</button><span id="tp-tam" title="Tamaño de la letra"></span><button id="tp-mas" title="Letra más grande" aria-label="Letra más grande">A+</button>' +
     '<span class="tp-sep"></span><button id="tp-auto" title="El texto sube al ritmo del guion">Avanza solo</button>' +
     '<button id="tp-lento" title="Más lento" aria-label="Más lento">−</button><span id="tp-ritmo" title="Velocidad del texto, en palabras por segundo"></span><button id="tp-rapido" title="Más rápido" aria-label="Más rápido">+</button>' +
+    '<span class="tp-sep"></span><button id="tp-claro" title="Menos negro: se ve más la lámina" aria-label="Menos negro">−</button><span id="tp-negrura" title="Cuánto tapa el negro a la lámina de fondo"></span><button id="tp-oscuro" title="Más negro: se lee mejor el texto" aria-label="Más negro">+</button>' +
     '<span class="tp-sep" id="tp-sep-ed"></span><button id="tp-editar" title="Cambiar el guion de esta lámina. Se guarda solo, también en la nube">Editar guion</button>' +
     '<span class="tp-sep"></span><button id="tp-completa" title="Pantalla completa (F)" aria-label="Pantalla completa"><i data-ic="maximize"></i></button></div>' +
-    '<p id="tp-estado" aria-live="polite"></p></header>' +
+    '<p id="tp-estado" aria-live="polite"></p></header><div id="tp-avisos"><p id="tp-en-negro" aria-live="polite" hidden>Pantalla en negro</p><p id="tp-aviso-estado" aria-hidden="true" hidden></p></div>' +
+    '<div id="tp-fondo" aria-hidden="true"><div id="tp-marco"><iframe id="tp-vista" tabindex="-1" title="Lo que se proyecta"></iframe><div id="tp-velo"></div><div id="tp-negro" hidden></div></div></div>' +
     '<div id="tp-rollo"><div id="tp-texto"></div></div><div id="tp-linea" aria-hidden="true"></div>' +
-    '<div id="tp-mini" hidden><iframe id="tp-vista" tabindex="-1" title="Lo que se proyecta"></iframe><div id="tp-negro" hidden></div></div>' +
     '<button id="tp-seguir" hidden>Volver al ritmo</button>';
   ponerIconos(document.body);
   const st = document.createElement("style");
   st.textContent = 'body.tp{margin:0;background:#141312;color:#F3EFEA;font-family:var(--f);overflow:hidden;height:100%;-webkit-text-size-adjust:100%}' +
     '#tp-barra{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 18px;background:#141312;border-bottom:1px solid #2B2825;font:500 15px/1.2 var(--f);color:#A39D96}' +
-    '#tp-barra p{margin:0}#tp-donde{flex:1 1 120px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#tp-num{color:#F3EFEA;font-weight:600;margin-right:10px}' +
+    '#tp-barra p{margin:0}#tp-donde{flex:1 1 100px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#tp-num{color:#F3EFEA;font-weight:600;margin-right:10px}' +
     '#tp-tiempo{display:flex;align-items:baseline;gap:10px;font-variant-numeric:tabular-nums}#tp-reloj{font:600 22px var(--f);color:#F3EFEA;background:none;border:0;padding:0;cursor:pointer;font-variant-numeric:tabular-nums}.alerta #tp-reloj,#tp-dif[data-e="tarde"]{color:#F6A3CB}' +
-    '#tp-botones{display:flex;flex-wrap:wrap;align-items:center;gap:6px}#tp-botones button[hidden]{display:none}#tp-botones button{font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:7px 12px;min-width:36px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform 120ms ease-out}' +
+    '#tp-botones{display:flex;flex-wrap:wrap;align-items:center;gap:4px}#tp-botones button[hidden]{display:none}#tp-botones button{font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:7px 12px;min-width:36px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform 120ms ease-out}' +
     '#tp-botones button:active{transform:scale(.96)}#tp-botones button:disabled{opacity:.4;cursor:default}#tp-botones button[aria-pressed="true"]{background:#F3EFEA;color:#141312}#tp-botones .icono svg{width:18px;height:18px}' +
-    '#tp-ritmo,#tp-tam{min-width:30px;text-align:center;color:#F3EFEA;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 2px}.tp-sep{width:1px;height:20px;background:#2B2825;margin:0 4px}' +
+    '#tp-ritmo,#tp-tam,#tp-negrura{min-width:30px;text-align:center;color:#F3EFEA;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 2px}.tp-sep{width:1px;height:20px;background:#2B2825;margin:0 3px}' +
     '#tp-estado{display:flex;align-items:center;gap:8px;white-space:nowrap}#tp-estado::before{content:"";width:8px;height:8px;border-radius:50%;background:#6F6963;flex:none}' +
     '#tp-estado[data-e="ok"]::before{background:#B3E788}#tp-estado[data-e="error"]{color:#F6A3CB}#tp-estado[data-e="error"]::before{background:#F6A3CB}' +
-    '#tp-rollo{position:fixed;left:0;right:0;bottom:0;top:var(--barra,56px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}#tp-rollo::-webkit-scrollbar{display:none}' +
+    '#tp-avisos{position:fixed;z-index:3;top:calc(var(--barra,56px) + 12px);left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}' +
+    '#tp-avisos p{margin:0;padding:6px 14px;border-radius:999px;background:#F3EFEA;color:#141312;font:600 14px var(--f);white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.35)}#tp-avisos p[hidden]{display:none}#tp-avisos #tp-aviso-estado{background:#F6A3CB}' +
+    '@media (min-width:1400px){#tp-aviso-estado{display:none}}' +
+    '@media (max-width:1399px){#tp-barra{gap:10px 12px;padding-left:14px;padding-right:14px}#tp-estado{font-size:0;gap:0}}' +
+    '@media (max-width:900px){#tp-estado{order:-1}#tp-botones button{padding:7px 9px;min-width:32px}#tp-ritmo,#tp-tam,#tp-negrura{font-size:14px}}' +
+    '#tp-rollo{position:fixed;z-index:1;left:0;right:0;bottom:0;top:var(--barra,56px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}#tp-rollo::-webkit-scrollbar{display:none}' +
     '#tp-texto{font-size:var(--tam,52px);max-width:24em;margin:0 auto;padding-left:6vw;padding-right:6vw}' +
     '.tp-b{margin:0 0 1.1em;color:#7D766F}#tp-texto .tp-b.tp-fuera{display:none}.tp-b.actual{color:#F7F4F0}' +
     '.tp-cab{margin:0 0 .45em;font:600 max(16px,.36em)/1.25 var(--f);letter-spacing:.05em;text-transform:uppercase;color:#6F6963}.tp-b.actual .tp-cab{color:#A39D96}.tp-n{margin-right:.6em}' +
     '.tp-t{margin:0;line-height:1.42;font-weight:500}.tp-t mark{background:none;color:inherit;font-weight:700}.tp-b.actual .tp-t mark{color:#FFD54A}.tp-vacio{font-style:italic}' +
-    '.tp-b.tp-cubierta{margin:0;display:flex;align-items:center;justify-content:center}.tp-portada{flex:none}.tp-portada iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:14px;background:#EFEAE3;pointer-events:none}' +
+    '.tp-b.tp-cubierta{margin:0}' +
     '.tp-b.editando{color:#F7F4F0}.tp-b.editando .tp-cab{color:#A39D96}.tp-t[contenteditable]{outline:none;border-radius:10px;box-shadow:0 0 0 2px #3E8FBF;background:#1E1C1A;white-space:pre-wrap;caret-color:#FFD54A;padding:8px 14px;margin:-8px -14px}#tp-botones #tp-editar.activo{background:#3E8FBF;color:#fff}' +
-    '#tp-mini{position:fixed;z-index:2;top:calc(var(--barra,56px) + 12px);right:16px;width:var(--mini-w,240px);aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#EFEAE3;box-shadow:0 0 0 1px #2B2825,0 6px 18px rgba(0,0,0,.35);pointer-events:none}#tp-mini[hidden]{display:none}' +
-    '#tp-vista{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}#tp-negro{position:absolute;inset:0;background:#000}#tp-negro[hidden]{display:none}' +
+    '#tp-fondo{position:fixed;z-index:0;left:0;right:0;bottom:0;top:var(--barra,56px);display:flex;align-items:center;justify-content:center;overflow:hidden;pointer-events:none}' +
+    '#tp-marco{position:relative;flex:none;width:var(--fondo-w,100vw);aspect-ratio:16/9;background:#EFEAE3}' +
+    '#tp-vista{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}#tp-velo{position:absolute;inset:0;background:#141312;opacity:.85}' +
+    'body.tp-anima #tp-velo{transition:opacity 320ms ease}@media (prefers-reduced-motion:reduce){body.tp-anima #tp-velo{transition:none}}' +
+    '#tp-negro{position:absolute;inset:0;background:#000}#tp-negro[hidden]{display:none}' +
     '#tp-linea{position:fixed;left:var(--linea-x,0px);width:6px;height:calc(var(--tam,52px) * .9);border-radius:6px;background:#FFD54A;top:var(--linea-y,40vh);z-index:2;pointer-events:none}' +
     '#tp-seguir{position:fixed;right:18px;bottom:18px;z-index:3;font:600 15px var(--f);background:#F3EFEA;color:#141312;border:0;border-radius:999px;padding:12px 18px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}' +
     '@media (max-width:720px){#tp-barra{padding:8px 12px;gap:8px 12px;font-size:14px}#tp-reloj{font-size:19px}#tp-botones button{padding:6px 10px}#tp-texto{padding-left:5vw;padding-right:5vw}}';
@@ -3302,23 +3312,25 @@ function teleprompter() {
   const titulo = (k) => { const h = lams[k].querySelector("h1"); return (h && h.textContent.replace(/\s+/g, " ").trim()) || lams[k].dataset.tema || { portada: "Portada", gracias: "Gracias" }[ids[k]] || ""; };
   const palabras = (s) => { const t = String(s || "").trim(); return t ? t.split(/\s+/).length : 0; };
   const rollo = $("tp-rollo"), texto = $("tp-texto"), barra = $("tp-barra"), linea = $("tp-linea"), seguir = $("tp-seguir");
-  const mini = $("tp-mini"), vista = $("tp-vista"), negroMini = $("tp-negro"), botonEd = $("tp-editar");
+  const vista = $("tp-vista"), velo = $("tp-velo"), negroFondo = $("tp-negro"), botonEd = $("tp-editar");
   const abridor = window.opener, inicioTP = Date.now(), pagina = location.href.split("#")[0].split("?")[0];
-  let pos = null, negro = false, editando = null, vistaEn = null, ultimaLetra = 0;
+  let pos = null, negro = false, editando = null, vistaEn = null, ultimaLetra = 0, previa = 0, tPrevia = null;
   const esCubierta = (k) => !!(k && k[0] === 0 && k[1] === 0 && ids[0] === "portada");
 
-  /* Ajustes de este aparato: tamaño de la letra, velocidad y si el texto avanza solo */
+  /* Ajustes de este aparato: tamaño de la letra, velocidad, si el texto avanza solo y cuánto tapa el negro a la lámina
+     de fondo */
   const LS_TP = "relevo-tp-ajustes", LS_TP_RELOJ = "relevo-tp-reloj";
-  let aj = { escala: 1, ritmo: 2.7, auto: true };
+  let aj = { escala: 1, ritmo: 2.7, auto: true, fondo: 0.85 };
   try { aj = Object.assign(aj, JSON.parse(localStorage.getItem(LS_TP)) || {}); } catch (e) {}
   aj.escala = Math.min(1.8, Math.max(0.6, +aj.escala || 1)); aj.ritmo = Math.min(3.6, Math.max(2, +aj.ritmo || 2.7)); aj.auto = aj.auto !== false;
+  aj.fondo = Math.min(1, Math.max(0.5, Math.round((+aj.fondo || 0.85) * 20) / 20));
   const guardarAj = () => { try { localStorage.setItem(LS_TP, JSON.stringify(aj)); } catch (e) {} };
-  /* Los ajustes también van a la nube (11-12-2026): el teleprompter de otro aparato abre con la letra, la velocidad y el
-     avance que se dejaron aquí, y al revés. Vale lo último que se cambió, en cualquier aparato. */
-  const AJ_NUBE = { escala: "ajuste|tp-tam", ritmo: "ajuste|tp-vel", auto: "ajuste|tp-auto" };
+  /* Los ajustes también van a la nube (11-12-2026; el negro, desde el 12-12): el teleprompter de otro aparato abre con la
+     letra, la velocidad, el avance y el negro que se dejaron aquí, y al revés. Vale lo último que se cambió. */
+  const AJ_NUBE = { escala: "ajuste|tp-tam", ritmo: "ajuste|tp-vel", auto: "ajuste|tp-auto", fondo: "ajuste|tp-fondo" };
   const ajDeNube = () => {
-    const e = parseFloat(valorNube("n", AJ_NUBE.escala)), r = parseFloat(valorNube("n", AJ_NUBE.ritmo)), a = valorNube("n", AJ_NUBE.auto);
-    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no" };
+    const e = parseFloat(valorNube("n", AJ_NUBE.escala)), r = parseFloat(valorNube("n", AJ_NUBE.ritmo)), a = valorNube("n", AJ_NUBE.auto), f = parseFloat(valorNube("n", AJ_NUBE.fondo));
+    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no", fondo: Number.isFinite(f) ? Math.min(1, Math.max(0.5, Math.round(f * 20) / 20)) : aj.fondo };
   };
   aj = ajDeNube(); guardarAj();
 
@@ -3337,7 +3349,8 @@ function teleprompter() {
     cero = orden.length > 1 ? plan.get(orden[1]) : 0;
   }
 
-  /* El guion, una lámina bajo otra. La lámina 1 es solo la portada, tal cual: sin texto. */
+  /* El guion, una lámina bajo otra. La lámina 1 es solo la portada, tal cual: sin texto. La portada se ve en el fondo,
+     sin el negro encima; en el texto queda un espacio del alto de la pantalla. */
   const bloques = new Map();
   function marcar(t, lista) {
     let html = "", desde = 0;
@@ -3347,7 +3360,7 @@ function teleprompter() {
   let html = "";
   for (let a = 0; a < T; a++) for (let b = 0; b <= pasosL[a]; b++) {
     html += esCubierta([a, b])
-      ? '<section class="tp-b tp-cubierta" data-k="0.0"><div class="tp-portada"><iframe tabindex="-1" title="Portada" src="' + pagina + "?vista&quieto&mini" + (SIN_CAMBIOS ? "&original" : "") + '#1"></iframe></div></section>'
+      ? '<section class="tp-b tp-cubierta" data-k="0.0"></section>'
       : '<section class="tp-b" data-k="' + a + "." + b + '"><p class="tp-cab"></p><p class="tp-t"></p></section>';
   }
   texto.innerHTML = html;
@@ -3390,24 +3403,12 @@ function teleprompter() {
     texto.style.paddingTop = L + "px"; texto.style.paddingBottom = Math.max(0, rollo.clientHeight - L) + "px";
     document.documentElement.style.setProperty("--linea-y", Math.round(barra.offsetHeight + L + (lineaH - tam * 0.9) / 2) + "px");
     document.documentElement.style.setProperty("--linea-x", Math.max(4, Math.round(texto.getBoundingClientRect().left + parseFloat(getComputedStyle(texto).paddingLeft) - Math.min(28, tam * 0.5)) - 6) + "px");
-    /* La portada ocupa toda la pantalla, lo más grande que quepa */
+    /* La lámina de fondo, entera y lo más grande que cabe bajo la barra. El espacio de la portada mide una pantalla. */
+    document.documentElement.style.setProperty("--fondo-w", Math.max(160, Math.round(Math.min(rollo.clientWidth, rollo.clientHeight * 16 / 9))) + "px");
     const cub = bloques.get("0.0");
-    if (cub && cub.classList.contains("tp-cubierta")) {
-      cub.style.height = rollo.clientHeight + "px"; cub.style.marginBottom = L + "px";
-      cub.querySelector(".tp-portada").style.width = Math.max(160, Math.round(Math.min(rollo.clientWidth - 40, (rollo.clientHeight - 40) * 16 / 9))) + "px";
-    }
-    objetivos(); tamMini();
+    if (cub && cub.classList.contains("tp-cubierta")) { cub.style.height = rollo.clientHeight + "px"; cub.style.marginBottom = L + "px"; }
+    objetivos(); pintarVista();
     if (!aj.auto && !manual && !salto && !editando) rollo.scrollTop = y0;
-  }
-  /* La vista chica de lo que se proyecta: arriba a la derecha, sobre el texto ya leído. Al llegar a una lámina no tapa
-     la línea de lectura ni el título de la lámina. */
-  function tamMini() {
-    const el = pos && bloques.get(pos[0] + "." + pos[1]), cab = el && el.querySelector(".tp-cab");
-    const cabAlto = cab ? cab.offsetHeight + parseFloat(getComputedStyle(cab).marginBottom || 0) : 0;
-    const w = Math.round(Math.min(260, Math.max(140, innerWidth * 0.17), (L - cabAlto - 24) * 16 / 9));
-    document.documentElement.style.setProperty("--mini-w", w + "px");
-    mini.dataset.chica = w < 120 ? "1" : "";
-    pintarVista();
   }
   function objetivos() {
     const el = pos && bloques.get(pos[0] + "." + pos[1]); if (!el) return;
@@ -3436,10 +3437,10 @@ function teleprompter() {
   }
   requestAnimationFrame(cuadro);
   /* Si se mueve el texto a mano, deja de avanzar solo hasta la próxima lámina o hasta “Volver al ritmo” */
-  const aMano = () => { if (manual) return; manual = true; salto = null; seguir.hidden = false; };
+  const aMano = () => { if (manual) return; manual = true; salto = null; seguir.hidden = false; pintarVista(); };
   rollo.addEventListener("wheel", aMano, { passive: true });
   rollo.addEventListener("touchmove", aMano, { passive: true });
-  seguir.onclick = () => { manual = false; seguir.hidden = true; const y = deseado(); saltar(y === null ? y0 : y, 400); seguir.blur(); };
+  seguir.onclick = () => { manual = false; seguir.hidden = true; const y = deseado(); saltar(y === null ? y0 : y, 400); pintarVista(); seguir.blur(); };
 
   /* Cronómetro: parte al dejar la portada, como el del presentador; vuelve a cero si la portada queda más de 20 s, o si
      la primera lámina que llega es la portada. Se guarda en esta ventana, para que recargar no lo pierda; una ventana
@@ -3542,14 +3543,20 @@ function teleprompter() {
     objetivos();
     inicioRitmo = ahora + (primera ? 0 : 320) + 500;
     if (!editando) saltar(y0, primera ? 0 : 320); /* mientras se edita, la vista se queda en el texto que se escribe */
-    tamMini(); pintarAj(); tic(); pintarEstado();
+    pintarVista(); pintarAj(); tic(); pintarEstado();
   }
-  /* La vista chica sigue a la presentación, también en negro. No sale en la portada. */
+  /* Detrás del texto, la lámina que se proyecta, también en negro. Encima, un negro a medias deja leer el texto. En la
+     portada no hay texto: se ve tal cual, salvo que se mueva el texto a mano o se esté editando. */
   function pintarVista() {
     if (!pos) return;
-    const ver = !esCubierta(pos) && !mini.dataset.chica;
-    mini.hidden = !ver; negroMini.hidden = !negro;
-    if (!ver) return;
+    negroFondo.hidden = !negro; $("tp-en-negro").hidden = !negro;
+    const o = String(esCubierta(pos) && !manual && !editando && Date.now() >= previa ? 0 : aj.fondo);
+    /* El negro aparece de inmediato: así, al dejar la portada, la lámina siguiente nunca se ve clara bajo el texto. Se
+       desvanece solo al volver a la portada o al cambiar con − y +. */
+    if (velo.style.opacity !== o) {
+      if (velo.style.opacity === "0") { velo.style.transition = "none"; velo.style.opacity = o; void velo.offsetWidth; velo.style.transition = ""; }
+      else velo.style.opacity = o;
+    }
     const k = pos[0] + "." + pos[1];
     if (!vista.src) { vista.src = pagina + "?vista&quieto&mini" + (SIN_CAMBIOS ? "&original" : "") + "#" + (pos[0] + 1) + (pos[1] ? "." + pos[1] : ""); vista.onload = () => { vistaEn = null; pintarVista(); }; vistaEn = k; return; }
     if (vistaEn === k) return;
@@ -3571,8 +3578,13 @@ function teleprompter() {
     else if (reciente("internet")) { t = abiertas("internet") > 1 ? "Dos presentaciones abiertas" : "Por internet"; k = abiertas("internet") > 1 ? "error" : "ok"; }
     if (otraVersion && k === "ok") { t = "Otra versión: recarga"; k = "error"; }
     if (e.textContent !== t) e.textContent = t;
-    e.title = t === "Otra versión: recarga" ? "La presentación tiene otra versión. Recarga esta página." : "";
+    e.title = t === "Otra versión: recarga" ? "La presentación tiene otra versión. Recarga esta página." : t;
     e.dataset.e = k;
+    /* En pantallas de menos de 1400 px la barra muestra solo el punto: un problema se avisa bajo la barra, sin cambiar
+       su alto ni mover el texto */
+    const av = $("tp-aviso-estado"), problema = k === "error" ? t : "";
+    if (av.textContent !== problema) av.textContent = problema;
+    av.hidden = !problema;
   }
   setInterval(pintarEstado, 1000);
 
@@ -3658,22 +3670,28 @@ function teleprompter() {
   });
 
   /* Botones. Tras un clic sueltan el foco, para que la barra espaciadora siga moviendo la presentación. */
-  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; };
+  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; $("tp-negrura").textContent = "Negro " + Math.round(aj.fondo * 100) + " %"; $("tp-claro").disabled = aj.fondo <= 0.5; $("tp-oscuro").disabled = aj.fondo >= 1; };
   const boton = (id, f, cual) => { $(id).onclick = () => { f(); guardarAj(); guardarNube("n", AJ_NUBE[cual], cual === "auto" ? (aj.auto ? "si" : "no") : aj[cual]); pintarAj(); $(id).blur(); }; };
   const ritmo = (d) => { const p = progreso(); aj.ritmo = Math.min(3.6, Math.max(2, +(aj.ritmo + d).toFixed(1))); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo; };
   boton("tp-menos", () => { aj.escala = Math.max(0.6, +(aj.escala - 0.1).toFixed(2)); medir(); }, "escala");
   boton("tp-mas", () => { aj.escala = Math.min(1.8, +(aj.escala + 0.1).toFixed(2)); medir(); }, "escala");
   boton("tp-lento", () => ritmo(-0.1), "ritmo");
   boton("tp-rapido", () => ritmo(0.1), "ritmo");
+  /* En la portada no hay negro: al cambiarlo con − o +, se muestra un momento para ver cómo queda */
+  const verNegro = () => { if (pos && esCubierta(pos)) { previa = Date.now() + 1200; clearTimeout(tPrevia); tPrevia = setTimeout(pintarVista, 1250); } pintarVista(); };
+  boton("tp-claro", () => { aj.fondo = Math.max(0.5, Math.round(aj.fondo * 20 - 1) / 20); verNegro(); }, "fondo");
+  boton("tp-oscuro", () => { aj.fondo = Math.min(1, Math.round(aj.fondo * 20 + 1) / 20); verNegro(); }, "fondo");
   const cambiarAuto = () => {
-    manual = false; seguir.hidden = true;
+    manual = false; seguir.hidden = true; pintarVista();
     if (aj.auto) { const p = y1 > y0 ? Math.min(1, Math.max(0, (rollo.scrollTop - y0) / (y1 - y0))) : 0; inicioRitmo = Date.now() - p * durRitmo; } else saltar(y0, 300);
   };
   boton("tp-auto", () => { aj.auto = !aj.auto; cambiarAuto(); }, "auto");
   /* Ajustes que llegan de otro aparato: la letra se vuelve a medir y la velocidad sigue desde el mismo punto */
   function ajustesDeOtro() {
-    if (editando) return; /* se aplica al terminar de editar */
-    const n = ajDeNube(); if (n.escala === aj.escala && n.ritmo === aj.ritmo && n.auto === aj.auto) return;
+    const n = ajDeNube();
+    if (n.fondo !== aj.fondo) { aj.fondo = n.fondo; guardarAj(); pintarVista(); pintarAj(); } /* el negro no mueve el texto: se aplica siempre */
+    if (editando) return; /* lo demás se aplica al terminar de editar */
+    if (n.escala === aj.escala && n.ritmo === aj.ritmo && n.auto === aj.auto) return;
     const p = progreso(), tam = n.escala !== aj.escala, auto = n.auto !== aj.auto;
     aj = n; guardarAj();
     durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo;
@@ -3704,7 +3722,7 @@ function teleprompter() {
     t.setAttribute("contenteditable", "plaintext-only"); if (t.contentEditable !== "plaintext-only") t.setAttribute("contenteditable", "true");
     t.focus();
     try { const r = document.createRange(); r.selectNodeContents(t); r.collapse(false); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); } catch (x) {}
-    pintarAj();
+    pintarVista(); pintarAj();
   }
   /* Al terminar vuelve a donde iba la lectura; si la presentación cambió de lámina mientras tanto, a la lámina nueva */
   function terminarEdicion() {
@@ -3720,7 +3738,7 @@ function teleprompter() {
       inicioRitmo = ahora + 320 - ed.progreso * durRitmo;
       saltar(aj.auto && !manual ? y0 + (y1 - y0) * ed.progreso : ed.scroll, 320);
     } else { manual = false; seguir.hidden = true; inicioRitmo = ahora + 820; saltar(y0, 320); }
-    pintarAj();
+    pintarVista(); pintarAj();
   }
   texto.addEventListener("input", (e) => { if (editando && e.target === editando.t) { ultimaLetra = Date.now(); registrar("n", editando.llave, editando.t.innerText.replace(/\n{3,}/g, "\n\n").trim(), editando.orig); } });
   /* Pegar o arrastrar deja solo el texto, sin formato, en cualquier navegador */
@@ -3743,6 +3761,7 @@ function teleprompter() {
   pos = [Math.max(0, Math.min(T - 1, n0)), Math.max(0, Math.min(pasosL[Math.max(0, Math.min(T - 1, n0))], p0))];
   actualizar();
   llegar(true);
+  requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add("tp-anima")));
   pedir(); pedirPestana();
   setInterval(() => { pedir(); pedirPestana(); }, 2000);
 }
