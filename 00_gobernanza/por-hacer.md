@@ -155,7 +155,7 @@ Estado de cada tarea al 21 de noviembre de 2026:
 | 4. Objeto propio | Cerrada: queda como propuesta (D-178) | — |
 | 5. Costos y presupuesto | Hecha | — |
 | 6. Semana solo con notificaciones | Cerrada | — |
-| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 52 s y un guion para ensayar (documento 55); por ensayar (11 de diciembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
+| 7. Presentación del examen | En curso: 29 láminas y 9 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 52 s y un guion para ensayar (documento 55), además de un teleprompter que sigue a las láminas; por ensayar (11 de diciembre) | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
 | 8. Datos, portada y entrega | En curso | Entrega final el 2 de diciembre (entregar el 1) |
 | 9. Pendientes menores | Por hacer | Sin fecha |
 | 10. Revisión del 28 de octubre | Cerrada, salvo un punto que pasa a la tarea 9 | — |
@@ -1046,7 +1046,7 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir la segunda proyección. La propuesta es el panel en vivo, con un modo de demostración o una grabación como respaldo ([notas del autor](../01_contexto_y_fuentes/feedback-pase-2026-11-25/notas-del-autor.md#montaje-y-demostración)).
 - [ ] Armar una estación con el primer paso de una actividad, el Tag y un celular con Relevo, y preparar un relevo de un minuto para la comisión.
 - [ ] Resolver los riesgos: el Bluetooth, la pila, el tiempo mínimo de la app, internet en la sala y el ruido.
-- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Falta el ensayo.*
+- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Esa noche la presentación sumó un teleprompter (tecla T), que en cada lámina dice si se va antes o después del guion. Falta el ensayo.*
 
 ### D. Comisión
 
@@ -1060,6 +1060,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — Teleprompter
+
+- **Qué cambió:** la tabla de estado y la tarea de ensayar el evento completo nombran el teleprompter de la presentación.
+- **Cómo estaba antes:** nombraban el guion para ensayar y la vista del presentador.
+- **Por qué:** el autor pidió un teleprompter sincronizado con cada lámina.
 
 ### 2026-12-11 — Dos revisiones y guion para ensayar
 

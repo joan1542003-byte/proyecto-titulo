@@ -1489,7 +1489,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 </div></div>
 <div id="barra"></div>
-<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · G todas · R respaldo · E editar · B pantalla negra</div>
+<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · T teleprompter · G todas · R respaldo · E editar · B pantalla negra</div>
 <nav id="controles" aria-label="Controles de la presentación">
   <button class="solo" data-a="ant" title="Lámina anterior (←)" aria-label="Lámina anterior"><i data-ic="chevron-left"></i></button>
   <span class="pos" id="c-pos">1 / 29</span>
@@ -1497,6 +1497,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <span class="sep"></span>
   <button class="no-ed" data-a="grilla" title="Todas las láminas (G)"><i data-ic="layout-grid"></i><span class="lbl">Todas</span></button>
   <button class="no-ed" data-a="presentador" title="Vista del presentador, con el guion (P)"><i data-ic="presentation"></i><span class="lbl">Presentador</span></button>
+  <button class="no-ed" data-a="teleprompter" title="Teleprompter: el guion en letra grande, que sigue a las láminas (T)"><i data-ic="captions"></i><span class="lbl">Teleprompter</span></button>
   <button class="no-ed" data-a="completa" title="Pantalla completa (F)"><i data-ic="maximize"></i><span class="lbl">Pantalla completa</span></button>
   <button class="no-ed" data-a="pdf" title="Guardar en PDF, con los cambios"><i data-ic="file-down"></i><span class="lbl">PDF</span></button>
   <button class="no-ed" data-a="config" title="Elegir qué láminas se muestran"><i data-ic="sliders-horizontal"></i><span class="lbl">Configuración</span></button>
@@ -1510,7 +1511,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <div id="versiones" hidden></div>
 <div id="aviso-tel" role="status">Celular conectado</div>
 <script>
-const ICONOS = {"rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5V3\" /> <path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\" />", "arrow-right-left": "<path d=\"m16 3 4 4-4 4\" /> <path d=\"M20 7H4\" /> <path d=\"m8 21-4-4 4-4\" /> <path d=\"M4 17h16\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bluetooth": "<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />", "book-open": "<path d=\"M12 5v16\" /> <path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\" />", "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />", "cloud-upload": "<path d=\"M12 13v8\" /> <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"m8 17 4-4 4 4\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" />", "flag": "<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />", "guitar": "<path d=\"m11.9 12.1 4.514-4.514\" /> <path d=\"M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z\" /> <path d=\"m6 16 2 2\" /> <path d=\"M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\" />", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "hourglass": "<path d=\"M5 22h14\" /> <path d=\"M5 2h14\" /> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />", "house": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "lock": "<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /> <path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "pencil": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "pencil-line": "<path d=\"M13 21h8\" /> <path d=\"m15 5 4 4\" /> <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />", "rotate-cw": "<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\" /> <path d=\"M21 3v5h-5\" />", "route": "<circle cx=\"6\" cy=\"19\" r=\"3\" /> <path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /> <circle cx=\"18\" cy=\"5\" r=\"3\" />", "smartphone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "speaker": "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <path d=\"M12 6h.01\" /> <circle cx=\"12\" cy=\"14\" r=\"4\" /> <path d=\"M12 14h.01\" />", "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "volume-2": "<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "notebook-pen": "<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\" /> <path d=\"M2 6h4\" /> <path d=\"M2 10h4\" /> <path d=\"M2 14h4\" /> <path d=\"M2 18h4\" /> <path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />", "chart-no-axes-column": "<path d=\"M5 21v-6\" /> <path d=\"M12 21V3\" /> <path d=\"M19 21V9\" />", "headphones": "<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />", "shield-check": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "circle-play": "<path d=\"M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" />", "arrow-right": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />", "sliders-horizontal": "<path d=\"M10 5H3\" /> <path d=\"M12 19H3\" /> <path d=\"M14 3v4\" /> <path d=\"M16 17v4\" /> <path d=\"M21 12h-9\" /> <path d=\"M21 19h-5\" /> <path d=\"M21 5h-7\" /> <path d=\"M8 10v4\" /> <path d=\"M8 12H3\" />", "door-open": "<path d=\"M10 21H2\" /> <path d=\"M10 3H7a2 2 0 00-2 2v16\" /> <path d=\"M14 12h.01\" /> <path d=\"M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z\" /> <path d=\"M22 21h-3\" />", "clapperboard": "<path d=\"m12.296 3.464 3.02 3.956\" /> <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> <path d=\"m6.18 5.276 3.1 3.899\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "footprints": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /> <path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /> <path d=\"M16 17h4\" /> <path d=\"M4 13h4\" />", "circle-x": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m15 9-6 6\" /> <path d=\"m9 9 6 6\" />", "message-square": "<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" />", "infinity": "<path d=\"M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "monitor": "<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/>", "tag": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/><path d=\"M12 6h.01\"/>", "chevron-left": "<path d=\"m15 18-6-6 6-6\"/>", "chevron-right": "<path d=\"m9 18 6-6-6-6\"/>", "layout-grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>", "presentation": "<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>", "maximize": "<path d=\"M8 3H5a2 2 0 0 0-2 2v3\"/><path d=\"M21 8V5a2 2 0 0 0-2-2h-3\"/><path d=\"M3 16v3a2 2 0 0 0 2 2h3\"/><path d=\"M16 21h3a2 2 0 0 0 2-2v-3\"/>", "file-down": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/>", "rotate-ccw": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>", "monitor-off": "<path d=\"M17 17H4a2 2 0 0 1-2-2V5c0-1.5 1-2 1-2\"/><path d=\"M22 15V5a2 2 0 0 0-2-2H9\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/><path d=\"m2 2 20 20\"/>", "archive": "<rect width=\"20\" height=\"5\" x=\"2\" y=\"3\" rx=\"1\"/><path d=\"M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8\"/><path d=\"M10 12h4\"/>"};
+const ICONOS = {"captions": "<rect width=\"18\" height=\"14\" x=\"3\" y=\"5\" rx=\"2\" ry=\"2\" /> <path d=\"M7 15h4M15 15h2M7 11h2M13 11h4\" />", "rotate-cw-clock": "<path d=\"M12 7v5l4 2\" /> <path d=\"M16 8h5V3\" /> <path d=\"m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9\" />", "arrow-right-left": "<path d=\"m16 3 4 4-4 4\" /> <path d=\"M20 7H4\" /> <path d=\"m8 21-4-4 4-4\" /> <path d=\"M4 17h16\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" /> <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bluetooth": "<path d=\"m7 7 10 10-5 5V2l5 5L7 17\" />", "book-open": "<path d=\"M12 5v16\" /> <path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\" />", "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />", "cloud-upload": "<path d=\"M12 13v8\" /> <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"m8 17 4-4 4 4\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" />", "flag": "<path d=\"M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528\" />", "guitar": "<path d=\"m11.9 12.1 4.514-4.514\" /> <path d=\"M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z\" /> <path d=\"m6 16 2 2\" /> <path d=\"M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z\" />", "history": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" /> <path d=\"M3 3v5h5\" /> <path d=\"M12 7v5l4 2\" />", "hourglass": "<path d=\"M5 22h14\" /> <path d=\"M5 2h14\" /> <path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\" /> <path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\" />", "house": "<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />", "lock": "<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /> <path d=\"M7 11V7a5 5 0 0 1 10 0v4\" />", "map-pin": "<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /> <circle cx=\"12\" cy=\"10\" r=\"3\" />", "pencil": "<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" /> <path d=\"m15 5 4 4\" />", "pencil-line": "<path d=\"M13 21h8\" /> <path d=\"m15 5 4 4\" /> <path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\" />", "rotate-cw": "<path d=\"M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8\" /> <path d=\"M21 3v5h-5\" />", "route": "<circle cx=\"6\" cy=\"19\" r=\"3\" /> <path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\" /> <circle cx=\"18\" cy=\"5\" r=\"3\" />", "smartphone": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "speaker": "<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" /> <path d=\"M12 6h.01\" /> <circle cx=\"12\" cy=\"14\" r=\"4\" /> <path d=\"M12 14h.01\" />", "timer": "<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /> <line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /> <circle cx=\"12\" cy=\"14\" r=\"8\" />", "user": "<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\" /> <circle cx=\"12\" cy=\"7\" r=\"4\" />", "users": "<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <path d=\"M16 3.128a4 4 0 0 1 0 7.744\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" />", "volume-2": "<path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /> <path d=\"M16 9a5 5 0 0 1 0 6\" /> <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "notebook-pen": "<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\" /> <path d=\"M2 6h4\" /> <path d=\"M2 10h4\" /> <path d=\"M2 14h4\" /> <path d=\"M2 18h4\" /> <path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\" />", "chart-no-axes-column": "<path d=\"M5 21v-6\" /> <path d=\"M12 21V3\" /> <path d=\"M19 21V9\" />", "headphones": "<path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />", "shield-check": "<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" />", "circle-play": "<path d=\"M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" />", "arrow-right": "<path d=\"M5 12h14\" /> <path d=\"m12 5 7 7-7 7\" />", "sliders-horizontal": "<path d=\"M10 5H3\" /> <path d=\"M12 19H3\" /> <path d=\"M14 3v4\" /> <path d=\"M16 17v4\" /> <path d=\"M21 12h-9\" /> <path d=\"M21 19h-5\" /> <path d=\"M21 5h-7\" /> <path d=\"M8 10v4\" /> <path d=\"M8 12H3\" />", "door-open": "<path d=\"M10 21H2\" /> <path d=\"M10 3H7a2 2 0 00-2 2v16\" /> <path d=\"M14 12h.01\" /> <path d=\"M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z\" /> <path d=\"M22 21h-3\" />", "clapperboard": "<path d=\"m12.296 3.464 3.02 3.956\" /> <path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> <path d=\"m6.18 5.276 3.1 3.899\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "footprints": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z\" /> <path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z\" /> <path d=\"M16 17h4\" /> <path d=\"M4 13h4\" />", "circle-x": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m15 9-6 6\" /> <path d=\"m9 9 6 6\" />", "message-square": "<path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />", "triangle-alert": "<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" />", "infinity": "<path d=\"M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z\"/>", "database": "<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>", "monitor": "<rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/>", "tag": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/><path d=\"M12 6h.01\"/>", "chevron-left": "<path d=\"m15 18-6-6 6-6\"/>", "chevron-right": "<path d=\"m9 18 6-6-6-6\"/>", "layout-grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>", "presentation": "<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>", "maximize": "<path d=\"M8 3H5a2 2 0 0 0-2 2v3\"/><path d=\"M21 8V5a2 2 0 0 0-2-2h-3\"/><path d=\"M3 16v3a2 2 0 0 0 2 2h3\"/><path d=\"M16 21h3a2 2 0 0 0 2-2v-3\"/>", "file-down": "<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/>", "rotate-ccw": "<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>", "monitor-off": "<path d=\"M17 17H4a2 2 0 0 1-2-2V5c0-1.5 1-2 1-2\"/><path d=\"M22 15V5a2 2 0 0 0-2-2H9\"/><path d=\"M8 21h8\"/><path d=\"M12 17v4\"/><path d=\"m2 2 20 20\"/>", "archive": "<rect width=\"20\" height=\"5\" x=\"2\" y=\"3\" rx=\"1\"/><path d=\"M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8\"/><path d=\"M10 12h4\"/>"};
 /* ------------------------------------------------------------------ Guion: lo que se dice en cada lámina.
    Español hablado, simple y directo. Se lee en la vista del presentador (tecla P). */
 const NOTAS = {
@@ -1601,6 +1602,7 @@ const Q = new URLSearchParams(location.search);
 const PDF = Q.has("pdf"), PRESENTADOR = Q.has("presentador"), VISTA = Q.has("vista"), EDITOR = Q.has("editor") && !PDF;
 const CONTROL = Q.has("control") && !PDF && !EDITOR;
 const CONFIG = Q.has("configuracion") && !PDF && !EDITOR && !CONTROL;
+const TELEPROMPTER = Q.has("teleprompter") && !PDF && !EDITOR && !CONTROL && !CONFIG && !PRESENTADOR && !VISTA;
 const lienzo = document.getElementById("lienzo");
 
 function ponerIconos(raiz) {
@@ -1829,11 +1831,15 @@ function aplicar(l, p, inmediato) {
 /* Láminas que se mueven: las demás llevan la clase fija y llegan completas (9-12-2026) */
 const MUEVE = new Set(["definiciones", "como"]);
 lams.forEach((l) => l.classList.toggle("fija", !MUEVE.has(l.id)));
+/* Cuándo se movió por última vez: el teleprompter de otro aparato sigue a la presentación que se movió último.
+   Abrirla no cuenta como moverla; al recargarla, conserva el dato de esa pestaña. */
+var movido = (() => { try { return +sessionStorage.getItem("relevo-movido") || 0; } catch (e) { return 0; } })();
 function ir(n, p, modo) {
   n = Math.max(0, Math.min(lams.length - 1, n));
   document.body.classList.remove("negro");
   const nueva = lams[n];
   p = Math.max(0, Math.min(pasosDe(nueva), p));
+  if ((n !== i || p !== paso) && modo !== "inicio") { movido = Date.now(); if (!VISTA) try { sessionStorage.setItem("relevo-movido", String(movido)); } catch (e) {} }
   pararRelojes();
   if (n !== i || modo === "inicio") {
     const completa = modo === "atras" || QUIETO || editando || nueva.classList.contains("fija");
@@ -1908,12 +1914,22 @@ function escalar() {
 }
 
 /* Vista del presentador: otra ventana con el guion, la lámina actual, la siguiente y el cronómetro */
-/* Se comunican por postMessage entre la ventana principal y la del presentador (funciona también con doble clic). */
-let presWin = null;
-function avisar() { if (presWin && !presWin.closed) presWin.postMessage({ tipo: "pos", i, paso, v: VERSION_PRES }, "*"); }
-if (!PRESENTADOR && !VISTA) addEventListener("message", (e) => {
+/* Se comunican por postMessage entre la ventana principal y la del presentador (funciona también con doble clic).
+   El teleprompter (tecla T) usa el mismo camino, pero se anota aparte (quien: "tp") para no quitarle la posición al
+   presentador. Abierto desde el inicio, en otra pestaña, la sigue por un BroadcastChannel (11-12-2026). */
+let presWin = null, tpWin = null, bcPos = null;
+const seguidores = new Set();
+let negroAvisado = false;
+function avisar() {
+  const m = { tipo: "pos", i, paso, v: VERSION_PRES, negro: document.body.classList.contains("negro"), quieto: Date.now() - movido };
+  negroAvisado = m.negro;
+  if (presWin && !presWin.closed) presWin.postMessage(m, "*");
+  seguidores.forEach((w) => { if (!w || w.closed) seguidores.delete(w); else try { w.postMessage(m, "*"); } catch (x) {} });
+  if (bcPos) try { bcPos.postMessage(Object.assign({ id: INSTANCIA }, m)); } catch (x) {}
+}
+if (!PRESENTADOR && !VISTA && !TELEPROMPTER) addEventListener("message", (e) => {
   const m = e.data || {};
-  if (e.source && e.source !== window && m.tipo) presWin = e.source;
+  if (e.source && e.source !== window && m.tipo) { if (m.quien === "tp") seguidores.add(e.source); else presWin = e.source; }
   if (m.tipo === "sig") siguiente(); else if (m.tipo === "ant") anterior(); else if (m.tipo === "pide") avisar(); else if (m.tipo === "ir") ir(m.i, m.paso || 0, "salto");
   else if (m.tipo === "negro") { document.body.classList.toggle("negro"); avisarControl(); }
   else if (m.tipo === "respaldo") alRespaldo(); else if (m.tipo === "volver") { if (enRespaldo()) volverDelRespaldo(); }
@@ -1925,6 +1941,13 @@ function pantallaCompleta() { if (document.fullscreenElement) document.exitFulls
    completa. Para salir: F, o mantener Esc apretado. Chrome y Edge (Keyboard Lock). */
 document.addEventListener("fullscreenchange", () => { try { if (document.fullscreenElement && navigator.keyboard && navigator.keyboard.lock) navigator.keyboard.lock(["Escape"]).catch(() => {}); } catch (e) {} });
 function abrirPresentador() { presWin = window.open(location.href.split("#")[0].split("?")[0] + "?presentador" + (SIN_CAMBIOS ? "&original" : "") + "#" + (i + 1) + (paso ? "." + paso : ""), "presentador", "width=1400,height=860"); setTimeout(avisar, 800); }
+/* El teleprompter: el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Si ya está abierto, solo
+   se trae al frente. */
+function abrirTeleprompter() {
+  if (tpWin && !tpWin.closed) { tpWin.focus(); return; }
+  tpWin = window.open(location.href.split("#")[0].split("?")[0] + "?teleprompter" + (SIN_CAMBIOS ? "&original" : "") + "#" + (i + 1) + (paso ? "." + paso : ""), "teleprompter", "width=1280,height=800");
+  if (tpWin) { seguidores.add(tpWin); setTimeout(avisar, 800); }
+}
 function teclas(e) {
   const t = e.target;
   if (editando && (e.key === "PageDown" || e.key === "PageUp")) { e.preventDefault(); if (t && t.blur) t.blur(); editar(false); return; }
@@ -1944,7 +1967,8 @@ function teclas(e) {
   else if (k === "End") ir(ultimaVisible(), 0, "salto");
   else if (k === "f" || k === "F") pantallaCompleta();
   else if (k === "p" || k === "P") abrirPresentador();
-  else if ((k === "e" || k === "E") && !(document.fullscreenElement || (presWin && !presWin.closed) || telVivo())) editar();
+  else if (k === "t" || k === "T") abrirTeleprompter();
+  else if ((k === "e" || k === "E") && !(document.fullscreenElement || (presWin && !presWin.closed) || [...seguidores].some((w) => w && !w.closed) || telVivo())) editar();
   else if (k === "r" || k === "R") alRespaldo();
   else if (k === "Escape" && enRespaldo()) volverDelRespaldo();
   else if (k === "b" || k === "B" || k === ".") { document.body.classList.toggle("negro"); avisarControl(); }
@@ -1959,8 +1983,8 @@ function rejilla() {
 }
 
 /* ------------------------------------------------------------------ Edición
-   Con E, o con el botón Editar de la barra, se cambian los textos de las láminas. En la vista del presentador, el botón
-   Editar guion cambia el guion. Cada cambio queda en este navegador y en el servidor de Supabase del autor (proyecto
+   Con E, o con el botón Editar de la barra, se cambian los textos de las láminas. En la vista del presentador y en el
+   teleprompter, el botón Editar guion cambia el guion. Cada cambio queda en este navegador y en el servidor de Supabase del autor (proyecto
    repaso-relevo, el mismo de Repaso Relevo, con la misma clave fija), así que aparece en cualquier computador o
    teléfono que abra la presentación. Se guarda solo lo que cambió: el texto original sigue en este archivo.
    ?original muestra la presentación sin cambios. Las funciones del servidor están en servidor-supabase.sql. */
@@ -2196,6 +2220,7 @@ function accion(a) {
   else if (a === "sig") siguiente();
   else if (a === "grilla") rejilla();
   else if (a === "presentador") abrirPresentador();
+  else if (a === "teleprompter") abrirTeleprompter();
   else if (a === "completa") pantallaCompleta();
   else if (a === "pdf") window.open(location.href.split("#")[0].split("?")[0] + "?pdf&imprimir" + (SIN_CAMBIOS ? "&original" : ""), "_blank");
   else if (a === "editar" || a === "listo") editar();
@@ -2223,12 +2248,12 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-11 18:50"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-11 23:20"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
 let INSTANCIA = (() => { let id = null; try { id = sessionStorage.getItem("relevo-instancia"); } catch (e) {} if (!id) { id = Math.random().toString(36).slice(2, 8); try { sessionStorage.setItem("relevo-instancia", id); } catch (e) {} } return id; })();
-if (!PDF && !CONTROL && !EDITOR && !CONFIG && !VISTA && !PRESENTADOR) { try {
+if (!PDF && !CONTROL && !EDITOR && !CONFIG && !VISTA && !PRESENTADOR && !TELEPROMPTER) { try {
   const bc = new BroadcastChannel("relevo-presentacion-nombre");
   bc.onmessage = (e) => { const d = e.data || {}; if (d.q === INSTANCIA) bc.postMessage({ hay: INSTANCIA }); else if (d.hay === INSTANCIA) { INSTANCIA = Math.random().toString(36).slice(2, 8); try { sessionStorage.setItem("relevo-instancia", INSTANCIA); } catch (x) {} } };
   bc.postMessage({ q: INSTANCIA });
@@ -2293,12 +2318,13 @@ function canalRT(nombre, alMensaje, alEstado) {
 /* En el computador: escucha al celular y le cuenta dónde está la presentación */
 let canal = null, telUltimo = 0, tEstadoCtl = null;
 const telVivo = () => Date.now() - telUltimo < 25000;
-addEventListener("pagehide", () => { if (canal) canal.enviar("chao", { id: INSTANCIA }); });
+addEventListener("pagehide", () => { if (canal) canal.enviar("chao", { id: INSTANCIA }); if (bcPos) try { bcPos.postMessage({ chao: INSTANCIA }); } catch (x) {} });
 function conectarControl() { canal = canalRT(CANAL, alOrden, (e) => { if (e === "unido") avisarControl(); pintarTelefono(); }); }
 function avisarControl() {
+  if (document.body.classList.contains("negro") !== negroAvisado) avisar(); /* la pantalla negra también llega al teleprompter */
   if (!canal) return;
   clearTimeout(tEstadoCtl);
-  tEstadoCtl = setTimeout(() => canal.enviar("estado", { i, paso, total: lams.length, prin: principales.length, negro: document.body.classList.contains("negro"), id: INSTANCIA, v: VERSION_PRES, tel: telVivo(), oc: principales.map((l, k) => (vis.includes(l) ? -1 : k)).filter((k) => k >= 0), num: i < principales.length && vis.includes(lams[i]) ? delante(i) : 0, vis: vis.length }), 30);
+  tEstadoCtl = setTimeout(() => canal.enviar("estado", { i, paso, total: lams.length, prin: principales.length, negro: document.body.classList.contains("negro"), quieto: Date.now() - movido, id: INSTANCIA, v: VERSION_PRES, tel: telVivo(), oc: principales.map((l, k) => (vis.includes(l) ? -1 : k)).filter((k) => k >= 0), num: i < principales.length && vis.includes(lams[i]) ? delante(i) : 0, vis: vis.length }), 30);
 }
 function alOrden(ev, d) {
   if (ev === "pregunta") { avisarControl(); return; }
@@ -2648,6 +2674,8 @@ if (PDF) {
   controlRemoto();
 } else if (PRESENTADOR) {
   presentador();
+} else if (TELEPROMPTER) {
+  teleprompter();
 } else if (EDITOR) {
   modoEditor();
 } else if (CONFIG) {
@@ -2675,6 +2703,7 @@ if (PDF) {
     document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"]')) e.preventDefault(); });
     document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
     conectarControl();
+    try { bcPos = new BroadcastChannel("relevo-presentacion-pos"); bcPos.onmessage = (e) => { if (e.data && e.data.pide) avisar(); }; } catch (x) {}
     setInterval(pintarTelefono, 3000);
     document.addEventListener("input", (e) => { const el = e.target; if (editando && el && el.dataset && el.dataset.ed) alEscribir(el); });
     document.addEventListener("keydown", (e) => {
@@ -3059,6 +3088,483 @@ function presentador() {
     document.getElementById("p-tiempo").textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
     document.querySelector(".p-reloj").classList.toggle("alerta", s >= 14 * 60);
   }, 500);
+}
+/* ------------------------------------------------------------------ Teleprompter (laminas.html?teleprompter, tecla T)
+   El guion en letra grande, una lámina bajo otra, que sigue a la presentación (11-12-2026). En el mismo computador se
+   abre con la tecla T y sus flechas mueven la presentación, como la vista del presentador; abierto desde el inicio,
+   sigue a la presentación de otra pestaña. Desde otro aparato la sigue por el canal del control, sin mandar órdenes: no
+   cuenta como celular. La lámina 1 es solo la portada, tal cual, sin texto. En las demás, el texto de la lámina actual
+   queda a la altura de los ojos y sube al ritmo del guion (2,7 palabras por segundo, se puede cambiar); se detiene al
+   final de la lámina y nunca se adelanta a la presentación. Arriba a la derecha, una vista chica de lo que se proyecta.
+   Se pueden cambiar la letra, la velocidad y el guion. Arriba, el cronómetro y si se llegó a la lámina a tiempo. */
+function teleprompter() {
+  document.title = "Teleprompter · Relevo";
+  const vp = document.querySelector('meta[name="viewport"]'); if (vp) vp.content = "width=device-width, initial-scale=1, viewport-fit=cover";
+  document.querySelectorAll("video").forEach((v) => { v.removeAttribute("src"); try { v.load(); } catch (e) {} });
+  document.documentElement.style.background = "#141312";
+  document.body.className = "tp";
+  document.body.innerHTML = '<header id="tp-barra"><p id="tp-donde"><b id="tp-num"></b><span id="tp-tema"></span></p>' +
+    '<p id="tp-tiempo"><button id="tp-reloj" title="Poner el cronómetro en cero">00:00</button><span id="tp-dif"></span></p>' +
+    '<div id="tp-botones"><button id="tp-menos" title="Letra más chica" aria-label="Letra más chica">A−</button><span id="tp-tam" title="Tamaño de la letra"></span><button id="tp-mas" title="Letra más grande" aria-label="Letra más grande">A+</button>' +
+    '<span class="tp-sep"></span><button id="tp-auto" title="El texto sube al ritmo del guion">Avanza solo</button>' +
+    '<button id="tp-lento" title="Más lento" aria-label="Más lento">−</button><span id="tp-ritmo" title="Velocidad del texto, en palabras por segundo"></span><button id="tp-rapido" title="Más rápido" aria-label="Más rápido">+</button>' +
+    '<span class="tp-sep" id="tp-sep-ed"></span><button id="tp-editar" title="Cambiar el guion de esta lámina. Se guarda solo, también en la nube">Editar guion</button>' +
+    '<span class="tp-sep"></span><button id="tp-completa" title="Pantalla completa (F)" aria-label="Pantalla completa"><i data-ic="maximize"></i></button></div>' +
+    '<p id="tp-estado" aria-live="polite"></p></header>' +
+    '<div id="tp-rollo"><div id="tp-texto"></div></div><div id="tp-linea" aria-hidden="true"></div>' +
+    '<div id="tp-mini" hidden><iframe id="tp-vista" tabindex="-1" title="Lo que se proyecta"></iframe><div id="tp-negro" hidden></div></div>' +
+    '<button id="tp-seguir" hidden>Volver al ritmo</button>';
+  ponerIconos(document.body);
+  const st = document.createElement("style");
+  st.textContent = 'body.tp{margin:0;background:#141312;color:#F3EFEA;font-family:var(--f);overflow:hidden;height:100%;-webkit-text-size-adjust:100%}' +
+    '#tp-barra{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 18px;background:#141312;border-bottom:1px solid #2B2825;font:500 15px/1.2 var(--f);color:#A39D96}' +
+    '#tp-barra p{margin:0}#tp-donde{flex:1 1 120px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#tp-num{color:#F3EFEA;font-weight:600;margin-right:10px}' +
+    '#tp-tiempo{display:flex;align-items:baseline;gap:10px;font-variant-numeric:tabular-nums}#tp-reloj{font:600 22px var(--f);color:#F3EFEA;background:none;border:0;padding:0;cursor:pointer;font-variant-numeric:tabular-nums}.alerta #tp-reloj,#tp-dif[data-e="tarde"]{color:#F6A3CB}' +
+    '#tp-botones{display:flex;flex-wrap:wrap;align-items:center;gap:6px}#tp-botones button[hidden]{display:none}#tp-botones button{font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:7px 12px;min-width:36px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform 120ms ease-out}' +
+    '#tp-botones button:active{transform:scale(.96)}#tp-botones button:disabled{opacity:.4;cursor:default}#tp-botones button[aria-pressed="true"]{background:#F3EFEA;color:#141312}#tp-botones .icono svg{width:18px;height:18px}' +
+    '#tp-ritmo,#tp-tam{min-width:30px;text-align:center;color:#F3EFEA;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 2px}.tp-sep{width:1px;height:20px;background:#2B2825;margin:0 4px}' +
+    '#tp-estado{display:flex;align-items:center;gap:8px;white-space:nowrap}#tp-estado::before{content:"";width:8px;height:8px;border-radius:50%;background:#6F6963;flex:none}' +
+    '#tp-estado[data-e="ok"]::before{background:#B3E788}#tp-estado[data-e="error"]{color:#F6A3CB}#tp-estado[data-e="error"]::before{background:#F6A3CB}' +
+    '#tp-rollo{position:fixed;left:0;right:0;bottom:0;top:var(--barra,56px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}#tp-rollo::-webkit-scrollbar{display:none}' +
+    '#tp-texto{font-size:var(--tam,52px);max-width:24em;margin:0 auto;padding-left:6vw;padding-right:6vw}' +
+    '.tp-b{margin:0 0 1.1em;color:#7D766F}#tp-texto .tp-b.tp-fuera{display:none}.tp-b.actual{color:#F7F4F0}' +
+    '.tp-cab{margin:0 0 .45em;font:600 max(16px,.36em)/1.25 var(--f);letter-spacing:.05em;text-transform:uppercase;color:#6F6963}.tp-b.actual .tp-cab{color:#A39D96}.tp-n{margin-right:.6em}' +
+    '.tp-t{margin:0;line-height:1.42;font-weight:500}.tp-t mark{background:none;color:inherit;font-weight:700}.tp-b.actual .tp-t mark{color:#FFD54A}.tp-vacio{font-style:italic}' +
+    '.tp-b.tp-cubierta{margin:0;display:flex;align-items:center;justify-content:center}.tp-portada{flex:none}.tp-portada iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:14px;background:#EFEAE3;pointer-events:none}' +
+    '.tp-b.editando{color:#F7F4F0}.tp-b.editando .tp-cab{color:#A39D96}.tp-t[contenteditable]{outline:none;border-radius:10px;box-shadow:0 0 0 2px #3E8FBF;background:#1E1C1A;white-space:pre-wrap;caret-color:#FFD54A;padding:8px 14px;margin:-8px -14px}#tp-botones #tp-editar.activo{background:#3E8FBF;color:#fff}' +
+    '#tp-mini{position:fixed;z-index:2;top:calc(var(--barra,56px) + 12px);right:16px;width:var(--mini-w,240px);aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#EFEAE3;box-shadow:0 0 0 1px #2B2825,0 6px 18px rgba(0,0,0,.35);pointer-events:none}#tp-mini[hidden]{display:none}' +
+    '#tp-vista{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}#tp-negro{position:absolute;inset:0;background:#000}#tp-negro[hidden]{display:none}' +
+    '#tp-linea{position:fixed;left:var(--linea-x,0px);width:6px;height:calc(var(--tam,52px) * .9);border-radius:6px;background:#FFD54A;top:var(--linea-y,40vh);z-index:2;pointer-events:none}' +
+    '#tp-seguir{position:fixed;right:18px;bottom:18px;z-index:3;font:600 15px var(--f);background:#F3EFEA;color:#141312;border:0;border-radius:999px;padding:12px 18px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}' +
+    '@media (max-width:720px){#tp-barra{padding:8px 12px;gap:8px 12px;font-size:14px}#tp-reloj{font-size:19px}#tp-botones button{padding:6px 10px}#tp-texto{padding-left:5vw;padding-right:5vw}}';
+  document.head.appendChild(st);
+
+  const $ = (x) => document.getElementById(x);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const N = principales.length, T = lams.length, ids = lams.map((l) => l.id), pasosL = lams.map(pasosDe);
+  const ETIQUETAS = { definiciones: ["Ocio digital", "Intenciones personales", "Phygital"], como: ["Los cuatro momentos", "Preparar", "Seguir en el teléfono", "Oír la señal", "Decidir"] };
+  const titulo = (k) => { const h = lams[k].querySelector("h1"); return (h && h.textContent.replace(/\s+/g, " ").trim()) || lams[k].dataset.tema || { portada: "Portada", gracias: "Gracias" }[ids[k]] || ""; };
+  const palabras = (s) => { const t = String(s || "").trim(); return t ? t.split(/\s+/).length : 0; };
+  const rollo = $("tp-rollo"), texto = $("tp-texto"), barra = $("tp-barra"), linea = $("tp-linea"), seguir = $("tp-seguir");
+  const mini = $("tp-mini"), vista = $("tp-vista"), negroMini = $("tp-negro"), botonEd = $("tp-editar");
+  const abridor = window.opener, inicioTP = Date.now(), pagina = location.href.split("#")[0].split("?")[0];
+  let pos = null, negro = false, editando = null, vistaEn = null, ultimaLetra = 0;
+  const esCubierta = (k) => !!(k && k[0] === 0 && k[1] === 0 && ids[0] === "portada");
+
+  /* Ajustes de este aparato: tamaño de la letra, velocidad y si el texto avanza solo */
+  const LS_TP = "relevo-tp-ajustes", LS_TP_RELOJ = "relevo-tp-reloj";
+  let aj = { escala: 1, ritmo: 2.7, auto: true };
+  try { aj = Object.assign(aj, JSON.parse(localStorage.getItem(LS_TP)) || {}); } catch (e) {}
+  aj.escala = Math.min(1.8, Math.max(0.6, +aj.escala || 1)); aj.ritmo = Math.min(3.6, Math.max(2, +aj.ritmo || 2.7)); aj.auto = aj.auto !== false;
+  const guardarAj = () => { try { localStorage.setItem(LS_TP, JSON.stringify(aj)); } catch (e) {} };
+
+  /* Láminas ocultas: las del computador si llegan por el canal; si no, las de este navegador */
+  let ocPC = null;
+  const oculta = (a) => a < N && (ocPC ? ocPC.has(a) : !vis.includes(lams[a]));
+  const visibles = () => { const r = []; for (let a = 0; a < N; a++) if (!oculta(a)) r.push(a); return r.length ? r : principales.map((_, a) => a); };
+  const numero = (a) => visibles().filter((j) => j <= a).length;
+
+  /* El plan: en qué segundo debería empezar cada lámina (y cada parte de las láminas 2 y 15), a 2,7 palabras por
+     segundo y un segundo por cambio, como el documento 53 */
+  let plan = new Map(), cero = 0;
+  function planificar() {
+    plan = new Map(); let t = 0; const orden = [];
+    visibles().forEach((a) => { for (let b = 0; b <= pasosL[a]; b++) { plan.set(a + "." + b, t); orden.push(a + "." + b); t += palabras(notaDe(ids[a], b).texto) / 2.7 + 1; } });
+    cero = orden.length > 1 ? plan.get(orden[1]) : 0;
+  }
+
+  /* El guion, una lámina bajo otra. La lámina 1 es solo la portada, tal cual: sin texto. */
+  const bloques = new Map();
+  function marcar(t, lista) {
+    let html = "", desde = 0;
+    for (const f of lista || []) { const k = t.indexOf(f, desde); if (k < 0) continue; html += esc(t.slice(desde, k)) + "<mark>" + esc(f) + "</mark>"; desde = k + f.length; }
+    return (html + esc(t.slice(desde))).replace(/\n/g, "<br>");
+  }
+  let html = "";
+  for (let a = 0; a < T; a++) for (let b = 0; b <= pasosL[a]; b++) {
+    html += esCubierta([a, b])
+      ? '<section class="tp-b tp-cubierta" data-k="0.0"><div class="tp-portada"><iframe tabindex="-1" title="Portada" src="' + pagina + "?vista&quieto&mini" + (SIN_CAMBIOS ? "&original" : "") + '#1"></iframe></div></section>'
+      : '<section class="tp-b" data-k="' + a + "." + b + '"><p class="tp-cab"></p><p class="tp-t"></p></section>';
+  }
+  texto.innerHTML = html;
+  texto.querySelectorAll(".tp-b").forEach((el) => bloques.set(el.dataset.k, el));
+  /* Textos y números: se repiten si cambian el guion (nube) o las láminas ocultas */
+  function actualizar() {
+    planificar();
+    bloques.forEach((el, k) => {
+      const [a, b] = k.split(".").map(Number), nota = notaDe(ids[a], b), et = ETIQUETAS[ids[a]];
+      if (esCubierta([a, b]) || (editando && editando.el === el)) return;
+      const cab = '<span class="tp-n">' + (a >= N ? "R" + (a - N + 1) : oculta(a) ? "–" : numero(a)) + "</span>" + esc(titulo(a)) + (et && et[b] ? " · " + esc(et[b]) : pasosL[a] ? " · parte " + (b + 1) : "");
+      const t = el.querySelector(".tp-t"), cuerpo = nota.texto ? marcar(nota.texto, ANCLAS[ids[a] + "." + b]) : "Esta lámina no tiene guion.";
+      const c = el.querySelector(".tp-cab");
+      if (c.innerHTML !== cab) c.innerHTML = cab;
+      if (t.innerHTML !== cuerpo) t.innerHTML = cuerpo;
+      t.classList.toggle("tp-vacio", !nota.texto);
+    });
+    pintarBloques(); pintarCabecera(); medir();
+  }
+  function pintarBloques() {
+    bloques.forEach((el, k) => {
+      const a = +k.split(".")[0], actual = !!pos && k === pos[0] + "." + pos[1], ed = !!editando && editando.el === el;
+      el.classList.toggle("actual", actual);
+      el.classList.toggle("editando", ed);
+      el.classList.toggle("tp-fuera", !actual && !ed && (a >= N ? !(pos && pos[0] === a) : oculta(a)));
+    });
+  }
+
+  /* Dónde va el texto: la línea de lectura queda a un 30 % del alto; el bloque actual parte ahí y sube a su ritmo */
+  let L = 200, lineaH = 74, y0 = 0, y1 = 0, inicioRitmo = 0, durRitmo = 1500, palabrasActual = 0, manual = false, salto = null;
+  let barraAlto = 0;
+  function medirBarra() { const h = barra.offsetHeight; if (h !== barraAlto) { barraAlto = h; medir(); } }
+  function medir() {
+    const tam = Math.round(Math.min(64, Math.max(26, innerWidth * 0.036)) * aj.escala);
+    document.documentElement.style.setProperty("--tam", tam + "px");
+    barraAlto = barra.offsetHeight;
+    document.documentElement.style.setProperty("--barra", barraAlto + "px");
+    lineaH = tam * 1.42;
+    L = Math.round(rollo.clientHeight * 0.3);
+    texto.style.paddingTop = L + "px"; texto.style.paddingBottom = Math.max(0, rollo.clientHeight - L) + "px";
+    document.documentElement.style.setProperty("--linea-y", Math.round(barra.offsetHeight + L + (lineaH - tam * 0.9) / 2) + "px");
+    document.documentElement.style.setProperty("--linea-x", Math.max(4, Math.round(texto.getBoundingClientRect().left + parseFloat(getComputedStyle(texto).paddingLeft) - Math.min(28, tam * 0.5)) - 6) + "px");
+    /* La portada ocupa toda la pantalla, lo más grande que quepa */
+    const cub = bloques.get("0.0");
+    if (cub && cub.classList.contains("tp-cubierta")) {
+      cub.style.height = rollo.clientHeight + "px"; cub.style.marginBottom = L + "px";
+      cub.querySelector(".tp-portada").style.width = Math.max(160, Math.round(Math.min(rollo.clientWidth - 40, (rollo.clientHeight - 40) * 16 / 9))) + "px";
+    }
+    objetivos(); tamMini();
+    if (!aj.auto && !manual && !salto && !editando) rollo.scrollTop = y0;
+  }
+  /* La vista chica de lo que se proyecta: arriba a la derecha, sobre el texto ya leído. Al llegar a una lámina no tapa
+     la línea de lectura ni el título de la lámina. */
+  function tamMini() {
+    const el = pos && bloques.get(pos[0] + "." + pos[1]), cab = el && el.querySelector(".tp-cab");
+    const cabAlto = cab ? cab.offsetHeight + parseFloat(getComputedStyle(cab).marginBottom || 0) : 0;
+    const w = Math.round(Math.min(260, Math.max(140, innerWidth * 0.17), (L - cabAlto - 24) * 16 / 9));
+    document.documentElement.style.setProperty("--mini-w", w + "px");
+    mini.dataset.chica = w < 120 ? "1" : "";
+    pintarVista();
+  }
+  function objetivos() {
+    const el = pos && bloques.get(pos[0] + "." + pos[1]); if (!el) return;
+    const t = el.querySelector(".tp-t");
+    if (!t) { y0 = y1 = el.offsetTop; linea.hidden = true; palabrasActual = 0; durRitmo = 1500; return; }
+    y0 = Math.max(0, t.offsetTop - L); y1 = Math.max(y0, t.offsetTop + t.offsetHeight - lineaH - L); linea.hidden = false;
+    palabrasActual = palabras(t.textContent);
+    durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo);
+  }
+  const progreso = () => Math.min(1, Math.max(0, (Date.now() - inicioRitmo) / durRitmo));
+  const deseado = () => (aj.auto && !manual && !editando ? y0 + (y1 - y0) * progreso() : null);
+  function saltar(y, ms) {
+    if (ms > 0 && !matchMedia("(prefers-reduced-motion: reduce)").matches) salto = { a: rollo.scrollTop, b: y, t: performance.now(), ms };
+    else { salto = null; rollo.scrollTop = y; }
+  }
+  function cuadro(ahora) {
+    requestAnimationFrame(cuadro);
+    if (salto) {
+      const p = Math.min(1, (ahora - salto.t) / salto.ms), e = 1 - Math.pow(1 - p, 3);
+      rollo.scrollTop = salto.a + (salto.b - salto.a) * e;
+      if (p >= 1) salto = null;
+      return;
+    }
+    const y = deseado();
+    if (y !== null && Math.abs(rollo.scrollTop - y) >= 0.5) rollo.scrollTop = y;
+  }
+  requestAnimationFrame(cuadro);
+  /* Si se mueve el texto a mano, deja de avanzar solo hasta la próxima lámina o hasta “Volver al ritmo” */
+  const aMano = () => { if (manual) return; manual = true; salto = null; seguir.hidden = false; };
+  rollo.addEventListener("wheel", aMano, { passive: true });
+  rollo.addEventListener("touchmove", aMano, { passive: true });
+  seguir.onclick = () => { manual = false; seguir.hidden = true; const y = deseado(); saltar(y === null ? y0 : y, 400); seguir.blur(); };
+
+  /* Cronómetro: parte al dejar la portada, como el del presentador; vuelve a cero si la portada queda más de 20 s, o si
+     la primera lámina que llega es la portada. Se guarda en esta ventana, para que recargar no lo pierda; una ventana
+     nueva parte de cero, así no arrastra el tiempo de un ensayo. Un clic lo pone en cero. */
+  let reloj = {}, enPortada = 0, dif = null, portadaReal = false, vistoUnaVez = false;
+  try { reloj = JSON.parse(sessionStorage.getItem(LS_TP_RELOJ)) || {}; } catch (e) {}
+  if (!reloj.t0 || Date.now() - reloj.t0 > 3600 * 1000) reloj = {};
+  const guardarReloj = () => { try { sessionStorage.setItem(LS_TP_RELOJ, JSON.stringify(reloj)); } catch (e) {} };
+  function tic() {
+    if (portadaReal && enPortada && Date.now() - enPortada > 20000 && reloj.t0) { reloj = {}; guardarReloj(); dif = null; }
+    const s = reloj.t0 ? Math.floor((Date.now() - reloj.t0) / 1000) : 0;
+    $("tp-reloj").textContent = String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+    barra.classList.toggle("alerta", s >= 14 * 60);
+    const d = $("tp-dif");
+    if (dif === null) { if (d.textContent) d.textContent = ""; d.dataset.e = ""; return; }
+    const m = Math.abs(dif), txt = m >= 60 ? Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0") : m + " s";
+    d.textContent = m < 10 ? "a tiempo" : dif > 0 ? txt + " tarde" : txt + " antes";
+    d.dataset.e = dif >= 30 ? "tarde" : "";
+    d.title = "Al llegar a esta lámina, comparado con el guion";
+  }
+  setInterval(() => { tic(); medirBarra(); }, 250);
+  $("tp-reloj").onclick = () => {
+    const a = pos ? pos[0] : 0, b = pos ? pos[1] : 0, p = plan.get(a + "." + b);
+    reloj = enPortada || a >= N || p === undefined ? {} : { t0: Date.now(), base: p - cero };
+    dif = reloj.t0 ? 0 : null; guardarReloj(); tic(); $("tp-reloj").blur();
+  };
+
+  /* Llega una posición: desde la ventana que lo abrió, desde otra pestaña o por el canal. Si hay dos presentaciones,
+     sigue a la que se movió último y lo avisa. */
+  let otraVersion = false;
+  /* Cada presentación abierta contesta la pregunta de cada 3 s; la que lleva 8 s sin contestar se da por cerrada. Si se
+     cerró de golpe (sin su “chao”), el teleprompter lo nota en esos 8 s. */
+  const vivo = { ventana: 0, pestana: 0, internet: 0 }, ultima = { pestana: new Map(), internet: new Map() }, activa = { pestana: null, internet: null };
+  const ABIERTA = { pestana: 5000, internet: 8000 }, SEGUIDA = { pestana: 7000, internet: 25000 };
+  /* Si este aparato estuvo congelado (bloqueado, en segundo plano), ese rato no cuenta como silencio de las demás */
+  let latido = Date.now();
+  const herencia = { pestana: null, internet: null };
+  /* Cada presentación se compensa una sola vez desde su último mensaje: si esta pestaña queda en segundo plano y el
+     navegador espacia sus relojes, una presentación que se cerró de golpe no parece abierta para siempre */
+  const despierto = () => { const ahora = Date.now(), hueco = ahora - latido; latido = ahora; if (hueco > 2000) ["pestana", "internet"].forEach((f) => ultima[f].forEach((x) => { if (!x.comp) { x.t += hueco - 250; x.comp = true; } })); };
+  setInterval(despierto, 250);
+  const reciente = (f) => (f !== "ventana" || (abridor && !abridor.closed)) && Date.now() - vivo[f] < (f === "internet" ? 25000 : 5000);
+  const local = () => reciente("ventana") || reciente("pestana");
+  const abiertas = (f) => { let n = 0; ultima[f].forEach((x) => { if (Date.now() - x.t < ABIERTA[f]) n++; }); return n; };
+  /* Al abrir con T, la ventana que lo abrió contesta primero: mientras tanto no se escucha a otras pestañas */
+  const esperandoAbridor = () => !!(abridor && !abridor.closed && !vivo.ventana && Date.now() - inicioTP < 4000);
+  function recibir(fuente, a, b, v, id, ne, q) {
+    if (!Number.isInteger(a) || a < 0 || a >= T) return;
+    b = Math.max(0, Math.min(pasosL[a], b | 0));
+    if (ultima[fuente] && typeof id === "string") {
+      /* Con dos presentaciones abiertas sigue a la que se movió último. Cada una dice hace cuánto se movió (quieto),
+         así gana aunque conteste después. La que se está siguiendo no se suelta por un silencio corto, como un corte
+         de wifi: solo si se movió otra o si lleva 25 s callada. */
+      despierto();
+      const ahora = Date.now(), antes = ultima[fuente].get(id), clave = a + "." + b;
+      let mov = Number.isFinite(q) && q >= 0 ? ahora - q : antes ? (antes.k !== clave ? ahora : antes.mov) : 0;
+      /* La que se seguía se cerró hace menos de 10 s: si aparece una nueva (se recargó o se abrió de nuevo), hereda su
+         lugar; mientras tanto, las otras que ya estaban abiertas no se llevan el teleprompter, salvo que avancen */
+      const he = herencia[fuente];
+      let base = antes ? antes.base || 0 : 0;
+      mov = Math.max(mov, base);
+      if (he && ahora >= he.hasta) herencia[fuente] = null;
+      else if (he && !antes) { base = he.mov; mov = Math.max(mov, base); herencia[fuente] = null; }
+      else if (he && mov <= he.mov) { ultima[fuente].set(id, { k: clave, t: ahora, mov, base }); if (vivo[fuente] !== undefined) vivo[fuente] = ahora; return pintarEstado(); }
+      else if (he) herencia[fuente] = null;
+      ultima[fuente].set(id, { k: clave, t: ahora, mov, base });
+      let mejor = null;
+      ultima[fuente].forEach((x, k2) => { if (ahora - x.t < (k2 === activa[fuente] ? SEGUIDA : ABIERTA)[fuente] && (!mejor || x.mov > mejor.mov)) mejor = { id: k2, mov: x.mov }; });
+      activa[fuente] = mejor ? mejor.id : id;
+      if (activa[fuente] !== id) return pintarEstado();
+    }
+    if (vivo[fuente] !== undefined) vivo[fuente] = Date.now();
+    if (fuente === "pestana" && (reciente("ventana") || esperandoAbridor())) return;
+    if (fuente === "internet" && (local() || esperandoAbridor())) return;
+    if (typeof v === "string") otraVersion = v !== VERSION_PRES;
+    if (typeof ne === "boolean" && ne !== negro) { negro = ne; pintarVista(); }
+    const esPortada = a === visibles()[0] && b === 0;
+    if (!vistoUnaVez) { vistoUnaVez = true; if (esPortada && reloj.t0) { reloj = {}; guardarReloj(); dif = null; } }
+    if (pos && pos[0] === a && pos[1] === b) { portadaReal = esPortada; return pintarEstado(); }
+    pos = [a, b];
+    llegar(false);
+    portadaReal = esPortada;
+  }
+  /* El cronómetro parte al dejar la portada. Si el teleprompter se abre con la presentación ya empezada, supone que
+     va a tiempo: parte desde el minuto del guion de esa lámina. */
+  function llegar(primera) {
+    const [a, b] = pos, ahora = Date.now();
+    if (a === visibles()[0] && b === 0) { if (!enPortada) enPortada = ahora; dif = null; }
+    else {
+      enPortada = 0;
+      const p = plan.get(a + "." + b);
+      if (!reloj.t0 && a < N) { reloj = { t0: portadaReal || p === undefined ? ahora : ahora - Math.max(0, p - cero) * 1000 }; guardarReloj(); }
+      dif = a < N && reloj.t0 && p !== undefined ? Math.round((ahora - reloj.t0) / 1000 - (p - cero - (reloj.base || 0))) : null;
+    }
+    pintarCabecera();
+    try { history.replaceState(null, "", "#" + (a + 1) + (b ? "." + b : "")); } catch (x) {}
+    pintarBloques();
+    manual = false; seguir.hidden = true;
+    pintarAj(); tic(); pintarEstado(); medirBarra(); /* los textos de la barra primero: si cambia su alto, se mide de nuevo */
+    objetivos();
+    inicioRitmo = ahora + (primera ? 0 : 320) + 500;
+    if (!editando) saltar(y0, primera ? 0 : 320); /* mientras se edita, la vista se queda en el texto que se escribe */
+    tamMini(); pintarAj(); tic(); pintarEstado();
+  }
+  /* La vista chica sigue a la presentación, también en negro. No sale en la portada. */
+  function pintarVista() {
+    if (!pos) return;
+    const ver = !esCubierta(pos) && !mini.dataset.chica;
+    mini.hidden = !ver; negroMini.hidden = !negro;
+    if (!ver) return;
+    const k = pos[0] + "." + pos[1];
+    if (!vista.src) { vista.src = pagina + "?vista&quieto&mini" + (SIN_CAMBIOS ? "&original" : "") + "#" + (pos[0] + 1) + (pos[1] ? "." + pos[1] : ""); vista.onload = () => { vistaEn = null; pintarVista(); }; vistaEn = k; return; }
+    if (vistaEn === k) return;
+    vistaEn = k;
+    try { vista.contentWindow.postMessage({ tipo: "ir", i: pos[0], paso: pos[1] }, "*"); } catch (x) {}
+  }
+  function pintarCabecera() {
+    if (!pos) return;
+    const a = pos[0];
+    $("tp-num").textContent = a >= N ? "Respaldo " + (a - N + 1) + " de " + (T - N) : oculta(a) ? "Lámina oculta" : "Lámina " + numero(a) + " de " + visibles().length;
+    $("tp-tema").textContent = [lams[a].dataset.cab, lams[a].dataset.tema].filter(Boolean).join(" · ");
+  }
+  function pintarEstado() {
+    const e = $("tp-estado");
+    let t = "Buscando la presentación…", k = "";
+    if (reciente("ventana")) { t = "En este computador"; k = "ok"; }
+    else if (reciente("pestana")) { t = abiertas("pestana") > 1 ? "Dos presentaciones abiertas" : "En este computador"; k = abiertas("pestana") > 1 ? "error" : "ok"; }
+    else if (navigator.onLine === false) { t = "Sin internet"; k = "error"; }
+    else if (reciente("internet")) { t = abiertas("internet") > 1 ? "Dos presentaciones abiertas" : "Por internet"; k = abiertas("internet") > 1 ? "error" : "ok"; }
+    if (otraVersion && k === "ok") { t = "Otra versión: recarga"; k = "error"; }
+    if (e.textContent !== t) e.textContent = t;
+    e.title = t === "Otra versión: recarga" ? "La presentación tiene otra versión. Recarga esta página." : "";
+    e.dataset.e = k;
+  }
+  setInterval(pintarEstado, 1000);
+
+  /* 1. La ventana que lo abrió (tecla T): le pregunta cada 2 s, como el presentador */
+  addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos" && abridor && e.source === abridor) recibir("ventana", m.i, m.paso, m.v, null, m.negro); });
+  const pedir = () => { try { if (abridor && !abridor.closed) abridor.postMessage({ tipo: "pide", quien: "tp" }, "*"); } catch (x) {} };
+  /* 2. Otra pestaña de este navegador */
+  let bc = null;
+  /* Si se cierra la presentación que seguía, pregunta de inmediato por otra */
+  const adios = (f, id) => {
+    if (activa[f] === id) herencia[f] = { mov: (ultima[f].get(id) || {}).mov || 0, hasta: Date.now() + 10000 };
+    ultima[f].delete(id);
+    if (activa[f] === id) { activa[f] = null; if (negro) { negro = false; pintarVista(); } }
+    if (!abiertas(f)) vivo[f] = 0;
+    if (f === "pestana") pedirPestana(); else preguntar();
+    pintarEstado();
+  };
+  try {
+    bc = new BroadcastChannel("relevo-presentacion-pos");
+    bc.onmessage = (e) => { const d = e.data || {}; if (d.tipo === "pos" && typeof d.id === "string") recibir("pestana", d.i, d.paso, d.v, d.id, d.negro, d.quieto); else if (typeof d.chao === "string") adios("pestana", d.chao); };
+  } catch (x) {}
+  const pedirPestana = () => { if (bc && !reciente("ventana") && !esperandoAbridor()) try { bc.postMessage({ pide: true }); } catch (x) {} };
+  /* 3. Otro aparato, por el canal del control. Solo pregunta y escucha. */
+  let cn = null;
+  const preguntar = () => { if (cn && cn.unido && !local() && !esperandoAbridor()) cn.enviar("pregunta", {}); };
+  cn = canalRT(CANAL, (ev, d) => {
+    if (ev === "chao") { if (d && typeof d.id === "string") adios("internet", d.id); return; }
+    if (ev !== "estado" || !d || !Number.isInteger(d.i) || typeof d.id !== "string") return;
+    if (Array.isArray(d.oc) && !local() && (!activa.internet || activa.internet === d.id)) {
+      const n = new Set(d.oc.filter((k) => Number.isInteger(k) && k >= 0 && k < N));
+      const cambio = !ocPC || n.size !== ocPC.size || [...n].some((k) => !ocPC.has(k));
+      ocPC = n; if (cambio) actualizar();
+    }
+    recibir("internet", d.i, d.paso | 0, d.v, d.id, d.negro, d.quieto);
+  }, (e) => { if (e === "unido") preguntar(); pintarEstado(); });
+  setInterval(preguntar, 3000);
+  addEventListener("online", pintarEstado); addEventListener("offline", () => { vivo.internet = 0; pintarEstado(); });
+
+  /* Teclas: con la ventana que lo abrió, las mismas del presentador. F, pantalla completa. */
+  const raiz = document.documentElement, pedirCompleta = raiz.requestFullscreen || raiz.webkitRequestFullscreen;
+  const completa = () => {
+    if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+    if (pedirCompleta) { const p = pedirCompleta.call(raiz); if (p && p.catch) p.catch(() => {}); }
+  };
+  if (!pedirCompleta) $("tp-completa").hidden = true;
+  addEventListener("keydown", (e) => {
+    /* Mientras se edita, ninguna tecla mueve la presentación: si el foco salió del texto, vuelve a él. Esc termina.
+       Recién terminada la edición, si se sigue tecleando (menos de 1 s desde la última letra), esas teclas tampoco;
+       el control remoto (AvPág y RePág) sí. */
+    if (editando) {
+      if (e.key === "Escape") { e.preventDefault(); terminarEdicion(); return; }
+      if (e.key === "PageDown" || e.key === "PageUp" || e.key === "F5" || e.key === "Tab") { e.preventDefault(); return; }
+      /* En el Mac, Inicio y Fin desplazan todo el guion: aquí llevan el cursor al comienzo o al final de la línea */
+      if ((e.key === "Home" || e.key === "End") && !(e.metaKey || e.ctrlKey || e.altKey) && escribiendo(e.target)) {
+        const s = getSelection();
+        if (s && s.modify) { e.preventDefault(); s.modify(e.shiftKey ? "extend" : "move", e.key === "Home" ? "backward" : "forward", "lineboundary"); }
+        return;
+      }
+      if (!escribiendo(e.target) && !(e.metaKey || e.ctrlKey || e.altKey)) { e.preventDefault(); volverAlTexto(); if (e.key.length === 1) document.execCommand("insertText", false, e.key); }
+      return;
+    }
+    if (escribiendo(e.target)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (Date.now() - ultimaLetra < 1000 && !["Escape", "PageDown", "PageUp"].includes(e.key)) { e.preventDefault(); if (e.key.length === 1 || e.key === "Backspace") ultimaLetra = Date.now(); return; }
+    const k = e.key, w = abridor && !abridor.closed ? abridor : null;
+    const mandar = (tipo) => { if (w) w.postMessage({ tipo, quien: "tp" }, "*"); };
+    if (k === "f" || k === "F") completa();
+    else if (k === "F5") e.preventDefault();
+    else if (k === "+" || k === "=") { if (aj.auto) $("tp-rapido").click(); }
+    else if (k === "-" || k === "_") { if (aj.auto) $("tp-lento").click(); }
+    else if (!w) {
+      const d = { ArrowDown: lineaH, ArrowUp: -lineaH, PageDown: rollo.clientHeight * 0.8, PageUp: -rollo.clientHeight * 0.8, " ": rollo.clientHeight * 0.8 }[k];
+      if (d) { e.preventDefault(); aMano(); rollo.scrollTop += d; }
+    }
+    else if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(k)) { e.preventDefault(); mandar("sig"); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); mandar("ant"); }
+    else if (k === "b" || k === "B" || k === ".") mandar("negro");
+    else if (k === "r" || k === "R") mandar("respaldo");
+    else if (k === "Escape") mandar("volver");
+    else if (k === "Home") mandar("inicio");
+    else if (k === "End") mandar("fin");
+  });
+
+  /* Botones. Tras un clic sueltan el foco, para que la barra espaciadora siga moviendo la presentación. */
+  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; };
+  const boton = (id, f) => { $(id).onclick = () => { f(); guardarAj(); pintarAj(); $(id).blur(); }; };
+  const ritmo = (d) => { const p = progreso(); aj.ritmo = Math.min(3.6, Math.max(2, +(aj.ritmo + d).toFixed(1))); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo; };
+  boton("tp-menos", () => { aj.escala = Math.max(0.6, +(aj.escala - 0.1).toFixed(2)); medir(); });
+  boton("tp-mas", () => { aj.escala = Math.min(1.8, +(aj.escala + 0.1).toFixed(2)); medir(); });
+  boton("tp-lento", () => ritmo(-0.1));
+  boton("tp-rapido", () => ritmo(0.1));
+  boton("tp-auto", () => {
+    aj.auto = !aj.auto; manual = false; seguir.hidden = true;
+    if (aj.auto) { const p = y1 > y0 ? Math.min(1, Math.max(0, (rollo.scrollTop - y0) / (y1 - y0))) : 0; inicioRitmo = Date.now() - p * durRitmo; } else saltar(y0, 300);
+  });
+  $("tp-completa").onclick = () => { completa(); $("tp-completa").blur(); };
+  if (SIN_CAMBIOS) { botonEd.hidden = true; $("tp-sep-ed").hidden = true; } /* ?original muestra el guion sin cambios: ahí no se edita */
+  /* Mientras se edita, un clic fuera del texto no le quita el cursor: los botones funcionan igual */
+  document.addEventListener("mousedown", (e) => { if (editando && !editando.t.contains(e.target)) e.preventDefault(); }, true);
+  let rango = null;
+  document.addEventListener("selectionchange", () => { if (!editando) return; const sel = getSelection(); if (sel.rangeCount && editando.t.contains(sel.anchorNode)) rango = sel.getRangeAt(0).cloneRange(); });
+  function volverAlTexto() {
+    const t = editando.t, sel = getSelection(); t.focus();
+    let r = rango && t.contains(rango.startContainer) ? rango : null;
+    if (!r) { r = document.createRange(); r.selectNodeContents(t); r.collapse(false); }
+    sel.removeAllRanges(); sel.addRange(r);
+  }
+  /* Editar el guion de la lámina actual. Se guarda al escribir, igual que en el presentador y el editor: en este
+     navegador y en la nube. Mientras se edita, el texto no avanza solo. Listo o Esc termina. */
+  function empezarEdicion() {
+    const el = pos && bloques.get(pos[0] + "." + pos[1]), t = el && el.querySelector(".tp-t"); if (!t) return;
+    const nota = notaDe(ids[pos[0]], pos[1]);
+    sincronizar(true);
+    editando = { el, t, k: pos[0] + "." + pos[1], llave: nota.llave, orig: nota.orig, progreso: progreso(), scroll: rollo.scrollTop };
+    salto = null; rango = null; t.classList.remove("tp-vacio"); t.textContent = nota.texto;
+    t.setAttribute("contenteditable", "plaintext-only"); if (t.contentEditable !== "plaintext-only") t.setAttribute("contenteditable", "true");
+    t.focus();
+    try { const r = document.createRange(); r.selectNodeContents(t); r.collapse(false); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); } catch (x) {}
+    pintarAj();
+  }
+  /* Al terminar vuelve a donde iba la lectura; si la presentación cambió de lámina mientras tanto, a la lámina nueva */
+  function terminarEdicion() {
+    if (!editando) return;
+    const ed = editando; editando = null;
+    ed.t.removeAttribute("contenteditable"); ed.t.blur();
+    actualizar();
+    const ahora = Date.now();
+    if (pos && ed.k === pos[0] + "." + pos[1]) {
+      inicioRitmo = ahora + 320 - ed.progreso * durRitmo;
+      saltar(aj.auto && !manual ? y0 + (y1 - y0) * ed.progreso : ed.scroll, 320);
+    } else { manual = false; seguir.hidden = true; inicioRitmo = ahora + 820; saltar(y0, 320); }
+    pintarAj();
+  }
+  texto.addEventListener("input", (e) => { if (editando && e.target === editando.t) { ultimaLetra = Date.now(); registrar("n", editando.llave, editando.t.innerText.replace(/\n{3,}/g, "\n\n").trim(), editando.orig); } });
+  /* Pegar o arrastrar deja solo el texto, sin formato, en cualquier navegador */
+  texto.addEventListener("paste", (e) => { if (!editando || !e.clipboardData) return; e.preventDefault(); document.execCommand("insertText", false, e.clipboardData.getData("text/plain")); });
+  texto.addEventListener("drop", (e) => { if (editando) e.preventDefault(); });
+  botonEd.onclick = () => { if (editando) terminarEdicion(); else empezarEdicion(); if (!editando) botonEd.blur(); };
+  addEventListener("pagehide", subirAlSalir);
+  pintarAj();
+  addEventListener("resize", medir);
+  if (window.ResizeObserver) new ResizeObserver(medirBarra).observe(barra);
+
+  /* El guion trae los cambios guardados en la nube, como el presentador */
+  window.pintarNotas = actualizar;
+  window.alOcultas = () => { if (local() || !reciente("internet")) ocPC = null; actualizar(); };
+  sincronizar(true);
+  setInterval(() => { if (document.visibilityState === "visible") sincronizar(true); }, 90000);
+
+  /* Mientras no llega la presentación, muestra la lámina de la dirección: la portada si no dice otra */
+  const [n0, p0] = desdeHash();
+  pos = [Math.max(0, Math.min(T - 1, n0)), Math.max(0, Math.min(pasosL[Math.max(0, Math.min(T - 1, n0))], p0))];
+  actualizar();
+  llegar(true);
+  pedir(); pedirPestana();
+  setInterval(() => { pedir(); pedirPestana(); }, 2000);
 }
 </script>
 <style>

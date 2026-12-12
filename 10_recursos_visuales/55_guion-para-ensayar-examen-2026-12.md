@@ -29,6 +29,8 @@ Arriba hay tres botones, de más ayuda a menos:
 
 El horario es el del plan de estudio. El viernes 11 en la noche o el sábado 12 en la mañana, Texto. El sábado antes de las 17:00, Claves, y a las 17:00 el ensayo completo ante otra persona. El domingo antes de las 12:00, Solo lámina, y a las 12:00 el ensayo tranquilo. Si el examen es el martes 15, el lunes 14 repite el domingo. El día del examen, solo lo de “Tal cual” y las frases fijas, en voz alta.
 
+Para los ensayos completos sirven también la vista del presentador (tecla P) y el [teleprompter](53_presentacion-oficial-examen/README.md#teleprompter) (tecla T), que muestra el guion en letra grande al paso de las láminas y dice si se va antes o después del guion. La página lo dice en “Cómo ensayarlo”: se usa como apoyo y se mira solo si se traba.
+
 ## Por qué así
 
 - **Por ideas, no palabra por palabra.** Los actores aprenden el sentido de cada parte y su orden, y las palabras salen de ahí (Noice y Noice, 2006). Por eso solo la apertura, la pregunta, el cierre y cuatro frases van tal cual. Esas frases son también donde se retoma si se pierde el hilo.
@@ -73,6 +75,12 @@ Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches befo
 van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-11 — El teleprompter
+
+- **Qué cambió:** “Cómo se usa” y “Cómo ensayarlo”, en la página y en el PDF, nombran el teleprompter de la presentación (tecla T) como apoyo para los ensayos completos.
+- **Cómo estaba antes:** para los ensayos completos se nombraba solo la vista del presentador.
+- **Por qué:** el autor pidió un teleprompter sincronizado con las láminas, y el guion para ensayar debe decir cuándo usarlo.
 
 ### 2026-12-11 — Creación
 

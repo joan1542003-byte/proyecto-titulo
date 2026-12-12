@@ -41,7 +41,7 @@ G["metodo"] = """<details class="caja" open>
 <li><b>Si el examen es el martes 15,</b> el lunes 14 repite el domingo.</li>
 <li><b>El día del examen:</b> solo lo de “Tal cual” y las frases fijas, en voz alta. Nada nuevo.</li>
 </ul>
-<p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
+<p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. Con T se abre el teleprompter: el guion en letra grande, al paso de las láminas, que dice si vas antes o después del guion. Úsalo como apoyo y míralo solo si te trabas. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
 </details>"""
 G["control"] = [["La lámina 15 parte a los", r(t15)], ["La lámina 22 parte a los", r(t22)], ["La lámina 28 parte a los", r(t28)]]
 G["aprieta"] = (f"Los tres tiempos van redondeados para recordarlos. Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16, la 17 y la 21: ahorras unos {a15} segundos. "
