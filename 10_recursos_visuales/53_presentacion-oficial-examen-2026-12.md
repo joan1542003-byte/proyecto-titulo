@@ -9,11 +9,11 @@ La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_prese
 - **Teleprompter:** el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Se abre con la tecla T, o desde el inicio en otro aparato. Detrás del texto se ve la lámina que se proyecta, con un negro encima para que el texto se lea; en la lámina 1 se ve solo la portada, sin texto ni negro. Se pueden cambiar el tamaño de la letra, la velocidad, el negro y el guion, y los ajustes se guardan en la nube.
 - **Editor:** todas las láminas con su guion al lado, para cambiar textos y el tamaño de su letra. Los cambios se guardan en la nube y llegan en uno o dos segundos a los aparatos abiertos, también al computador del examen.
 - **Video en loop** ([`video.html`](53_presentacion-oficial-examen/video.html)): las visuales del proyecto a pantalla completa, sin fin.
-- **Configuración:** un interruptor por lámina para mostrarla u ocultarla. La oculta no sale al avanzar ni en el PDF de la barra, y las demás se numeran seguidas. Sigue en Todas (tecla G) y en el celular, por si una pregunta la necesita.
+- **Configuración:** un interruptor por lámina para mostrarla u ocultarla, también en las de respaldo. La oculta no sale al avanzar ni en el PDF de la barra, y las demás se numeran seguidas. Sigue en Todas (tecla G) y en el celular, por si una pregunta la necesita.
 
-Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,8 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 11 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
+Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,8 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 10 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
 
-El guion dura unos **13 min 54 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md). Para aprender el guion y ensayarlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+El guion dura unos **13 min 48 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md). Para aprender el guion y ensayarlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
 
 ## Cómo se planteó
 
@@ -42,7 +42,7 @@ Los puntos son los de la [tarea 18, B](../00_gobernanza/por-hacer.md#b-presentac
 | Mostrar de dónde salen los criterios: primero la interfaz y después una tabla. | Lámina 19: los ocho criterios señalados sobre la pantalla “Todo listo”. Lámina 20: la Tabla 1 de la memoria, con cada decisión, su fundamento y lo descartado. |
 | Una línea de tiempo corta, del objeto del Seminario a Relevo. | Lámina 14: once hitos, de marzo a noviembre, con los tres del giro marcados, y el giro en una línea: en vez de alejar el teléfono, hacer que la intención vuelva a tiempo. |
 | Una lámina de respaldo “Del Seminario a hoy”. | R1: cada observación de la comisión del 20 de julio y dónde se responde. El respaldo va después de “Gracias” solo si se abre con R, y en un PDF aparte. |
-| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 13 min 54 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
+| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 13 min 48 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
 | El PDF de menos de 15 MB es el respaldo oficial. | 35 páginas, 6,8 MB, y el respaldo para preguntas en otro PDF. |
 
 El 26 de noviembre el autor sumó otros pedidos:
@@ -85,19 +85,19 @@ Cuatro partes, como pidió el autor el 25 de noviembre: el problema, lo que inve
 | 15 | 6:40 | Cómo funciona Relevo | Preparar, seguir en el celular, oír la señal y decidir, con la app funcionando |
 | 16 | 8:14 | La aplicación, más allá de un relevo | La primera vez, actividades, ayuda y ajustes |
 | 17 | 8:28 | El objeto | El Tag de la prueba y la propuesta: Relevo Home y Relevo Go, con la cara como botón |
-| 18 | 9:05 | El sistema completo | Cómo se conectan la persona, la app, el Tag y los datos, y la privacidad |
-| 19 | 9:30 | Criterios | Cada decisión responde a un criterio, sobre la pantalla “Todo listo” |
-| 20 | 9:53 | Por qué cada decisión | La Tabla 1 de la memoria |
-| 21 | 10:04 | Identidad | Cuatro círculos que se pasan el turno: el tiempo, el primer paso, el lugar y la decisión |
-| 22 | 10:23 | Prueba en los hogares | Tres personas, cinco semanas, primero con el Tag y después con el celular |
-| 23 | 10:49 | Con el Tag | Casi siempre recordaron a tiempo |
-| 24 | 11:13 | Con el teléfono | Recordaron igual, pero dos de tres respondieron más tarde; empezar dependió del momento más que de la señal |
-| 25 | 11:52 | Qué respondió el proyecto | No se puede atribuir al Tag ni al lugar: compatible con los resultados, pero no probada |
-| 26 | 12:28 | Dos límites para el diseño | La señal depende del objeto y recordar no obliga a empezar |
-| 27 | 12:57 | Lo que sigue | La próxima prueba, qué se prueba con Relevo impreso y la factibilidad en tres etapas |
-| 28 | 13:30 | Aporte | Decisiones de diseño que se pueden comprobar, cada una con su respuesta |
-| 29 | 13:50 | Gracias | La presentación se detiene aquí |
-| R1 a R11 | | Respaldo (tecla R y PDF aparte) | Del Seminario a hoy, objetivos, método, la señal, los cambios, los planos, Chile, la continuidad, el sistema por dentro, el modelo paramétrico y el uso de IA |
+| 18 | 9:00 | El sistema completo | Cómo se conectan la persona, la app, el Tag y los datos, y la privacidad |
+| 19 | 9:25 | Criterios | Cada decisión responde a un criterio, sobre la pantalla “Todo listo” |
+| 20 | 9:48 | Por qué cada decisión | La Tabla 1 de la memoria |
+| 21 | 9:59 | Identidad | Cuatro círculos que se pasan el turno: el tiempo, el primer paso, el lugar y la decisión |
+| 22 | 10:17 | Prueba en los hogares | Tres personas, cinco semanas, primero con el Tag y después con el celular |
+| 23 | 10:44 | Con el Tag | Casi siempre recordaron a tiempo |
+| 24 | 11:08 | Con el teléfono | Recordaron igual, pero dos de tres respondieron más tarde; empezar dependió del momento más que de la señal |
+| 25 | 11:47 | Qué respondió el proyecto | No se puede atribuir al Tag ni al lugar: compatible con los resultados, pero no probada |
+| 26 | 12:23 | Dos límites para el diseño | La señal depende del objeto y recordar no obliga a empezar |
+| 27 | 12:52 | Lo que sigue | La próxima prueba, qué se prueba con Relevo impreso y la factibilidad en tres etapas |
+| 28 | 13:24 | Aporte | Decisiones de diseño que se pueden comprobar, cada una con su respuesta |
+| 29 | 13:45 | Gracias | La presentación se detiene aquí |
+| R1 a R10 | | Respaldo (tecla R y PDF aparte) | Del Seminario a hoy, objetivos, método, la señal, los cambios, los planos, Chile, la continuidad, el sistema por dentro y el rol del diseño frente a la IA |
 
 ## Coreografía por lámina
 
@@ -140,7 +140,7 @@ Qué se ve en cada lámina. Desde el 9 de diciembre todo llega con la lámina, c
 
 **16. La aplicación, más allá de un relevo.** Los cuatro teléfonos, cada uno con su grabación: la primera vez, las actividades, la ayuda y los ajustes.
 
-**17. El objeto.** El Tag de la prueba, en una foto que lo muestra de cerca, Relevo Home, Relevo Go y sus textos. La cara como botón viene de la prueba: una persona nunca encontró el botón del Tag. Desde el 12 de diciembre, la última línea dice que el modelo 3D es paramétrico: si la placa mide otra cosa, las piezas se recalculan.
+**17. El objeto.** El Tag de la prueba, en una foto que lo muestra de cerca, Relevo Home, Relevo Go y sus textos. La cara como botón viene de la prueba: una persona nunca encontró el botón del Tag.
 
 **18. El sistema completo.** Las partes y sus textos. A la izquierda, la línea punteada separa lo que se ve, arriba, de lo que no se ve, abajo. Las líneas van de la persona a la aplicación, de la aplicación al Tag verde y a Supabase, y de ahí al panel de la prueba. Al llegar, las conexiones se dibujan una tras otra, en ese orden, y un punto recorre la que va al Tag y la que va a Supabase.
 
@@ -170,7 +170,7 @@ Qué se ve en cada lámina. Desde el 9 de diciembre todo llega con la lámina, c
 
 Es lo que el autor dice en cada lámina. Está también en la vista del presentador (tecla P), en el teleprompter (tecla T) y en el control del celular. Lo de cada lámina aparece solo, así que se pulsa solo para cambiar de lámina, de concepto en la lámina 2 o de momento en la lámina 15. Los minutos son estimados, a 2,7 palabras por segundo y un segundo por cada pulsación.
 
-**Si el tiempo aprieta.** Hay tres puntos de control, redondeados para recordarlos: la lámina 15 parte a los 6:40, la 22 a los 10:20 y la 28 a los 13:30. Si al llegar a la 15 va más de 30 segundos tarde, en la 16 basta la primera frase, en la 17 se salta la frase de los modelos paramétricos y en la 21 bastan el logo y sus colores. Si al llegar a la 27 pasa de los 13 minutos, basta decir la próxima prueba y que cada etapa parte solo si la anterior da evidencia. Las versiones cortas, con lo que ahorra cada una, están en el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+**Si el tiempo aprieta.** Hay tres puntos de control, redondeados para recordarlos: la lámina 15 parte a los 6:40, la 22 a los 10:20 y la 28 a los 13:20. Si al llegar a la 15 va más de 30 segundos tarde, en la 16 basta la primera frase y en la 21 bastan el logo y sus colores. Si al llegar a la 27 pasa de los 13 minutos, basta decir la próxima prueba y que cada etapa parte solo si la anterior da evidencia. Las versiones cortas, con lo que ahorra cada una, están en el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
 
 ### Apertura (desde el minuto 0:00)
 
@@ -254,7 +254,7 @@ La aplicación tiene más que el relevo. La primera vez pide consentimiento y ex
 
 **17. El objeto**
 
-En la prueba usé el Tag comercial. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. Son paramétricos. O sea, si la placa mide otra cosa, las piezas se recalculan. Todavía no se imprimen.
+En la prueba usé el Tag comercial. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. Todavía no se imprimen.
 
 **18. El sistema completo**
 
@@ -272,7 +272,7 @@ La tabla junta cada decisión con su fundamento y lo que descarté. Por ejemplo,
 
 La identidad sale del nombre. Un relevo es pasar algo de una mano a otra, aquí de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión.
 
-### Parte 4 · La prueba (desde el minuto 10:23)
+### Parte 4 · La prueba (desde el minuto 10:17)
 
 **22. Prueba en los hogares**
 
@@ -298,7 +298,7 @@ Quedan dos límites para el diseño. A la izquierda, la señal depende del objet
 
 ¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Así se comparan sin que pese el orden. Con Relevo impreso se prueban su forma, su sonido y su ubicación. Y algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo. A la derecha, la factibilidad en tres etapas: prototipo, piloto y producto. Cada etapa parte solo si la anterior da evidencia.
 
-### Cierre (desde el minuto 13:30)
+### Cierre (desde el minuto 13:24)
 
 **28. Aporte**
 
@@ -319,8 +319,7 @@ Muchas gracias. Quedo atento a sus preguntas.
 - **R7. En Chile, el teléfono es la puerta a internet.** Respaldo: el contexto chileno, si preguntan por la cifra del 99,1 %.
 - **R8. La interfaz sostiene la continuidad.** Respaldo: la cita de Denis Parra. Es opinión experta, no un estudio.
 - **R9. Por dentro: la persona, la aplicación y el Tag.** Respaldo: qué hace cada parte del sistema en cada momento.
-- **R10. El modelo es paramétrico.** Respaldo: el modelo es paramétrico. El chasis es la única pieza que toca la placa, y las demás se miden desde el chasis. Por eso, si la placa mide otra cosa, el programa las recalcula todas. Arriba, Relevo Go con cinco placas posibles, a la misma escala. La placa no se ha medido, así que el modelo usa 32 mm. Abajo, lo que comprueba otro programa en ese modelo. Si preguntan por Home, su pie mide siempre 52 mm y lo que cambia es su interior.
-- **R11. Lo que hice y lo que hicieron las herramientas.** Respaldo: lo que hice y lo que hicieron las herramientas de IA. A la izquierda, el trabajo propio. A la derecha, lo que hicieron las herramientas. Abajo, todo lo que propusieron se revisó, se corrigió o se descartó.
+- **R10. El rol del diseño frente a la IA.** Respaldo: el rol del diseño frente a la IA. En la primera fila, el diseño define qué hacer. Es el problema, la investigación, las entrevistas y los ocho criterios, y también los bocetos y los prototipos en Figma, que dicen qué pasa, en qué pantalla y con qué palabras. En la segunda, la IA ayuda a hacerlo. Escribió el código de la app, ayudó a modelar el objeto en 3D a partir de mis bocetos, propuso fuentes, apoyó la revisión de textos y citas y ayudó a ordenar el proceso. No generó datos, participantes, citas ni resultados. En la tercera, el diseño prueba y decide. Cada versión se instaló y se probó. Cada fuente útil la leí antes de usarla. Y en cada vuelta decidí qué se incorporaba. Abajo, el mayor costo del proyecto fue el trabajo de diseño. Son 255 horas, que al ingreso mínimo valen unos 784 000 pesos, frente a unos 100 000 pesos en suscripciones de IA. O sea, la IA ahorró tiempo y recursos, pero las decisiones son mías y respondo por ellas.
 
 
 ## Cómo se comprobó
@@ -351,6 +350,7 @@ Muchas gracias. Quedo atento a sus preguntas.
 - **Letra, nube y movimiento (12 de diciembre):** una prueba automática en Chrome cambió la letra de los textos, del presentador y del teleprompter, y midió cuánto tarda el cambio en verse en otro aparato abierto: cerca de un segundo y medio un texto, y entre 2,4 y 2,6 segundos un ajuste de lectura. Usó una nube falsa que ordena los datos como el servidor, sin tocar el servidor real. Encontró que dos aparatos abiertos podían avisarse y guardar sin parar, porque el servidor devuelve los datos en otro orden. Se corrigió, y con siete aparatos abiertos y quietos no hubo ninguna llamada en 12 segundos. Las láminas que se mueven llegan completas al volver atrás, al editar, con `?quieto` y con “Reducir movimiento”, y terminan igual que en el PDF. Después, una revisión independiente con sus propias pruebas encontró ocho fallas, y se corrigieron y se volvieron a probar. Pegar o escribir sobre una parte con letra propia, como el “de 45”, dejaba el tamaño dentro del texto. La barra del editor no quedaba fija. `?original` dejaba escribir el guion y borraba los cambios del navegador. Un texto con el cursor no tomaba el tamaño puesto en otro aparato. Un teleprompter que se estaba editando se movía con los ajustes de otro. La lista de versiones contaba los ajustes de lectura. Lo hecho sin internet tardaba hasta un minuto en subir, y la página del guion juntaba los párrafos. Al volver a probar apareció que la lámina 4 terminaba con una marca vertical que el PDF no tiene, y se quitó. Al final pasaron las 35 pruebas anteriores, con 570 comprobaciones, las 85 nuevas y 93 de la revisión. Las otras nueve de la revisión esperan otra cosa que lo pedido, como un “1” guardado donde la página no guarda nada al 100 %, y se revisaron una por una. El PDF de la presentación y el del guion no cambian.
 - **La lámina de fondo del teleprompter (12 de diciembre):** una prueba automática en Chrome abrió la presentación y el teleprompter con la tecla T y recorrió las láminas. Comprobó que detrás del texto se ve la lámina que se proyecta, entera y del tamaño que cabe bajo la barra, con el negro al 85 %. La portada se ve sin negro y sin texto, y al cambiar el negro con − o + se ve un momento cómo queda. **Negro** va de 50 a 100 % y se guarda en ese navegador y en la nube. La pantalla en negro también se ve en el fondo, con su aviso. Con una nube falsa, el negro llegó al otro teleprompter en menos de medio segundo, aun mientras se editaba, y al revés en dos segundos y medio. Otras pruebas midieron el fondo y la barra en computadores, iPad y iPhone, en Chrome y WebKit. Una revisión independiente, con sus propias pruebas, no encontró fallas de funcionamiento, pero sí cuatro detalles. La barra pasaba a dos filas en 1280 px. En la portada, − y + no mostraban nada. Al dejar la portada, la lámina siguiente se veía clara una décima de segundo. Con el negro al 100 %, la pantalla en negro no se notaba. Se corrigieron y se volvieron a probar. La barra cabe en una fila desde 1180 px, y en pantallas de menos de 1400 px un problema se avisa bajo la barra, sin mover el texto. La batería completa, con 65 pruebas, sumó 859 comprobaciones bien. Las que fallaron se repitieron solas y pasaron, salvo las mismas de antes, que esperan otra cosa que lo pedido, y una de tiempo entre dos teleprompter que falla igual con la versión publicada. El PDF de la presentación y el del guion no cambian.
 - **Láminas para la comisión (12 de diciembre, en la tarde):** cada frase de las láminas 17 y 23, de R10 y de R11 se contrastó con la memoria entregada, el Anexo E, la sección H.8 y el modelo del objeto. Las cinco siluetas de R10 salen de la regla del modelo (`contorno_gota`, en `modelo.py`) con las medidas de `comprobaciones.json`, y cada una mide lo que dice su rótulo. Las láminas se capturaron con Chrome sin ventana y con la red bloqueada: todos los textos miden 22 px o más, salvo las notas al pie de 20 px, y ninguno choca. Una revisión independiente leyó las cuatro láminas y sus notas contra las fuentes y comparó la silueta de 32 mm con la pieza real, con 0,011 mm de diferencia. No encontró cifras erradas, pero sí trece detalles, y se aplicaron. R10 ponía “Otro programa lo comprueba” bajo las cinco gotas, pero solo se generó y comprobó el modelo de 32 mm. R11 ponía la programación bajo “Con ayuda de herramientas de IA”, y el Anexo E dice que las herramientas escribieron el código. Ninguna lámina definía “cúpula”, la nota de R10 no decía que el objeto aún no se imprime y “fabricarlo en 3D” mezclaba dos ideas. La frase de los conteos pasó al final del guion de la lámina 23, donde se lee, y la herramienta se llama Claude Code en todas partes. También notó que la memoria dice que solo el chasis depende de la placa, mientras el modelo recalcula todas las piezas. Las dos cosas son ciertas, porque las demás piezas se miden desde el chasis, y el guion de R10 y la respuesta lu3 lo explican. La batería completa, con 65 pruebas, sumó 895 comprobaciones bien. Fallaron las mismas seis pruebas que con la versión publicada, con los mismos mensajes: esperan otra cosa que lo pedido, salvo una de tiempo entre dos teleprompter. Tres pruebas que contaban 9 láminas de respaldo ahora cuentan 11. Dos que fallaron por la carga del computador se repitieron y pasaron. La prueba del control en jsdom no corrió, porque falta esa biblioteca en este computador; la prueba de punta a punta de los controles cubre lo mismo y pasó completa. Los dos PDF se armaron de nuevo con un perfil nuevo de Chrome: 35 páginas y 6,8 MB, y 11 páginas de respaldo. El guion para ensayar se generó de nuevo: 2156 palabras y unos 13 min 54 s.
+- **El respaldo ocultable y el rol del diseño frente a la IA (12 de diciembre, en la noche):** una prueba automática nueva ocultó dos láminas de respaldo, con la red bloqueada y una nube falsa. Comprobó que R abre la primera a la vista y que las flechas saltan las ocultas. Las demás se numeran R1 a R8 en la lámina, la barra, el teleprompter, el presentador y el celular. La configuración las muestra apagadas en su propia grilla y no deja ocultar todo el respaldo, el editor tiene un interruptor por lámina y el PDF del respaldo las deja fuera. Las 67 pruebas automáticas sumaron 921 comprobaciones bien, y fallaron las mismas seis pruebas que con la versión publicada, con los mismos mensajes. Una revisión independiente contrastó R10 y su guion con el capítulo 10, la Tabla 2 y el Anexo E. No encontró cifras erradas, pero sí seis detalles, y se aplicaron. La lámina no nombraba los bocetos, la verificación de citas ni el orden del proceso, y los 784 000 pesos podían leerse como plata gastada, cuando son horas valoradas al ingreso mínimo. La tercera fila se partió en frases cortas, y el guion dice “el diseño define qué hacer” para que se entienda al oído, sin la frase “no reemplaza el criterio”. R10 se capturó con Chrome sin ventana: todos los textos miden 22 px o más, salvo la nota de 20 px, y ninguno choca. Ni las láminas ni el guion ni los PDF dicen “paramétrico”.
 
 ## Pendiente
 
@@ -361,6 +361,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 (noche) — Sin lo paramétrico, con el rol del diseño frente a la IA
+
+- **Qué cambió:** sale lo paramétrico: la línea de la lámina 17, la frase de su guion y el respaldo R10 de ese tema. El respaldo de la IA pasa a ser R10, “El rol del diseño frente a la IA”, con tres filas: el diseño define qué hacer, la IA ayuda a hacerlo y el diseño prueba y decide. Una flecha vuelve de la tercera a la primera, y abajo está el costo del trabajo de diseño frente al de las herramientas (Tabla 2). Las láminas de respaldo también se ocultan en la configuración y en el editor. El guion dura unos 13 min 48 s, y las láminas 18 a 29 empiezan unos seis segundos antes. La versión de la página pasa a `2026-12-12 21:30` y la caché del sitio a `relevo-presentacion-2026-12-12-rol-ia`. “Cómo se comprobó” suma lo de este cambio.
+- **Cómo estaba antes:** había 11 láminas de respaldo, con R10 sobre el modelo paramétrico y R11 sobre lo propio y lo hecho con herramientas de IA. La lámina 17 decía que el modelo 3D es paramétrico. Solo se podían ocultar las 29 láminas de la presentación. El guion duraba unos 13 min 54 s.
+- **Por qué:** el autor pidió poder desactivar láminas, porque puede que no use las nuevas. También pidió sacar lo paramétrico, porque no es un tema que maneje, y profundizar la lámina del rol del diseño frente a la IA, que le gustó.
 
 ### 2026-12-12 — Láminas para la comisión
 

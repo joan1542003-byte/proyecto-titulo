@@ -24,15 +24,15 @@ Solo usa información pública y profesional. No incluye datos de contacto, vida
 
 **La rúbrica.** Formulación pesa 20 %, Desarrollo de la investigación 40 % y Propuesta de diseño 40 %. La pauta del Pase marcó Ajustar en cuatro criterios: análisis bibliográfico (D5), usuario y contexto de aplicación (D6), memoria y presentación (1.1) y solución de diseño (P1).
 
-Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 29 láminas y once de respaldo, R1 a R11. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2. Desde el 10 de diciembre, qd18, qd19 y qd20 están dentro de c9, c11 y c10, que ya preguntaban lo mismo.
+Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 29 láminas y diez de respaldo, R1 a R10. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2. Desde el 10 de diciembre, qd18, qd19 y qd20 están dentro de c9, c11 y c10, que ya preguntaban lo mismo.
 
 ## La comisión en una mirada
 
 | Integrante | De dónde viene | Qué mirará (especulación) | Láminas que más le hablan |
 | --- | --- | --- | --- |
-| Aarón Montoya-Moraga | Diseño UDP: coordina la mención Interacción Digital y los cursos de profundización, y dirige el Laboratorio de Interacción Digital. Ingeniería eléctrica, ITP de NYU y MIT Media Lab. Su línea oficial incluye el diseño computacional paramétrico de fuente abierta. Electrónica, sonido y código abierto. | El objeto como máquina sonora, la conexión por Bluetooth y sus fallas, el modelo 3D, la licencia del código y el rol del diseño frente a la IA. Qué cambió desde el Seminario. | 14, 15, 17 y 18. Respaldo R1, R4, R6, R9, R10 y R11. |
-| Jacob Bustamante Salazar | Cuerpo académico de Diseño UDP. Docente de Diseño en la Universidad de Chile desde 2003: métodos cuantitativos, semiótica de la imagen, visualización de información, IA con mirada crítica, Seminario y Proyecto de título. | Qué se puede afirmar con tres personas, cómo se midió el recuerdo oportuno, los gráficos, el pitido y la identidad como signos, el paso de los hallazgos a los criterios y el cuidado de los datos. | 9, 12, 13, 19 a 21 y 22 a 26. Respaldo R2, R3 y R11. |
-| Luca Dalbosco | Diseño de producto y diseño computacional en Santiago. Ingeniería en Diseño en la UAI. Diseño de producto del reloj El Número Uno, premiado en 2025. No tiene ficha en los sitios oficiales de la UDP. | La carcasa como pieza de producto: calce, botón, pila, sonido y fabricación. El modelo paramétrico. Qué aporta el objeto frente al teléfono. El paso de prototipo a producto. | 15, 17, 18 y 27. Respaldo R6 y R10. |
+| Aarón Montoya-Moraga | Diseño UDP: coordina la mención Interacción Digital y los cursos de profundización, y dirige el Laboratorio de Interacción Digital. Ingeniería eléctrica, ITP de NYU y MIT Media Lab. Su línea oficial incluye el diseño computacional paramétrico de fuente abierta. Electrónica, sonido y código abierto. | El objeto como máquina sonora, la conexión por Bluetooth y sus fallas, el modelo 3D, la licencia del código y el rol del diseño frente a la IA. Qué cambió desde el Seminario. | 14, 15, 17 y 18. Respaldo R1, R4, R6, R9 y R10. |
+| Jacob Bustamante Salazar | Cuerpo académico de Diseño UDP. Docente de Diseño en la Universidad de Chile desde 2003: métodos cuantitativos, semiótica de la imagen, visualización de información, IA con mirada crítica, Seminario y Proyecto de título. | Qué se puede afirmar con tres personas, cómo se midió el recuerdo oportuno, los gráficos, el pitido y la identidad como signos, el paso de los hallazgos a los criterios y el cuidado de los datos. | 9, 12, 13, 19 a 21 y 22 a 26. Respaldo R2, R3 y R10. |
+| Luca Dalbosco | Diseño de producto y diseño computacional en Santiago. Ingeniería en Diseño en la UAI. Diseño de producto del reloj El Número Uno, premiado en 2025. No tiene ficha en los sitios oficiales de la UDP. | La carcasa como pieza de producto: calce, botón, pila, sonido y fabricación. El modelo paramétrico. Qué aporta el objeto frente al teléfono. El paso de prototipo a producto. | 15, 17, 18 y 27. Respaldo R6. |
 
 ## Aarón Montoya-Moraga
 
@@ -110,7 +110,7 @@ Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y 
 | Definir la plataforma y justificar Android frente a iOS (E15-13). | Resuelto. | Cap. 12, “Tecnología”. Láminas 15 y 18. Respuesta g10. | La app es solo para Android y se instala como archivo, sin tienda. |
 | Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 32. Lámina 27. | No hay precio de venta. La instalación es un archivo APK. |
 | Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 138 000 pesos, con cuatro Tags. Piloto: entre 10 100 y 12 150 pesos por hogar. Lámina 27. | No hay una lista de materiales cotizada de Relevo Home y Go. |
-| Definir el rol y el valor del diseñador (E15-16). | En parte. | Cap. 12 y Tabla 2: 255 horas de trabajo de diseño, unos 784 000 pesos valoradas como estudiante y unos 1 466 000 recién titulado. Cap. 10, “Uso de inteligencia artificial”. Anexo E. Cap. 14. Respaldo R11. | El Anexo E dice que no había experiencia previa en Kotlin. |
+| Definir el rol y el valor del diseñador (E15-16). | En parte. | Cap. 12 y Tabla 2: 255 horas de trabajo de diseño, unos 784 000 pesos valoradas como estudiante y unos 1 466 000 recién titulado. Cap. 10, “Uso de inteligencia artificial”. Anexo E. Cap. 14. Respaldo R10. | El Anexo E dice que no había experiencia previa en Kotlin. |
 | Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 11, “Objeto propio”. Figuras 29, 30 y 39. Lámina 17 y respaldo R6. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son supuestas. |
 | No usar “mediación” sin definirla (E15-01). | Resuelto. | La memoria ya no usa la palabra. *Phygital*, señal y Tag están en el glosario. Lámina 2. | Nada relevante. |
 | Justificar la modalidad: luz, señal visual o sonido (E15-10). | Resuelto como argumento. No se probó con personas. | Cap. 11, “Señal”. Cap. 4. Tabla 1. Respaldo R4. | La luz se dejó también porque no era factible en el tiempo disponible (D-070). |
@@ -323,9 +323,9 @@ Ya estaban:
 
 **lu3. ¿El modelo es paramétrico? ¿Qué pasa si la placa mide otra cosa?** (también Aarón)
 - R: Sí. Un programa en Python lee las medidas de un archivo y genera todas las piezas, con bibliotecas de código abierto: manifold3d, trimesh y numpy.
-- D: Si cambia la placa, se cambia la medida y se vuelve a generar. Relevo Go mediría 36 × 46,5 mm con una placa de 24 mm y 44 × 54,5 mm con una de 32. El chasis es la única pieza que toca la placa, como dice la Tabla H7. Las demás se miden desde el chasis, así que también se recalculan. Home mantiene su pie de 52 mm y cambia por dentro. Otro programa comprueba que las piezas sean sólidos cerrados, que no choquen en tres posiciones y que la tapa entre girando.
-- L: Las medidas de la placa son supuestas, porque no la medí. Las comprobaciones son del modelo de 32 mm, el único que se generó. El modelo y sus programas se hicieron con ayuda de Claude Code, a partir de mis bocetos (Anexo E).
-- Dónde: Anexo H (H.8), Anexo E y el documento del modelo. Lámina 17 y respaldo R10.
+- D: Si cambia la placa, se cambia la medida y se vuelve a generar. Relevo Go mediría 36 × 46,5 mm con una placa de 24 mm y 44 × 54,5 mm con una de 32. Otro programa comprueba que las piezas sean sólidos cerrados, que no choquen en tres posiciones y que la tapa entre girando.
+- L: Las medidas de la placa son supuestas, porque no la medí. El modelo se hizo con ayuda de Claude Code, a partir de mis bocetos (Anexo E).
+- Dónde: Anexo H (H.8), Anexo E y el documento del modelo. Lámina 17.
 
 **lu4. ¿Qué cambia si fabricas cien o mil?**
 - R: Para el piloto basta la impresión 3D: unos 20 g de PLA en Home y 13 g en Go, sin soportes.
@@ -426,8 +426,8 @@ Ya estaban:
 
 Ya estaban:
 
-- La app la programaron herramientas de IA. ¿Qué diseñaste tú y qué parte del sistema puedes explicar? (c5, Aarón; respaldo R11)
-- Usaste IA para buscar fuentes y revisar textos. ¿Cómo sé que las citas y los datos no los inventó una herramienta? (qb9, Jacob; respaldo R11)
+- La app la programaron herramientas de IA. ¿Qué diseñaste tú y qué parte del sistema puedes explicar? (c5, Aarón; respaldo R10)
+- Usaste IA para buscar fuentes y revisar textos. ¿Cómo sé que las citas y los datos no los inventó una herramienta? (qb9, Jacob; respaldo R10)
 - ¿Cómo verificaste que tus citas dicen lo que dicen las fuentes? (qd7)
 - ¿Dónde se guardan los datos y quién los ve? (g12)
 - ¿Cómo cuidaste a las personas y sus datos? (g17)
@@ -465,19 +465,16 @@ Viene de una búsqueda del 10 de diciembre sobre exámenes de grado, láminas y 
 
 ## Cómo orientar la presentación
 
-El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la memoria y respondan las prioridades de los profesores guía ([documento 53](53_presentacion-oficial-examen-2026-12.md)). El 11 de diciembre, después de dos revisiones, cambiaron otras frases y tres grabaciones. Desde el 12 de diciembre el guion dura 13 min 54 s. Desde el 12 de diciembre se mueven siete láminas: la 2 y la 15 con la tecla, y la 4, la 8, la 18, la 21 y la 22 al llegar. Cada lámina se entiende sola.
+El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la memoria y respondan las prioridades de los profesores guía ([documento 53](53_presentacion-oficial-examen-2026-12.md)). El 11 de diciembre, después de dos revisiones, cambiaron otras frases y tres grabaciones. Desde la noche del 12 de diciembre el guion dura 13 min 48 s. Desde el 12 de diciembre se mueven siete láminas: la 2 y la 15 con la tecla, y la 4, la 8, la 18, la 21 y la 22 al llegar. Cada lámina se entiende sola.
 
-**Dos frases nuevas en el guion.** Están en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Suman unos 8 segundos. Desde el 12 de diciembre también se leen, en corto, en las láminas 17 y 23.
+**Una frase nueva en el guion.** Está en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Desde la noche del 12 de diciembre ya no está la de la lámina 17 sobre el modelo paramétrico: el autor pidió sacarla, porque no es un tema que maneje.
 
-- Lámina 17, para Luca Dalbosco y Aarón Montoya-Moraga: “Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. Son paramétricos. O sea, si la placa mide otra cosa, las piezas se recalculan. Todavía no se imprimen.”
-- Lámina 23, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.” Desde el 12 de diciembre va al final de la lámina, después de lo que decidió cada persona, que es donde se lee.
+- Lámina 23, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.” Desde el 12 de diciembre va al final de la lámina, después de lo que decidió cada persona, y también se lee en la lámina.
 
-**Cuatro láminas para la comisión (12 de diciembre).** Muestran lo que busca cada integrante, sin nombrar a nadie ni citar su obra. Todo sale de la memoria, de sus anexos y del modelo del objeto.
+**Dos láminas para la comisión (12 de diciembre).** Muestran lo que busca cada integrante, sin nombrar a nadie ni citar su obra. Todo sale de la memoria y de sus anexos. La noche del 12 de diciembre salieron la línea paramétrica de la lámina 17 y el respaldo del modelo paramétrico, a pedido del autor. Desde entonces las láminas de respaldo también se pueden ocultar en la configuración.
 
-- Lámina 17: la última línea dice que el modelo 3D es paramétrico. Para Luca Dalbosco y Aarón Montoya-Moraga.
 - Lámina 23: una nota dice por qué hay conteos y no porcentajes. Para Jacob Bustamante.
-- R10, “El modelo es paramétrico”: Relevo Go a escala para cinco medidas de la placa, lo que comprueba el otro programa y las bibliotecas de código abierto. Responde lu3, de Luca Dalbosco y Aarón Montoya-Moraga.
-- R11, “Lo que hice y lo que hicieron las herramientas”: el trabajo propio y lo que hicieron las herramientas de IA, según el Anexo E. Responde c5 y qb9, y el rol del diseño frente a la IA que Aarón Montoya-Moraga pidió definir en el Seminario (E15-16). Jacob Bustamante enseña IA con mirada crítica.
+- R10, “El rol del diseño frente a la IA”: el diseño define qué hacer, la IA ayuda a hacerlo y el diseño prueba y decide, en cada vuelta. Abajo, el costo del trabajo de diseño frente al de las herramientas (Tabla 2). Responde c5 y qb9, y el rol y el valor del diseñador que se pidió definir en el Seminario (E15-16). Jacob Bustamante enseña IA con mirada crítica.
 
 **Lámina por lámina**
 
@@ -488,14 +485,14 @@ El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la m
 | 12 y 13. Pregunta, hipótesis y método | Jacob Bustamante | Decir “recuerdo oportuno” con su definición, sin apurarse. Es lo que la prueba mide (j3). Tener R2 y R3 listos: objetivos y método. |
 | 14. Proceso | Aarón Montoya-Moraga | Es el puente con el Seminario: del lugar donde dejar el teléfono a la señal. Tener R1 listo para c1. |
 | 15. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. Si preguntan por qué suena el teléfono en las grabaciones, a4. |
-| 17. El objeto | Luca Dalbosco y Aarón Montoya-Moraga | La frase sobre el modelo paramétrico, que ahora también se lee. Tener R6 y R10 listos: planos y piezas (lu1 y lu2) y el modelo paramétrico (lu3). |
+| 17. El objeto | Luca Dalbosco y Aarón Montoya-Moraga | Tener R6 listo: planos y piezas (lu1 a lu3). |
 | 18. Sistema completo | Aarón Montoya-Moraga y Jacob Bustamante | Dos órdenes por Bluetooth, sonar y callar. Sin correo ni contraseña, y cada teléfono ve solo sus datos. Tener R9 listo. |
 | 19 y 20. Criterios y decisiones | Jacob Bustamante | Cada decisión tiene un fundamento y una alternativa descartada. Es metodología proyectual. |
 | 21. Identidad | Jacob Bustamante | Si pregunta, el logo dibuja el traspaso y cada color nombra una parte (qc2 y j6). |
 | 22 a 24. La prueba | Jacob Bustamante | La frase sobre conteos, que ahora también se lee en la lámina 23. En la lámina 24, decir “mediana” con claridad (j2) y tener lista j9: la notificación de esa semana era genérica, pero la pantalla de la app mostraba la actividad. |
 | 25 y 26. Qué respondió y límites | Toda la comisión | Compatible con los resultados, pero no probada, con sus tres razones: tres personas, el teléfono siempre después y el relevo preparado poco antes de sonar (j10). Es la frase que más cuida el método. |
 | 27. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Con Relevo impreso se prueban su forma, su sonido y su ubicación, y algunos relevos se cumplen sin señal (j10). Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
-| R11. Uso de IA (respaldo) | Aarón Montoya-Moraga y Jacob Bustamante | Si preguntan qué hiciste tú y qué hizo la IA (c5 y qb9). Primero lo propio; después, cómo se revisó lo que propusieron las herramientas. |
+| R10. El rol del diseño frente a la IA (respaldo) | Aarón Montoya-Moraga y Jacob Bustamante | Si preguntan qué hiciste tú y qué hizo la IA (c5 y qb9), o por el rol del diseñador. Primero, que el diseño define qué hacer. Después, en qué ayudó la IA y cómo se probó y se decidió lo que propuso. |
 
 ## Lo que conviene cerrar antes del examen
 
@@ -503,7 +500,7 @@ El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la m
 2. **El objeto sin imprimir** (lu1 a lu3): qué se probaría primero, cómo funciona el botón y por qué el modelo es paramétrico. Son las más probables de Luca Dalbosco.
 3. **Cinco respuestas que son tuyas:** el pitido como signo (j6), la licencia (a1), el fin de vida del objeto (lu8), el precio (c6) y si el sueño queda fuera del alcance (c9). Decídelas y dilas con tus palabras.
 4. **Lo que cambió desde el Seminario** (c1), en un minuto, con R1 a la vista. Es la apertura más probable de Aarón Montoya-Moraga.
-5. **El montaje:** R1, R4, R6, R9, R10 y R11 a mano, el Tag con pila nueva y el Tag de repuesto.
+5. **El montaje:** R1, R4, R6, R9 y R10 a mano, el Tag con pila nueva y el Tag de repuesto.
 6. **Las preguntas que abrió la revisión del 10 de diciembre** (j9 a j11, lu9, a3 y t1) y la del 11 (a4), sobre todo j10: la preparación poco antes de sonar es el límite más probable de toda la comisión. Y la respuesta del aporte en 40 segundos, de “Cómo responder”.
 
 ## Antecedente: Sofía Suazo y el Seminario
@@ -617,6 +614,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 (noche) — Sin lo paramétrico, con el rol del diseño frente a la IA
+
+- **Qué cambió:** sale todo lo del modelo paramétrico de la presentación: la línea de la lámina 17, la frase del guion de esa lámina y el respaldo R10 de ese tema. El respaldo de la IA pasa a ser R10, “El rol del diseño frente a la IA”. La comisión en una mirada, la tabla del Seminario, c5, qb9, la orientación, la tabla de láminas y el montaje se ajustan a diez láminas de respaldo. lu3 vuelve a como estaba antes de la tarde del 12 de diciembre, salvo que nombra a Claude Code, como el Anexo E. Lo mismo en Repaso Relevo. El guion dura unos 13 min 48 s.
+- **Cómo estaba antes:** había once láminas de respaldo, con R10 sobre el modelo paramétrico y R11 sobre lo propio y lo hecho con IA. La lámina 17 y su guion decían que el modelo es paramétrico, y lu3 explicaba el chasis.
+- **Por qué:** el autor pidió no poner lo paramétrico, porque no es un tema que maneje, y profundizar la lámina del rol del diseño frente a la IA. También pidió poder desactivar láminas: las de respaldo ahora se ocultan en la configuración.
 
 ### 2026-12-12 — Láminas para la comisión
 

@@ -3,9 +3,9 @@
 La presentación del examen de título vive en un sitio con cinco entradas y en dos PDF:
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cinco entradas: la presentación, el control para el celular, el editor, el video en loop y la configuración. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
-- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 11 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
+- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 10 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
 - **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,8 MB, bajo los 15 MB pedidos.
-- **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 11 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
+- **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 10 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
 La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
 
@@ -123,7 +123,7 @@ Cómo funciona:
 
 Cada lámina de la presentación se puede apagar sin borrarla. Se hace en **Configuración** (`laminas.html?configuracion`), desde el inicio, desde el botón **Configuración** de la barra o desde el editor:
 
-1. La página muestra las 29 láminas en una grilla, en orden y con el nombre de cada parte. Arriba dice cuántas están a la vista y cuánto dura su guion.
+1. La página muestra las 29 láminas en una grilla, en orden y con el nombre de cada parte. Debajo están las 10 de respaldo, con su tema. Arriba dice cuántas están a la vista, cuánto dura su guion y cuántas de respaldo quedan.
 2. El interruptor de cada lámina la apaga o la enciende. También sirve hacer clic en la lámina. La apagada queda tenue, sin número y con la palabra “Oculta”.
 3. **Mostrar todas** las vuelve a encender.
 
@@ -134,9 +134,11 @@ Qué pasa con una lámina oculta:
 - No sale al avanzar ni al volver, con las teclas, el mouse, un control de diapositivas o el celular. Las demás se numeran seguidas, en la lámina, en la barra y en el celular.
 - No sale en el PDF de la barra. Los PDF de esta carpeta tienen todas las láminas.
 - Sigue en **Todas** (G), con la marca “Oculta” donde iría su número, y en la lista del celular. Si una pregunta de la comisión la necesita, se abre desde ahí; al avanzar, la presentación sigue con la próxima a la vista.
-- Siempre queda al menos una lámina a la vista. `laminas.html?original` las muestra todas.
+- Siempre queda al menos una lámina a la vista, y una de respaldo. `laminas.html?original` las muestra todas.
 
-La elección se guarda como los cambios de texto: en el navegador y en la nube, así que vale en cualquier computador o celular. Va en la sección `l` de los cambios, una entrada por lámina, y si dos equipos la cambian queda la más reciente. **Versiones** también la devuelve, y **Quitar todos los cambios** vuelve a mostrar todas las láminas. El respaldo no cambia: siempre se abre con R.
+La elección se guarda como los cambios de texto: en el navegador y en la nube, así que vale en cualquier computador o celular. Va en la sección `l` de los cambios, una entrada por lámina, y si dos equipos la cambian queda la más reciente. **Versiones** también la devuelve, y **Quitar todos los cambios** vuelve a mostrar todas las láminas.
+
+El respaldo se oculta igual, desde el 12 de diciembre. R abre la primera de respaldo a la vista, las flechas saltan las ocultas y las demás se numeran R1, R2… El PDF del respaldo de la barra las deja fuera.
 
 ## Video en loop
 
@@ -210,6 +212,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-12 (noche) — El respaldo también se oculta
+
+- **Qué cambió:** las láminas de respaldo también se apagan en Configuración, en una segunda grilla, y en el editor. R abre la primera a la vista, las flechas saltan las ocultas, las demás se numeran R1, R2… en la lámina, la barra, el presentador, el teleprompter y el celular, y el PDF del respaldo las deja fuera. El respaldo pasa de 11 a 10 láminas: sale el modelo paramétrico, y la del uso de IA pasa a ser R10, “El rol del diseño frente a la IA”. La lámina 17 ya no dice que el modelo es paramétrico, y su guion tampoco. El guion dura unos 13 min 48 s. Se generaron de nuevo los dos PDF, `guion.html` y `guion-para-ensayar.pdf`. La versión de la página pasa a `2026-12-12 21:30` y la caché del sitio a `relevo-presentacion-2026-12-12-rol-ia`.
+- **Cómo estaba antes:** solo se podían ocultar las 29 láminas de la presentación, y el respaldo tenía 11 láminas, con R10 sobre el modelo paramétrico y R11 sobre lo propio y lo hecho con IA. El guion duraba unos 13 min 54 s.
+- **Por qué:** el autor pidió poder desactivar láminas, porque puede que no use las nuevas, sacar lo paramétrico, porque no es un tema que maneje, y profundizar la lámina del rol del diseño frente a la IA.
 
 ### 2026-12-12 — Láminas para la comisión
 

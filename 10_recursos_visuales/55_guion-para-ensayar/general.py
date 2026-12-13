@@ -13,11 +13,10 @@ for k, t in {"portada": "Portada", "definiciones": "Tres conceptos", "aporte": "
 
 # Lo que ahorra cada versión corta, a 2,7 palabras por segundo
 C["app"]["ahorra"] = round((pal(L["app"]["notas"][0]) - pal(C["app"]["corto"])) / 2.7)
-C["objeto"]["ahorra"] = round(pal("Son paramétricos. O sea, si la placa mide otra cosa, las piezas se recalculan.") / 2.7)
 ini_id = L["identidad"]["notas"][0]
 C["identidad"]["ahorra"] = round((pal(ini_id) - pal(C["identidad"]["corto"])) / 2.7)
 C["sigue"]["ahorra"] = round((pal(L["sigue"]["notas"][0]) - pal(C["sigue"]["corto"])) / 2.7)
-a15 = C["app"]["ahorra"] + C["objeto"]["ahorra"] + C["identidad"]["ahorra"]
+a15 = C["app"]["ahorra"] + C["identidad"]["ahorra"]
 
 t15, t22, t28 = L["como"]["inicio"], L["prueba"]["inicio"], L["aporte"]["inicio"]
 r = lambda x: mm(round(x / 10) * 10)  # a la decena de segundos, para recordarlo fácil
@@ -44,7 +43,7 @@ G["metodo"] = """<details class="caja" open>
 <p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. Con T se abre el teleprompter: el guion en letra grande, al paso de las láminas, que dice si vas antes o después del guion. Úsalo como apoyo y míralo solo si te trabas. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
 </details>"""
 G["control"] = [["La lámina 15 parte a los", r(t15)], ["La lámina 22 parte a los", r(t22)], ["La lámina 28 parte a los", r(t28)]]
-G["aprieta"] = (f"Los tres tiempos van redondeados para recordarlos. Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16, la 17 y la 21: ahorras unos {a15} segundos. "
+G["aprieta"] = (f"Los tres tiempos van redondeados para recordarlos. Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16 y la 21: ahorras unos {a15} segundos. "
                 f"Si en la 27 pasa de los 13 minutos, di la versión corta de la 27: ahorras unos {C['sigue']['ahorra']} segundos. "
                 f"El cronómetro se pone rosado a los 14:00, y la exposición dura 15 minutos. A tu ritmo del guion, unas 2,7 palabras por segundo, terminas en {mm(D['total'])}.")
 G["literal"] = """<p>La barra / marca una pausa breve. Lo demás se dice con tus palabras.</p>
@@ -77,9 +76,9 @@ G["preguntas"] = """<p>Lo que las láminas invitan a preguntar, con la respuesta
 <dt>¿Qué cambió desde el Seminario?</dt>
 <dd>El rumbo: en el Seminario el objeto era un lugar donde dejar el celular, y ahora hace que la intención vuelva a tiempo. Y pasé de mostrar un prototipo en HTML a diseñar y probar un sistema con tres personas en sus casas. <span>Lámina 14 y R1 · c1</span></dd>
 <dt>¿Qué hizo Claude Code y qué hiciste tú?</dt>
-<dd>El código de la aplicación lo escribieron herramientas de IA, sobre todo Claude Code, desde mis prototipos. Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. El problema, la investigación, los criterios y la identidad son trabajo propio. Está declarado en el capítulo 10 y en el Anexo E. <span>Lámina 17 y respaldo R11</span></dd>
+<dd>El código de la aplicación lo escribieron herramientas de IA, sobre todo Claude Code, desde mis prototipos. Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. El problema, la investigación, los criterios, las pruebas y las decisiones son trabajo propio. Está declarado en el capítulo 10 y en el Anexo E. <span>Lámina 17 y respaldo R10</span></dd>
 </dl>"""
 G["fuentes"] = "<p>MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R. y Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. <i>Journal of Experimental Psychology: Learning, Memory, and Cognition</i>, <i>36</i>(3), 671–685. <a href=\"https://doi.org/10.1037/a0018785\">https://doi.org/10.1037/a0018785</a></p>\n<p>Noice, H. y Noice, T. (2006). What studies of actors and acting can tell us about memory and cognitive functioning. <i>Current Directions in Psychological Science</i>, <i>15</i>(1), 14–18. <a href=\"https://doi.org/10.1111/j.0963-7214.2006.00398.x\">https://doi.org/10.1111/j.0963-7214.2006.00398.x</a></p>\n<p>Roediger, H. L., III y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <i>Psychological Science</i>, <i>17</i>(3), 249–255. <a href=\"https://doi.org/10.1111/j.1467-9280.2006.01693.x\">https://doi.org/10.1111/j.1467-9280.2006.01693.x</a></p>\n<p>Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches before an audience improve performance? <i>Communication Quarterly</i>, <i>54</i>(1), 111–125. <a href=\"https://doi.org/10.1080/01463370500270538\">https://doi.org/10.1080/01463370500270538</a></p>\n<p>van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. <i>Educational Research Review</i>, <i>14</i>, 62–80. <a href=\"https://doi.org/10.1016/j.edurev.2015.02.002\">https://doi.org/10.1016/j.edurev.2015.02.002</a></p>"
 C["_general"] = G
 json.dump(C, open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print("ahorra", {k: C[k]["ahorra"] for k in ("app", "objeto", "identidad", "sigue")}, "a15", a15, "control", G["control"], "total", mm(D["total"]))
+print("ahorra", {k: C[k]["ahorra"] for k in ("app", "identidad", "sigue")}, "a15", a15, "control", G["control"], "total", mm(D["total"]))
