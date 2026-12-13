@@ -64,6 +64,21 @@ header.top { position: sticky; top: 0; z-index: 20; margin: 0 -16px; padding: ca
   border-radius: 999px; background: var(--surface); box-shadow: var(--sombra) }
 .sync i { width: 8px; height: 8px; border-radius: 50%; background: var(--mid) }
 .sync.ok i { background: var(--ok) } .sync.err i { background: var(--bad) } .sync.off i { background: #A6A19E }
+/* Acceso directo al inicio de la presentación del examen (13-12-2026). En el teléfono, solo el ícono; en pantallas de
+   menos de 360 px, la marca va sin su nombre, para que la cabecera quepa en una fila. */
+.top-der { display: flex; align-items: center; gap: 8px; min-width: 0 }
+.ir-pres { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  background: var(--ink); color: #fff; font-size: .82rem; font-weight: 650; text-decoration: none; box-shadow: var(--sombra);
+  transition: transform 160ms var(--ease) }
+.ir-pres:active { transform: scale(.96) }
+.ir-pres svg.i { width: 18px; height: 18px }
+@media (max-width: 479px) {
+  .ir-pres { width: 40px; padding: 0 }
+  .ir-pres span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+}
+@media (max-width: 359px) {
+  .logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+}
 
 /* Pestañas */
 nav.tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: rgba(255,255,255,.98); border-top: 1px solid var(--line);
@@ -282,7 +297,10 @@ mark { background: #FBD0CB; color: inherit; border-radius: 4px; padding: 0 2px }
 <body>
 <header class="top"><div class="top-in">
   <a class="logo" href="#hoy" id="logo"></a>
-  <span id="sync" class="sync" role="status" aria-live="polite"></span>
+  <div class="top-der">
+    <a class="ir-pres" id="ir-pres" href="https://joan1542003-byte.github.io/proyecto-titulo/presentacion/" target="_blank" rel="noopener" title="Abrir el inicio de la presentación del examen"></a>
+    <span id="sync" class="sync" role="status" aria-live="polite"></span>
+  </div>
 </div></header>
 <main id="vista" class="wrap"></main>
 <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
@@ -990,6 +1008,7 @@ const ICON = {
   der: ic('<path d="m9 18 6-6-6-6"/>'),
   izq: ic('<path d="m15 18-6-6 6-6"/>'),
   buscar: ic('<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>'),
+  pres: ic('<path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/>'),
   libro: ic('<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>'),
 };
 
@@ -1670,6 +1689,7 @@ function estado() {
 
 /* ------------------------------------------------------------------ Inicio */
 $("#logo").innerHTML = MARCA + "<span>Repaso Relevo</span>";
+$("#ir-pres").innerHTML = ICON.pres + "<span>Presentación</span>";
 $("#p-cerrar").innerHTML = ICON.x;
 $("#tabs").innerHTML = [["hoy", "Hoy"], ["temas", "Temas"], ["preguntas", "Preguntas"], ["ficha", "Ficha"]]
   .map(([k, t]) => `<a href="#${k}" data-tab="${k}">${ICON[k]}<span>${t}</span></a>`).join("");
