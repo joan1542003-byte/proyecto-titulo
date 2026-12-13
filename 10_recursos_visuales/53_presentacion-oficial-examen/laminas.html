@@ -1970,7 +1970,8 @@ function escalar() {
 /* Vista del presentador: otra ventana con el guion, la lámina actual, la siguiente y el cronómetro */
 /* Se comunican por postMessage entre la ventana principal y la del presentador (funciona también con doble clic).
    El teleprompter (tecla T) usa el mismo camino, pero se anota aparte (quien: "tp") para no quitarle la posición al
-   presentador. Abierto desde el inicio, en otra pestaña, la sigue por un BroadcastChannel (11-12-2026). */
+   presentador. Abierto desde el inicio, en otra pestaña, la sigue por un BroadcastChannel (11-12-2026) y por ahí
+   manda sus órdenes, las mismas del celular (13-12-2026). */
 let presWin = null, tpWin = null, bcPos = null;
 const seguidores = new Set();
 let negroAvisado = false;
@@ -2421,7 +2422,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-12 21:30"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-13 16:30"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
@@ -2504,7 +2505,10 @@ function alOrden(ev, d) {
   if (ev === "pregunta") { avisarControl(); return; }
   if (ev === "hola") { telVisto(); avisarControl(); return; }
   if (ev !== "orden" || !d || typeof d.a !== "string") return;
-  telVisto();
+  /* El teleprompter también manda órdenes, por aquí o desde otra pestaña (13-12-2026). Dice a qué presentación le
+     habla, para no mover otra que esté abierta, y no cuenta como celular. */
+  if (typeof d.para === "string" && d.para !== INSTANCIA) return;
+  if (d.quien !== "tp") telVisto();
   if (document.body.classList.contains("rejilla")) rejilla();
   const desdeAqui = Array.isArray(d.desde) && d.desde[0] === i && d.desde[1] === paso;
   if (d.a === "sig") { if (desdeAqui) siguiente(); }
@@ -2882,7 +2886,7 @@ if (PDF) {
     document.getElementById("controles").addEventListener("mousedown", (e) => { if (e.target.closest('[data-a="original"], [data-tam-d]')) e.preventDefault(); });
     document.getElementById("versiones").addEventListener("click", (e) => { const b = e.target.closest("button[data-v]"); if (b) volverAVersion(b.dataset.v); });
     conectarControl();
-    try { bcPos = new BroadcastChannel("relevo-presentacion-pos"); bcPos.onmessage = (e) => { if (e.data && e.data.pide) avisar(); }; } catch (x) {}
+    try { bcPos = new BroadcastChannel("relevo-presentacion-pos"); bcPos.onmessage = (e) => { const d = e.data || {}; if (d.pide) avisar(); else if (d.orden && (typeof d.orden.para !== "string" || d.orden.para === INSTANCIA)) { alOrden("orden", d.orden); avisar(); } }; } catch (x) {}
     setInterval(pintarTelefono, 3000);
     document.addEventListener("input", (e) => { const el = e.target; if (editando && el && el.dataset && el.dataset.ed) alEscribir(el); });
     document.addEventListener("keydown", (e) => {
@@ -3298,20 +3302,21 @@ function presentador() {
 }
 /* ------------------------------------------------------------------ Teleprompter (laminas.html?teleprompter, tecla T)
    El guion en letra grande, una lámina bajo otra, que sigue a la presentación (11-12-2026). En el mismo computador se
-   abre con la tecla T y sus flechas mueven la presentación, como la vista del presentador; abierto desde el inicio,
-   sigue a la presentación de otra pestaña. Desde otro aparato la sigue por el canal del control, sin mandar órdenes: no
-   cuenta como celular. La lámina 1 es solo la portada, tal cual, sin texto. En las demás, el texto de la lámina actual
-   queda a la altura de los ojos y sube al ritmo del guion (2,7 palabras por segundo, se puede cambiar); se detiene al
-   final de la lámina y nunca se adelanta a la presentación. Detrás del texto, la lámina que se proyecta, con un negro
-   encima para que el texto se lea. Se pueden cambiar la letra, la velocidad, el negro y el guion. Arriba, el cronómetro
-   y si se llegó a la lámina a tiempo. */
+   abre con la tecla T; abierto desde el inicio, sigue a la presentación de otra pestaña o, desde otro aparato, por el
+   canal del control. En los tres casos, sus flechas y los botones ‹ ›, a los costados del texto, la mueven, como el celular
+   (13-12-2026), pero no cuenta como celular. La lámina 1 es solo la portada, tal cual, sin texto. En las demás, el
+   texto de la lámina actual queda a la altura de los ojos y sube al ritmo del guion (2,7 palabras por segundo, se puede
+   cambiar); se detiene al final de la lámina y nunca se adelanta a la presentación. Detrás del texto, la lámina que se
+   proyecta, con un negro encima para que el texto se lea. Se pueden cambiar la letra, la velocidad, el negro y el
+   guion. Arriba, el cronómetro y si se llegó a la lámina a tiempo. */
 function teleprompter() {
   document.title = "Teleprompter · Relevo";
   const vp = document.querySelector('meta[name="viewport"]'); if (vp) vp.content = "width=device-width, initial-scale=1, viewport-fit=cover";
   document.querySelectorAll("video").forEach((v) => { v.removeAttribute("src"); try { v.load(); } catch (e) {} });
   document.documentElement.style.background = "#141312";
   document.body.className = "tp";
-  document.body.innerHTML = '<header id="tp-barra"><p id="tp-donde"><b id="tp-num"></b><span id="tp-tema"></span></p>' +
+  document.body.innerHTML = '<header id="tp-barra"><div id="tp-mover"><button id="tp-ant" title="Lámina anterior (←)" aria-label="Lámina anterior"><i data-ic="chevron-left"></i></button><button id="tp-sig" title="Lámina siguiente (→)" aria-label="Lámina siguiente"><i data-ic="chevron-right"></i></button></div>' +
+    '<p id="tp-donde"><b id="tp-num"></b><span id="tp-tema"></span></p>' +
     '<p id="tp-tiempo"><button id="tp-reloj" title="Poner el cronómetro en cero">00:00</button><span id="tp-dif"></span></p>' +
     '<div id="tp-botones"><button id="tp-menos" title="Letra más chica" aria-label="Letra más chica">A−</button><span id="tp-tam" title="Tamaño de la letra"></span><button id="tp-mas" title="Letra más grande" aria-label="Letra más grande">A+</button>' +
     '<span class="tp-sep"></span><button id="tp-auto" title="El texto sube al ritmo del guion">Avanza solo</button>' +
@@ -3319,7 +3324,7 @@ function teleprompter() {
     '<span class="tp-sep"></span><button id="tp-claro" title="Menos negro: se ve más la lámina" aria-label="Menos negro">−</button><span id="tp-negrura" title="Cuánto tapa el negro a la lámina de fondo"></span><button id="tp-oscuro" title="Más negro: se lee mejor el texto" aria-label="Más negro">+</button>' +
     '<span class="tp-sep" id="tp-sep-ed"></span><button id="tp-editar" title="Cambiar el guion de esta lámina. Se guarda solo, también en la nube">Editar guion</button>' +
     '<span class="tp-sep"></span><button id="tp-completa" title="Pantalla completa (F)" aria-label="Pantalla completa"><i data-ic="maximize"></i></button></div>' +
-    '<p id="tp-estado" aria-live="polite"></p></header><div id="tp-avisos"><p id="tp-en-negro" aria-live="polite" hidden>Pantalla en negro</p><p id="tp-aviso-estado" aria-hidden="true" hidden></p></div>' +
+    '<p id="tp-estado" aria-live="polite"></p></header><div id="tp-avisos"><p id="tp-en-negro" aria-live="polite" hidden>Pantalla en negro</p><p id="tp-aviso-estado" aria-hidden="true" hidden></p><p id="tp-aviso-orden" role="status" hidden></p></div>' +
     '<div id="tp-fondo" aria-hidden="true"><div id="tp-marco"><iframe id="tp-vista" tabindex="-1" title="Lo que se proyecta"></iframe><div id="tp-velo"></div><div id="tp-negro" hidden></div></div></div>' +
     '<div id="tp-rollo"><div id="tp-texto"></div></div><div id="tp-linea" aria-hidden="true"></div>' +
     '<button id="tp-seguir" hidden>Volver al ritmo</button>';
@@ -3331,6 +3336,12 @@ function teleprompter() {
     '#tp-tiempo{display:flex;align-items:baseline;gap:10px;font-variant-numeric:tabular-nums}#tp-reloj{font:600 22px var(--f);color:#F3EFEA;background:none;border:0;padding:0;cursor:pointer;font-variant-numeric:tabular-nums}.alerta #tp-reloj,#tp-dif[data-e="tarde"]{color:#F6A3CB}' +
     '#tp-botones{display:flex;flex-wrap:wrap;align-items:center;gap:4px}#tp-botones button[hidden]{display:none}#tp-botones button{font:500 14px var(--f);background:#2B2825;color:#F3EFEA;border:0;border-radius:999px;padding:7px 12px;min-width:36px;min-height:34px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform 120ms ease-out}' +
     '#tp-botones button:active{transform:scale(.96)}#tp-botones button:disabled{opacity:.4;cursor:default}#tp-botones button[aria-pressed="true"]{background:#F3EFEA;color:#141312}#tp-botones .icono svg{width:18px;height:18px}' +
+    /* ‹ y › a los costados del texto, a media altura, fuera de la barra: así la barra sigue en una fila desde 1180 px.
+       Se esconden cuando no hay a dónde ir. En pantallas angostas van en la barra, que ahí ya ocupa varias filas. */
+    '#tp-mover{position:fixed;z-index:3;left:clamp(6px,1.2vw,18px);right:clamp(6px,1.2vw,18px);top:calc(50% + var(--barra,56px) / 2);transform:translateY(-50%);display:flex;align-items:center;justify-content:space-between;pointer-events:none}' +
+    '#tp-mover button{pointer-events:auto;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#2B2825;color:#F3EFEA;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform 120ms ease-out,opacity 160ms ease}' +
+    '#tp-mover button:active{transform:scale(.96)}#tp-mover button:disabled{opacity:0;pointer-events:none;cursor:default}#tp-mover .icono svg{width:22px;height:22px}#tp-avisos #tp-aviso-orden{background:#F6A3CB}' +
+    '@media (max-width:720px){#tp-mover{position:static;transform:none;flex:none;gap:4px;pointer-events:auto}#tp-mover button{width:40px;height:34px;border-radius:999px;box-shadow:none}#tp-mover button:disabled{opacity:.4}#tp-mover .icono svg{width:20px;height:20px}}' +
     '#tp-ritmo,#tp-tam,#tp-negrura{min-width:30px;text-align:center;color:#F3EFEA;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 2px}.tp-sep{width:1px;height:20px;background:#2B2825;margin:0 3px}' +
     '#tp-estado{display:flex;align-items:center;gap:8px;white-space:nowrap}#tp-estado::before{content:"";width:8px;height:8px;border-radius:50%;background:#6F6963;flex:none}' +
     '#tp-estado[data-e="ok"]::before{background:#B3E788}#tp-estado[data-e="error"]{color:#F6A3CB}#tp-estado[data-e="error"]::before{background:#F6A3CB}' +
@@ -3366,6 +3377,7 @@ function teleprompter() {
   const vista = $("tp-vista"), velo = $("tp-velo"), negroFondo = $("tp-negro"), botonEd = $("tp-editar");
   const abridor = window.opener, inicioTP = Date.now(), pagina = location.href.split("#")[0].split("?")[0];
   let pos = null, negro = false, editando = null, vistaEn = null, ultimaLetra = 0, previa = 0, tPrevia = null;
+  let pend = [], pendDesde = null, tPend = null, tAvisoOrden = null; /* órdenes a la presentación sin respuesta todavía */
   const esCubierta = (k) => !!(k && k[0] === 0 && k[1] === 0 && ids[0] === "portada");
 
   /* Ajustes de este aparato: tamaño de la letra, velocidad, si el texto avanza solo y cuánto tapa el negro a la lámina
@@ -3567,6 +3579,7 @@ function teleprompter() {
     if (vivo[fuente] !== undefined) vivo[fuente] = Date.now();
     if (fuente === "pestana" && (reciente("ventana") || esperandoAbridor())) return;
     if (fuente === "internet" && (local() || esperandoAbridor())) return;
+    podar(a, b);
     if (typeof v === "string") otraVersion = v !== VERSION_PRES;
     if (typeof ne === "boolean" && ne !== negro) { negro = ne; pintarVista(); }
     const esPortada = a === visibles()[0] && b === 0;
@@ -3637,6 +3650,7 @@ function teleprompter() {
     const av = $("tp-aviso-estado"), problema = k === "error" ? t : "";
     if (av.textContent !== problema) av.textContent = problema;
     av.hidden = !problema;
+    pintarMover();
   }
   setInterval(pintarEstado, 1000);
 
@@ -3659,7 +3673,7 @@ function teleprompter() {
     bc.onmessage = (e) => { const d = e.data || {}; if (d.tipo === "pos" && typeof d.id === "string") recibir("pestana", d.i, d.paso, d.v, d.id, d.negro, d.quieto); else if (typeof d.chao === "string") adios("pestana", d.chao); };
   } catch (x) {}
   const pedirPestana = () => { if (bc && !reciente("ventana") && !esperandoAbridor()) try { bc.postMessage({ pide: true }); } catch (x) {} };
-  /* 3. Otro aparato, por el canal del control. Solo pregunta y escucha. */
+  /* 3. Otro aparato, por el canal del control. Pregunta, escucha y, desde el 13-12-2026, manda órdenes. */
   let cn = null;
   const preguntar = () => { if (cn && cn.unido && !local() && !esperandoAbridor()) cn.enviar("pregunta", {}); };
   cn = canalNube = canalRT(CANAL, (ev, d) => {
@@ -3676,7 +3690,77 @@ function teleprompter() {
   setInterval(preguntar, 3000);
   addEventListener("online", pintarEstado); addEventListener("offline", () => { vivo.internet = 0; pintarEstado(); });
 
-  /* Teclas: con la ventana que lo abrió, las mismas del presentador. F, pantalla completa. */
+  /* Mover la presentación desde el teleprompter (13-12-2026), como el celular. Abierto con T, por la ventana que lo
+     abrió, como antes. Abierto desde el inicio, a la presentación que sigue: por el canal de las pestañas si está en
+     este navegador, o por internet. Cada orden dice a cuál va y desde qué lámina se mandó: si la presentación ya está
+     en otra parte, no se mueve. Así dos flechas seguidas avanzan dos veces y, si el celular avanza al mismo tiempo, no
+     avanza de más. El teleprompter no se adelanta: muestra la lámina cuando la presentación avisa que llegó. */
+  function destino() {
+    if (reciente("ventana") || esperandoAbridor()) return "ventana";
+    if (bc && activa.pestana && reciente("pestana")) return "pestana";
+    if (cn && activa.internet && reciente("internet")) return "internet";
+    return abridor && !abridor.closed ? "ventana" : null;
+  }
+  function actualTP() { return pend.length ? pend[pend.length - 1] : pos; }
+  function vecinaTP(a, d) { const desde = a < N ? 0 : N, hasta = a < N ? N : T; for (let j = a + d; j >= desde && j < hasta; j += d) if (!oculta(j)) return j; return -1; }
+  function predSig(p) { const [a, b] = p; if (b < pasosL[a]) return [a, b + 1]; const s = vecinaTP(a, 1); return s >= 0 ? [s, 0] : null; }
+  /* Desde la primera del respaldo se vuelve a donde se estaba: eso lo sabe la presentación */
+  function predAnt(p) { const [a, b] = p; if (b > 0) return [a, b - 1]; const s = vecinaTP(a, -1); return s >= 0 ? [s, pasosL[s]] : a >= N ? "?" : null; }
+  function avisoOrden(t) { const a = $("tp-aviso-orden"); a.textContent = t; a.hidden = false; clearTimeout(tAvisoOrden); tAvisoOrden = setTimeout(() => { a.hidden = true; }, 3000); }
+  function mover(tipo) {
+    const ruta = destino(); if (!ruta || editando) return;
+    if (ruta === "ventana") { try { abridor.postMessage({ tipo, quien: "tp" }, "*"); } catch (x) {} return; }
+    const p = actualTP(); if (!p) return;
+    let d = null, llega = null;
+    if (tipo === "sig" || tipo === "ant") {
+      /* Con la pantalla en negro, la primera flecha solo quita el negro, como en la presentación */
+      const s = negro ? p : tipo === "sig" ? predSig(p) : predAnt(p);
+      if (!s) return;
+      d = { a: tipo }; if (!negro && s !== "?") llega = s;
+    }
+    else if (tipo === "negro") d = { a: "negro", on: !negro };
+    else if (tipo === "respaldo") { if (p[0] >= N) d = { a: "volver" }; else { const r = visiblesR()[0]; d = { a: "ir", i: r, paso: 0 }; llega = [r, 0]; } }
+    else if (tipo === "volver") { if (p[0] < N) return; d = { a: "volver" }; }
+    else if (tipo === "inicio" || tipo === "fin") { const v = visibles(), k = tipo === "inicio" ? v[0] : v[v.length - 1]; d = { a: "ir", i: k, paso: 0 }; llega = [k, 0]; }
+    else return;
+    Object.assign(d, { desde: p, para: activa[ruta], quien: "tp" });
+    let enviada = false;
+    if (ruta === "pestana") { try { bc.postMessage({ orden: d }); enviada = true; } catch (x) {} }
+    else enviada = cn.enviar("orden", d);
+    if (!enviada) { avisoOrden("Sin conexión. Reintentando…"); if (ruta === "internet") cn.despertar(); return; }
+    if (llega && (llega[0] !== p[0] || llega[1] !== p[1])) { if (!pend.length) pendDesde = p; pend.push(llega); }
+    clearTimeout(tPend);
+    tPend = setTimeout(() => {
+      if (!pend.length) return;
+      pend = []; pendDesde = null;
+      /* Si se cerró sin avisar, deja de contar como abierta: si hay otra que contesta, el teleprompter pasa a esa */
+      const x = ultima[ruta].get(d.para); if (x) x.t = 0;
+      pintarMover();
+      avisoOrden("La presentación no respondió. Prueba otra vez.");
+      if (ruta === "internet") cn.despertar(true);
+    }, 3500);
+    pintarMover();
+  }
+  /* Llegó la posición de la presentación: se borran las órdenes que ya se cumplieron. Si está en otra parte (la movió
+     el celular), se borran todas. */
+  function podar(a, b) {
+    if (!pend.length) return;
+    const k = pend.findIndex((q) => q[0] === a && q[1] === b);
+    if (k >= 0) { pend = pend.slice(k + 1); pendDesde = [a, b]; }
+    else if (!pendDesde || pendDesde[0] !== a || pendDesde[1] !== b) pend = [];
+    if (!pend.length) { pendDesde = null; clearTimeout(tPend); }
+  }
+  /* Los botones ‹ › se apagan sin una presentación que mover, mientras se edita y en la primera o la última lámina */
+  function pintarMover() {
+    const ruta = destino(), p = actualTP(), no = !ruta || !!editando || !p;
+    $("tp-ant").disabled = no || (!negro && !predAnt(p));
+    $("tp-sig").disabled = no || (!negro && !predSig(p));
+  }
+  $("tp-ant").onclick = () => { mover("ant"); $("tp-ant").blur(); };
+  $("tp-sig").onclick = () => { mover("sig"); $("tp-sig").blur(); };
+
+  /* Teclas: las mismas del presentador, hacia la presentación que sigue. Si no encuentra ninguna, ↑ y ↓ mueven el texto.
+     F, pantalla completa. */
   const raiz = document.documentElement, pedirCompleta = raiz.requestFullscreen || raiz.webkitRequestFullscreen;
   const completa = () => {
     if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
@@ -3702,27 +3786,28 @@ function teleprompter() {
     if (escribiendo(e.target)) return;
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (Date.now() - ultimaLetra < 1000 && !["Escape", "PageDown", "PageUp"].includes(e.key)) { e.preventDefault(); if (e.key.length === 1 || e.key === "Backspace") ultimaLetra = Date.now(); return; }
-    const k = e.key, w = abridor && !abridor.closed ? abridor : null;
-    const mandar = (tipo) => { if (w) w.postMessage({ tipo, quien: "tp" }, "*"); };
+    /* Con una presentación que mover, Enter y la barra espaciadora son de ella aunque un botón tenga el foco, como en la
+       presentación misma: así no se pierde el avance ni se aprieta un botón sin querer */
+    const k = e.key, ruta = destino();
     if (k === "f" || k === "F") completa();
     else if (k === "F5") e.preventDefault();
     else if (k === "+" || k === "=") { if (aj.auto) $("tp-rapido").click(); }
     else if (k === "-" || k === "_") { if (aj.auto) $("tp-lento").click(); }
-    else if (!w) {
+    else if (!ruta) {
       const d = { ArrowDown: lineaH, ArrowUp: -lineaH, PageDown: rollo.clientHeight * 0.8, PageUp: -rollo.clientHeight * 0.8, " ": rollo.clientHeight * 0.8 }[k];
       if (d) { e.preventDefault(); aMano(); rollo.scrollTop += d; }
     }
-    else if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(k)) { e.preventDefault(); mandar("sig"); }
-    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); mandar("ant"); }
-    else if (k === "b" || k === "B" || k === ".") mandar("negro");
-    else if (k === "r" || k === "R") mandar("respaldo");
-    else if (k === "Escape") mandar("volver");
-    else if (k === "Home") mandar("inicio");
-    else if (k === "End") mandar("fin");
+    else if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(k)) { e.preventDefault(); mover("sig"); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); mover("ant"); }
+    else if (k === "b" || k === "B" || k === ".") mover("negro");
+    else if (k === "r" || k === "R") mover("respaldo");
+    else if (k === "Escape") mover("volver");
+    else if (k === "Home") mover("inicio");
+    else if (k === "End") mover("fin");
   });
 
   /* Botones. Tras un clic sueltan el foco, para que la barra espaciadora siga moviendo la presentación. */
-  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; $("tp-negrura").textContent = "Negro " + Math.round(aj.fondo * 100) + " %"; $("tp-claro").disabled = aj.fondo <= 0.5; $("tp-oscuro").disabled = aj.fondo >= 1; };
+  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; $("tp-negrura").textContent = "Negro " + Math.round(aj.fondo * 100) + " %"; $("tp-claro").disabled = aj.fondo <= 0.5; $("tp-oscuro").disabled = aj.fondo >= 1; pintarMover(); };
   const boton = (id, f, cual) => { $(id).onclick = () => { f(); guardarAj(); guardarNube("n", AJ_NUBE[cual], cual === "auto" ? (aj.auto ? "si" : "no") : aj[cual]); pintarAj(); $(id).blur(); }; };
   const ritmo = (d) => { const p = progreso(); aj.ritmo = Math.min(3.6, Math.max(2, +(aj.ritmo + d).toFixed(1))); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo; };
   boton("tp-menos", () => { aj.escala = Math.max(0.6, +(aj.escala - 0.1).toFixed(2)); medir(); }, "escala");
