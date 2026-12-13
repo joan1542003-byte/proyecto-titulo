@@ -32,7 +32,7 @@ Al lado, **Lámina** lleva a cualquier lámina o respaldo, agrupadas por parte, 
 
 El horario cambió el 13 de diciembre, porque queda un día. El domingo 13 en la tarde se estudia la página de conceptos, sección por sección. En la noche, Texto (30 min), de pie y en voz alta, y después Claves en las láminas que se enredaron. Si el examen es el lunes 14, esa mañana Solo lámina (20 min) y lo de “Tal cual”. Si es el martes 15, el lunes Claves y Solo lámina, más un ensayo completo con cronómetro ante otra persona, y el martes solo lo de “Tal cual” y las frases fijas, en voz alta.
 
-Para los ensayos completos sirven también la vista del presentador (tecla P) y el [teleprompter](53_presentacion-oficial-examen/README.md#teleprompter) (tecla T), que muestra el guion en letra grande al paso de las láminas y dice si se va antes o después del guion. La página lo dice en “Cómo ensayarlo”: se usa como apoyo y se mira solo si se traba.
+Para los ensayos completos sirven también la vista del presentador (tecla P) y el [teleprompter](53_presentacion-oficial-examen/README.md#teleprompter), que se abre desde el inicio del sitio. Muestra el guion en letra grande al paso de las láminas y dice si se va antes o después del guion. La página lo dice en “Cómo ensayarlo”: se usa como apoyo y se mira solo si se traba.
 
 ## Por qué así
 
@@ -78,6 +78,12 @@ Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches befo
 van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (tarde) — El teleprompter se abre desde el inicio
+
+- **Qué cambió:** este documento y “Cómo ensayarlo”, en la página y en el PDF, dicen que el teleprompter se abre desde el inicio del sitio, con su tarjeta. Se volvieron a generar `guion.html` y el PDF; solo cambió esa frase.
+- **Cómo estaba antes:** decían que el teleprompter se abría con la tecla T en la presentación.
+- **Por qué:** el autor pidió que la presentación no muestre el teleprompter y que se abra solo desde el inicio; la tecla T ya no existe.
 
 ### 2026-12-13 — Cada lámina bien marcada, el respaldo y el horario final
 

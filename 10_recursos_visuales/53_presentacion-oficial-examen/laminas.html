@@ -1529,7 +1529,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 </div></div>
 <div id="barra"></div>
-<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · T teleprompter · G todas · R respaldo · E editar · B pantalla negra</div>
+<div id="ayuda">→ avanzar · ← volver · F pantalla completa · P presentador · G todas · R respaldo · E editar · B pantalla negra</div>
 <nav id="controles" aria-label="Controles de la presentación">
   <button class="solo" data-a="ant" title="Lámina anterior (←)" aria-label="Lámina anterior"><i data-ic="chevron-left"></i></button>
   <span class="pos" id="c-pos">1 / 29</span>
@@ -1537,7 +1537,6 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <span class="sep"></span>
   <button class="no-ed" data-a="grilla" title="Todas las láminas (G)"><i data-ic="layout-grid"></i><span class="lbl">Todas</span></button>
   <button class="no-ed" data-a="presentador" title="Vista del presentador, con el guion (P)"><i data-ic="presentation"></i><span class="lbl">Presentador</span></button>
-  <button class="no-ed" data-a="teleprompter" title="Teleprompter: el guion en letra grande, que sigue a las láminas (T)"><i data-ic="captions"></i><span class="lbl">Teleprompter</span></button>
   <button class="no-ed" data-a="completa" title="Pantalla completa (F)"><i data-ic="maximize"></i><span class="lbl">Pantalla completa</span></button>
   <button class="no-ed" data-a="pdf" title="Guardar en PDF, con los cambios"><i data-ic="file-down"></i><span class="lbl">PDF</span></button>
   <button class="no-ed" data-a="config" title="Elegir qué láminas se muestran"><i data-ic="sliders-horizontal"></i><span class="lbl">Configuración</span></button>
@@ -1969,9 +1968,9 @@ function escalar() {
 
 /* Vista del presentador: otra ventana con el guion, la lámina actual, la siguiente y el cronómetro */
 /* Se comunican por postMessage entre la ventana principal y la del presentador (funciona también con doble clic).
-   El teleprompter (tecla T) usa el mismo camino, pero se anota aparte (quien: "tp") para no quitarle la posición al
-   presentador. Abierto desde el inicio, en otra pestaña, la sigue por un BroadcastChannel (11-12-2026) y por ahí
-   manda sus órdenes, las mismas del celular (13-12-2026). */
+   El teleprompter abierto por esta ventana usa el mismo camino, pero se anota aparte (quien: "tp") para no quitarle la
+   posición al presentador. Abierto desde el inicio, en otra pestaña, la sigue por un BroadcastChannel (11-12-2026) y
+   por ahí manda sus órdenes, las mismas del celular (13-12-2026). */
 let presWin = null, tpWin = null, bcPos = null;
 const seguidores = new Set();
 let negroAvisado = false;
@@ -1997,7 +1996,8 @@ function pantallaCompleta() { if (document.fullscreenElement) document.exitFulls
 document.addEventListener("fullscreenchange", () => { try { if (document.fullscreenElement && navigator.keyboard && navigator.keyboard.lock) navigator.keyboard.lock(["Escape"]).catch(() => {}); } catch (e) {} });
 function abrirPresentador() { presWin = window.open(location.href.split("#")[0].split("?")[0] + "?presentador" + (SIN_CAMBIOS ? "&original" : "") + "#" + (i + 1) + (paso ? "." + paso : ""), "presentador", "width=1400,height=860"); setTimeout(avisar, 800); }
 /* El teleprompter: el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Si ya está abierto, solo
-   se trae al frente. */
+   se trae al frente. Desde el 13-12-2026 la presentación no lo muestra ni lo abre (ni botón ni tecla T): se abre solo
+   desde el inicio, como pidió el autor. Esta función queda para las pruebas automáticas del camino por ventana. */
 function abrirTeleprompter() {
   if (tpWin && !tpWin.closed) { tpWin.focus(); return; }
   tpWin = window.open(location.href.split("#")[0].split("?")[0] + "?teleprompter" + (SIN_CAMBIOS ? "&original" : "") + "#" + (i + 1) + (paso ? "." + paso : ""), "teleprompter", "width=1280,height=800");
@@ -2022,7 +2022,6 @@ function teclas(e) {
   else if (k === "End") ir(ultimaVisible(), 0, "salto");
   else if (k === "f" || k === "F") pantallaCompleta();
   else if (k === "p" || k === "P") abrirPresentador();
-  else if (k === "t" || k === "T") abrirTeleprompter();
   else if ((k === "e" || k === "E") && !(document.fullscreenElement || (presWin && !presWin.closed) || [...seguidores].some((w) => w && !w.closed) || telVivo())) editar();
   else if (k === "r" || k === "R") alRespaldo();
   else if (k === "Escape" && enRespaldo()) volverDelRespaldo();
@@ -2392,7 +2391,6 @@ function accion(a) {
   else if (a === "sig") siguiente();
   else if (a === "grilla") rejilla();
   else if (a === "presentador") abrirPresentador();
-  else if (a === "teleprompter") abrirTeleprompter();
   else if (a === "completa") pantallaCompleta();
   else if (a === "pdf") window.open(location.href.split("#")[0].split("?")[0] + "?pdf&imprimir" + (SIN_CAMBIOS ? "&original" : ""), "_blank");
   else if (a === "editar" || a === "listo") editar();
@@ -2422,7 +2420,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-13 16:30"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-13 18:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
@@ -3300,10 +3298,10 @@ function presentador() {
     document.querySelector(".p-reloj").classList.toggle("alerta", s >= 14 * 60);
   }, 500);
 }
-/* ------------------------------------------------------------------ Teleprompter (laminas.html?teleprompter, tecla T)
-   El guion en letra grande, una lámina bajo otra, que sigue a la presentación (11-12-2026). En el mismo computador se
-   abre con la tecla T; abierto desde el inicio, sigue a la presentación de otra pestaña o, desde otro aparato, por el
-   canal del control. En los tres casos, sus flechas y los botones ‹ ›, a los costados del texto, la mueven, como el celular
+/* ------------------------------------------------------------------ Teleprompter (laminas.html?teleprompter)
+   El guion en letra grande, una lámina bajo otra, que sigue a la presentación (11-12-2026). Desde el 13-12-2026 se abre
+   solo desde el inicio: sigue a la presentación de otra pestaña o, desde otro aparato, por el canal del control. Si lo
+   abrió la presentación (antes, con la tecla T), la sigue por esa ventana. En los tres casos, sus flechas y los botones ‹ ›, a los costados del texto, la mueven, como el celular
    (13-12-2026), pero no cuenta como celular. La lámina 1 es solo la portada, tal cual, sin texto. En las demás, el
    texto de la lámina actual queda a la altura de los ojos y sube al ritmo del guion (2,7 palabras por segundo, se puede
    cambiar); se detiene al final de la lámina y nunca se adelanta a la presentación. Detrás del texto, la lámina que se
@@ -3549,7 +3547,7 @@ function teleprompter() {
   const reciente = (f) => (f !== "ventana" || (abridor && !abridor.closed)) && Date.now() - vivo[f] < (f === "internet" ? 25000 : 5000);
   const local = () => reciente("ventana") || reciente("pestana");
   const abiertas = (f) => { let n = 0; ultima[f].forEach((x) => { if (Date.now() - x.t < ABIERTA[f]) n++; }); return n; };
-  /* Al abrir con T, la ventana que lo abrió contesta primero: mientras tanto no se escucha a otras pestañas */
+  /* Si lo abrió una presentación (abrirTeleprompter), esa ventana contesta primero: mientras tanto no se escucha a otras pestañas */
   const esperandoAbridor = () => !!(abridor && !abridor.closed && !vivo.ventana && Date.now() - inicioTP < 4000);
   function recibir(fuente, a, b, v, id, ne, q) {
     if (!Number.isInteger(a) || a < 0 || a >= T) return;
@@ -3654,7 +3652,7 @@ function teleprompter() {
   }
   setInterval(pintarEstado, 1000);
 
-  /* 1. La ventana que lo abrió (tecla T): le pregunta cada 2 s, como el presentador */
+  /* 1. La ventana que lo abrió (abrirTeleprompter; antes, la tecla T): le pregunta cada 2 s, como el presentador */
   addEventListener("message", (e) => { const m = e.data || {}; if (m.tipo === "pos" && abridor && e.source === abridor) recibir("ventana", m.i, m.paso, m.v, null, m.negro); });
   const pedir = () => { try { if (abridor && !abridor.closed) abridor.postMessage({ tipo: "pide", quien: "tp" }, "*"); } catch (x) {} };
   /* 2. Otra pestaña de este navegador */
@@ -3690,8 +3688,8 @@ function teleprompter() {
   setInterval(preguntar, 3000);
   addEventListener("online", pintarEstado); addEventListener("offline", () => { vivo.internet = 0; pintarEstado(); });
 
-  /* Mover la presentación desde el teleprompter (13-12-2026), como el celular. Abierto con T, por la ventana que lo
-     abrió, como antes. Abierto desde el inicio, a la presentación que sigue: por el canal de las pestañas si está en
+  /* Mover la presentación desde el teleprompter (13-12-2026), como el celular. Abierto por una presentación, por la
+     ventana que lo abrió, como antes. Abierto desde el inicio, a la presentación que sigue: por el canal de las pestañas si está en
      este navegador, o por internet. Cada orden dice a cuál va y desde qué lámina se mandó: si la presentación ya está
      en otra parte, no se mueve. Así dos flechas seguidas avanzan dos veces y, si el celular avanza al mismo tiempo, no
      avanza de más. El teleprompter no se adelanta: muestra la lámina cuando la presentación avisa que llegó. */

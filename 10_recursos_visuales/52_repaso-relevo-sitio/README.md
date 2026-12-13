@@ -14,6 +14,8 @@ La página se rehízo desde cero para el [plan liviano](../52_plan-de-estudio-ex
 - **Preguntas:** 101 preguntas con respuesta, dato y límite. Las 26 más probables van primero. Se filtran por integrante y se buscan por palabra o número.
 - **Ficha:** lo que hay que tener a mano antes de entrar, en una página.
 
+Arriba, junto a “Guardado”, el botón **Presentación** abre el [inicio de la presentación del examen](https://joan1542003-byte.github.io/proyecto-titulo/presentacion/) en otra pestaña, y Repaso queda abierto donde estaba (desde el 13 de diciembre). En el teléfono se ve solo su ícono, una pantalla de proyección, para que la cabecera quepa en una fila.
+
 Las preguntas conservan su número, para que el [documento 51](../51_comision-del-examen-2026-12.md) siga sirviendo. Solo qd18, qd19 y qd20 se unieron a c9, c11 y c10, que preguntaban lo mismo. No hay verdadero o falso, completar, ordenar, cifras sueltas, voz, grabación ni copias.
 
 El avance de esta versión va en `r2` dentro del mismo `localStorage` (`repaso-relevo-v1`): por tarjeta y por pregunta, la última nota, cuándo vuelve, cuántas veces se vio, el último día y la hora exacta. Lo de la versión anterior (`cards`, `preg`, `err` y lo demás) se conserva tal cual. Al unir con el servidor, de cada tarjeta y pregunta gana la nota más reciente. Si una pestaña antigua sube el avance sin `r2`, la página nueva lo repone en la siguiente sincronización.
@@ -56,6 +58,12 @@ La página es pública para quien tenga el enlace, como el repositorio, y pide a
 El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.github/workflows/repaso-supabase-activo.yml` consulta la base cada dos días con una clave falsa: la base responde "Clave no registrada" y no lee ni escribe ningún avance. Si el servidor no responde, el trabajo falla y GitHub avisa por correo. También se puede correr a mano desde la pestaña Actions.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 — Acceso a la presentación
+
+- **Qué cambió:** la cabecera suma el botón Presentación, junto a “Guardado”, que abre el inicio de la presentación del examen en otra pestaña. En pantallas de menos de 480 px se ve solo su ícono, y bajo 360 px la marca va sin su nombre, para que la cabecera quepa en una fila. Una prueba automática lo revisó de 320 a 1280 px, con los estados “Guardado”, “Sin servidor” y “Sin internet”, sin tocar el servidor real.
+- **Cómo estaba antes:** para llegar a la presentación había que escribir su dirección o buscarla aparte.
+- **Por qué:** el autor pidió un acceso directo al inicio de la presentación desde Repaso Relevo.
 
 ### 2026-12-11 — Una pregunta más
 

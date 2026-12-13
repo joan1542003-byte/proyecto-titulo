@@ -17,7 +17,7 @@ La estructura, el guion completo y la coreografía de cada lámina están en el 
 | --- | --- | --- |
 | Presentación | `laminas.html` | Proyectar las láminas desde el computador |
 | Control | `laminas.html?control` | Avanzar desde el celular, con el guion y el cronómetro |
-| Teleprompter | `laminas.html?teleprompter` | Leer el guion en letra grande, en otro aparato, al paso de la presentación, y cambiar de lámina desde ahí |
+| Teleprompter | `laminas.html?teleprompter` | Leer el guion en letra grande, en otra pestaña o en otro aparato, al paso de la presentación, y cambiar de lámina desde ahí. Es la única forma de abrirlo |
 | Editor | `laminas.html?editor` | Ver todas las láminas con su guion y cambiar textos |
 | Video | `video.html` | Las visuales del proyecto a pantalla completa, sin fin |
 | Configuración | `laminas.html?configuracion` | Elegir qué láminas se muestran |
@@ -47,24 +47,23 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 | ← | Lámina anterior |
 | F | Pantalla completa; otra vez F sale |
 | P | Vista del presentador |
-| T | Teleprompter: el guion en letra grande, que sigue a las láminas y también las cambia |
 | R | Abre el respaldo; otra vez R, o Esc, vuelve |
 | G | Todas las láminas en una grilla; un clic abre una, y una flecha o Esc la cierra sin cambiar de lámina |
 | B o punto | Pantalla negra; B, o cualquier flecha, la devuelve sin avanzar |
 | F5 | Pantalla completa (es lo que manda el botón de inicio de un control de diapositivas); no recarga |
-| E | Cambiar los textos; otra vez E, Esc o AvPág termina. No funciona en pantalla completa, con el presentador o el teleprompter abiertos ni con el celular conectado |
+| E | Cambiar los textos; otra vez E, Esc o AvPág termina. No funciona en pantalla completa, con el presentador abierto ni con el celular conectado |
 | H | Muestra la ayuda de teclas |
 | Inicio y Fin | Primera y última lámina a la vista (“Gracias”, si no está oculta) |
 
 En pantalla completa, Esc vuelve del respaldo o cierra la grilla sin salir de la pantalla completa; para salir, F o mantener Esc apretado. Deslizar dos dedos en el trackpad no cambia de página. En la ventana del presentador y en la del teleprompter funcionan las flechas, B, R, Esc, Inicio y Fin, y mueven la presentación, aunque se haya hecho clic en sus vistas. Mientras la presentación está abierta, la pantalla del computador no se apaga, tampoco durante las preguntas.
 
-Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Teleprompter, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, también después de un clic en sus botones, así que no se ve mientras se presenta con el teclado o un control remoto.
+Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, también después de un clic en sus botones, así que no se ve mientras se presenta con el teclado o un control remoto.
 
 Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#15` o `laminas.html#15.2` para el segundo momento de la lámina 15. Ese número es su lugar en el archivo: no cambia al ocultar otras láminas.
 
 ## Teleprompter
 
-Pulsar **T** abre el teleprompter en otra ventana: el guion en letra grande, una lámina bajo otra, que sigue a la presentación. También se abre desde la tarjeta **Teleprompter** del inicio, en otro aparato, como un iPad frente a quien presenta.
+El teleprompter es el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Se abre solo desde la tarjeta **Teleprompter** del inicio, en otra pestaña o en otro aparato, como un iPad frente a quien presenta. La presentación no lo muestra: desde el 13 de diciembre no tiene botón ni tecla para abrirlo.
 
 - **Detrás del texto se ve la lámina que se proyecta**, entera y lo más grande que cabe bajo la barra. Encima lleva un negro al 85 % para que el texto se lea. Con **−** y **+**, a los lados de **Negro**, se cambia entre 50 y 100 %. Al 100 % la lámina ya no se ve. Si la presentación está en negro, el fondo también, y bajo la barra aparece **Pantalla en negro**.
 - **La lámina 1 es solo la portada**, tal cual y sin texto: se ve de fondo, sin el negro encima. Al cambiar el negro con − o +, se ve un momento cómo queda. Si se mueve el texto a mano, el negro vuelve para que se lea lo que sube.
@@ -73,7 +72,7 @@ Pulsar **T** abre el teleprompter en otra ventana: el guion en letra grande, una
 - Arriba se ve en qué lámina va, el cronómetro y si se llegó a la lámina antes o después de lo que dice el guion. El cronómetro funciona como el del presentador: parte al dejar la portada y a los 14 minutos se pone rosado. Cada ventana nueva del teleprompter parte de cero, así no arrastra el tiempo de un ensayo, y un clic en el cronómetro lo pone en cero.
 - Mover el texto a mano lo detiene hasta tocar **Volver al ritmo** o hasta la lámina siguiente. **A−** y **A+**, a los lados de **Tamaño**, cambian la letra entre 60 y 180 %. El tamaño, la velocidad, **Avanza solo** y el negro se guardan en ese aparato y en la nube: un teleprompter abierto en otro aparato los toma en dos o tres segundos, y uno nuevo abre con ellos. Si ese teleprompter se está editando, el texto no se mueve: el tamaño, la velocidad y el avance llegan al terminar, y el negro, de inmediato.
 - **Editar guion** deja cambiar el texto de la lámina actual. Se guarda al escribir, en ese navegador y en la nube, igual que en el presentador, y aparece en uno o dos segundos en los otros aparatos abiertos. Mientras se edita, el texto no avanza, y ninguna tecla ni las flechas ‹ y › mueven la presentación. Si la presentación cambia de lámina, la vista se queda en el texto hasta tocar **Listo** o Esc. El control remoto (AvPág y RePág) tampoco hace nada hasta terminar, y si se sigue tecleando justo al terminar, esas teclas no cuentan. Con `?original` no aparece.
-- **Cambiar de lámina en el teleprompter también cambia la presentación**, como con el celular (desde el 13 de diciembre). Sirven las mismas teclas del presentador y las flechas **‹** y **›**, a los costados del texto, que en un iPad se tocan con el dedo. En un celular van en la barra. Funciona abierto con T, en otra pestaña y en otro aparato por internet, y no cuenta como celular. Desde otra pestaña o por internet, si el celular avanza al mismo tiempo, la presentación avanza una sola vez, y con dos presentaciones abiertas mueve solo la que sigue. El teleprompter cambia de lámina cuando la presentación avisa que llegó. Si no contesta en 3,5 segundos, avisa en rosado: “La presentación no respondió. Prueba otra vez.” ‹ se esconde en la primera lámina y › en la última, y las dos mientras se edita o si no hay presentación; en un celular quedan tenues. Sin presentación, ↑ y ↓ mueven el texto.
+- **Cambiar de lámina en el teleprompter también cambia la presentación**, como con el celular (desde el 13 de diciembre). Sirven las mismas teclas del presentador y las flechas **‹** y **›**, a los costados del texto, que en un iPad se tocan con el dedo. En un celular van en la barra. Funciona en otra pestaña y en otro aparato por internet, y no cuenta como celular. Desde otra pestaña o por internet, si el celular avanza al mismo tiempo, la presentación avanza una sola vez, y con dos presentaciones abiertas mueve solo la que sigue. El teleprompter cambia de lámina cuando la presentación avisa que llegó. Si no contesta en 3,5 segundos, avisa en rosado: “La presentación no respondió. Prueba otra vez.” ‹ se esconde en la primera lámina y › en la última, y las dos mientras se edita o si no hay presentación; en un celular quedan tenues. Sin presentación, ↑ y ↓ mueven el texto.
 - En la barra dice si la sigue en este computador o por internet, o si hay dos presentaciones abiertas. En pantallas de menos de 1400 px, la barra muestra solo el punto, verde si todo está bien, y el texto aparece al dejar el puntero encima. Un problema, como dos presentaciones abiertas, se avisa en rosado bajo la barra, sin mover el texto. Así la barra cabe en una fila desde 1180 px. Si hay dos presentaciones abiertas, sigue a la que se movió último, y abrir otra sin moverla no se lo quita. Antes de presentar conviene cerrar la que sobra. Si la que sigue se corta, como en un corte de wifi, la espera 25 segundos antes de pasar a otra. Si en ese rato se le pide cambiar de lámina y no contesta, pasa de inmediato a la otra. Si se recarga, o se cierra y se abre de nuevo, la sigue igual.
 - Las láminas ocultas no aparecen. El respaldo aparece solo mientras está abierto.
 
@@ -217,6 +216,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (tarde) — El teleprompter se abre solo desde el inicio
+
+- **Qué cambió:** la presentación ya no muestra el teleprompter. Se quitaron el botón Teleprompter de la barra de controles, la tecla T y su mención en la ayuda de teclas. El teleprompter se abre solo desde la tarjeta del inicio y sigue cambiando la lámina de la presentación. La tecla E ya no nombra el teleprompter, porque abierto desde el inicio nunca la bloqueó. La versión de la página pasa a `2026-12-13 18:00` y la caché del sitio a `relevo-presentacion-2026-12-13-sin-tp`.
+- **Cómo estaba antes:** la presentación tenía el botón Teleprompter en la barra, la tecla T lo abría en otra ventana y la ayuda decía “T teleprompter”.
+- **Por qué:** el autor pidió que el teleprompter no se vea en la vista de la presentación y que se abra solo cuando él lo abra desde el inicio.
 
 ### 2026-12-13 (tarde) — El teleprompter cambia la lámina de la presentación
 
