@@ -36,11 +36,17 @@ Cada sección dice en qué láminas aparece. El número lleva a esa lámina en e
 
 ## De dónde sale
 
-Todo sale de la memoria entregada el 2 de diciembre de 2026, con el texto del [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md), sus anexos y el guion de la presentación. Las cifras, las citas y las tablas se copiaron de ahí, y las citas siguen APA 7, igual que en la memoria. No hay datos nuevos. Los participantes van como en la memoria, de P1 a P8. Una revisión aparte cotejó la página con la memoria antes de publicarla.
+Todo sale de la memoria entregada el 2 de diciembre de 2026, con el texto del [borrador v8](../08_memoria/borrador-memoria-v8-2026-11-21.md), sus anexos y el guion de la presentación. Las cifras, las citas y las tablas se copiaron de ahí, y las citas siguen APA 7, igual que en la memoria. No hay datos nuevos. Los participantes van como en la memoria, de P1 a P8. El mismo día, una revisión aparte cotejó la página con la memoria, frase por frase, y sus correcciones se aplicaron. Las frases “Dilo así” lo dicen con palabras simples, y varias son tal cual del guion.
 
 La página se escribe a mano. Si cambia la memoria o el guion, hay que cambiarla también.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (tarde) — Correcciones de la revisión
+
+- **Qué cambió:** la página dice lo mismo que la memoria en los puntos que una revisión aparte encontró distintos. El problema tiene dos formas y una ayuda debe servir en las dos. Relevo suma el tiempo de las aplicaciones elegidas, pero no lo juzga. Del plan de Gollwitzer y Sheeran toma el cómo y el dónde. El objetivo 3 se cumplió en parte porque con la notificación recordaron igual y cerca de la mitad de las veces la notaron tarde. El primer supuesto es compatible con lo que pasó. La respuesta sobre la IA nombra las tres herramientas como el capítulo 10. Las razones sobre tres personas y la estadística son las de la memoria. La tetera sale de Norman, y vuelven las cautelas de la memoria (“puede”, “la mayoría”, “podría”). Hay además fechas de los fondos, Figura 17 para el lugar de Relevo en el mapa y cinco frases “Tal cual” en la sección 1.
+- **Cómo estaba antes:** algunas frases decían más de lo que dice la memoria, o lo decían distinto. Por ejemplo, que Relevo se ocupa sobre todo de la primera forma del problema, que no cuenta el tiempo de uso, que arma el plan completo o que el objetivo 3 quedó en parte porque el teléfono vino después.
+- **Por qué:** la página es para estudiar lo que dice la memoria, que es lo que leyó la comisión.
 
 ### 2026-12-13 — Creación
 
