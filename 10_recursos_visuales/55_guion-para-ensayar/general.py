@@ -32,13 +32,12 @@ G["metodo"] = """<details class="caja" open>
 <li><b>Solo lámina.</b> Mira la lámina y dila entera, sin ayuda. Si te trabas, abre las claves. Intentar recordar antes de mirar fija más que releer (Roediger y Karpicke, 2006).</li>
 </ol>
 <p>Marca “La digo sin mirar” cuando digas una lámina entera sin abrir nada. Las que fallan se repiten ese mismo día y las que salen, al día siguiente. Lo marcado queda guardado en este navegador.</p>
-<p><b>Cuándo,</b> junto al plan de estudio:</p>
+<p><b>Cuándo,</b> ahora que queda poco:</p>
 <ul>
-<li><b>Viernes 11 en la noche o sábado 12 en la mañana (30 min):</b> Texto. Una vuelta entera, de pie y en voz alta, con la presentación abierta.</li>
-<li><b>Sábado 12, antes de las 17:00 (30 min):</b> Claves, parte por parte. A las 17:00, el ensayo del plan: completo, de pie, con cronómetro y ante otra persona.</li>
-<li><b>Domingo 13, antes de las 12:00 (20 min):</b> Solo lámina. A las 12:00, el ensayo del plan, tranquilo.</li>
-<li><b>Si el examen es el martes 15,</b> el lunes 14 repite el domingo.</li>
-<li><b>El día del examen:</b> solo lo de “Tal cual” y las frases fijas, en voz alta. Nada nuevo.</li>
+<li><b>Hoy, domingo 13, en la tarde:</b> <a href="conceptos.html">Todo el proyecto, explicado</a>, sección por sección. Así sabes qué hay detrás de cada lámina.</li>
+<li><b>Hoy en la noche (30 min):</b> Texto. Una vuelta entera, de pie y en voz alta, con la presentación abierta. Después, Claves en las láminas que se te enredaron.</li>
+<li><b>Si el examen es el lunes 14:</b> en la mañana, Solo lámina (20 min) y lo de “Tal cual” en voz alta. Nada nuevo.</li>
+<li><b>Si es el martes 15:</b> el lunes, Claves y Solo lámina, y un ensayo completo con cronómetro, de pie y ante otra persona. El martes, solo lo de “Tal cual” y las frases fijas.</li>
 </ul>
 <p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. Con T se abre el teleprompter: el guion en letra grande, al paso de las láminas, que dice si vas antes o después del guion. Úsalo como apoyo y míralo solo si te trabas. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
 </details>"""

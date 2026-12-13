@@ -1,8 +1,8 @@
 # Presentación oficial del examen
 
-La presentación del examen de título vive en un sitio con cinco entradas y en dos PDF:
+La presentación del examen de título vive en un sitio con ocho entradas y en dos PDF:
 
-- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con cinco entradas: la presentación, el control para el celular, el editor, el video en loop y la configuración. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
+- **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con ocho entradas: la presentación, el control para el celular, el teleprompter, el editor, el video en loop, la configuración, el guion y la página que explica todo el proyecto. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
 - **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 10 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
 - **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,8 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 10 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
@@ -11,7 +11,7 @@ La estructura, el guion completo y la coreografía de cada lámina están en el 
 
 ## El inicio del sitio
 
-[`index.html`](index.html) es la página que se abre en la dirección de internet. Tiene seis tarjetas:
+[`index.html`](index.html) es la página que se abre en la dirección de internet. Tiene ocho tarjetas:
 
 | Entrada | Dirección | Para qué |
 | --- | --- | --- |
@@ -21,8 +21,10 @@ La estructura, el guion completo y la coreografía de cada lámina están en el 
 | Editor | `laminas.html?editor` | Ver todas las láminas con su guion y cambiar textos |
 | Video | `video.html` | Las visuales del proyecto a pantalla completa, sin fin |
 | Configuración | `laminas.html?configuracion` | Elegir qué láminas se muestran |
+| Guion | `guion.html` | Estudiar lo que se dice en cada lámina, con su número, su título y su imagen ([documento 55](../55_guion-para-ensayar-examen-2026-12.md)) |
+| Conceptos | `conceptos.html` | Todo el proyecto explicado desde la memoria: conceptos, marco teórico, criterios, la prueba y las preguntas probables ([documento 56](../56_todo-el-proyecto-explicado-2026-12.md)) |
 
-Las tarjetas llevan solo su nombre. En el celular, Control aparece primero, y bajo su nombre se ve en vivo en qué lámina va la presentación, o si hay dos abiertas. Abajo: PDF, Respaldo en PDF, Guion para ensayar, Original (`laminas.html?original`, sin los textos cambiados) y Repaso.
+Las tarjetas llevan solo su nombre. En el celular, Control aparece primero, y bajo su nombre se ve en vivo en qué lámina va la presentación, o si hay dos abiertas. Abajo: PDF, Respaldo en PDF, Original (`laminas.html?original`, sin los textos cambiados) y Repaso.
 
 Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones de entonces siguen sirviendo: `index.html#5`, `?pdf` o `?control=…` pasan solas a `laminas.html`.
 
@@ -148,7 +150,7 @@ El video pesa 46 MB y va solo en el sitio publicado, no en la rama de trabajo. `
 
 ## Sin internet
 
-[`sw.js`](sw.js) guarda en el navegador el inicio, las láminas, la página del video, las letras, las imágenes y las grabaciones de la app la primera vez que se abre la dirección de internet en un computador. Si después falla la conexión, todo se abre igual en ese navegador. Si la red no contesta en 4 segundos, como pasa con un wifi conectado que no anda, o si el servidor responde con un error, se abre la copia guardada. El video en loop se guarda solo con su botón, porque pesa más. Conviene abrir la dirección una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `laminas.html` desde el disco y el PDF.
+[`sw.js`](sw.js) guarda en el navegador el inicio, las láminas, la página del video, el guion, la página de conceptos, las letras, las imágenes y las grabaciones de la app la primera vez que se abre la dirección de internet en un computador. Si después falla la conexión, todo se abre igual en ese navegador. Si la red no contesta en 4 segundos, como pasa con un wifi conectado que no anda, o si el servidor responde con un error, se abre la copia guardada. El video en loop se guarda solo con su botón, porque pesa más. Conviene abrir la dirección una vez el día del examen, antes de empezar, en el computador donde se va a presentar. Si todo falla, están `laminas.html` desde el disco y el PDF.
 
 ## Las grabaciones de la app
 
@@ -202,7 +204,9 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 
 ## Contenido de la carpeta
 
-- `index.html`: el inicio del sitio, con las cinco entradas y el estado en vivo de la presentación.
+- `index.html`: el inicio del sitio, con las ocho entradas y el estado en vivo de la presentación.
+- `guion.html` y `guion-para-ensayar.pdf`: el guion para estudiar, generado por [`55_guion-para-ensayar`](../55_guion-para-ensayar/).
+- `conceptos.html`: todo el proyecto explicado para estudiarlo ([documento 56](../56_todo-el-proyecto-explicado-2026-12.md)).
 - `laminas.html`: las láminas, los estilos, el guion (`NOTAS`), las frases que mueven la grabación de Preparar (`ANCLAS`) y el código, en un solo archivo. El mismo archivo es el control (`?control`), el editor (`?editor`), la configuración (`?configuracion`) y el PDF (`?pdf`).
 - `video.html`: el video en loop. El video mismo está solo en el sitio publicado.
 - `sw.js`: guarda el sitio en el navegador para abrirlo sin internet. Solo funciona en la dirección de internet.
@@ -212,6 +216,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 — Guion y Conceptos en el inicio
+
+- **Qué cambió:** el inicio pasa de seis a ocho tarjetas. Suma **Guion** (`guion.html`) y **Conceptos** (`conceptos.html`, la página nueva que explica todo el proyecto). El enlace “Guion para ensayar” sale de la línea de abajo, porque ya tiene su tarjeta. El sitio guarda también la página de conceptos para abrirla sin internet.
+- **Cómo estaba antes:** el inicio tenía seis tarjetas y el guion era un enlace chico abajo. No había una página con los conceptos y el marco teórico.
+- **Por qué:** el autor pidió el guion en el panel, bien redactado y con cada lámina clara, y una página con todos los conceptos y el marco teórico para aprenderlo todo en un día.
 
 ### 2026-12-12 (noche) — El respaldo también se oculta
 

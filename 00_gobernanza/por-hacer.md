@@ -38,7 +38,7 @@ Tareas acordadas con el autor. Arriba va lo que queda, en orden, hasta la entreg
 
 7. **La presentación** y las respuestas a las preguntas probables de la comisión (tarea 7). Desde la noche del 24 de noviembre se trabaja en una copia del archivo de Figma del 23 de noviembre. Desde el 25 de noviembre tiene 26 láminas, con el sistema completo y un cierre que dice qué respondió el proyecto, y un guion de unos 14 minutos ([documentos 48](../10_recursos_visuales/48_presentacion-examen-2026-12.md) y [49](../10_recursos_visuales/49_guion-presentacion-examen-2026-12.md)). La versión de 46 láminas en PDF ([documento 47](../10_recursos_visuales/47_presentacion-examen-2026-11-23.md)) queda en el archivo original. Desde el 26 de noviembre la presentación oficial es una página animada con un PDF de respaldo ([documento 53](../10_recursos_visuales/53_presentacion-oficial-examen-2026-12.md), D-195). Desde el 10 de diciembre tiene 29 láminas, textos revisados contra la memoria y un guion de unos 14 min 8 s, con puntos de control por si el tiempo aprieta.
 8. **El video de respaldo** del ciclo completo con el Tag, una pila nueva y un segundo Tag para la demostración (tarea 7). Los videos de la 4.8.2 son del emulador, que no tiene Bluetooth: muestran la app, pero no el Tag sonando.
-9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan liviano del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): la presentación una vez el sábado 12, ante alguien que haga preguntas, y otra vez, tranquila, el domingo 13. Para aprender el guion está el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).
+9. **El ensayo con cronómetro**, la semana del 7 de diciembre (tarea 7). Desde el 10 de diciembre sigue el plan liviano del [documento 52](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md): la presentación una vez el sábado 12, ante alguien que haga preguntas, y otra vez, tranquila, el domingo 13. Para aprender el guion está el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md). Desde el 13 de diciembre el inicio de la presentación tiene las tarjetas **Guion** y **Conceptos**: el guion con cada lámina marcada y el horario de los días que quedan, y la página [Todo el proyecto, explicado](../10_recursos_visuales/56_todo-el-proyecto-explicado-2026-12.md), para aprenderlo en un día.
 10. **Las visuales de fondo** (D-197): hechas el 1 de diciembre, en [10_recursos_visuales/54_visuales-examen](../10_recursos_visuales/54_visuales-examen/README.md). Falta probarlas en la sala, con la pantalla secundaria y el proyector.
 
 **Después del examen:**
@@ -1046,7 +1046,7 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir la segunda proyección. La propuesta es el panel en vivo, con un modo de demostración o una grabación como respaldo ([notas del autor](../01_contexto_y_fuentes/feedback-pase-2026-11-25/notas-del-autor.md#montaje-y-demostración)).
 - [ ] Armar una estación con el primer paso de una actividad, el Tag y un celular con Relevo, y preparar un relevo de un minuto para la comisión.
 - [ ] Resolver los riesgos: el Bluetooth, la pila, el tiempo mínimo de la app, internet en la sala y el ruido.
-- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Esa noche la presentación sumó un teleprompter (tecla T), que en cada lámina dice si se va antes o después del guion. Falta el ensayo.*
+- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Esa noche la presentación sumó un teleprompter (tecla T), que en cada lámina dice si se va antes o después del guion. El 13 de diciembre el guion pasó al inicio, con cada lámina marcada, el respaldo y el horario de los días que quedan. Falta el ensayo.*
 
 ### D. Comisión
 
@@ -1056,10 +1056,16 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 
 ### E. Estudio
 
-- [ ] Aprender el problema, la pregunta, la hipótesis, los objetivos y los supuestos, y practicar con las preguntas probables. La [ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md) los reúne tal como están en la memoria. Desde el 25 de noviembre hay un [plan de estudio](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) diario hasta el examen, con su herramienta, [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html). Desde el 10 de diciembre está rehecha para el plan liviano: Hoy, Temas, Preguntas y Ficha, con 68 tarjetas y 100 preguntas en seis temas y lo central primero. Está en GitHub Pages (https://joan1542003-byte.github.io/proyecto-titulo/) para usarla en el teléfono, con el avance en un servidor de Supabase.
+- [ ] Aprender el problema, la pregunta, la hipótesis, los objetivos y los supuestos, y practicar con las preguntas probables. La [ficha de estudio](../10_recursos_visuales/50_ficha-de-estudio-examen-2026-12.md) los reúne tal como están en la memoria. Desde el 25 de noviembre hay un [plan de estudio](../10_recursos_visuales/52_plan-de-estudio-examen-2026-12.md) diario hasta el examen, con su herramienta, [Repaso Relevo](../10_recursos_visuales/52_repaso-relevo.html). Desde el 10 de diciembre está rehecha para el plan liviano: Hoy, Temas, Preguntas y Ficha, con 68 tarjetas y 100 preguntas en seis temas y lo central primero. Está en GitHub Pages (https://joan1542003-byte.github.io/proyecto-titulo/) para usarla en el teléfono, con el avance en un servidor de Supabase. El 13 de diciembre se sumó la página [Todo el proyecto, explicado](../10_recursos_visuales/56_todo-el-proyecto-explicado-2026-12.md), con los conceptos, el marco teórico y cada parte del proyecto, desde la tarjeta **Conceptos** del inicio de la presentación.
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 — Guion y Conceptos para estudiar
+
+- **Qué cambió:** el punto 9 de lo que queda y las tareas de ensayar y de aprender el problema nombran las tarjetas **Guion** y **Conceptos** del inicio y la página nueva que explica todo el proyecto (documento 56).
+- **Cómo estaba antes:** nombraban el guion para ensayar, la ficha de estudio y Repaso Relevo, sin una página que juntara los conceptos y el marco teórico.
+- **Por qué:** el autor pidió el guion en el panel y una página para aprender todo en un día.
 
 ### 2026-12-12 (noche) — Sin lo paramétrico
 

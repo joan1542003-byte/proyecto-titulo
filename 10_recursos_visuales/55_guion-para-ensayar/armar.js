@@ -4,6 +4,7 @@
 const fs = require("fs");
 const [fDatos, fClaves, fSalida, fMini] = process.argv.slice(2);
 const imgData = (l, k) => "data:image/jpeg;base64," + fs.readFileSync(fMini + "/" + nombreImg(l, k)).toString("base64");
+const imgResp = (r) => "data:image/jpeg;base64," + fs.readFileSync(fMini + "/R" + String(r.r).padStart(2, "0") + "-" + r.id + ".jpg").toString("base64");
 const D = JSON.parse(fs.readFileSync(fDatos, "utf8"));
 const C = JSON.parse(fs.readFileSync(fClaves, "utf8"));
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -28,15 +29,18 @@ for (const l of D.laminas) {
   actual.laminas.push(l);
 }
 const tituloDe = (l) => l.titulo || C[l.id]?.titulo || l.tema || l.id;
+const N = D.laminas.length, R = (D.respaldo || []).length;
+const etiqueta = (l) => l.tema || (l.id === "portada" ? "Apertura" : l.id === "gracias" ? "Cierre" : C[l.id]?.titulo || "");
 function tarjeta(l) {
   const c = C[l.id] || {};
+  const n = l.notas.length;
   const pasos = l.notas.map((t, k) => {
-    const ck = (l.notas.length > 1 ? C[l.id + "." + k] : c) || {};
+    const ck = (n > 1 ? C[l.id + "." + k] : c) || {};
     const claves = ck.claves || [];
     return `<div class="paso" data-llave="${esc(l.arr ? l.id + "." + k : l.id)}">
-      <img class="mini" src="${imgData(l, k)}" alt="Lámina ${l.n}${l.notas.length > 1 ? ", " + (ck.paso || "paso " + (k + 1)) : ""}" width="480" height="270">
+      <img class="mini" src="${imgData(l, k)}" alt="Lámina ${l.n}${n > 1 ? ", paso " + (k + 1) + " de " + n : ""}" width="576" height="324">
       <div class="dice">
-        ${l.notas.length > 1 ? `<p class="pulsa">${k === 0 ? "Al llegar" : "Pulsa"} · ${esc(ck.paso || "")}</p>` : ""}
+        ${n > 1 ? `<p class="pulsa"><b>Paso ${k + 1} de ${n}</b> · ${k === 0 ? "al llegar a la lámina" : "con la flecha"} · ${esc(ck.paso || "")}</p>` : ""}
         <p class="ancla">${esc(ck.ancla || primera(t))}</p>
         ${claves.length ? `<ol class="claves">${claves.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
         <p class="texto">${marcar(t, claves)}</p>
@@ -46,22 +50,37 @@ function tarjeta(l) {
     </div>`;
   }).join("");
   const tieneFija = l.notas.some((_, k) => ((l.notas.length > 1 ? C[l.id + "." + k] : c) || {}).fija);
-  return `<article class="lam${c.literal ? " literal" : ""}${tieneFija ? " fija-lam" : ""}" id="l${l.n}" data-id="${l.id}">
-    <header class="cab-lam"><span class="num">${l.n}</span><h3>${esc(tituloDe(l))}</h3><span class="min" title="Minuto en que empieza y duración">${mm(l.inicio)} · ${Math.round(l.dur)} s</span></header>
+  return `<article class="lam${c.literal ? " literal" : ""}${tieneFija ? " fija-lam" : ""}" id="l${l.n}" data-id="${l.id}" data-ir="${l.n}">
+    <header class="cab-lam"><span class="num" aria-hidden="true">${l.n}</span><div class="tit"><p class="eti">Lámina ${l.n} de ${N}${etiqueta(l) ? " · " + esc(etiqueta(l)) : ""}${n > 1 ? " · " + n + " pasos" : ""}</p><h3>${esc(tituloDe(l))}</h3></div><span class="min" title="Minuto en que empieza y duración">${mm(l.inicio)}<small>${Math.round(l.dur)} s</small></span></header>
     ${c.idea ? `<p class="idea">${esc(c.idea)}</p>` : ""}
     ${pasos}
     ${c.corto ? `<p class="corto"><b>Si vas tarde</b> · ${esc(c.corto)} <span>Ahorra unos ${c.ahorra} s.</span></p>` : ""}
     <div class="acciones"><button class="ver" type="button" aria-expanded="false">Ver el texto</button><label class="sabida"><input type="checkbox" data-k="${l.id}"> La digo sin mirar</label></div>
   </article>`;
 }
-const esqueleto = D.laminas.map((l) => `<li><b>${l.n}. ${esc(tituloDe(l))}</b> <span class="min">${mm(l.inicio)}</span><br>${esc((C[l.id] || {}).idea || primera(l.notas[0] || ""))}</li>`).join("");
+const esqueleto = D.laminas.map((l) => `<li><a href="#l${l.n}"><b>${l.n}. ${esc(tituloDe(l))}</b></a> <span class="min">${mm(l.inicio)}</span><br>${esc((C[l.id] || {}).idea || primera(l.notas[0] || ""))}</li>`).join("");
+// Respaldo: no se presenta. Se abre con R en la presentación y se vuelve con R o Esc.
+const sinRotulo = (t) => { const x = t.replace(/^Respaldo:?\s*/, ""); return x.charAt(0).toUpperCase() + x.slice(1); };
+function tarjetaR(r) {
+  const t = sinRotulo(r.notas[0] || ""), largo = t.split(/\s+/).length > 60;
+  return `<article class="lam resp" id="r${r.r}" data-id="${r.id}" data-ir="R${r.r}">
+    <header class="cab-lam"><span class="num" aria-hidden="true">R${r.r}</span><div class="tit"><p class="eti">Respaldo ${r.r} de ${R}${r.tema ? " · " + esc(r.tema) : ""}</p><h3>${esc(r.titulo || r.tema || r.id)}</h3></div></header>
+    <div class="paso" data-llave="${esc(r.id)}">
+      <img class="mini" src="${imgResp(r)}" alt="Respaldo ${r.r}" width="576" height="324">
+      <div class="dice"><p class="pulsa"><b>${largo ? "Qué decir" : "Cuándo sirve"}</b></p><p class="texto">${esc(t)}</p></div>
+    </div>
+  </article>`;
+}
+// El selector para ir a una lámina, agrupado por parte
+const opciones = partes.map((p) => `<optgroup label="${esc(p.cab)}">${p.laminas.map((l) => `<option value="l${l.n}">${l.n} · ${esc(tituloDe(l))}</option>`).join("")}</optgroup>`).join("")
+  + (R ? `<optgroup label="Respaldo">${D.respaldo.map((r) => `<option value="r${r.r}">R${r.r} · ${esc(r.titulo || r.tema || r.id)}</option>`).join("")}</optgroup>` : "");
 const G = C._general || {};
 const html = `<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Guion para ensayar · Relevo</title>
+<title>Guion de la presentación · Relevo</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#F7F4F0">
 <!-- Generado con 10_recursos_visuales/55_guion-para-ensayar/armar.sh desde el guion de laminas.html (NOTAS) y las claves
@@ -88,7 +107,10 @@ h2 .min { font-size: 18px; font-weight: 500; color: var(--gris); margin-left: 8p
 .volver svg { width: 16px; height: 16px; }
 /* Modos */
 .modos { position: sticky; top: 0; z-index: 5; margin: 20px -16px 0; padding: calc(10px + env(safe-area-inset-top)) 16px 10px; background: var(--papel); box-shadow: 0 1px 0 var(--linea); }
+.fila { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: stretch; }
 .seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; border-radius: 16px; background: var(--papel2); }
+.ir { min-width: 0; display: flex; align-items: center; gap: 8px; padding: 0 6px 0 14px; border-radius: 16px; background: var(--papel2); font-size: 15px; font-weight: 500; color: var(--gris); }
+.ir select { font: inherit; font-size: 16px; font-weight: 600; color: var(--tinta); border: 0; border-radius: 12px; padding: 9px 10px; background: var(--blanco); width: 360px; min-width: 0; cursor: pointer; box-shadow: 0 1px 2px rgba(20,19,18,.08); }
 .seg button { font: inherit; font-size: 16px; font-weight: 500; border: 0; border-radius: 12px; padding: 10px 6px; background: transparent; color: var(--gris); cursor: pointer; transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out); }
 .seg button[aria-pressed="true"] { background: var(--blanco); color: var(--tinta); box-shadow: 0 1px 2px rgba(20,19,18,.08), 0 4px 12px -6px rgba(20,19,18,.18); }
 .seg button:active { transform: scale(0.97); }
@@ -113,15 +135,25 @@ details.caja[open] summary { margin-bottom: 10px; }
 .fuentes { font-size: 15px; color: var(--gris); }
 .fuentes p { padding-left: 22px; text-indent: -22px; }
 /* Láminas */
-.lam { background: var(--blanco); border-radius: 24px; box-shadow: var(--sombra); padding: 18px 18px 14px; margin-top: 14px; scroll-margin-top: 150px; }
-.cab-lam { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: baseline; }
-.num { font-weight: 600; font-size: 17px; min-width: 32px; height: 32px; border-radius: 50%; display: inline-grid; place-items: center; background: var(--papel2); align-self: center; }
-.cab-lam h3 { margin: 0; font-size: 21px; line-height: 1.25; font-weight: 600; letter-spacing: -0.005em; }
-.cab-lam .min { font-size: 15px; color: var(--gris); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.lam { background: var(--blanco); border-radius: 24px; box-shadow: var(--sombra); padding: 20px 20px 14px; margin-top: 16px; scroll-margin-top: 150px; }
+.cab-lam { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding-bottom: 14px; border-bottom: 1px solid var(--linea); }
+.num { font-weight: 600; font-size: 21px; min-width: 48px; height: 48px; padding: 0 10px; border-radius: 999px; display: inline-grid; place-items: center; background: var(--tinta); color: var(--blanco); font-variant-numeric: tabular-nums; }
+.tit { min-width: 0; }
+.eti { margin: 0 0 2px; font-size: 14px; font-weight: 600; color: var(--gris); letter-spacing: .01em; }
+.cab-lam h3 { margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; }
+.cab-lam .min { font-size: 17px; font-weight: 600; color: var(--tinta); white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; line-height: 1.2; }
+.cab-lam .min small { display: block; font-size: 14px; font-weight: 500; color: var(--gris); }
 .idea { margin: 10px 0 0; color: var(--gris); font-size: 17px; }
-.paso { display: grid; grid-template-columns: 220px 1fr; gap: 18px; margin-top: 14px; align-items: start; }
+.paso { display: grid; grid-template-columns: 340px 1fr; gap: 20px; margin-top: 16px; align-items: start; }
+.paso + .paso { padding-top: 16px; border-top: 1px dashed var(--linea); }
 .mini { width: 100%; height: auto; border-radius: 10px; display: block; box-shadow: 0 0 0 1px var(--linea); background: var(--papel); }
-.pulsa { margin: 0 0 4px; font-size: 15px; font-weight: 600; color: var(--gris); text-transform: none; }
+.pulsa { margin: 0 0 6px; font-size: 15px; font-weight: 500; color: var(--gris); }
+.pulsa b { font-weight: 600; color: var(--tinta); padding: 2px 8px; border-radius: 8px; background: var(--papel2); }
+/* Respaldo: siempre con su texto a la vista */
+.respaldo .sub2 { color: var(--gris); margin: 4px 0 0; font-size: 17px; }
+.resp .num { background: var(--papel2); color: var(--tinta); }
+.resp .texto { display: block !important; }
+.resp .pulsa { display: block !important; }
 .ancla { margin: 0; font-weight: 500; }
 .claves { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; counter-reset: c; }
 .claves li { counter-increment: c; font-size: 16px; line-height: 1.3; padding: 6px 10px; border-radius: 10px; background: var(--papel); }
@@ -143,8 +175,8 @@ details.caja[open] summary { margin-bottom: 10px; }
 .sabida { font-size: 16px; color: var(--gris); display: inline-flex; gap: 8px; align-items: center; cursor: pointer; user-select: none; }
 .sabida input { width: 20px; height: 20px; accent-color: #4E9A2E; margin: 0; }
 .lam.ok { box-shadow: var(--sombra), inset 0 0 0 2px rgba(78,154,46,.35); }
-.lam.fija-lam .cab-lam h3::after { content: "Frase fija"; margin-left: 10px; font-size: 13px; font-weight: 600; padding: 3px 8px; border-radius: 8px; background: var(--papel2); vertical-align: 3px; }
-.lam.literal .cab-lam h3::after { content: "Tal cual"; margin-left: 10px; font-size: 13px; font-weight: 600; padding: 3px 8px; border-radius: 8px; background: #FCD2E5; vertical-align: 3px; }
+.lam.fija-lam .cab-lam h3::after { content: "Frase fija"; display: inline-block; white-space: nowrap; margin-left: 10px; font-size: 13px; font-weight: 600; padding: 3px 8px; border-radius: 8px; background: var(--papel2); vertical-align: 3px; }
+.lam.literal .cab-lam h3::after { content: "Tal cual"; display: inline-block; white-space: nowrap; margin-left: 10px; font-size: 13px; font-weight: 600; padding: 3px 8px; border-radius: 8px; background: #FCD2E5; vertical-align: 3px; }
 /* Texto completo: todo a la vista */
 body.m-texto .ancla, body.m-texto .claves, body.m-texto .ver { display: none; }
 /* Claves: la primera frase y las claves; el texto se abre */
@@ -166,7 +198,13 @@ body.m-lamina .mini { max-width: 560px; }
   .paso { grid-template-columns: 1fr; gap: 10px; }
   .mini { max-width: 100%; }
   .lam { padding: 16px 14px 12px; border-radius: 20px; }
-  .cab-lam h3 { font-size: 19px; }
+  .cab-lam { grid-template-columns: auto 1fr; gap: 10px 12px; }
+  .cab-lam .min { grid-column: 2; text-align: left; font-size: 15px; }
+  .cab-lam .min small { display: inline; margin-left: 6px; }
+  .num { min-width: 42px; height: 42px; font-size: 18px; }
+  .cab-lam h3 { font-size: 20px; }
+  .fila { grid-template-columns: 1fr; }
+  .ir select { width: 100%; flex: 1 1 0; }
   .control b { font-size: 20px; }
   .seg button { font-size: 15px; padding: 9px 4px; }
 }
@@ -183,14 +221,17 @@ body.m-lamina .mini { max-width: 560px; }
   details.caja summary::after { content: ""; }
   .caja, .lam { box-shadow: none; border: 1px solid #DDD6CC; border-radius: 10px; padding: 10px 12px; break-inside: avoid; }
   h1 { font-size: 22pt; } h2 { font-size: 15pt; margin-top: 14pt; break-after: avoid; }
-  .parte.primera { break-before: page; }
+  .parte.primera, .parte.respaldo { break-before: page; }
+  .num { background: #fff !important; color: #141312 !important; box-shadow: inset 0 0 0 1.5px #141312; min-width: 34px; height: 34px; font-size: 13pt; }
+  .cab-lam { border-bottom: 0; padding-bottom: 4px; }
   .fuentes h3 { break-after: avoid; }
   .preg { break-before: page; }
   .corto { background: #FFF6D6; }
   .paso { grid-template-columns: 62mm 1fr; gap: 5mm; break-inside: avoid; margin-top: 3mm; }
   .ancla, .claves, .ver { display: none !important; }
   .texto { display: block !important; }
-  .cab-lam h3 { font-size: 12.5pt; }
+  .cab-lam h3 { font-size: 13pt; }
+  .eti { font-size: 9pt; }
   .esqueleto li { break-inside: avoid; }
 }
 .esqueleto { columns: 2; column-gap: 8mm; font-size: 10pt; line-height: 1.35; padding-left: 0; list-style: none; }
@@ -201,15 +242,18 @@ body.m-lamina .mini { max-width: 560px; }
 <body class="m-texto">
 <main>
   <a class="volver" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Inicio</a>
-  <h1>Guion para ensayar</h1>
-  <p class="sub">${D.laminas.length} láminas · ${D.palabras} palabras · unos ${dur(D.total)} a 2,7 palabras por segundo<span class="no-imprimir"> · <a href="guion-para-ensayar.pdf">PDF para imprimir</a></span></p>
+  <h1>Guion de la presentación</h1>
+  <p class="sub">Lo que se dice en cada lámina, en orden. ${N} láminas y ${R} de respaldo · ${D.palabras} palabras · unos ${dur(D.total)} a 2,7 palabras por segundo<span class="no-imprimir"> · <a href="conceptos.html">Todo el proyecto, explicado</a> · <a href="guion-para-ensayar.pdf">PDF para imprimir</a></span></p>
   <div class="modos no-imprimir">
-    <div class="seg" role="group" aria-label="Cómo ver el guion">
-      <button type="button" data-m="texto" aria-pressed="true">Texto</button>
-      <button type="button" data-m="claves" aria-pressed="false">Claves</button>
-      <button type="button" data-m="lamina" aria-pressed="false">Solo lámina</button>
+    <div class="fila">
+      <div class="seg" role="group" aria-label="Cómo ver el guion">
+        <button type="button" data-m="texto" aria-pressed="true">Texto</button>
+        <button type="button" data-m="claves" aria-pressed="false">Claves</button>
+        <button type="button" data-m="lamina" aria-pressed="false">Solo lámina</button>
+      </div>
+      <label class="ir"><span>Lámina</span><select id="ir" aria-label="Ir a una lámina">${opciones}</select></label>
     </div>
-    <div class="avance"><span id="avance-txt">0 de ${D.laminas.length} láminas sin mirar</span><a href="#" id="borrar" style="color:inherit">Empezar de nuevo</a></div>
+    <div class="avance"><span id="avance-txt">0 de ${N} láminas sin mirar</span><a href="#" id="borrar" style="color:inherit">Empezar de nuevo</a></div>
     <div class="barra" aria-hidden="true"><i id="avance-barra"></i></div>
   </div>
   ${G.metodo || ""}
@@ -221,6 +265,9 @@ body.m-lamina .mini { max-width: 560px; }
   ${G.literal ? `<section class="caja"><h3>Tal cual</h3>${G.literal}</section>` : ""}
   <details class="caja"><summary>Esqueleto: una idea por lámina</summary><ol class="esqueleto">${esqueleto}</ol></details>
   ${partes.map((p, k) => `<section class="parte${k ? "" : " primera"}"><h2>${esc(p.cab)}<span class="min">desde ${mm(p.inicio)}</span></h2>${p.laminas.map(tarjeta).join("")}</section>`).join("")}
+  ${R ? `<section class="parte respaldo" id="respaldo"><h2>Respaldo, si preguntan<span class="min">se abre con R</span></h2>
+    <p class="sub2">Estas láminas no se presentan. En la presentación se abren con la tecla R y se vuelve con R o con Esc. Úsalas solo si una pregunta las pide. Si ocultas alguna en la configuración, las demás se numeran de nuevo.</p>
+    ${D.respaldo.map(tarjetaR).join("")}</section>` : ""}
   ${G.preguntas ? `<section class="caja preg"><h3>Si preguntan por lo que se ve</h3>${G.preguntas}</section>` : ""}
   ${G.fuentes ? `<section class="caja fuentes"><h3>Fuentes del método</h3>${G.fuentes}</section>` : ""}
 </main>
@@ -233,7 +280,7 @@ body.m-lamina .mini { max-width: 560px; }
   function modo(m) {
     document.body.className = "m-" + m;
     botones.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.m === m)));
-    document.querySelectorAll(".lam").forEach((l) => { l.classList.remove("abierta", "abierta2"); const b = l.querySelector(".ver"); b.textContent = m === "lamina" ? "Ver las claves" : "Ver el texto"; b.setAttribute("aria-expanded", "false"); });
+    document.querySelectorAll(".lam:not(.resp)").forEach((l) => { l.classList.remove("abierta", "abierta2"); const b = l.querySelector(".ver"); b.textContent = m === "lamina" ? "Ver las claves" : "Ver el texto"; b.setAttribute("aria-expanded", "false"); });
     est.modo = m; guardar();
   }
   botones.forEach((b) => b.addEventListener("click", () => modo(b.dataset.m)));
@@ -244,7 +291,7 @@ body.m-lamina .mini { max-width: 560px; }
     else if (m === "claves" && !l.classList.contains("abierta")) { l.classList.add("abierta"); b.textContent = "Ocultar"; b.setAttribute("aria-expanded", "true"); }
     else { l.classList.remove("abierta", "abierta2"); b.textContent = m === "lamina" ? "Ver las claves" : "Ver el texto"; b.setAttribute("aria-expanded", "false"); }
   }));
-  const total = document.querySelectorAll(".lam").length;
+  const total = document.querySelectorAll(".lam:not(.resp)").length;
   function avance() {
     const n = Object.values(est.sabidas || {}).filter(Boolean).length;
     document.getElementById("avance-txt").textContent = n + " de " + total + " láminas sin mirar";
@@ -255,6 +302,14 @@ body.m-lamina .mini { max-width: 560px; }
     c.addEventListener("change", () => { est.sabidas = est.sabidas || {}; est.sabidas[c.dataset.k] = c.checked; c.closest(".lam").classList.toggle("ok", c.checked); guardar(); avance(); });
   });
   document.getElementById("borrar").addEventListener("click", (e) => { e.preventDefault(); est.sabidas = {}; document.querySelectorAll(".sabida input").forEach((c) => { c.checked = false; c.closest(".lam").classList.remove("ok"); }); guardar(); avance(); });
+  const ir = document.getElementById("ir"), tarjetas = [...document.querySelectorAll(".lam")];
+  ir.addEventListener("change", () => { const t = document.getElementById(ir.value); if (t) { t.scrollIntoView({ block: "start" }); history.replaceState(null, "", "#" + ir.value); } });
+  const vistas = new Set();
+  const mira = new IntersectionObserver((es) => {
+    es.forEach((e) => (e.isIntersecting ? vistas.add(e.target) : vistas.delete(e.target)));
+    const t = tarjetas.find((x) => vistas.has(x)); if (t && ir.value !== t.id) ir.value = t.id;
+  }, { rootMargin: "-160px 0px -60% 0px" });
+  tarjetas.forEach((t) => mira.observe(t));
   const imprimir = new URLSearchParams(location.search).has("imprimir");
   if (imprimir) { document.querySelectorAll("details").forEach((d) => (d.open = true)); modo("texto"); }
   else modo(est.modo || "texto");
