@@ -49,7 +49,8 @@
   --resorte: linear(0, 0.0196, 0.0684, 0.1344, 0.2093, 0.2872, 0.3643, 0.438, 0.5068, 0.5698, 0.6268, 0.6777, 0.7228, 0.7625, 0.7971, 0.8272, 0.8532, 0.8755, 0.8947, 0.9111, 0.9251, 0.937, 0.9471, 0.9556, 0.9628, 0.9689, 0.974, 0.9783, 0.9819, 0.9849, 0.9874, 0.9895, 0.9913, 0.9928, 0.994, 0.995, 0.9959, 0.9966, 0.9972, 0.9977, 1);
   --suave: cubic-bezier(0.33, 0, 0.15, 1);
   --curva: cubic-bezier(0.65, 0, 0.35, 1);
-  --sombra: 0 1px 2px rgba(20,19,18,.05), 0 10px 24px -14px rgba(20,19,18,.12), 0 36px 72px -40px rgba(20,19,18,.22);
+  /* Sin sombras desde el 13-12-2026 en la noche: con el proyector se ven como manchas. Un borde fino separa lo blanco del papel */
+  --sombra: 0 0 0 1px rgba(20,19,18,.08);
   --f: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -68,15 +69,15 @@ body { font-family: var(--f); color: var(--tinta); -webkit-font-smoothing: antia
 .cab { position: absolute; left: 96px; top: 46px; font-size: 24px; color: var(--gris); }
 .tema { position: absolute; right: 96px; top: 46px; font-size: 24px; font-weight: 600; }
 .folio { position: absolute; right: 96px; bottom: 40px; font-size: 24px; color: var(--gris); font-variant-numeric: tabular-nums; }
-.t { position: absolute; left: 96px; top: 112px; width: 1728px; font-size: 64px; line-height: 1.04; font-weight: 600; letter-spacing: -0.028em; margin: 0; text-wrap: balance; }
-.b { position: absolute; left: 96px; width: 1600px; font-size: 31px; line-height: 1.32; letter-spacing: -0.004em; color: var(--gris); margin: 0; text-wrap: pretty; }
+.t { position: absolute; left: 96px; top: 112px; width: 1728px; font-size: 60px; line-height: 1.06; font-weight: 600; letter-spacing: -0.026em; margin: 0; text-wrap: balance; }
+.b { position: absolute; left: 96px; width: 1600px; font-size: 29px; line-height: 1.36; letter-spacing: -0.004em; color: var(--gris); margin: 0; text-wrap: pretty; }
 p { margin: 0; text-wrap: pretty; }
 em { font-style: italic; }
 b, strong { font-weight: 600; }
-.t2 { font-size: 40px; line-height: 1.16; font-weight: 600; letter-spacing: -0.02em; }
-.t3 { font-size: 32px; line-height: 1.2; font-weight: 600; letter-spacing: -0.012em; }
-.c1 { font-size: 30px; line-height: 1.38; }
-.c2 { font-size: 26px; line-height: 1.38; color: var(--gris); }
+.t2 { font-size: 38px; line-height: 1.18; font-weight: 600; letter-spacing: -0.02em; }
+.t3 { font-size: 30px; line-height: 1.24; font-weight: 600; letter-spacing: -0.012em; }
+.c1 { font-size: 28px; line-height: 1.42; }
+.c2 { font-size: 25px; line-height: 1.42; color: var(--gris); }
 .c3 { font-size: 22px; line-height: 1.36; letter-spacing: 0.004em; color: var(--gris); }
 .tinta { color: var(--tinta); }
 .blanco { color: #fff; }
@@ -93,7 +94,7 @@ i.icono { display: inline-block; width: 1em; height: 1em; vertical-align: -0.12e
 
 /* Teléfonos: la captura dentro de un marco */
 .fono { position: absolute; border-radius: 52px; background: #0E0E10; padding: 10px;
-  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.14), inset 0 0 0 4px #1D1D20, 0 2px 4px rgba(20,19,18,.10), 0 28px 56px -26px rgba(20,19,18,.40), 0 70px 120px -60px rgba(20,19,18,.30); }
+  box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.14), inset 0 0 0 4px #1D1D20; }
 .fono::before { content: ""; position: absolute; right: -3px; top: 21%; width: 3px; height: 9%; border-radius: 0 3px 3px 0; background: linear-gradient(#2C2C30, #17171A); }
 .fono::after { content: ""; position: absolute; left: 50%; top: 17px; width: 11px; height: 11px; margin-left: -5.5px; border-radius: 50%; background: #070708; box-shadow: inset 0 0 0 2px #1B1B1F, 0 0 0 1px rgba(255,255,255,.04); z-index: 2; }
 .fono img, .fono video { display: block; width: 100%; height: auto; border-radius: 42px; }
@@ -222,17 +223,32 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 #referentes .relevo-mapa.ver svg { animation: latido 900ms var(--suave) 350ms 1; }
 @keyframes latido { 0%, 100% { transform: none; } 40% { transform: scale(1.16); } }
 
-/* Pregunta: la línea de los supuestos se dibuja de izquierda a derecha */
-#pregunta .linea-sup { transform: scaleX(0); transform-origin: left center; }
-/* Lámina 12 (13-12-2026): problema de diseño, pregunta, hipótesis y supuestos, en columna y tal cual la memoria */
-#pregunta .form-col { display: flex; flex-direction: column; gap: 26px; }
-#pregunta .hip-fila { display: grid; grid-template-columns: 1.35fr 70px 1fr 70px 1fr; column-gap: 22px; margin-top: 8px; }
-#pregunta .hip-fila .c1 { margin-top: 6px; }
-#pregunta .sups-cab { display: flex; align-items: center; gap: 28px; }
-#pregunta .sups-cab .linea-sup { flex: 1; height: 2px; background: var(--g-tinta); }
-#pregunta .sups-fila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 54px; margin-top: 10px; }
-#pregunta .sup .c2 { margin-top: 4px; font-size: 24px; line-height: 1.32; color: var(--tinta); }
-#pregunta .linea-sup.ver { transform: none; transition: opacity 300ms var(--ease-out), transform 700ms var(--suave); }
+/* Marco teórico (13-12-2026, noche): una lámina que lo ordena en tres ámbitos y otra con lo que pide cada uno (Figura 5).
+   Los números van en un círculo de tinta; la línea que los une se dibuja al llegar. */
+#marco .amb { text-align: center; }
+#marco .amb .num, #condiciones .pide .num { display: grid; place-items: center; border-radius: 50%; background: var(--g-tinta); color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; }
+#marco .amb .num { width: 140px; height: 140px; margin: 0 auto 34px; font-size: 56px; }
+#marco .amb .t2 { font-size: 34px; }
+#marco .amb .c2 { margin: 14px auto 0; max-width: 460px; }
+#condiciones .pide { display: grid; grid-template-columns: 64px 1fr; column-gap: 32px; align-items: start; text-align: left; }
+#condiciones .pide .num { width: 64px; height: 64px; font-size: 28px; margin-top: 4px; }
+#condiciones .pide .t3 { margin-top: 4px; }
+#condiciones .pide .c2 { margin-top: 6px; }
+#condiciones .idea { padding: 36px 40px 40px; border-radius: 28px; background: var(--g-blanco); box-shadow: inset 0 0 0 2px var(--tinta); }
+#condiciones .idea .c1 { margin-top: 14px; padding-left: 26px; position: relative; color: var(--tinta); }
+#condiciones .idea .c1::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 10px; border-radius: 50%; background: var(--g-tinta); }
+/* Problema de diseño y pregunta (13-12-2026, noche): en columna, con una flecha entre los dos y sin tarjeta */
+#pregunta .et { font-weight: 600; letter-spacing: 0.02em; }
+#pregunta .fr { font-size: 34px; line-height: 1.3; font-weight: 500; }
+/* Hipótesis y supuestos: lámina propia desde el 13-12-2026 en la noche. Las flechas y la línea de los supuestos se dibujan */
+#hipotesis .hip-fila { display: grid; grid-template-columns: 1.35fr 64px 1fr 64px 1fr; column-gap: 26px; }
+#hipotesis .hip-fila .c1 { margin-top: 8px; }
+#hipotesis .flecha { margin-top: 2px; }
+#hipotesis .sups-cab { display: flex; align-items: center; gap: 28px; }
+#hipotesis .linea-sup { flex: 1; height: 2px; background: var(--g-tinta); transform: scaleX(0); transform-origin: left center; }
+#hipotesis .linea-sup.ver { transform: none; transition: transform 900ms var(--suave); }
+#hipotesis .sups-fila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 60px; margin-top: 18px; }
+#hipotesis .sup .c2 { margin-top: 8px; color: var(--tinta); }
 
 /* Objetivos y método */
 #objetivos .obj { padding-top: 22px; border-top: 2px solid var(--linea2); }
@@ -253,7 +269,7 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 
 /* Cómo funciona Relevo: de la vista general a cada momento */
 #como .mom { position: absolute; width: 240px; text-align: center; transition: transform 760ms var(--resorte), opacity 420ms var(--ease-out); }
-#como .mom .bola { width: 240px; height: 240px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto; transition: transform 760ms var(--resorte); box-shadow: inset 0 -10px 24px -14px rgba(20,19,18,.18); }
+#como .mom .bola { width: 240px; height: 240px; border-radius: 50%; display: grid; place-items: center; margin: 0 auto; transition: transform 760ms var(--resorte); }
 #como .mom .bola .ic { width: 96px; height: 96px; stroke-width: 1.5; }
 #como .mom .nombre { margin-top: 26px; font-size: 32px; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; white-space: nowrap; }
 #como .mom .nro { position: absolute; left: 50%; top: -54px; transform: translateX(-50%); font-size: 26px; font-weight: 600; color: var(--gris); }
@@ -341,9 +357,9 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 /* Decisiones: la tabla más grande, cada fila en una línea */
 #decisiones .tabla { font-size: 24px; }
 #decisiones .tabla th { font-size: 22px; padding-right: 18px; }
-#decisiones .tabla td { padding: 14px 18px 14px 0; }
+#decisiones .tabla td { padding: 18px 24px 18px 0; }
 /* Las dos filas que el guion nombra van en negrita, sin atenuar las demás (10-12-2026) */
-#decisiones .tabla tr.nombrada td:not(.desc) { font-weight: 600; }
+#decisiones .tabla tr.nombrada td { font-weight: 600; }
 .tabla tr { transition: opacity 420ms var(--ease-out), transform 560ms var(--ease-out); }
 
 /* El objeto: los modelos 3D se funden con el papel (su fondo es blanco puro); toda la cara es el botón */
@@ -353,9 +369,11 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 @keyframes presion { 0%, 100% { transform: none; } 30% { transform: scale(.955); } 60% { transform: scale(1.01); } }
 
 /* Identidad: el logo entero; cada círculo late cuando aparece su nombre */
-#identidad .logo-turno path { transform-box: fill-box; transform-origin: center; }
-#identidad .logo-turno.on path { animation: pieza 800ms var(--suave) both; animation-delay: calc(var(--i) * 150ms); }
-@keyframes pieza { 0%, 100% { transform: none; } 40% { transform: scale(1.07); } }
+/* Identidad (13-12-2026, noche): el logo quieto y qué significa cada color, según la memoria (capítulo 11 y Anexo H) */
+#identidad .colores .color { display: grid; grid-template-columns: 52px 250px 1fr; align-items: center; column-gap: 24px; margin-top: 22px; }
+#identidad .colores .color .circ { width: 52px; height: 52px; }
+#identidad .colores .color.dos { grid-template-columns: 52px 52px 1fr; column-gap: 12px; }
+#identidad .colores .color.dos .c2 { margin-left: 12px; }
 
 /* Resultados: leyendas con el mismo degradado de los puntos */
 .leyenda { display: flex; flex-wrap: wrap; gap: 10px 30px; }
@@ -428,7 +446,7 @@ body.estatico .pasos-app .n::before { opacity: 1; }
 
 /* Aporte: las cuatro decisiones, cada una con su color */
 #aporte .cuatro { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; text-align: center; }
-#aporte .cuatro .bola { width: 150px; height: 150px; margin: 0 auto; box-shadow: inset 0 -10px 24px -14px rgba(20,19,18,.18); }
+#aporte .cuatro .bola { width: 150px; height: 150px; margin: 0 auto; }
 #aporte .cuatro .bola .icono { width: 60px; height: 60px; }
 #r-ia .fila { position: absolute; left: 96px; width: 1600px; height: 140px; box-sizing: border-box; padding: 0 36px; display: grid; grid-template-columns: 64px 400px 1fr; column-gap: 28px; align-items: center; border-radius: 24px; }
 #r-ia .fila p { margin: 0; }
@@ -450,7 +468,7 @@ body.estatico .pasos-app li.ahora .r { color: var(--gris); }
 #como:not([data-paso="0"]) .mom .nombre { color: var(--gris); font-weight: 500; }
 #como[data-paso="1"] .m1 .nombre, #como[data-paso="2"] .m2 .nombre, #como[data-paso="3"] .m3 .nombre, #como[data-paso="4"] .m4 .nombre { color: var(--tinta); font-weight: 600; }
 #como .mom .bola { transition: transform 760ms var(--resorte), box-shadow 300ms var(--ease-out); }
-#como[data-paso="1"] .m1 .bola, #como[data-paso="2"] .m2 .bola, #como[data-paso="3"] .m3 .bola, #como[data-paso="4"] .m4 .bola { box-shadow: inset 0 -10px 24px -14px rgba(20,19,18,.18), 0 0 0 12px var(--tinta); }
+#como[data-paso="1"] .m1 .bola, #como[data-paso="2"] .m2 .bola, #como[data-paso="3"] .m3 .bola, #como[data-paso="4"] .m4 .bola { box-shadow: 0 0 0 12px var(--tinta); }
 .solo-pdf { display: none; }
 body.pdf .solo-pdf { display: inline; }
 body.pdf .no-pdf { display: none; }
@@ -458,7 +476,7 @@ body.pdf .no-pdf { display: none; }
 #hallazgos .relevo-flecha { padding: 6px 20px; border-radius: 999px; background: var(--g-blanco); box-shadow: var(--sombra); font-size: 24px; font-weight: 600; line-height: 32px; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   #como .mom, #como .mom .bola, #definiciones .riel, #definiciones .term { transition-duration: 1ms !important; }
-  .ondas circle, #como .mom, #como .mom .bola, #criterios .toque, #objeto .cara, #identidad .logo-turno path, #hallazgos .fuera circle, #referentes .relevo-mapa svg { animation: none !important; }
+  .ondas circle, #como .mom, #como .mom .bola, #criterios .toque, #objeto .cara, #hallazgos .fuera circle, #referentes .relevo-mapa svg { animation: none !important; }
 }
 </style>
 <style id="estilos-motor">
@@ -483,7 +501,7 @@ body.pdf .no-pdf { display: none; }
 
 /* Una lámina que se muestra completa (al volver atrás) no repite lo que ocurre una sola vez */
 .lam.quieta .viajero, .lam.quieta .pulso::after, .lam.quieta .toque, .lam.quieta .cara, .lam.quieta .fuera circle,
-.lam.quieta .logo-turno path, .lam.quieta .relevo-mapa svg, .lam.quieta .mom, .lam.quieta .mom .bola, .lam.quieta .flecha-g { animation: none !important; }
+.lam.quieta .relevo-mapa svg, .lam.quieta .mom, .lam.quieta .mom .bola, .lam.quieta .flecha-g { animation: none !important; }
 
 /* Láminas fijas (todas menos la 2 y la 15): llegan completas y nada se mueve, igual que en el PDF */
 .lam.fija *, .lam.fija *::before, .lam.fija *::after { transition: none !important; animation: none !important; }
@@ -739,8 +757,20 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 </section>
 
 <!-- =========================================================== PARTE 2 · LO QUE INVESTIGUÉ -->
+<section class="lam" id="marco" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico">
+  <h1 class="t">Marco teórico: tres ámbitos</h1>
+  <p class="b" style="top:200px;">Por qué una persona deja de tener presente algo que quería hacer y qué puede devolvérselo a tiempo.</p>
+  <svg class="abs" style="left:0; top:0;" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" aria-hidden="true">
+    <path class="traza" data-p="1" d="M376 480 H 1544" stroke="#141312" stroke-width="2.5" style="--largo:1168"/>
+  </svg>
+  <div class="abs amb" style="left:96px; top:410px; width:560px;"><div class="num">1</div><p class="t2">La experiencia del ocio digital</p><p class="c2">El sentido de una sesión depende del motivo y del tipo de uso.</p></div>
+  <div class="abs amb" style="left:680px; top:410px; width:560px;"><div class="num">2</div><p class="t2">El diseño de la atención</p><p class="c2">Las interfaces definen qué se percibe y qué es lo más fácil de hacer a continuación.</p></div>
+  <div class="abs amb" style="left:1264px; top:410px; width:560px;"><div class="num">3</div><p class="t2">Recordar con objetos y lugares</p><p class="c2">La intención debe volver por sí misma cuando todavía es posible actuar.</p></div>
+  <p class="abs c1" style="left:96px; top:850px; width:1728px; text-align:center; color:var(--tinta);">Cada ámbito deja condiciones que una ayuda debería respetar.</p>
+</section>
+
 <section class="lam" id="ambito1" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 1 de 3">
-  <h1 class="t">La experiencia del ocio digital</h1>
+  <h1 class="t">1. La experiencia del ocio digital</h1>
   <p class="b" style="top:200px;">Una aplicación se abre a propósito, pero puede seguir usándose por costumbre.</p>
   <div class="abs" style="left:96px; top:340px; width:1728px;">
     <p class="t3">¿Usaban la aplicación para algo concreto?</p>
@@ -758,7 +788,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 </section>
 
 <section class="lam" id="ambito2" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 2 de 3">
-  <h1 class="t">El diseño de la atención</h1>
+  <h1 class="t">2. El diseño de la atención</h1>
   <p class="b" style="top:200px;">Elegir fortalece la motivación; las órdenes la debilitan (Ryan y Deci, 2000, p. 70).</p>
   <div class="abs circ" data-p="1" style="left:96px; top:460px; width:150px; height:150px; background:var(--g-blanco); box-shadow:var(--sombra);"><span class="t3" style="font-size:24px;">Una ayuda</span></div>
   <svg class="abs" style="left:246px; top:330px;" width="420" height="410" viewBox="0 0 420 410" fill="none">
@@ -783,7 +813,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 </section>
 
 <section class="lam" id="ambito3" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 3 de 3">
-  <h1 class="t">Recordar con objetos y lugares</h1>
+  <h1 class="t">3. Recordar con objetos y lugares</h1>
   <p class="b" style="top:200px;">La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla (McDaniel y Einstein, 2000).</p>
   <div class="abs" data-p="1" style="left:96px; top:525px; width:300px; text-align:center;">
     <div class="circ oscuro" style="width:150px; height:150px; margin:0 auto; background:var(--g-tinta); box-shadow:var(--sombra);"><i class="icono" data-ic="smartphone" style="width:60px;height:60px"></i></div>
@@ -801,6 +831,26 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <div class="abs" style="left:330px; top:360px; width:1260px; height:520px;"><div class="viajero" data-e="3" style="offset-path: path('M40 250 C 400 470, 860 470, 1230 250'); --dur:1500ms; --retraso:400ms; background:var(--g-senal);"></div></div>
   <div class="abs circ pulso" data-p="3" data-e="3" style="left:912px; top:727px; width:96px; height:96px; background:var(--g-verde); color:var(--verde-o); --d:300ms; --retraso-pulso:900ms;"><i class="icono" data-ic="volume-2" style="width:44px;height:44px; color:var(--tinta)"></i></div>
   <div class="abs" data-p="3" style="left:560px; top:840px; width:800px; text-align:center; --d:500ms;"><p class="t3">Una señal del entorno, como un objeto en un lugar</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Puede funcionar aunque la atención esté en otra parte.<br><b>Relevo usa este camino.</b></p><p class="fuente" style="margin-top:8px;">Kirsh (1995, p. 38)</p></div>
+</section>
+
+<section class="lam" id="condiciones" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico">
+  <h1 class="t">Lo que piden los tres ámbitos</h1>
+  <div class="abs pide" style="left:96px; top:290px; width:1060px;"><div class="num">1</div><div><p class="c3">La experiencia del ocio digital</p><p class="t3">Mirar el sentido de cada sesión</p><p class="c2">Más que su duración. Respetar el descanso que la persona quería.</p></div></div>
+  <div class="abs pide" style="left:96px; top:510px; width:1060px;"><div class="num">2</div><div><p class="c3">El diseño de la atención</p><p class="t3">Crear una ocasión de decidir</p><p class="c2">Sin una fricción que estorbe. Que la persona acepte, ajuste o rechace la ayuda.</p></div></div>
+  <div class="abs pide" style="left:96px; top:730px; width:1060px;"><div class="num">3</div><div><p class="c3">Recordar con objetos y lugares</p><p class="t3">Una señal en el momento oportuno</p><p class="c2">Que remita a la acción y no solo a la ocasión. Que vuelva al segundo plano.</p></div></div>
+  <svg class="abs" style="left:0; top:0;" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" aria-hidden="true">
+    <path class="traza" data-p="1" d="M1160 358 C 1250 358, 1250 576, 1336 576" stroke="#141312" stroke-width="2.5" style="--largo:330"/>
+    <path class="traza" data-p="1" d="M1160 578 C 1240 578, 1250 576, 1336 576" stroke="#141312" stroke-width="2.5" style="--largo:180; --d:150ms"/>
+    <path class="traza" data-p="1" d="M1160 798 C 1250 798, 1250 576, 1336 576" stroke="#141312" stroke-width="2.5" style="--largo:330; --d:300ms"/>
+  </svg>
+  <div class="abs idea" style="left:1344px; top:382px; width:480px;">
+    <p class="c3">Idea de diseño</p>
+    <p class="t3" style="margin-top:10px;">Devolver a tiempo lo que la persona quería hacer</p>
+    <p class="c1">Desde fuera de la pantalla</p>
+    <p class="c1">Desde el lugar donde la actividad comienza</p>
+    <p class="c1">Con la decisión en sus manos</p>
+  </div>
+  <p class="nota">Figura 5 de la memoria.</p>
 </section>
 
 <section class="lam" id="encuesta" data-ritmo="450" data-cab="Parte 2 · Lo que investigué" data-tema="Personas">
@@ -866,7 +916,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
         <text class="et fuerte aparece" x="412" y="54" text-anchor="end" style="--d:1300ms">la ignora o la detiene</text>
       </svg>
       <div class="abs circ aparece" style="left:430px; top:16px; width:60px; height:60px; background:var(--g-senal); color:#fff; --d:1300ms;"><i class="icono" data-ic="volume-2" style="width:28px;height:28px"></i></div>
-      <div class="abs circ aparece" style="left:472px; top:4px; width:30px; height:30px; background:var(--g-blanco); box-shadow:0 1px 3px rgba(20,19,18,.25); --d:1300ms;"><i class="icono" data-ic="x" style="width:16px;height:16px"></i></div>
+      <div class="abs circ aparece" style="left:472px; top:4px; width:30px; height:30px; background:var(--g-blanco); box-shadow:0 0 0 1px rgba(20,19,18,.18); --d:1300ms;"><i class="icono" data-ic="x" style="width:16px;height:16px"></i></div>
     </div>
     <p class="t3" style="margin-top:28px;">Necesita poder no activar o ignorar la señal.</p>
   </div>
@@ -903,33 +953,39 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 <!-- =========================================================== PARTE 3 · LA PROPUESTA -->
 <section class="lam" id="pregunta" data-cab="Parte 3 · La propuesta" data-tema="Formulación">
-  <h1 class="t">Pregunta e hipótesis</h1>
-  <p class="b" style="top:200px; width:1728px; font-size:29px; white-space:nowrap;"><b style="color:var(--tinta)">Problema de diseño:</b> ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona.</p>
-  <div class="abs form-col" style="left:96px; top:270px; width:1728px;">
-    <div class="preg" data-p="0" style="padding:26px 48px 28px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
-      <p class="t3">Pregunta</p>
-      <p class="t2" style="margin-top:10px; font-size:38px;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
-      <p class="c2 def-ro" style="margin-top:18px; padding-top:16px; border-top:1px solid var(--linea2);"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.</p>
-    </div>
-    <div class="hip" data-p="2">
-      <p class="t3">Hipótesis</p>
-      <div class="hip-fila">
-        <div><p class="t2">Si</p><p class="c1">se diseña un sistema <em>phygital</em> que vincula una actividad que la persona quiere hacer con el lugar donde comienza,</p></div>
-        <svg class="flecha" width="70" height="46" viewBox="0 0 70 46" fill="none" aria-hidden="true"><path class="traza" d="M0 23 H70 M58 11 L70 23 L58 35" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:110"/></svg>
-        <div><p class="t2">entonces</p><p class="c1">la persona la recordará a tiempo durante el ocio digital,</p></div>
-        <svg class="flecha" width="70" height="46" viewBox="0 0 70 46" fill="none" aria-hidden="true"><path class="traza" d="M0 23 H70 M58 11 L70 23 L58 35" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:110"/></svg>
-        <div><p class="t2">porque</p><p class="c1">una intención se recupera cuando aparece una señal asociada a ella.</p></div>
-      </div>
-    </div>
-    <div class="sups">
-      <div class="sups-cab"><p class="t3">Supuestos</p><div class="linea-sup" data-p="5"></div></div>
-      <div class="sups-fila">
-        <div class="sup"><p class="t3">Asociación</p><p class="c2">Al oír la señal la persona sabe que es Relevo y recuerda su actividad y cómo empezar, sin mirar el teléfono.</p></div>
-        <div class="sup"><p class="t3">Decisión</p><p class="c2">La señal devuelve la intención sin presionar; la persona elige con libertad si empezar, dejarlo para después o cambiar de idea.</p></div>
-        <div class="sup"><p class="t3">Soporte</p><p class="c2">El objeto ayuda al menos tanto como una notificación en el teléfono, sin más molestia.</p></div>
-      </div>
+  <h1 class="t">Problema de diseño y pregunta</h1>
+  <div class="abs" style="left:96px; top:262px; width:1560px;">
+    <p class="c3 et">Problema de diseño</p>
+    <p class="t3 fr" style="margin-top:10px;">Ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona.</p>
+  </div>
+  <svg class="abs" style="left:96px; top:420px;" width="40" height="96" viewBox="0 0 40 96" fill="none" aria-hidden="true"><path class="traza" data-p="1" d="M14 4 V 86 M3 74 L14 86 L25 74" stroke="#141312" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="--largo:120"/></svg>
+  <div class="abs" style="left:96px; top:530px; width:1680px;">
+    <p class="c3 et">Pregunta de investigación</p>
+    <p class="t2" style="margin-top:12px; font-size:42px; line-height:1.24;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
+  </div>
+  <svg class="abs" style="left:96px; top:774px;" width="1728" height="4" viewBox="0 0 1728 4" fill="none" aria-hidden="true"><path class="traza" data-p="2" d="M0 2 H1728" stroke="#D3CCC2" stroke-width="2" style="--largo:1728"/></svg>
+  <p class="abs c1" style="left:96px; top:806px; width:1680px;"><b>Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.</p>
+</section>
+
+<section class="lam" id="hipotesis" data-cab="Parte 3 · La propuesta" data-tema="Formulación">
+  <h1 class="t">Hipótesis</h1>
+  <p class="b" style="top:200px;">Se apoya en la memoria prospectiva: una intención puede volver sin esfuerzo cuando algo del entorno la trae de vuelta, y el lugar donde debe hacerse una acción puede ofrecer esa señal.</p>
+  <div class="abs hip-fila" style="left:96px; top:376px; width:1728px;">
+    <div><p class="t2">Si</p><p class="c1">se diseña un sistema <em>phygital</em> que vincula una actividad que la persona quiere hacer con el lugar donde comienza,</p></div>
+    <svg class="flecha" width="64" height="46" viewBox="0 0 64 46" fill="none" aria-hidden="true"><path class="traza" data-p="1" d="M2 23 H62 M50 11 L62 23 L50 35" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:100"/></svg>
+    <div><p class="t2">entonces</p><p class="c1">la persona la recordará a tiempo durante el ocio digital,</p></div>
+    <svg class="flecha" width="64" height="46" viewBox="0 0 64 46" fill="none" aria-hidden="true"><path class="traza" data-p="2" d="M2 23 H62 M50 11 L62 23 L50 35" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:100"/></svg>
+    <div><p class="t2">porque</p><p class="c1">una intención se recupera cuando aparece una señal asociada a ella.</p></div>
+  </div>
+  <div class="abs sups" style="left:96px; top:700px; width:1728px;">
+    <div class="sups-cab"><p class="t3">Tres supuestos</p><div class="linea-sup" data-p="3"></div></div>
+    <div class="sups-fila">
+      <div class="sup"><p class="t3">1. Asociación</p><p class="c2">Al oír la señal la persona sabe que es Relevo y recuerda su actividad y cómo empezar, sin mirar el teléfono.</p></div>
+      <div class="sup"><p class="t3">2. Decisión</p><p class="c2">La señal devuelve la intención sin presionar; la persona elige con libertad si empezar, dejarlo para después o cambiar de idea.</p></div>
+      <div class="sup"><p class="t3">3. Soporte</p><p class="c2">El objeto ayuda al menos tanto como una notificación en el teléfono, sin más molestia.</p></div>
     </div>
   </div>
+  <p class="nota">Memoria prospectiva: McDaniel y Einstein (2000). El lugar como señal: Kirsh (1995) y O’Rear y Radvansky (2019).</p>
 </section>
 
 <section class="lam" id="objetivos" data-cab="Parte 3 · La propuesta" data-tema="Objetivos y método">
@@ -1157,18 +1213,18 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <section class="lam" id="decisiones" data-cab="Parte 3 · La propuesta" data-tema="Criterios">
   <h1 class="t">Por qué cada decisión</h1>
   <table class="tabla" style="left:96px; top:236px; width:1728px;">
-    <thead><tr><th style="width:328px;">Ámbito</th><th style="width:444px;">Decisión</th><th style="width:462px;">Fundamento</th><th>Opciones descartadas</th></tr></thead>
+    <thead><tr><th style="width:440px;">Ámbito</th><th style="width:640px;">Decisión</th><th>Fundamento</th></tr></thead>
     <tbody>
-      <tr data-p="0" style="--d:0ms"><td>Funcionamiento</td><td>Aplicación, objeto y lugar.</td><td>La señal llega desde fuera de la pantalla.</td><td class="desc">Bloquear o pausar; solo notificar.</td></tr>
-      <tr data-p="0" style="--d:50ms"><td>Recorrido</td><td>Una pregunta por pantalla.</td><td>Prepararlo pide poco esfuerzo.</td><td class="desc">Un formulario único.</td></tr>
-      <tr data-p="0" style="--d:100ms"><td>Condición</td><td>Tiempo en las aplicaciones elegidas.</td><td>Es fácil de entender y de ajustar.</td><td class="desc">Uso continuo y franjas horarias.</td></tr>
-      <tr data-p="0" style="--d:150ms"><td>Arquitectura de información</td><td>Inicio, Actividades y Perfil.</td><td>Acompaña a lo esencial del usuario.</td><td class="desc">Demasiadas opciones en un solo lugar.</td></tr>
-      <tr data-p="0" style="--d:200ms"><td>Lenguaje visual</td><td>Pautas de Apple como referencia.</td><td>Equilibran belleza y legibilidad.</td><td class="desc">Interfaz plana.</td></tr>
-      <tr data-p="0" style="--d:250ms"><td>Tono de comunicación</td><td>De tú, con preguntas cotidianas.</td><td>Una orden presiona; una pregunta, no.</td><td class="desc">Rachas, puntos y apuros.</td></tr>
-      <tr data-p="0" style="--d:300ms"><td>Identidad</td><td>Seis colores pastel de igual peso.</td><td>Ningún momento se impone a otro.</td><td class="desc">Colores por emoción.</td></tr>
-      <tr data-p="0" style="--d:350ms"><td>Objeto</td><td>Un Tag comercial.</td><td>Probar señal y lugar antes de fabricar.</td><td class="desc">Localizadores de ecosistema cerrado.</td></tr>
-      <tr class="nombrada" data-p="0" style="--d:400ms"><td>Señal</td><td>Sonido de unos 30 s que termina solo.</td><td>Alcanza a quien mira una pantalla.</td><td class="desc">Vibración o una alarma que insiste.</td></tr>
-      <tr class="nombrada" data-p="0" style="--d:450ms"><td>Privacidad y datos</td><td>Código en vez de nombre.</td><td>Lo que la persona escribe es privado.</td><td class="desc">Registrar datos innecesarios y personales.</td></tr>
+      <tr data-p="0" style="--d:0ms"><td>Funcionamiento</td><td>Aplicación, objeto y lugar.</td><td>La señal llega desde fuera de la pantalla.</td></tr>
+      <tr data-p="0" style="--d:50ms"><td>Recorrido</td><td>Una pregunta por pantalla.</td><td>Prepararlo pide poco esfuerzo.</td></tr>
+      <tr data-p="0" style="--d:100ms"><td>Condición</td><td>Tiempo en las aplicaciones elegidas.</td><td>Es fácil de entender y de ajustar.</td></tr>
+      <tr data-p="0" style="--d:150ms"><td>Arquitectura de información</td><td>Inicio, Actividades y Perfil.</td><td>Acompaña a lo esencial del usuario.</td></tr>
+      <tr data-p="0" style="--d:200ms"><td>Lenguaje visual</td><td>Pautas de Apple como referencia.</td><td>Equilibran belleza y legibilidad.</td></tr>
+      <tr data-p="0" style="--d:250ms"><td>Tono de comunicación</td><td>De tú, con preguntas cotidianas.</td><td>Una orden presiona; una pregunta, no.</td></tr>
+      <tr data-p="0" style="--d:300ms"><td>Identidad</td><td>Seis colores pastel de igual peso.</td><td>Ningún momento se impone a otro.</td></tr>
+      <tr data-p="0" style="--d:350ms"><td>Objeto</td><td>Un Tag comercial.</td><td>Probar señal y lugar antes de fabricar.</td></tr>
+      <tr class="nombrada" data-p="0" style="--d:400ms"><td>Señal</td><td>Sonido de unos 30 s que termina solo.</td><td>Alcanza a quien mira una pantalla.</td></tr>
+      <tr class="nombrada" data-p="0" style="--d:450ms"><td>Privacidad y datos</td><td>Código en vez de nombre.</td><td>Lo que la persona escribe es privado.</td></tr>
     </tbody>
   </table>
   <p class="nota">Tabla 1 de la memoria.</p>
@@ -1177,27 +1233,25 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 <section class="lam" id="identidad" data-cab="Parte 3 · La propuesta" data-tema="Identidad">
   <h1 class="t">Identidad</h1>
   <p class="b" style="top:200px;">Un relevo es el momento en que algo pasa de una mano a otra: de la pantalla a la actividad.</p>
-  <div class="abs zoom logo-turno" data-p="0" data-e="1" style="left:300px; top:330px; width:520px; height:520px;">
-    <svg viewBox="0 0 100 100" width="520" height="520">
-      <path style="--i:0" fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/>
-      <path style="--i:1" fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/>
-      <path style="--i:2" fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/>
-      <path style="--i:3" fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/>
+  <div class="abs" style="left:96px; top:316px; width:720px; text-align:center;">
+    <svg viewBox="0 0 100 100" width="380" height="380" aria-hidden="true">
+      <path fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/>
+      <path fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/>
+      <path fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/>
+      <path fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/>
     </svg>
+    <p class="c2" style="margin-top:18px; color:var(--tinta);">Cuatro círculos que se pasan el turno.</p>
+    <img src="imagenes/relevo-logo-horizontal.svg" alt="relevo" style="display:block; width:260px; margin:44px auto 0;">
+    <p class="c3" style="margin-top:20px;">Logotipo en Chillax. Textos en Instrument Sans. Íconos de Lucide, seis adaptados y tres propios.</p>
   </div>
-  <p class="abs t3" data-p="2" style="left:330px; top:286px;">El tiempo</p>
-  <p class="abs t3" data-p="3" style="left:862px; top:520px;">El primer paso</p>
-  <p class="abs t3" data-p="4" style="left:520px; top:870px;">El lugar</p>
-  <p class="abs t3" data-p="5" style="left:96px; top:640px;">La decisión</p>
-  <div class="abs" data-p="6" style="left:1220px; top:330px; width:604px;">
-    <img src="imagenes/relevo-logo-horizontal.svg" alt="relevo" style="width:400px;">
-    <p class="c1" style="margin-top:40px;"><b>Instrument Sans</b>, en Regular, Medium y SemiBold. Logotipo en Chillax.</p>
-    <div style="margin-top:34px; display:flex; gap:14px;">
-      <span class="circ" style="width:64px;height:64px;background:var(--g-amarillo)"></span><span class="circ" style="width:64px;height:64px;background:var(--g-celeste)"></span><span class="circ" style="width:64px;height:64px;background:var(--g-verde)"></span><span class="circ" style="width:64px;height:64px;background:var(--g-rosa)"></span><span class="circ" style="width:64px;height:64px;background:var(--g-lila)"></span><span class="circ" style="width:64px;height:64px;background:var(--g-durazno)"></span>
-    </div>
-    <p class="c2" style="margin-top:14px;">Seis colores pastel de igual peso.</p>
-    <div style="margin-top:34px; display:flex; gap:26px; font-size:44px;"><i class="icono" data-ic="bell"></i><i class="icono" data-ic="book-open"></i><i class="icono" data-ic="map-pin"></i><i class="icono" data-ic="timer"></i><i class="icono" data-ic="flag"></i><i class="icono" data-ic="guitar"></i><i class="icono" data-ic="footprints"></i></div>
-    <p class="c2" style="margin-top:14px;">Íconos de Lucide, con algunos adaptados y tres propios.</p>
+  <div class="abs colores" style="left:900px; top:330px; width:924px;">
+    <p class="c3">Cada color significa siempre lo mismo</p>
+    <div class="color"><span class="circ" style="background:var(--g-amarillo)"></span><p class="t3">El tiempo</p><p class="c2">Pide atención sin prohibir, como en la señalética.</p></div>
+    <div class="color"><span class="circ" style="background:var(--g-celeste)"></span><p class="t3">El primer paso</p><p class="c2">En la señalética, el azul indica una acción.</p></div>
+    <div class="color"><span class="circ" style="background:var(--g-verde)"></span><p class="t3">El lugar</p><p class="c2">En la señalética, el verde indica dónde está algo.</p></div>
+    <div class="color"><span class="circ" style="background:var(--g-rosa)"></span><p class="t3">La decisión</p><p class="c2">Sin la rabia del rojo, para que ninguna respuesta se sienta juzgada.</p></div>
+    <div class="color dos"><span class="circ" style="background:var(--g-lila)"></span><span class="circ" style="background:var(--g-durazno)"></span><p class="c2">Lila para personalizar y durazno para después de la señal.</p></div>
+    <p class="t3" style="margin-top:34px;">Seis colores pastel de igual peso: ningún momento vale más que otro.</p>
   </div>
 </section>
 
@@ -1582,14 +1636,17 @@ const NOTAS = {
   ],
   origen: "Primera parte, el problema. ¿Dónde nace? De mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile el 99,1 % de los hogares conectados tiene teléfono inteligente. El problema es que, durante algunas sesiones de ocio digital, una actividad que la persona también quería realizar deja de estar presente y vuelve cuando la oportunidad ya pasó. Lo que se pierde no son horas, sino una decisión.",
   ejemplo: "Les doy un ejemplo. Antes, alguien quiere dibujar en la tarde. Durante, abre una aplicación para descansar y la intención deja de estar presente. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
-  causas: "¿Por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado con la vara de la productividad, porque si el descanso se vive como tiempo perdido, se disfruta menos. Por eso, el desafío de diseño es ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.",
-  ambito1: "Segunda parte, lo que investigué. Para entender el problema, revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Un estudio les preguntó a 45 personas si la usaban para algo concreto. Al abrirla, 2 de cada 3 veces sí. Mientras la usaban, solo 1 de cada 2.",
-  ambito2: "El segundo es el diseño de la atención. Elegir fortalece la motivación y las órdenes la debilitan. Por eso una ayuda debe dejar aceptar, ajustar o rechazar. Una fricción, como esperar o confirmar, hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda, si vuelve a la mente a tiempo. De ese plan, Relevo toma el cómo y el dónde.",
-  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla. Una intención puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, como un objeto en un lugar, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino. O sea, los tres ámbitos piden una ayuda fuera de la pantalla, en el lugar de la actividad y que deje decidir.",
+  causas: "Hay tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado con la vara de la productividad, porque si el descanso se vive como tiempo perdido, se disfruta menos. Por eso, el desafío de diseño es ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.",
+  marco: "Segunda parte, lo que investigué. Primero, el marco teórico. Lo ordené en tres ámbitos, y cada uno deja condiciones para una ayuda.",
+  ambito1: "El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Un estudio les preguntó a 45 personas si la usaban para algo concreto. Al abrirla, 2 de cada 3 veces sí. Mientras la usaban, solo 1 de cada 2.",
+  ambito2: "El segundo es el diseño de la atención. Elegir fortalece la motivación y las órdenes la debilitan. Una fricción, como esperar o confirmar, hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda, si vuelve a la mente a tiempo. De ese plan, Relevo toma el cómo y el dónde.",
+  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla. Una intención puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, como un objeto en un lugar, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino.",
+  condiciones: "Cada ámbito pide algo. Mirar el sentido de cada sesión. Crear una ocasión de decidir. Y una señal en el momento oportuno. Juntas, esas condiciones dejan una idea de diseño. Devolver a tiempo lo que la persona quería hacer, desde fuera de la pantalla, desde el lugar donde la actividad comienza y con la decisión en sus manos.",
   encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. Casi todas querían hacer otra cosa y estaban en la casa. Y lo más importante, 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir un libro. Aun así, en 21 de 43 casos no empezaron. Por eso cada relevo se prepara con su primer paso.",
   situaciones: "Con eso definí el público, personas que usan el celular para descansar, en su casa, y dos situaciones de uso. El usuario principal quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. El usuario límite usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal.",
   referentes: "Por último, revisé lo que ya existe. Casi todas las herramientas limitan el uso o trabajan en la pantalla. Solo dos recuerdan algo desde fuera de la pantalla, The Tangible Reminder y Wobble, y las dos dependen del reloj. Relevo, del tiempo que la persona quiso darse en el celular. De ahí nace una pregunta de diseño. ¿Vuelve mejor una intención si la trae una señal desde el lugar donde la actividad comienza que si la trae una notificación?",
-  pregunta: "Tercera parte, la propuesta. Con eso, el problema de diseño es ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona. De ahí nace la pregunta que guía el proyecto. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla. La hipótesis dice que si se diseña un sistema phygital que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella. Y se apoya en tres supuestos. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin más molestia.",
+  pregunta: "Tercera parte, la propuesta. El problema de diseño es ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona. De ahí nace la pregunta que guía el proyecto. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.",
+  hipotesis: "La hipótesis se apoya en la memoria prospectiva, el tercer ámbito. Si se diseña un sistema phygital que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella. Y tiene tres supuestos. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin más molestia.",
   objetivos: "El objetivo general es diseñar y evaluar Relevo, un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos. Los específicos son cuatro. Uno, entender cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes. Dos, diseñar una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza. Tres, comparar el sonido del objeto junto al primer paso con una notificación en el teléfono. Y cuatro, probar en hogares si las personas reconocen la señal y si les resulta cómoda. El método es investigación a través del diseño, con una prueba formativa.",
   proceso: "¿Cómo llegué a Relevo? En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En vez de alejar el celular, la idea pasó a ser que la intención vuelva a tiempo. En septiembre llegaron la señal sonora, el Tag, un llavero Bluetooth comercial, y la primera aplicación. Y en octubre, la prueba.",
   como: [
@@ -1603,8 +1660,8 @@ const NOTAS = {
   objeto: "La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag que usé en la prueba. Relevo Home se deja junto al primer paso, y Relevo Go es para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D los hice con ayuda de Claude Code y aún no se imprimen.",
   sistema: "Ahora, el sistema completo. La persona ve la aplicación y el Tag. La aplicación lo hace sonar por Bluetooth, con solo dos órdenes, sonar y callar. Lo que no ve son los datos. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. Y para cuidar la privacidad, no pide correo ni contraseña, y cada celular ve solo sus datos.",
   criterios: "¿Y por qué la aplicación es así? Cada decisión responde a uno de ocho criterios, salidos de lo investigado. En la pantalla que resume un relevo se ven cinco. Prepararlo toma poco esfuerzo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena.",
-  decisiones: "La tabla junta cada decisión con su fundamento y lo que descarté. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla.",
-  identidad: "La identidad sale del nombre. Un relevo es cuando algo pasa de una mano a otra, en este caso de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión.",
+  decisiones: "La tabla junta cada decisión con su fundamento. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla.",
+  identidad: "La identidad sale del nombre. Un relevo es cuando algo pasa de una mano a otra, en este caso de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Cada color significa siempre lo mismo. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión. Siguen la señalética y son pastel de igual peso, porque ningún momento vale más que otro.",
   prueba: "Cuarta parte, la prueba. Tres personas usaron Relevo cinco semanas en sus casas. Primero con el Tag y después solo con una notificación en el celular. Cada una preparó sus relevos, como tocar guitarra o dibujar. Después de cada señal, la aplicación preguntaba si supo qué quería hacer antes de leerlo en la pantalla, si recordó cómo empezar y qué decidió. Así medí el recuerdo oportuno.",
   "resultados-tag": "¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de leerlo en la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Como son tres personas, muestro conteos y no porcentajes.",
   "resultados-telefono": "Con el celular recordaron igual, pero dos de tres personas respondieron más tarde. Tardaron tres o cuatro veces más. Y en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Como escribió una persona, con el celu veía el aviso, decía ya voy y seguía viendo el video. Aun así, en las 21 supieron qué hacer y cómo empezar, y en 13 empezaron, frente a 10 con el Tag. O sea, empezar dependió del momento más que de la señal.",
@@ -1786,9 +1843,9 @@ function cabeceras() {
 }
 
 /* ------------------------------------------------------------------ Navegación
-   La tecla cambia de lámina. Lo que se lee llega con ella. Se mueven pocas láminas (ver MUEVE): los tres conceptos y los
-   cuatro momentos, que cambian con la tecla, y cinco figuras que se arman solas al llegar. Las demás llegan completas y quietas. La rueda de los tres conceptos y los cuatro momentos de Relevo cambian con la tecla,
-   porque cada estado es como una lámina.
+   La tecla cambia de lámina. Lo que se lee llega con ella. Las figuras (líneas, flechas, barras y puntos) se arman solas
+   al llegar en las láminas de MUEVE; las demás llegan completas y quietas. La rueda de los tres conceptos y los cuatro
+   momentos de Relevo cambian con la tecla, porque cada estado es como una lámina.
    La presentación se detiene en “Gracias”: el respaldo se abre con R y se vuelve con R o Esc. */
 let i = 0, paso = 0, antesDelRespaldo = null;
 const QUIETO = Q.has("quieto");
@@ -1901,7 +1958,10 @@ function aplicar(l, p, inmediato) {
 /* Láminas que se mueven: las demás llevan la clase fija y llegan completas (9-12-2026). El 11-12 se pidió “alguna que
    otra” animación más: vuelven las figuras que cuentan algo que pasa en el tiempo o un recorrido. La intención que vuelve
    tarde (4), la señal del entorno (8), el sistema completo (18), el relevo del logo (21) y las fases de la prueba (22). */
-const MUEVE = new Set(["definiciones", "ejemplo", "ambito3", "como", "sistema", "identidad", "prueba"]);
+/* El 13-12-2026 en la noche se pidió que vuelvan las animaciones de líneas y flechas: se mueven todas las láminas con
+   figuras (lo que se lee sigue llegando con la lámina). La identidad queda quieta: el logo ya no se arma. */
+const MUEVE = new Set(["definiciones", "origen", "ejemplo", "marco", "ambito1", "ambito2", "ambito3", "condiciones", "encuesta", "situaciones", "referentes",
+  "pregunta", "hipotesis", "objetivos", "proceso", "como", "objeto", "sistema", "criterios", "prueba", "resultados-tag", "resultados-telefono", "hallazgos"]);
 lams.forEach((l) => l.classList.toggle("fija", !MUEVE.has(l.id)));
 /* Cuándo se movió por última vez: el teleprompter de otro aparato sigue a la presentación que se movió último.
    Abrirla no cuenta como moverla; al recargarla, conserva el dato de esa pestaña. */
@@ -2438,7 +2498,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-13 21:45"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-13 23:10"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
