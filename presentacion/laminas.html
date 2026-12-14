@@ -2145,8 +2145,9 @@ function valorNube(sec, k) { const c = SIN_CAMBIOS ? null : CAMBIOS[sec][k]; ret
 function guardarNube(sec, k, v) {
   if (SIN_CAMBIOS) return;
   CAMBIOS[sec][k] = { h: v === null ? null : String(v), t: Date.now() };
-  /* Los ajustes de lectura esperan 2 s: varios clics seguidos hacen una sola versión guardada */
-  guardarLocal(); programarSubida(esPreferencia(k) ? 2000 : 1200); nube.estado = "subiendo"; pintarEstado();
+  /* Los ajustes de lectura esperan 2 s: varios clics seguidos hacen una sola versión guardada. Solo lámina sale al tiro:
+     se toca desde el celular durante la presentación y el teleprompter debe esconder el texto enseguida (13-12-2026) */
+  guardarLocal(); programarSubida(k === "ajuste|tp-solo" ? 150 : esPreferencia(k) ? 2000 : 1200); nube.estado = "subiendo"; pintarEstado();
 }
 const TAM = { min: 0.6, max: 1.6, paso: 0.05 };
 function tamDe(k) { const v = parseFloat(valorNube("t", k + "|tam")); return Number.isFinite(v) && v >= TAM.min && v <= TAM.max ? v : 1; }
@@ -2437,7 +2438,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-13 21:15"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-13 21:45"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
@@ -2566,6 +2567,7 @@ function controlRemoto() {
         '<button type="button" id="rm-negro" aria-pressed="false"><i data-ic="monitor-off"></i><span>Negro</span></button>' +
         '<button type="button" id="rm-resp"><i data-ic="archive"></i><span>Respaldo</span></button>' +
       '</nav>' +
+      '<div class="rm-tp" role="group" aria-label="Teleprompter"><span>Teleprompter</span><div class="rm-seg"><button type="button" id="rm-texto" aria-pressed="true">Con texto</button><button type="button" id="rm-solo" aria-pressed="false">Solo lámina</button></div></div>' +
       '<div class="rm-mando"><button type="button" id="rm-ant" aria-label="Anterior"><i data-ic="chevron-left"></i></button><button type="button" id="rm-sig" class="prim"><span>Siguiente</span><i data-ic="chevron-right"></i></button></div>' +
     '</main>' +
     '<div id="rm-hoja" hidden><div class="rm-fondo" data-cerrar></div><section class="rm-panel" role="dialog" aria-label="Láminas">' +
@@ -2599,6 +2601,13 @@ body.rm-negro .rm-velo { opacity: 1; }
 .rm-herr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .rm-herr button { height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 500 15px var(--f); }
 .rm-herr button.activo { background: #141312; color: #fff; box-shadow: none; }
+/* Teleprompter: muestra el texto o solo la lámina en todos los teleprompter abiertos. Dos botones en vez de uno que
+   alterna: tocar dos veces el mismo no deshace nada (13-12-2026) */
+.rm-tp { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.rm-tp > span { font: 500 14px var(--f); color: #6E6964; white-space: nowrap; }
+.rm-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; flex: 0 1 260px; }
+.rm-seg button { height: 40px; border: 0; border-radius: 11px; background: none; color: #6E6964; padding: 0 6px; font: 500 15px var(--f); white-space: nowrap; }
+.rm-seg button[aria-pressed="true"] { background: #141312; color: #fff; }
 .rm-mando { flex: 1 1 auto; min-height: 86px; max-height: 220px; display: grid; grid-template-columns: 86px 1fr; gap: 10px; margin-top: auto; }
 .rm-mando button { min-height: 86px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 600 22px var(--f); }
 .rm-mando .prim { background: #141312; color: #fff; box-shadow: 0 10px 24px -14px rgba(20,19,18,.6); }
@@ -2631,11 +2640,14 @@ body.rm-negro .rm-velo { opacity: 1; }
 .rm-panel footer button { width: 100%; height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; background: #F7F4F0; color: #141312; font: 500 15px var(--f); }
 #rm-aviso { position: fixed; left: 50%; top: max(10px, env(safe-area-inset-top)); z-index: 20; width: max-content; max-width: calc(100vw - 28px); margin: 0; padding: 10px 16px; border-radius: 14px; background: #141312; color: #fff; font: 500 15px/1.35 var(--f); text-align: center; opacity: 0; transform: translate(-50%, -8px); pointer-events: none; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 #rm-aviso.ver { opacity: 1; transform: translate(-50%, 0); }
-@media (max-height: 640px) and (orientation: portrait) { #rm { gap: 9px; } .rm-mando { min-height: 70px; grid-template-columns: 72px 1fr; } .rm-mando button { min-height: 70px; } .rm-herr button { height: 42px; } }
+@media (max-height: 640px) and (orientation: portrait) { #rm { gap: 9px; } .rm-mando { min-height: 70px; grid-template-columns: 72px 1fr; } .rm-mando button { min-height: 70px; } .rm-herr button { height: 42px; } .rm-seg button { height: 36px; } }
+/* En un celular horizontal angosto los tres botones no caben con ícono: queda solo la palabra */
+@media (orientation: landscape) and (max-height: 560px) and (max-width: 760px) { #rm .rm-herr button > i.icono { display: none; } }
 @media (orientation: landscape) and (max-height: 560px) {
-  #rm { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "cab cab" "vista mando" "pos herr"; gap: 8px 16px; }
+  #rm { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto; grid-template-areas: "cab cab" "vista mando" "pos herr" "tp herr"; gap: 8px 16px; }
+  .rm-tp { grid-area: tp; } .rm-herr { align-self: start; }
   .rm-cab { grid-area: cab; min-height: 32px; } .rm-vista { grid-area: vista; aspect-ratio: auto; min-height: 0; } .rm-pos { grid-area: pos; } .rm-herr { grid-area: herr; } .rm-mando { grid-area: mando; max-height: none; margin-top: 0; }
-  .rm-herr button { height: 38px; } .rm-mando button { min-height: 60px; border-radius: 18px; } .rm-mando { grid-template-columns: 64px 1fr; }
+  .rm-herr button { height: 38px; } .rm-seg button { height: 32px; } .rm-mando button { min-height: 60px; border-radius: 18px; } .rm-mando { grid-template-columns: 64px 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .rm-panel, .rm-fondo { animation: none; } #rm-aviso { transform: translate(-50%, 0); } }
 `;
@@ -2703,6 +2715,8 @@ body.rm-negro .rm-velo { opacity: 1; }
     document.body.classList.toggle("rm-negro", negro);
     $("rm-negro").classList.toggle("activo", negro); $("rm-negro").setAttribute("aria-pressed", String(negro));
     ["rm-sig", "rm-ant", "rm-negro", "rm-resp", "rm-lam"].forEach((b) => { $(b).disabled = !p; });
+    const solo = valorNube("n", "ajuste|tp-solo") === "si";
+    $("rm-solo").setAttribute("aria-pressed", String(solo)); $("rm-texto").setAttribute("aria-pressed", String(!solo));
     if (!p) { $("rm-num").textContent = "Abre la presentación en el computador."; $("rm-sigue").textContent = ""; return; }
     moverVista(p);
     const [a, b] = p, enResp = a >= N;
@@ -2792,6 +2806,10 @@ body.rm-negro .rm-velo { opacity: 1; }
   $("rm-negro").onclick = () => { negro = !negro; mandar("negro", { on: negro }); };
   $("rm-resp").onclick = () => { const p = actual(); if (!p) return; if (p[0] >= N) mandar("volver", {}); else { const r = primeraR(); mandar("ir", { i: r, paso: 0 }, [r, 0]); } };
   $("rm-lam").onclick = abrirLista;
+  /* Va a la nube como el botón Solo lámina del teleprompter: lo siguen todos los teleprompter abiertos */
+  const soloTp = (on) => { const v = valorNube("n", "ajuste|tp-solo"); if (v === null || (v === "si") !== on) guardarNube("n", "ajuste|tp-solo", on ? "si" : "no"); pintar(); }; /* sin valor en la nube, se guarda igual: un teleprompter pudo quedar en Solo lámina antes de que fuera a la nube */
+  $("rm-texto").onclick = () => soloTp(false);
+  $("rm-solo").onclick = () => soloTp(true);
   $("rm-hoja").addEventListener("click", (e) => {
     if (e.target.closest("[data-cerrar]")) return cerrarLista();
     const li = e.target.closest("li[data-k]"); if (!li) return;
@@ -3395,14 +3413,14 @@ function teleprompter() {
   try { aj = Object.assign(aj, JSON.parse(localStorage.getItem(LS_TP)) || {}); } catch (e) {}
   aj.escala = Math.min(1.8, Math.max(0.6, +aj.escala || 1)); aj.ritmo = Math.min(3.6, Math.max(2, +aj.ritmo || 2.7)); aj.auto = aj.auto !== false;
   aj.fondo = Math.min(1, Math.max(0.5, Math.round((+aj.fondo || 0.85) * 20) / 20));
-  aj.solo = aj.solo === true; /* Solo lámina queda en este aparato: cada uno puede mostrar el texto o solo la lámina */
+  aj.solo = aj.solo === true; /* Solo lámina: desde el 13-12-2026 en la noche también va a la nube, y el celular lo cambia */
   const guardarAj = () => { try { localStorage.setItem(LS_TP, JSON.stringify(aj)); } catch (e) {} };
   /* Los ajustes también van a la nube (11-12-2026; el negro, desde el 12-12): el teleprompter de otro aparato abre con la
      letra, la velocidad, el avance y el negro que se dejaron aquí, y al revés. Vale lo último que se cambió. */
-  const AJ_NUBE = { escala: "ajuste|tp-tam", ritmo: "ajuste|tp-vel", auto: "ajuste|tp-auto", fondo: "ajuste|tp-fondo" };
+  const AJ_NUBE = { escala: "ajuste|tp-tam", ritmo: "ajuste|tp-vel", auto: "ajuste|tp-auto", fondo: "ajuste|tp-fondo", solo: "ajuste|tp-solo" };
   const ajDeNube = () => {
-    const e = parseFloat(valorNube("n", AJ_NUBE.escala)), r = parseFloat(valorNube("n", AJ_NUBE.ritmo)), a = valorNube("n", AJ_NUBE.auto), f = parseFloat(valorNube("n", AJ_NUBE.fondo));
-    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no", fondo: Number.isFinite(f) ? Math.min(1, Math.max(0.5, Math.round(f * 20) / 20)) : aj.fondo, solo: aj.solo };
+    const e = parseFloat(valorNube("n", AJ_NUBE.escala)), r = parseFloat(valorNube("n", AJ_NUBE.ritmo)), a = valorNube("n", AJ_NUBE.auto), f = parseFloat(valorNube("n", AJ_NUBE.fondo)), so = valorNube("n", AJ_NUBE.solo);
+    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no", fondo: Number.isFinite(f) ? Math.min(1, Math.max(0.5, Math.round(f * 20) / 20)) : aj.fondo, solo: so === null ? aj.solo : so === "si" };
   };
   aj = ajDeNube(); guardarAj();
 
@@ -3832,13 +3850,15 @@ function teleprompter() {
     if (aj.auto) { const p = y1 > y0 ? Math.min(1, Math.max(0, (rollo.scrollTop - y0) / (y1 - y0))) : 0; inicioRitmo = Date.now() - p * durRitmo; } else saltar(y0, 300);
   };
   boton("tp-auto", () => { aj.auto = !aj.auto; cambiarAuto(); }, "auto");
-  /* Solo lámina: esconde el texto y deja la lámina entera, sin negro. Se recuerda en este aparato, no en la nube. */
-  $("tp-solo").onclick = () => { if (editando) return; aj.solo = !aj.solo; guardarAj(); pintarVista(); pintarAj(); $("tp-solo").blur(); };
+  /* Solo lámina: esconde el texto y deja la lámina entera, sin negro. Se guarda en la nube, como los otros ajustes: lo
+     siguen los teleprompter abiertos y se cambia también desde el control del celular */
+  $("tp-solo").onclick = () => { if (editando) return; aj.solo = !aj.solo; guardarAj(); guardarNube("n", AJ_NUBE.solo, aj.solo ? "si" : "no"); pintarVista(); pintarAj(); $("tp-solo").blur(); };
   /* Ajustes que llegan de otro aparato: la letra se vuelve a medir y la velocidad sigue desde el mismo punto */
   function ajustesDeOtro() {
     const n = ajDeNube();
     if (n.fondo !== aj.fondo) { aj.fondo = n.fondo; guardarAj(); pintarVista(); pintarAj(); } /* el negro no mueve el texto: se aplica siempre */
     if (editando) return; /* lo demás se aplica al terminar de editar */
+    if (n.solo !== aj.solo) { aj.solo = n.solo; guardarAj(); pintarVista(); pintarAj(); } /* Solo lámina no mueve el texto */
     if (n.escala === aj.escala && n.ritmo === aj.ritmo && n.auto === aj.auto) return;
     const p = progreso(), tam = n.escala !== aj.escala, auto = n.auto !== aj.auto;
     aj = n; guardarAj();
@@ -3881,6 +3901,7 @@ function teleprompter() {
     /* Lo que se cambió en otro aparato mientras se editaba se aplica ahora */
     const n = ajDeNube();
     if (n.escala !== aj.escala || n.ritmo !== aj.ritmo || n.auto !== aj.auto) { const tam = n.escala !== aj.escala; aj = n; guardarAj(); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); if (tam) medir(); }
+    if (n.solo !== aj.solo) { aj.solo = n.solo; guardarAj(); }
     const ahora = Date.now();
     if (pos && ed.k === pos[0] + "." + pos[1]) {
       inicioRitmo = ahora + 320 - ed.progreso * durRitmo;
