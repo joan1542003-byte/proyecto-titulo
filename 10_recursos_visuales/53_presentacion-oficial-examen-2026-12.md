@@ -4,7 +4,7 @@
 
 La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_presentacion-oficial-examen/README.md) y en internet, en https://joan1542003-byte.github.io/proyecto-titulo/presentacion/. Esa dirección abre un inicio con ocho entradas:
 
-- **Presentación** ([`laminas.html`](53_presentacion-oficial-examen/laminas.html)): 29 láminas para proyectar desde Chrome, con una vista del presentador (tecla P) que tiene el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina, y la tecla solo cambia de lámina. Los tres conceptos y los cuatro momentos de Relevo cambian con la tecla, y en cinco láminas una figura se arma sola al llegar.
+- **Presentación** ([`laminas.html`](53_presentacion-oficial-examen/laminas.html)): 32 láminas para proyectar desde Chrome, con una vista del presentador (tecla P) que tiene el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina, y la tecla solo cambia de lámina. Los tres conceptos y los cuatro momentos de Relevo cambian con la tecla, y en cinco láminas una figura se arma sola al llegar.
 - **Control:** el celular avanza la presentación por internet y muestra la lámina y el tiempo. Desde el 13 de diciembre en la noche no muestra el guion: solo controla la presentación. Su fila **Teleprompter** muestra el texto o solo la lámina en todos los teleprompter abiertos. No hay código QR: el celular y la presentación usan siempre el mismo canal.
 - **Teleprompter:** el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Se abre solo desde el inicio, en otra pestaña o en otro aparato; la presentación no lo muestra, ni con un botón ni con una tecla. Desde el 13 de diciembre también la cambia: sus flechas ‹ y › y las teclas del presentador mueven la presentación, como el celular, también desde otro aparato. Detrás del texto se ve la lámina que se proyecta, con un negro encima para que el texto se lea; en la lámina 1 se ve solo la portada, sin texto ni negro. Se pueden cambiar el tamaño de la letra, la velocidad, el negro y el guion, y los ajustes se guardan en la nube. El botón **Solo lámina** oculta el texto y deja ver solo la lámina, sin negro. Se guarda en la nube y se cambia también desde el celular.
 - **Editor:** todas las láminas con su guion al lado, para cambiar textos y el tamaño de su letra. Los cambios se guardan en la nube y llegan en uno o dos segundos a los aparatos abiertos, también al computador del examen.
@@ -14,7 +14,7 @@ La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_prese
 
 Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,8 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 10 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
 
-El guion dura unos **14 min 19 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md). Para aprender el guion y ensayarlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+El guion dura unos **14 min 42 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md). Para aprender el guion y ensayarlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
 
 ## Cómo se planteó
 
@@ -22,13 +22,13 @@ El 8 de diciembre el autor pidió que la presentación quedara perfectamente pla
 
 1. **Un solo hilo.** Cada parte responde la pregunta que deja la anterior. El guion lo dice en voz alta: “¿Por qué pasa esto?”, “Para entender el problema revisé tres ámbitos”, “Con esto formulé la pregunta”, “Entonces, ¿cómo funciona Relevo?”, “¿Por qué la aplicación es así?”, “¿Qué pasó con el Tag?”, “Entonces, ¿qué respondió el proyecto?”, “¿Qué sigue?” y “Para cerrar”. En la propuesta, primero se ve Relevo funcionando, después la app y el objeto, y al final el sistema que los une y los criterios que lo justifican.
 2. **Una idea por lámina y una figura por idea.** Cada lámina tiene su propio dibujo: tres conceptos con una cápsula que baja, líneas que convergen, una línea de tiempo con un cabezal, una figura para cada causa, ramas, dos caminos, matrices de puntos, dos líneas de tiempo para las situaciones de uso, un mapa en dos ejes, un ícono para cada objetivo, un ciclo, cuatro momentos, un sistema, una pantalla con llamadas, una tabla, una casa con sus puntos, una matriz, tres etapas unidas por una línea y cuatro círculos para el aporte. Las figuras explican: el teléfono que tapa la intención, la intención que se pierde y vuelve con la señal, la condición para pasar de una etapa a otra.
-3. **Se mueve poco, y solo lo que cuenta algo.** Títulos, textos, cifras, fotos y tablas llegan juntos con la lámina y quedan quietos, como en el PDF. Los tres conceptos (lámina 2) y los cuatro momentos de Relevo (lámina 15) cambian con la tecla, porque ahí cada pulsación es un estado nuevo: la cápsula baja al concepto siguiente, los momentos se achican arriba y, en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra. Desde el 12 de diciembre, en cinco láminas una figura se arma sola al llegar, mientras los textos ya están: la intención que vuelve tarde (4), la señal del entorno (8), el sistema completo (18), el logo (21) y las fases de la prueba (22). Las grabaciones de la app corren solas, y la de Preparar salta a cada pregunta cuando el autor la nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
-4. **El color significa lo mismo en toda la presentación.** Son los cuatro momentos del logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y todo lo demás es neutro. Por eso la intención de la lámina 4 es celeste, solo el primer paso es celeste en la 9, el tiempo que cuenta es amarillo en la 15, el Tag es verde en las 18, 22, 24 y 26, y las cuatro decisiones del aporte llevan el color de su momento. La línea del proceso pasa de tinta a verde en el giro, cuando el objeto para dejar el teléfono se vuelve una señal en el lugar (lámina 14).
+3. **Se mueve poco, y solo lo que cuenta algo.** Títulos, textos, cifras, fotos y tablas llegan juntos con la lámina y quedan quietos, como en el PDF. Los tres conceptos (lámina 2) y los cuatro momentos de Relevo (lámina 18) cambian con la tecla, porque ahí cada pulsación es un estado nuevo: la cápsula baja al concepto siguiente, los momentos se achican arriba y, en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra. Desde el 13 de diciembre en la noche, en todas las láminas con figuras la figura se arma sola al llegar, mientras los textos ya están: las líneas se dibujan, las flechas avanzan, las barras crecen y los puntos se llenan. La identidad queda quieta. Las grabaciones de la app corren solas, y la de Preparar salta a cada pregunta cuando el autor la nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
+4. **El color significa lo mismo en toda la presentación.** Son los cuatro momentos del logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y todo lo demás es neutro. Por eso la intención de la lámina 4 es celeste, solo el primer paso es celeste en la 11, el tiempo que cuenta es amarillo en la 18, el Tag es verde en las 18, 22, 24 y 26, y las cuatro decisiones del aporte llevan el color de su momento. La línea del proceso pasa de tinta a verde en el giro, cuando el objeto para dejar el teléfono se vuelve una señal en el lugar (lámina 17).
 5. **Mesh gradients sutiles, nada plano.** El fondo de cada lámina es un *mesh gradient*: manchas de luz muy suaves sobre el papel, que casi no se notan. La portada, el aporte y “Gracias” llevan manchas de los colores del logo. Cada superficie de color también es un *mesh*: un tono más claro arriba a la izquierda, uno más hondo abajo a la derecha y un toque de luz arriba a la derecha. Los círculos y los puntos tienen un brillo arriba a la izquierda, y las leyendas usan el mismo degradado que los puntos que explican. Solo el logo mantiene sus colores planos. En el PDF, el fondo es una imagen del mismo papel, para que pese menos.
-6. **Movimiento solo donde explica un cambio.** El 9 de diciembre se quitaron los trazos que se dibujaban, las barras que crecían, los puntos que se llenaban, los latidos, el punto que recorría un camino, la cara que se hundía y el fondo que respiraba. Quedan la cápsula de los tres conceptos, los momentos y las barras del tiempo de la lámina 15, y las grabaciones de la app. Las ondas del Tag quedan quietas. El 12 de diciembre el autor pidió alguna que otra animación, y volvieron cinco figuras que muestran algo que pasa en el tiempo o un recorrido: la línea de la tarde y la intención que se va y vuelve tarde (4), la línea de vigilar y la curva de la señal, con un punto que la recorre hasta el sonido (8), las conexiones del sistema, una tras otra (18), las piezas del logo, que laten una tras otra (21), y la barra de las cinco semanas (22). Cada una pasa una sola vez y termina en menos de cuatro segundos.
-7. **Tranquilo y suave.** La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro. En la lámina 15 los momentos se mueven en tres cuartos de segundo, con una curva que parte y frena suave. Solo se repiten las grabaciones de la app, salvo las de Preparar y Decidir, que se detienen al final. Al volver con ←, la lámina aparece completa y quieta, como quedó.
+6. **Movimiento solo donde explica un cambio.** El 9 de diciembre se quitaron los trazos que se dibujaban, las barras que crecían, los puntos que se llenaban, los latidos, el punto que recorría un camino, la cara que se hundía y el fondo que respiraba. Quedan la cápsula de los tres conceptos, los momentos y las barras del tiempo de la lámina 18, y las grabaciones de la app. Las ondas del Tag quedan quietas. El 12 de diciembre el autor pidió alguna que otra animación, y volvieron cinco figuras. El 13 de diciembre en la noche pidió que volvieran las animaciones de líneas y flechas: desde entonces se arman al llegar todas las figuras (las líneas del problema, el marco teórico, la pregunta y la hipótesis, las barras y los puntos de la encuesta y los resultados, el proceso, los criterios, el sistema y la prueba). El logo ya no se anima. Cada una pasa una sola vez y termina en menos de cuatro segundos.
+7. **Tranquilo y suave.** La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro. En la lámina 18 los momentos se mueven en tres cuartos de segundo, con una curva que parte y frena suave. Solo se repiten las grabaciones de la app, salvo las de Preparar y Decidir, que se detienen al final. Al volver con ←, la lámina aparece completa y quieta, como quedó.
 8. **Lo que no se hace.** No hay textos que entren animados, cifras que cuenten, subrayados de destacador, desenfoques, partes atenuadas, colores planos, palabras de más, subtítulos que repiten el título, modo oscuro ni figuras de palitos. Lo importante va en negrita. El logo nunca se arma pieza por pieza. Después de “Gracias” no viene nada; el respaldo se abre con R. En el PDF y en el editor todo se ve completo y sin movimiento.
-9. **Se entiende en segundos.** Cada texto dice una sola cosa y no repite lo que dice el guion ni lo que muestra otra lámina; el resto lo explican la figura y la voz. Los textos miden 22 px o más, y los rótulos de las figuras, de 24 a 26 px; solo las fuentes y las notas al pie van en 20 px. Lo actual se marca con negrita, un anillo o el color de su momento, nunca atenuando lo demás. El guion usa las mismas palabras que la lámina y la recorre en el orden en que se lee.
+9. **Se entiende en segundos.** Cada texto dice una sola cosa y no repite lo que dice el guion ni lo que muestra otra lámina; el resto lo explican la figura y la voz. Los textos miden 22 px o más, y los rótulos de las figuras, de 24 a 26 px; solo las fuentes y las notas al pie van en 20 px. Lo actual se marca con negrita, un anillo o el color de su momento, nunca atenuando lo demás. El guion usa las mismas palabras que la lámina y la recorre en el orden en que se lee. Desde el 13 de diciembre en la noche la letra es un poco más chica (títulos de 60 px, bajadas de 29 px, textos de 25 a 28 px) y hay más aire, porque la sala tiene un proyector grande. No hay sombras: las superficies blancas llevan un borde fino.
 
 ## Qué se hizo con el feedback del Pase
 
@@ -36,19 +36,19 @@ Los puntos son los de la [tarea 18, B](../00_gobernanza/por-hacer.md#b-presentac
 
 | Feedback | Cómo quedó |
 | --- | --- |
-| Era monótona: casi todas las láminas tenían el mismo formato. Variar la diagramación y animar. | Cada lámina tiene su propia figura y llega completa. Solo se mueve lo que cambia con la tecla, en las láminas 2 y 15. Nada se mueve de adorno. |
+| Era monótona: casi todas las láminas tenían el mismo formato. Variar la diagramación y animar. | Cada lámina tiene su propia figura y llega completa. Solo se mueve lo que cambia con la tecla, en las láminas 2 y 18. Nada se mueve de adorno. |
 | Presentar las tres definiciones con el gesto del deslizador. | Lámina 2: una cápsula blanca que baja de ocio digital a intenciones personales y a *phygital*, con su definición al lado. Los tres conceptos quedan siempre a la vista. |
-| Condensar la primera parte y dar más espacio a cómo funciona Relevo. | La parte 1 dura 1 min 27 s. “Cómo funciona Relevo” (lámina 15) tiene cinco estados y 1 min 32 s, con la app funcionando, y la lámina 16 muestra cuatro recorridos más de la app. |
-| Mostrar Relevo desde el comienzo. | Relevo aparece en la portada y se nombra en la definición de *phygital* (lámina 2, antes del minuto 1). La foto de la app y el Tag de esa lámina se quitó el 8 de diciembre, por pedido del autor; la app y el Tag se ven en las láminas 15 y 16. No hay una lámina de “Relevo en corto”, por pedido del autor del 25 de noviembre. |
-| Mostrar de dónde salen los criterios: primero la interfaz y después una tabla. | Lámina 19: los ocho criterios señalados sobre la pantalla “Todo listo”. Lámina 20: la Tabla 1 de la memoria, con cada decisión, su fundamento y lo descartado. |
-| Una línea de tiempo corta, del objeto del Seminario a Relevo. | Lámina 14: once hitos, de marzo a noviembre, con los tres del giro marcados, y el giro en una línea: en vez de alejar el teléfono, hacer que la intención vuelva a tiempo. |
+| Condensar la primera parte y dar más espacio a cómo funciona Relevo. | La parte 1 dura 1 min 27 s. “Cómo funciona Relevo” (lámina 18) tiene cinco estados y 1 min 32 s, con la app funcionando, y la lámina 19 muestra cuatro recorridos más de la app. |
+| Mostrar Relevo desde el comienzo. | Relevo aparece en la portada y se nombra en la definición de *phygital* (lámina 2, antes del minuto 1). La foto de la app y el Tag de esa lámina se quitó el 8 de diciembre, por pedido del autor; la app y el Tag se ven en las láminas 18 y 19. No hay una lámina de “Relevo en corto”, por pedido del autor del 25 de noviembre. |
+| Mostrar de dónde salen los criterios: primero la interfaz y después una tabla. | Lámina 22: los ocho criterios señalados sobre la pantalla “Todo listo”. Lámina 23: la Tabla 1 de la memoria, con cada decisión, su fundamento y lo descartado. |
+| Una línea de tiempo corta, del objeto del Seminario a Relevo. | Lámina 17: once hitos, de marzo a noviembre, con los tres del giro marcados, y el giro en una línea: en vez de alejar el teléfono, hacer que la intención vuelva a tiempo. |
 | Una lámina de respaldo “Del Seminario a hoy”. | R1: cada observación de la comisión del 20 de julio y dónde se responde. El respaldo va después de “Gracias” solo si se abre con R, y en un PDF aparte. |
-| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 14 min 19 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
+| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 14 min 42 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
 | El PDF de menos de 15 MB es el respaldo oficial. | 35 páginas, 6,8 MB, y el respaldo para preguntas en otro PDF. |
 
 El 26 de noviembre el autor sumó otros pedidos:
 
-- **Los GIF de la app, a 1,2 veces su velocidad, y ver más de la app.** Hay ocho grabaciones de la app 4.8.2, aceleradas en el mismo archivo: una en cada momento de la lámina 15 y cuatro en la lámina 16 (la primera vez, actividades, ayuda y ajustes). El detalle de cada tramo está en el [README de la carpeta](53_presentacion-oficial-examen/README.md#las-grabaciones-de-la-app).
+- **Los GIF de la app, a 1,2 veces su velocidad, y ver más de la app.** Hay ocho grabaciones de la app 4.8.2, aceleradas en el mismo archivo: una en cada momento de la lámina 18 y cuatro en la lámina 19 (la primera vez, actividades, ayuda y ajustes). El detalle de cada tramo está en el [README de la carpeta](53_presentacion-oficial-examen/README.md#las-grabaciones-de-la-app).
 - **Animaciones que se reproduzcan solas.** Desde el 9 de diciembre las láminas llegan completas y la tecla solo cambia de lámina. Los tres conceptos y los cuatro momentos de Relevo siguen con la tecla, porque cada estado funciona como una lámina.
 - **Qué era lo que venía después de “Gracias”.** Era el respaldo para las preguntas. Ahora la presentación se detiene en “Gracias”, el respaldo se abre con R y va en un PDF aparte.
 - **Un diseño a nivel de Apple.** Títulos de 64 px con el espaciado de letras ajustado al tamaño, teléfonos con el marco de un equipo real, sombras en capas, más aire, nada de indicadores ni cápsulas, y movimiento continuo y sin sobresaltos.
@@ -57,11 +57,11 @@ El 10 de diciembre se revisaron también las prioridades de los profesores guía
 
 | Prioridad | Cómo quedó en la presentación |
 | --- | --- |
-| Separar lo que la prueba permite afirmar de lo que no. | Lámina 25: el recuerdo oportuno no se puede atribuir al Tag ni al lugar, y la hipótesis es compatible con los resultados, pero no probada, por tres razones: tres personas, el teléfono siempre después del Tag y el relevo preparado poco antes de sonar. |
-| Una comparación sin el sesgo de la preparación previa. | Lámina 27: algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo, como propone la memoria (Figura 40). |
-| Un indicador para el OE4. | Lámina 13: bajo el objetivo 4, su indicador, la proporción de respuestas con recuerdo oportuno, como en la memoria. Las láminas 23 y 24 dan el resultado y en cuántas empezaron la actividad: 10 de 21 con el Tag y 13 de 21 con el teléfono. |
-| Una línea de tiempo del giro. | Lámina 14, con el giro en una frase. |
-| Cómo validar el objeto propio. | Lámina 27: con Relevo impreso se prueban su forma, su sonido y su ubicación. |
+| Separar lo que la prueba permite afirmar de lo que no. | Lámina 28: el recuerdo oportuno no se puede atribuir al Tag ni al lugar, y la hipótesis es compatible con los resultados, pero no probada, por tres razones: tres personas, el teléfono siempre después del Tag y el relevo preparado poco antes de sonar. |
+| Una comparación sin el sesgo de la preparación previa. | Lámina 30: algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo, como propone la memoria (Figura 40). |
+| Un indicador para el OE4. | Lámina 16: bajo el objetivo 4, su indicador, la proporción de respuestas con recuerdo oportuno, como en la memoria. Las láminas 26 y 27 dan el resultado y en cuántas empezaron la actividad: 10 de 21 con el Tag y 13 de 21 con el teléfono. |
+| Una línea de tiempo del giro. | Lámina 17, con el giro en una frase. |
+| Cómo validar el objeto propio. | Lámina 30: con Relevo impreso se prueban su forma, su sonido y su ubicación. |
 
 ## Estructura
 
@@ -74,35 +74,38 @@ Cuatro partes, como pidió el autor el 25 de noviembre: el problema, lo que inve
 | 3 | 0:46 | Dónde nace el problema | Lo que se pierde no son horas, sino una decisión |
 | 4 | 1:19 | Una intención que vuelve tarde | La intención no se abandona: vuelve tarde |
 | 5 | 1:37 | Tres causas | Atención ocupada, continuidad sostenida por la interfaz y ocio juzgado, y el desafío de diseño |
-| 6 | 2:13 | La experiencia del ocio digital | El motivo se pierde mientras se usa |
-| 7 | 2:37 | El diseño de la atención | Una ayuda que se puede aceptar, ajustar o rechazar; de un plan de cuándo, dónde y cómo, Relevo toma el cómo y el dónde |
-| 8 | 3:02 | Recordar con objetos y lugares | Una señal del entorno trae de vuelta la intención; los tres ámbitos piden una ayuda fuera de la pantalla |
-| 9 | 3:33 | La encuesta | Casi todos sabían su primer paso y aun así en 21 de 43 casos no empezaron; por eso cada relevo se prepara con su primer paso |
-| 10 | 4:05 | Dos situaciones de uso | El público; el usuario principal necesita recordar y el límite, poder no activar o ignorar la señal |
-| 11 | 4:27 | Estado del arte | Casi nada recuerda fuera de la pantalla; las dos más cercanas dependen del reloj y Relevo, del tiempo que la persona quiso darse. De ahí, la pregunta de diseño |
-| 12 | 4:57 | Pregunta e hipótesis | El problema de diseño, la pregunta, la hipótesis en “si, entonces, porque” y sus tres supuestos, tal cual la memoria |
-| 13 | 6:03 | Objetivos y método | El objetivo general y los cuatro específicos, tal cual la memoria, y una prueba formativa |
-| 14 | 6:53 | Proceso | Del objeto para dejar el celular a una señal en el lugar: que la intención vuelva a tiempo |
-| 15 | 7:19 | Cómo funciona Relevo | Preparar, seguir en el celular, oír la señal y decidir, con la app funcionando |
-| 16 | 8:51 | La aplicación, más allá de un relevo | La primera vez, actividades, ayuda y ajustes |
-| 17 | 9:04 | El objeto | El Tag de la prueba y la propuesta: Relevo Home y Relevo Go, con la cara como botón |
-| 18 | 9:33 | El sistema completo | Cómo se conectan la persona, la app, el Tag y los datos, y la privacidad |
-| 19 | 10:01 | Criterios | Cada decisión responde a un criterio, sobre la pantalla “Todo listo” |
-| 20 | 10:25 | Por qué cada decisión | La Tabla 1 de la memoria |
-| 21 | 10:36 | Identidad | Cuatro círculos que se pasan el turno: el tiempo, el primer paso, el lugar y la decisión |
-| 22 | 10:56 | Prueba en los hogares | Tres personas, cinco semanas, primero con el Tag y después con el celular |
-| 23 | 11:21 | Con el Tag | Casi siempre recordaron a tiempo |
-| 24 | 11:42 | Con el teléfono | Recordaron igual, pero dos de tres respondieron más tarde; empezar dependió del momento más que de la señal |
-| 25 | 12:14 | Qué respondió el proyecto | No se puede atribuir al Tag ni al lugar: compatible con los resultados, pero no probada |
-| 26 | 12:55 | Dos límites para el diseño | La señal depende del objeto y recordar no obliga a empezar |
-| 27 | 13:26 | Lo que sigue | La próxima prueba, qué se prueba con Relevo impreso y la factibilidad en tres etapas |
-| 28 | 13:55 | Aporte | Decisiones de diseño que se pueden comprobar, cada una con su respuesta |
-| 29 | 14:15 | Gracias | La presentación se detiene aquí |
+| 6 | 2:12 | Marco teórico: tres ámbitos | La pregunta que ordena el marco y los tres ámbitos, cada uno con su idea; cada uno deja condiciones para una ayuda |
+| 7 | 2:21 | La experiencia del ocio digital | El motivo se pierde mientras se usa |
+| 8 | 2:40 | El diseño de la atención | Elegir fortalece la motivación; una fricción puede estorbar; de un plan de cuándo, dónde y cómo, Relevo toma el cómo y el dónde |
+| 9 | 3:01 | Recordar con objetos y lugares | Una señal del entorno trae de vuelta la intención; Relevo usa ese camino |
+| 10 | 3:24 | Lo que piden los tres ámbitos | Lo que pide cada ámbito y la idea de diseño que dejan juntas (Figura 5), tal cual la memoria |
+| 11 | 3:46 | La encuesta | Casi todos sabían su primer paso y aun así en 21 de 43 casos no empezaron; por eso cada relevo se prepara con su primer paso |
+| 12 | 4:19 | Dos situaciones de uso | El público; el usuario principal necesita recordar y el límite, poder no activar o ignorar la señal |
+| 13 | 4:41 | Estado del arte | Casi nada recuerda fuera de la pantalla; las dos más cercanas dependen del reloj y Relevo, del tiempo que la persona quiso darse. De ahí, la pregunta de diseño |
+| 14 | 5:11 | Problema de diseño y pregunta | El problema de diseño, la pregunta y qué es recuerdo oportuno, tal cual la memoria |
+| 15 | 5:46 | Hipótesis | En qué se apoya, la hipótesis en “si, entonces, porque” y sus tres supuestos, tal cual la memoria |
+| 16 | 6:19 | Objetivos y método | El objetivo general y los cuatro específicos, tal cual la memoria, y una prueba formativa |
+| 17 | 7:09 | Proceso | Del objeto para dejar el celular a una señal en el lugar: que la intención vuelva a tiempo |
+| 18 | 7:35 | Cómo funciona Relevo | Preparar, seguir en el celular, oír la señal y decidir, con la app funcionando |
+| 19 | 9:07 | La aplicación, más allá de un relevo | La primera vez, actividades, ayuda y ajustes |
+| 20 | 9:20 | El objeto | El Tag de la prueba y la propuesta: Relevo Home y Relevo Go, con la cara como botón |
+| 21 | 9:49 | El sistema completo | Cómo se conectan la persona, la app, el Tag y los datos, y la privacidad |
+| 22 | 10:17 | Criterios | Cada decisión responde a un criterio, sobre la pantalla “Todo listo” |
+| 23 | 10:41 | Por qué cada decisión | La Tabla 1 de la memoria: cada decisión con su fundamento |
+| 24 | 10:50 | Identidad | Cuatro círculos que se pasan el turno y qué significa cada color: el tiempo, el primer paso, el lugar y la decisión |
+| 25 | 11:18 | Prueba en los hogares | Tres personas, cinco semanas, primero con el Tag y después con el celular |
+| 26 | 11:44 | Con el Tag | Casi siempre recordaron a tiempo |
+| 27 | 12:05 | Con el teléfono | Recordaron igual, pero dos de tres respondieron más tarde; empezar dependió del momento más que de la señal |
+| 28 | 12:36 | Qué respondió el proyecto | No se puede atribuir al Tag ni al lugar: compatible con los resultados, pero no probada |
+| 29 | 13:17 | Dos límites para el diseño | La señal depende del objeto y recordar no obliga a empezar |
+| 30 | 13:48 | Lo que sigue | La próxima prueba, qué se prueba con Relevo impreso y la factibilidad en tres etapas |
+| 31 | 14:17 | Aporte | Decisiones de diseño que se pueden comprobar, cada una con su respuesta |
+| 32 | 14:38 | Gracias | La presentación se detiene aquí |
 | R1 a R10 | | Respaldo (tecla R y PDF aparte) | Del Seminario a hoy, objetivos, método, la señal, los cambios, los planos, Chile, la continuidad, el sistema por dentro y el rol del diseño frente a la IA |
 
 ## Coreografía por lámina
 
-Qué se ve en cada lámina. Desde el 9 de diciembre todo llega con la lámina, como en el PDF. En las láminas 2 y 15 cada pulsación pasa al estado siguiente, con movimiento. Desde el 12 de diciembre, en las láminas 4, 8, 18, 21 y 22 una figura se arma sola al llegar, con los textos ya puestos. Al volver atrás, todas aparecen completas.
+Qué se ve en cada lámina. Desde el 9 de diciembre todo lo que se lee llega con la lámina, como en el PDF. En las láminas 2 y 18 cada pulsación pasa al estado siguiente, con movimiento. Desde el 13 de diciembre en la noche, en todas las láminas con figuras (líneas, flechas, barras y puntos) la figura se dibuja sola al llegar, con los textos ya puestos; la presentación queda completa en unos tres segundos. Llegan quietas la portada, las tres causas, la aplicación, la tabla de decisiones, la identidad, la respuesta, lo que sigue, el aporte y el gracias. Al volver atrás, todas aparecen completas. Ninguna lámina usa sombras: con el proyector se ven como manchas, y las superficies blancas llevan un borde fino.
 
 **1. Portada.** El logo entero, el título y los datos del examen, sobre el fondo de color.
 
@@ -114,64 +117,70 @@ Qué se ve en cada lámina. Desde el 9 de diciembre todo llega con la lámina, c
 
 **5. Tres causas.** Cada causa con su figura y una sola frase: el teléfono negro tapa la intención celeste y una señal verde la llama; videos que siguen uno tras otro, con la cuenta regresiva del siguiente; y el descanso que se achica cuando lo juzga el reloj de arena amarillo. Abajo, el desafío de diseño en una tarjeta blanca.
 
-**6. La experiencia del ocio digital.** La frase, la pregunta del estudio y dos barras grandes: al abrir la aplicación, 65,6 %, 2 de cada 3 veces; mientras la usaban, 51,4 %, 1 de cada 2.
+**6. Marco teórico: tres ámbitos.** La pregunta que ordena el marco y los tres ámbitos, cada uno con su número en un círculo de tinta, su nombre y su idea en una frase, tal cual la memoria. Abajo, que cada ámbito deja condiciones que una ayuda debería respetar. Al llegar, la línea que une los tres números se dibuja de izquierda a derecha.
 
-**7. El diseño de la atención.** Los textos y, desde el círculo Una ayuda, la rama gris hacia Una orden y la rama negra hacia Una elección.
+**7. La experiencia del ocio digital.** La frase, la pregunta del estudio y dos barras grandes: al abrir la aplicación, 65,6 %, 2 de cada 3 veces; mientras la usaban, 51,4 %, 1 de cada 2.
 
-**8. Recordar con objetos y lugares.** Los dos extremos y los textos: el celular en tinta, donde está la atención, y el libro celeste, la intención que vuelve. Arriba, la línea gris y ondulada de vigilar; abajo, la curva de la señal, con el ícono verde del sonido. Al llegar, se dibuja la línea de vigilar, después la curva, un punto verde la recorre y el ícono del sonido marca una onda.
+**8. El diseño de la atención.** Los textos y, desde el círculo Una ayuda, la rama gris hacia Una orden y la rama negra hacia Una elección.
 
-**9. La encuesta.** Las cifras, sus frases y las cuatro matrices de puntos; la última, celeste, es la del primer paso. Abajo, qué es el primer paso; en negrita, que aunque lo sabían en 21 de 43 casos no empezaron la actividad, y por eso cada relevo se prepara con su primer paso.
+**9. Recordar con objetos y lugares.** Los dos extremos y los textos: el celular en tinta, donde está la atención, y el libro celeste, la intención que vuelve. Arriba, la línea gris y ondulada de vigilar; abajo, la curva de la señal, con el ícono verde del sonido. Al llegar, se dibuja la línea de vigilar, después la curva, un punto verde la recorre y el ícono del sonido marca una onda.
 
-**10. Dos situaciones de uso.** Cada tipo en su tarjeta, con su línea de tiempo. En el usuario principal, la intención celeste se desvanece mientras sigue la sesión; suena la señal verde y la intención vuelve a tiempo. En el usuario límite, la videollamada sigue y la señal, marcada con una x, se ignora o se detiene. Abajo, el público: personas de 19 a 30 años que usan el teléfono para descansar y a veces quieren hacer otra cosa, en su casa. Y que una misma persona puede estar en una u otra situación según el día.
+**10. Lo que piden los tres ámbitos.** Lo que pide cada ámbito, con su número: mirar el sentido de cada sesión, crear una ocasión de decidir y una señal en el momento oportuno, cada uno con sus dos condiciones. Tres curvas los unen con la idea de diseño, en un recuadro: devolver a tiempo lo que la persona quería hacer, desde fuera de la pantalla, desde el lugar donde la actividad comienza y con la decisión en sus manos. Es la Figura 5 de la memoria. Al llegar, las tres curvas se dibujan.
 
-**11. Estado del arte.** Las herramientas, el cuadrante verde, el logo de Relevo y los ejes, con sus nombres en grande. Abajo, la pregunta de diseño que nace de ahí, tal cual la memoria. En qué se distingue Relevo de las dos más cercanas lo dice el guion.
+**11. La encuesta.** Las cifras, sus frases y las cuatro matrices de puntos; la última, celeste, es la del primer paso. Abajo, qué es el primer paso; en negrita, que aunque lo sabían en 21 de 43 casos no empezaron la actividad, y por eso cada relevo se prepara con su primer paso.
 
-**12. Pregunta e hipótesis.** Primero, el problema de diseño en una línea, que une el estado del arte con la pregunta. Después, la pregunta con el recuerdo oportuno, la hipótesis completa en “si, entonces, porque” con sus dos flechas, y los tres supuestos junto a su línea. Todo tal cual la memoria; los supuestos van en tinta, como el resto.
+**12. Dos situaciones de uso.** Cada tipo en su tarjeta, con su línea de tiempo. En el usuario principal, la intención celeste se desvanece mientras sigue la sesión; suena la señal verde y la intención vuelve a tiempo. En el usuario límite, la videollamada sigue y la señal, marcada con una x, se ignora o se detiene. Abajo, el público: personas de 19 a 30 años que usan el teléfono para descansar y a veces quieren hacer otra cosa, en su casa. Y que una misma persona puede estar en una u otra situación según el día.
 
-**13. Objetivos y método.** El objetivo general, los cuatro objetivos, cada uno con su ícono, y los seis pasos del método, solo con su nombre, unidos por una línea; la flecha de iterar vuelve de Cambios a Criterios. El objetivo general y los cuatro van tal cual la memoria; el método dice que la prueba es formativa (Nielsen, 1993).
+**13. Estado del arte.** Las herramientas, el cuadrante verde, el logo de Relevo y los ejes, con sus nombres en grande. Abajo, la pregunta de diseño que nace de ahí, tal cual la memoria. En qué se distingue Relevo de las dos más cercanas lo dice el guion.
 
-**14. Proceso.** Los once hitos y sus textos; van llenos y en negrita los cinco que nombra el guion: el Seminario, las entrevistas, el examen de julio, la señal sonora con el Tag Bluetooth y la primera aplicación, y el comienzo de la prueba. La línea pasa de tinta a verde en el giro. Abajo, el giro en una frase.
+**14. Problema de diseño y pregunta.** El problema de diseño, una flecha hacia abajo y la pregunta de investigación en grande. Abajo, tras una línea, qué es recuerdo oportuno. Todo tal cual la memoria. Al llegar, se dibujan la flecha y la línea.
 
-**15. Cómo funciona Relevo.** Cinco estados, uno por pulsación. Desde Preparar, abajo a la izquierda, una nota dice que la grabación es del emulador de Android, sin Tag: por eso suena en el teléfono.
+**15. Hipótesis.** En qué se apoya, la memoria prospectiva, en una frase de la memoria. La hipótesis en “si, entonces, porque”, con dos flechas, y los tres supuestos bajo su línea, numerados. Abajo, las fuentes. Al llegar, se dibujan las dos flechas y la línea de los supuestos.
+
+**16. Objetivos y método.** El objetivo general, los cuatro objetivos, cada uno con su ícono, y los seis pasos del método, solo con su nombre, unidos por una línea; la flecha de iterar vuelve de Cambios a Criterios. El objetivo general y los cuatro van tal cual la memoria; el método dice que la prueba es formativa (Nielsen, 1993).
+
+**17. Proceso.** Los once hitos y sus textos; van llenos y en negrita los cinco que nombra el guion: el Seminario, las entrevistas, el examen de julio, la señal sonora con el Tag Bluetooth y la primera aplicación, y el comienzo de la prueba. La línea pasa de tinta a verde en el giro. Abajo, el giro en una frase.
+
+**18. Cómo funciona Relevo.** Cinco estados, uno por pulsación. Desde Preparar, abajo a la izquierda, una nota dice que la grabación es del emulador de Android, sin Tag: por eso suena en el teléfono.
 - *Los cuatro momentos.* Los cuatro círculos, cada uno con su color.
 - *Preparar.* Los cuatro círculos se achican arriba. El del momento lleva un anillo de tinta y su nombre en negrita, como en los tres estados que siguen, y ninguno se atenúa. La app funcionando a la derecha y las seis preguntas a la izquierda, todas a la vista. La pregunta que se ve en la grabación lleva su número en celeste. Es lo único que sigue al guion: con “Qué quiere hacer”, “Cómo empieza”, “En qué lugar”, “Cuándo suena”, “dónde suena” y “Al final deja”, la grabación salta a esa pregunta.
 - *Seguir en el teléfono.* La grabación: Inicio cuenta el tiempo, la persona pasa a la pantalla de inicio del teléfono y vuelve. A la derecha, las barras de Chrome, Mensajes y Chrome crecen una tras otra, y el total: solo cuenta lo amarillo y a los 15 minutos suena.
 - *Oír la señal.* La foto del Tag en un hogar de la prueba, con un pie que dice qué es: un llavero Bluetooth comercial. Al lado, la grabación de la pantalla que suena. El texto dice primero qué avisa el sonido, con la frase de Norman en tinta y la idea en negrita, y después cómo se calla. Del Tag salen tres ondas verdes, quietas.
 - *Decidir.* La grabación de las preguntas breves, que se detiene en la decisión sin elegir, las tres opciones y la nota de que ninguna viene marcada.
 
-**16. La aplicación, más allá de un relevo.** Los cuatro teléfonos, cada uno con su grabación: la primera vez, las actividades, la ayuda y los ajustes.
+**19. La aplicación, más allá de un relevo.** Los cuatro teléfonos, cada uno con su grabación: la primera vez, las actividades, la ayuda y los ajustes.
 
-**17. El objeto.** El Tag de la prueba, en una foto que lo muestra de cerca, Relevo Home, Relevo Go y sus textos. La cara como botón viene de la prueba: una persona nunca encontró el botón del Tag.
+**20. El objeto.** El Tag de la prueba, en una foto que lo muestra de cerca, Relevo Home, Relevo Go y sus textos. La cara como botón viene de la prueba: una persona nunca encontró el botón del Tag.
 
-**18. El sistema completo.** Las partes y sus textos. A la izquierda, la línea punteada separa lo que se ve, arriba, de lo que no se ve, abajo. Las líneas van de la persona a la aplicación, de la aplicación al Tag verde y a Supabase, y de ahí al panel de la prueba. Al llegar, las conexiones se dibujan una tras otra, en ese orden, y un punto recorre la que va al Tag y la que va a Supabase.
+**21. El sistema completo.** Las partes y sus textos. A la izquierda, la línea punteada separa lo que se ve, arriba, de lo que no se ve, abajo. Las líneas van de la persona a la aplicación, de la aplicación al Tag verde y a Supabase, y de ahí al panel de la prueba. Al llegar, las conexiones se dibujan una tras otra, en ese orden, y un punto recorre la que va al Tag y la que va a Supabase.
 
-**19. Criterios.** La pantalla “Todo listo” y los ocho criterios, sin números. Cada línea llega a la parte de la pantalla que el criterio explica. Los tres que valen para todo el sistema van juntos, abajo a la derecha, bajo el rótulo En todo el sistema. Abajo, la misma nota del emulador.
+**22. Criterios.** La pantalla “Todo listo” y los ocho criterios, sin números. Cada línea llega a la parte de la pantalla que el criterio explica. Los tres que valen para todo el sistema van juntos, abajo a la derecha, bajo el rótulo En todo el sistema. Abajo, la misma nota del emulador.
 
-**20. Por qué cada decisión.** La tabla completa. Las dos filas que nombra el guion, Señal y Privacidad y datos, van en negrita, sin atenuar las demás.
+**23. Por qué cada decisión.** La Tabla 1 de la memoria con tres columnas: ámbito, decisión y fundamento. Desde el 13 de diciembre en la noche no va la columna de opciones descartadas; queda en la memoria y en Conceptos. Las dos filas que nombra el guion, Señal y Privacidad y datos, van en negrita.
 
-**21. Identidad.** El logo entero, sus nombres alrededor y, a la derecha, la tipografía, los colores y los íconos. Al llegar, las cuatro piezas del logo, ya completo, laten una tras otra, como si se pasaran el turno.
+**24. Identidad.** Qué es un relevo, el logo quieto y grande, y debajo el logotipo, la tipografía y los íconos. A la derecha, qué significa cada color, como en la memoria: amarillo, el tiempo, que pide atención sin prohibir; celeste, el primer paso, porque en la señalética el azul indica una acción; verde, el lugar, porque indica dónde está algo; rosa, la decisión, sin la rabia del rojo. Lila para personalizar y durazno para después de la señal. Seis colores pastel de igual peso: ningún momento vale más que otro. Desde el 13 de diciembre en la noche el logo ya no se anima.
 
-**22. Prueba en los hogares.** Las tres personas, las preguntas de la app en negrita y la barra de las cinco semanas: verde con el Tag y negra solo con el teléfono. Al llegar, la barra crece de izquierda a derecha, tramo por tramo.
+**25. Prueba en los hogares.** Las tres personas, las preguntas de la app en negrita y la barra de las cinco semanas: verde con el Tag y negra solo con el teléfono. Al llegar, la barra crece de izquierda a derecha, tramo por tramo.
 
-**23. Con el Tag.** Las cifras, las tres filas de puntos y lo que decidió cada persona. Los 23 de 24 relevos quedan para la lámina 26, en su casa. Cambiaron de idea va en gris claro con borde, para que se vea en el proyector. Desde el 12 de diciembre, bajo lo que decidió cada persona, una nota dice por qué hay conteos y no porcentajes: son tres personas con siete respuestas cada una.
+**26. Con el Tag.** Las cifras, las tres filas de puntos y lo que decidió cada persona. Los 23 de 24 relevos quedan para la lámina 29, en su casa. Cambiaron de idea va en gris claro con borde, para que se vea en el proyector. Desde el 12 de diciembre, bajo lo que decidió cada persona, una nota dice por qué hay conteos y no porcentajes: son tres personas con siete respuestas cada una.
 
-**24. Con el teléfono.** Las cifras, la cita, la leyenda y las barras de la mediana de segundos hasta responder de cada persona: verdes con el Tag y negras con el teléfono. Bajo los 10 de 21, que esa pregunta se hizo solo en esta etapa. Abajo, una franja con 21 de 21 y 13 de 21, frente a 10 de 21 con el Tag: empezar dependió del momento más que de la señal.
+**27. Con el teléfono.** Las cifras, la cita, la leyenda y las barras de la mediana de segundos hasta responder de cada persona: verdes con el Tag y negras con el teléfono. Bajo los 10 de 21, que esa pregunta se hizo solo en esta etapa. Abajo, una franja con 21 de 21 y 13 de 21, frente a 10 de 21 con el Tag: empezar dependió del momento más que de la señal.
 
-**25. Qué respondió el proyecto.** La pregunta tal cual y la hipótesis como en la Figura 18 de la memoria, cada una en su tarjeta, con su respuesta; los tres supuestos, con “Compatible”, “Se sostiene” o “En parte”, y los cuatro objetivos, con “Se cumplió” o “En parte”, cada uno con su razón en la misma fila. La tarjeta de la pregunta dice que no se puede atribuir al Tag ni al lugar, y la de la hipótesis, por qué no está probada.
+**28. Qué respondió el proyecto.** La pregunta tal cual y la hipótesis como en la Figura 18 de la memoria, cada una en su tarjeta, con su respuesta; los tres supuestos, con “Compatible”, “Se sostiene” o “En parte”, y los cuatro objetivos, con “Se cumplió” o “En parte”, cada uno con su razón en la misma fila. La tarjeta de la pregunta dice que no se puede atribuir al Tag ni al lugar, y la de la hipótesis, por qué no está probada.
 
-**26. Dos límites para el diseño.** Los textos y la matriz. La casa llena de puntos verdes, el círculo oscuro de fuera de casa y el cuadro de la facilidad en celeste, con una flecha con el nombre de Relevo: ahí actúa Relevo.
+**29. Dos límites para el diseño.** Los textos y la matriz. La casa llena de puntos verdes, el círculo oscuro de fuera de casa y el cuadro de la facilidad en celeste, con una flecha con el nombre de Relevo: ahí actúa Relevo.
 
-**27. Lo que sigue.** A la izquierda, la tabla de la próxima prueba. A la derecha, las tres etapas unidas por una línea: el prototipo, que ya existe, en negro; el piloto y el producto, por venir, en blanco. Cada etapa dice lo que se desembolsó o lo que costaría, y el fondo al que puede postular. Abajo a la izquierda, qué se prueba con Relevo impreso y los relevos que se cumplen sin señal. Entre una etapa y la siguiente va la condición para seguir: si hay evidencia.
+**30. Lo que sigue.** A la izquierda, la tabla de la próxima prueba. A la derecha, las tres etapas unidas por una línea: el prototipo, que ya existe, en negro; el piloto y el producto, por venir, en blanco. Cada etapa dice lo que se desembolsó o lo que costaría, y el fondo al que puede postular. Abajo a la izquierda, qué se prueba con Relevo impreso y los relevos que se cumplen sin señal. Entre una etapa y la siguiente va la condición para seguir: si hay evidencia.
 
-**28. Aporte.** La frase, en tres líneas: la tensión cotidiana, cuál es en gris (entre descansar con el teléfono y hacer lo que se quería) y *decisiones de diseño que se pueden comprobar* en negrita, y las cuatro decisiones en cuatro círculos con el color de su momento: qué se recuerda (celeste), cuándo (amarillo), dónde y con qué objeto (verde) y con qué opciones decidir (rosa), cada una con su respuesta debajo. Abajo, la última frase.
+**31. Aporte.** La frase, en tres líneas: la tensión cotidiana, cuál es en gris (entre descansar con el teléfono y hacer lo que se quería) y *decisiones de diseño que se pueden comprobar* en negrita, y las cuatro decisiones en cuatro círculos con el color de su momento: qué se recuerda (celeste), cuándo (amarillo), dónde y con qué objeto (verde) y con qué opciones decidir (rosa), cada una con su respuesta debajo. Abajo, la última frase.
 
-**29. Gracias.** Gracias y el logo. Después no viene nada.
+**32. Gracias.** Gracias y el logo. Después no viene nada.
 
 ## Guion
 
-Es lo que el autor dice en cada lámina. Está también en la vista del presentador (tecla P) y en el teleprompter (desde el inicio); el control del celular ya no lo muestra. Desde el 13 de diciembre en la noche no dice dónde mirar (“arriba”, “a la izquierda”): cada lámina se nombra por lo que muestra, y cada parte se anuncia al empezar (“Primera parte, el problema”). El problema, el desafío, la pregunta de diseño, el problema de diseño, la pregunta, la hipótesis y los objetivos se dicen tal cual la memoria. Lo de cada lámina aparece solo, así que se pulsa solo para cambiar de lámina, de concepto en la lámina 2 o de momento en la lámina 15. Los minutos son estimados, a 2,7 palabras por segundo y un segundo por cada pulsación.
+Es lo que el autor dice en cada lámina. Está también en la vista del presentador (tecla P) y en el teleprompter (desde el inicio); el control del celular ya no lo muestra. Desde el 13 de diciembre en la noche no dice dónde mirar (“arriba”, “a la izquierda”): cada lámina se nombra por lo que muestra, y cada parte se anuncia al empezar (“Primera parte, el problema”). El problema, el desafío, la idea de diseño del marco teórico, la pregunta de diseño, el problema de diseño, la pregunta, la hipótesis y los objetivos se dicen tal cual la memoria. Lo de cada lámina aparece solo, así que se pulsa solo para cambiar de lámina, de concepto en la lámina 2 o de momento en la lámina 18. Los minutos son estimados, a 2,7 palabras por segundo y un segundo por cada pulsación.
 
-**Si el tiempo aprieta.** Hay tres puntos de control, redondeados para recordarlos: la lámina 15 parte a los 7:20, la 22 a los 11:00 y la 28 a los 13:50. Si al llegar a la 15 va más de 30 segundos tarde, en la 16 basta la primera frase y en la 21 bastan el logo y sus colores. Si al llegar a la 27 pasa de los 13:50, basta decir la próxima prueba y que cada etapa parte solo si la anterior da evidencia. Las versiones cortas, con lo que ahorra cada una, están en el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+**Si el tiempo aprieta.** Hay tres puntos de control, redondeados para recordarlos: la lámina 18 parte a los 7:30, la 25 a los 11:20 y la 31 a los 14:20. Si al llegar a la 18 va más de 30 segundos tarde, en la 19 basta la primera frase y en la 24 bastan el logo y sus colores. Si al llegar a la 30 pasa de los 14:10, basta decir la próxima prueba y que cada etapa parte solo si la anterior da evidencia. Las versiones cortas, con lo que ahorra cada una, están en el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
 
 ### Apertura (desde el minuto 0:00)
 
@@ -199,49 +208,61 @@ Les doy un ejemplo. Antes, alguien quiere dibujar en la tarde. Durante, abre una
 
 **5. Tres causas**
 
-¿Por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado con la vara de la productividad, porque si el descanso se vive como tiempo perdido, se disfruta menos. Por eso, el desafío de diseño es ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.
+Hay tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado con la vara de la productividad, porque si el descanso se vive como tiempo perdido, se disfruta menos. Por eso, el desafío de diseño es ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.
 
-### Parte 2 · Lo que investigué (desde el minuto 2:13)
+### Parte 2 · Lo que investigué (desde el minuto 2:12)
 
-**6. La experiencia del ocio digital**
+**6. Marco teórico: tres ámbitos**
 
-Segunda parte, lo que investigué. Para entender el problema, revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Un estudio les preguntó a 45 personas si la usaban para algo concreto. Al abrirla, 2 de cada 3 veces sí. Mientras la usaban, solo 1 de cada 2.
+Segunda parte, lo que investigué. Primero, el marco teórico. Lo ordené en tres ámbitos, y cada uno deja condiciones para una ayuda.
 
-**7. El diseño de la atención**
+**7. La experiencia del ocio digital**
 
-El segundo es el diseño de la atención. Elegir fortalece la motivación y las órdenes la debilitan. Por eso una ayuda debe dejar aceptar, ajustar o rechazar. Una fricción, como esperar o confirmar, hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda, si vuelve a la mente a tiempo. De ese plan, Relevo toma el cómo y el dónde.
+El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Un estudio les preguntó a 45 personas si la usaban para algo concreto. Al abrirla, 2 de cada 3 veces sí. Mientras la usaban, solo 1 de cada 2.
 
-**8. Recordar con objetos y lugares**
+**8. El diseño de la atención**
 
-El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla. Una intención puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, como un objeto en un lugar, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino. O sea, los tres ámbitos piden una ayuda fuera de la pantalla, en el lugar de la actividad y que deje decidir.
+El segundo es el diseño de la atención. Elegir fortalece la motivación y las órdenes la debilitan. Una fricción, como esperar o confirmar, hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda, si vuelve a la mente a tiempo. De ese plan, Relevo toma el cómo y el dónde.
 
-**9. La encuesta**
+**9. Recordar con objetos y lugares**
+
+El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla. Una intención puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, como un objeto en un lugar, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino.
+
+**10. Lo que piden los tres ámbitos**
+
+Cada ámbito pide algo. Mirar el sentido de cada sesión. Crear una ocasión de decidir. Y una señal en el momento oportuno. Juntas, esas condiciones dejan una idea de diseño. Devolver a tiempo lo que la persona quería hacer, desde fuera de la pantalla, desde el lugar donde la actividad comienza y con la decisión en sus manos.
+
+**11. La encuesta**
 
 Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. Casi todas querían hacer otra cosa y estaban en la casa. Y lo más importante, 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir un libro. Aun así, en 21 de 43 casos no empezaron. Por eso cada relevo se prepara con su primer paso.
 
-**10. Dos situaciones de uso**
+**12. Dos situaciones de uso**
 
 Con eso definí el público, personas que usan el celular para descansar, en su casa, y dos situaciones de uso. El usuario principal quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. El usuario límite usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal.
 
-**11. Estado del arte**
+**13. Estado del arte**
 
 Por último, revisé lo que ya existe. Casi todas las herramientas limitan el uso o trabajan en la pantalla. Solo dos recuerdan algo desde fuera de la pantalla, The Tangible Reminder y Wobble, y las dos dependen del reloj. Relevo, del tiempo que la persona quiso darse en el celular. De ahí nace una pregunta de diseño. ¿Vuelve mejor una intención si la trae una señal desde el lugar donde la actividad comienza que si la trae una notificación?
 
-### Parte 3 · La propuesta (desde el minuto 4:57)
+### Parte 3 · La propuesta (desde el minuto 5:11)
 
-**12. Pregunta e hipótesis**
+**14. Problema de diseño y pregunta**
 
-Tercera parte, la propuesta. Con eso, el problema de diseño es ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona. De ahí nace la pregunta que guía el proyecto. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla. La hipótesis dice que si se diseña un sistema phygital que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella. Y se apoya en tres supuestos. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin más molestia.
+Tercera parte, la propuesta. El problema de diseño es ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona. De ahí nace la pregunta que guía el proyecto. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.
 
-**13. Objetivos y método**
+**15. Hipótesis**
+
+La hipótesis se apoya en la memoria prospectiva, el tercer ámbito. Si se diseña un sistema phygital que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella. Y tiene tres supuestos. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin más molestia.
+
+**16. Objetivos y método**
 
 El objetivo general es diseñar y evaluar Relevo, un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos. Los específicos son cuatro. Uno, entender cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes. Dos, diseñar una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza. Tres, comparar el sonido del objeto junto al primer paso con una notificación en el teléfono. Y cuatro, probar en hogares si las personas reconocen la señal y si les resulta cómoda. El método es investigación a través del diseño, con una prueba formativa.
 
-**14. Proceso**
+**17. Proceso**
 
 ¿Cómo llegué a Relevo? En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En vez de alejar el celular, la idea pasó a ser que la intención vuelva a tiempo. En septiembre llegaron la señal sonora, el Tag, un llavero Bluetooth comercial, y la primera aplicación. Y en octubre, la prueba.
 
-**15. Cómo funciona Relevo**
+**18. Cómo funciona Relevo**
 
 - *Los cuatro momentos.* Entonces, ¿cómo funciona Relevo? Es una aplicación para Android y un objeto que suena junto al primer paso de una actividad. Cada actividad preparada se llama un relevo y pasa por cuatro momentos. Preparar, seguir en el celular, oír la señal y decidir.
 - *Preparar.* Primero, preparar, con una pregunta por pantalla. Qué quiere hacer, por ejemplo leer. Cómo empieza, abriendo el libro. En qué lugar, el velador. Cuándo suena, a los quince minutos en ciertas aplicaciones. Y dónde suena, el Tag por defecto. Al final deja el objeto al lado del libro.
@@ -249,63 +270,63 @@ El objetivo general es diseñar y evaluar Relevo, un sistema que ayude a recorda
 - *Oír la señal.* Tercero, oír la señal. Cuando se cumple el tiempo, el objeto suena unos treinta segundos desde el lugar de la actividad, como este Tag, al lado de los libros. El sonido avisa, y el lugar y el primer paso dicen qué hacer. Se calla con su botón o desde la aplicación.
 - *Decidir.* Y cuarto, decidir. Después vienen unas preguntas breves que se pueden saltar. Al final elige entre comencé la actividad, la dejé para después o cambié de idea. Las tres tienen el mismo tamaño y ninguna viene marcada, porque ninguna respuesta es mejor que otra.
 
-**16. La aplicación, más allá de un relevo**
+**19. La aplicación, más allá de un relevo**
 
 La aplicación tiene más que el relevo. La primera vez pide consentimiento y explica cada permiso. Después están las actividades, la ayuda para usar el Tag y los ajustes, donde se borran los datos.
 
-**17. El objeto**
+**20. El objeto**
 
 La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag que usé en la prueba. Relevo Home se deja junto al primer paso, y Relevo Go es para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D los hice con ayuda de Claude Code y aún no se imprimen.
 
-**18. El sistema completo**
+**21. El sistema completo**
 
 Ahora, el sistema completo. La persona ve la aplicación y el Tag. La aplicación lo hace sonar por Bluetooth, con solo dos órdenes, sonar y callar. Lo que no ve son los datos. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. Y para cuidar la privacidad, no pide correo ni contraseña, y cada celular ve solo sus datos.
 
-**19. Criterios**
+**22. Criterios**
 
 ¿Y por qué la aplicación es así? Cada decisión responde a uno de ocho criterios, salidos de lo investigado. En la pantalla que resume un relevo se ven cinco. Prepararlo toma poco esfuerzo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena.
 
-**20. Por qué cada decisión**
+**23. Por qué cada decisión**
 
-La tabla junta cada decisión con su fundamento y lo que descarté. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla.
+La tabla junta cada decisión con su fundamento. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla.
 
-**21. Identidad**
+**24. Identidad**
 
-La identidad sale del nombre. Un relevo es cuando algo pasa de una mano a otra, en este caso de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión.
+La identidad sale del nombre. Un relevo es cuando algo pasa de una mano a otra, en este caso de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Cada color significa siempre lo mismo. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión. Siguen la señalética y son pastel de igual peso, porque ningún momento vale más que otro.
 
-### Parte 4 · La prueba (desde el minuto 10:56)
+### Parte 4 · La prueba (desde el minuto 11:18)
 
-**22. Prueba en los hogares**
+**25. Prueba en los hogares**
 
 Cuarta parte, la prueba. Tres personas usaron Relevo cinco semanas en sus casas. Primero con el Tag y después solo con una notificación en el celular. Cada una preparó sus relevos, como tocar guitarra o dibujar. Después de cada señal, la aplicación preguntaba si supo qué quería hacer antes de leerlo en la pantalla, si recordó cómo empezar y qué decidió. Así medí el recuerdo oportuno.
 
-**23. Con el Tag**
+**26. Con el Tag**
 
 ¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de leerlo en la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Como son tres personas, muestro conteos y no porcentajes.
 
-**24. Con el teléfono**
+**27. Con el teléfono**
 
 Con el celular recordaron igual, pero dos de tres personas respondieron más tarde. Tardaron tres o cuatro veces más. Y en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Como escribió una persona, con el celu veía el aviso, decía ya voy y seguía viendo el video. Aun así, en las 21 supieron qué hacer y cómo empezar, y en 13 empezaron, frente a 10 con el Tag. O sea, empezar dependió del momento más que de la señal.
 
-**25. Qué respondió el proyecto**
+**28. Qué respondió el proyecto**
 
 Entonces, ¿qué respondió el proyecto? Con el Tag hubo recuerdo oportuno en 19 de 21 respuestas. Pero no se puede atribuir al Tag, porque con el celular recordaron igual. Tampoco al lugar, porque el Tag nunca estuvo lejos de la actividad. Por eso la hipótesis es compatible con los resultados, pero no está probada. Fueron tres personas, la etapa con el celular vino siempre después y el relevo se preparaba poco antes de sonar. De los supuestos, la asociación es compatible, la decisión se sostiene y el soporte, solo en parte. Y de los objetivos, comparar se cumplió solo en parte, porque no permite decir cuál ayuda más.
 
-**26. Dos límites para el diseño**
+**29. Dos límites para el diseño**
 
 Quedan dos límites para el diseño. Primero, la señal depende del objeto. Con el Tag, el único relevo que no sonó ocurrió fuera de la casa, así que ahora, si el Tag no responde, suena el celular. Segundo, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con la motivación y la capacidad del momento. Relevo actúa sobre la facilidad, con la señal junto a un primer paso concreto, y la decisión sigue siendo de la persona.
 
-**27. Lo que sigue**
+**30. Lo que sigue**
 
 ¿Qué sigue? Primero, la próxima prueba. Seis personas pasan por tres semanas, cada una en distinto orden. Así se comparan el objeto, el lugar y la notificación sin que pese el orden. Con Relevo impreso se prueban su forma, su sonido y su ubicación. Y algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo. Segundo, la factibilidad, en tres etapas. Prototipo, piloto y producto. Cada etapa parte solo si la anterior da evidencia.
 
-### Cierre (desde el minuto 13:55)
+### Cierre (desde el minuto 14:17)
 
-**28. Aporte**
+**31. Aporte**
 
 Para cerrar, este proyecto convirtió una tensión cotidiana, entre descansar con el celular y hacer lo que uno quería, en decisiones de diseño que se pueden comprobar. Qué se recuerda, cuándo, dónde y con qué objeto, y con qué opciones decidir. Y lo hizo sin reducir esa tensión a una cuestión de disciplina.
 
-**29. Gracias**
+**32. Gracias**
 
 Muchas gracias. Quedo atento a sus preguntas.
 
@@ -324,6 +345,7 @@ Muchas gracias. Quedo atento a sus preguntas.
 
 ## Cómo se comprobó
 
+- **Marco teórico, pregunta e hipótesis (13 de diciembre, más tarde en la noche):** los textos nuevos se contrastaron con el PDF entregado: las frases de los tres ámbitos, lo que pide cada uno y la idea de diseño (Figura 5), en qué se apoya la hipótesis, los supuestos y el significado de cada color (Tabla H3). Se revisaron capturas de las 32 láminas y de los momentos de “Cómo funciona Relevo”, sin textos cortados ni superpuestos. Una prueba de las figuras midió que cada lámina con movimiento parte sin figuras y las tiene todas a la vista antes de 4 s, y que la identidad y la tabla de decisiones llegan quietas. Pasaron las pruebas del teleprompter, los controles del celular, el control sin guion, Solo lámina en la nube, la edición del guion, la sincronización y las láminas ocultas, ya con 32 láminas. En modo edición no quedó ningún texto tapado. El PDF de la presentación tiene 38 páginas y pesa 3,8 MB, con todas las fotos y grabaciones; bajó de 6,8 MB porque ya no lleva sombras. La nube solo tiene cambios de Johan en la portada, los tres conceptos, el origen y el ejemplo, que siguen igual.
 - **El guion natural, el control y la edición (13 de diciembre, en la noche):** una revisión automática comparó con la memoria entregada el problema, el desafío, las dos preguntas, el problema de diseño, la hipótesis y los objetivos, en las láminas, el guion, Repaso Relevo y la página de conceptos: están tal cual. Otra midió el guion: 2225 palabras y ningún “arriba”, “abajo” ni “a la izquierda”. Una prueba nueva revisó el control sin guion y Solo lámina, con 27 comprobaciones. Con Chrome se recorrieron todas las láminas y estados con E y el editor completo, y ningún texto quedó tapado. La batería completa dio las mismas fallas conocidas de antes; las que aparecieron una sola vez pasaron al repetirlas, o tardan lo mismo con la versión anterior. A mitad de la batería se llenó el disco del computador, y las pruebas cortadas se repitieron.
 - **Los textos:** las láminas parten de la versión de trabajo, verificada contra la memoria v8 ([documento 48](48_presentacion-examen-2026-12.md)). El 26 de noviembre se corrigió el orden de Decidir: en la app y en la memoria, primero vienen las preguntas breves y al final la decisión.
 - **La página (8 de diciembre):** se recorrió completa en el navegador de la app. Se comprobó que lo de cada lámina entra en orden y que, al volver con ←, la lámina aparece completa y quieta. En la lámina 15, la grabación de Preparar salta a cada pregunta. En “Gracias” la tecla no avanza; R abre el respaldo y Esc vuelve.
@@ -357,14 +379,20 @@ Muchas gracias. Quedo atento a sus preguntas.
 
 ## Pendiente
 
-- Ensayar completo, en voz alta, de pie y con el cronómetro, como dice el [plan de estudio](52_plan-de-estudio-examen-2026-12.md): el sábado ante otra persona y el domingo tranquilo. Comprobar que la grabación de Preparar salta a cada pregunta a tiempo. La meta es llegar al aporte, la lámina 28, antes de que el cronómetro se ponga rosado a los 14 minutos. En el Pase se pasó un minuto y medio. Si va tarde, sirven los puntos de control de “Si el tiempo aprieta”, al comienzo del guion. Para aprenderlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
-- Ensayar una vez el guion nuevo del 13 de diciembre en la noche, que dura unos 14 min 19 s: llega a la lámina 28 cerca de los 13:55.
+- Ensayar completo, en voz alta, de pie y con el cronómetro, como dice el [plan de estudio](52_plan-de-estudio-examen-2026-12.md): el sábado ante otra persona y el domingo tranquilo. Comprobar que la grabación de Preparar salta a cada pregunta a tiempo. La meta es llegar al aporte, la lámina 31, cerca de los 14:20; el cronómetro se pone rosado a los 14 minutos para avisar que queda el final. En el Pase se pasó un minuto y medio. Si va tarde, sirven los puntos de control de “Si el tiempo aprieta”, al comienzo del guion. Para aprenderlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+- Ensayar una vez el guion nuevo del 13 de diciembre en la noche, con el marco teórico en cuatro láminas, la pregunta y la hipótesis separadas y los colores explicados. Dura unos 14 min 42 s en el archivo (unos 14:30 con los cambios del autor en la nube): llega al aporte, la lámina 31, cerca de los 14:20.
 - Probar una vez el control con el propio celular, en el computador del examen o en el propio. Si el teleprompter se va a leer en otro aparato, probarlo una vez ahí: se probó con un iPad simulado, no con uno real.
 - El día del examen, antes de empezar, abrir la presentación con internet en el computador donde se va a presentar: trae los textos cambiados desde otros equipos y deja todo guardado por si después falla la red.
 - Las respuestas preparadas para la comisión siguen en el [documento 49](49_guion-presentacion-examen-2026-12.md) y, para la comisión actual, en el [documento 51](51_comision-del-examen-2026-12.md), que desde el 10 de diciembre suma las preguntas que abre esta revisión.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
+
+- **Qué cambió:** la presentación tiene 32 láminas. Se suman “Marco teórico: tres ámbitos” (6) y “Lo que piden los tres ámbitos” (10, la Figura 5), y la lámina 12 se separó en “Problema de diseño y pregunta” (14) e “Hipótesis” (15). Los ámbitos llevan su número en el título. Se movieron todas las figuras con líneas, flechas, barras o puntos; la identidad quedó quieta, con el significado de cada color; la tabla de decisiones quedó sin lo descartado. Sin sombras, letra un poco más chica y más aire. Se rehicieron la estructura con sus minutos, la coreografía, el guion, los puntos de control y lo pendiente. El guion dura unos 14 min 42 s.
+- **Cómo estaba antes:** 29 láminas; el marco teórico eran tres láminas y la idea de diseño se decía al final de la tercera; la lámina 12 juntaba el problema de diseño, la pregunta, el recuerdo oportuno, la hipótesis y los supuestos en una tarjeta con sombra. Se movían siete láminas y el logo latía. La tabla tenía la columna de opciones descartadas. El guion duraba unos 14 min 19 s.
+- **Por qué:** el autor dijo que el guion de la lámina 12 se sentía disperso y la lámina abarrotada, pidió explicar bien el marco teórico, volver a las animaciones de líneas y flechas, quitar lo descartado y la animación del logo, explicar los colores y, por el proyector grande, letra un poco más chica, más aire y sin sombras.
 
 ### 2026-12-13 (noche) — Solo lámina desde el celular
 

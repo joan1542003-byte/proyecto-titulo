@@ -5,15 +5,15 @@
 Es el guion de la presentación ordenado para aprenderlo. Está en dos formatos, en la carpeta de la presentación:
 
 - **Página** ([`guion.html`](53_presentacion-oficial-examen/guion.html)): para el computador o el celular. Se abre desde el inicio de la presentación, en la tarjeta **Guion**, o en https://joan1542003-byte.github.io/proyecto-titulo/presentacion/guion.html. Su título es “Guion de la presentación”. Es un solo archivo con las imágenes adentro, así que funciona sin internet. Con internet muestra además el guion que se haya cambiado en la presentación.
-- **PDF** ([`guion-para-ensayar.pdf`](53_presentacion-oficial-examen/guion-para-ensayar.pdf)): la misma página en 21 hojas A4, para imprimir y rayar. El respaldo parte en una hoja nueva.
+- **PDF** ([`guion-para-ensayar.pdf`](53_presentacion-oficial-examen/guion-para-ensayar.pdf)): la misma página en 23 hojas A4, para imprimir y rayar. El respaldo parte en una hoja nueva.
 
 ## Qué trae
 
 1. **Cómo ensayarlo:** el método y cuándo usar cada forma, con el horario de los días que quedan.
-2. **Puntos de control:** la lámina 15 parte a los 7:20, la 22 a los 11:00 y la 28 a los 13:50, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
-3. **Tal cual:** lo único que se aprende palabra por palabra. Son la apertura, la pregunta de diseño (lámina 11), la pregunta de investigación en cuatro partes, la hipótesis completa (lámina 12) y el cierre, con una barra donde va una pausa. Una nota recuerda que el problema, el desafío, el problema de diseño y los objetivos también van tal cual la memoria. Debajo van las cuatro frases fijas, de las láminas 3, 9, 15 y 25.
+2. **Puntos de control:** la lámina 18 parte a los 7:30, la 25 a los 11:20 y la 31 a los 14:20, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
+3. **Tal cual:** lo único que se aprende palabra por palabra. Son la apertura, la pregunta de diseño (lámina 13), la pregunta de investigación en cuatro partes (lámina 14), la hipótesis completa (lámina 15) y el cierre, con una barra donde va una pausa. Una nota recuerda que el problema, el desafío, la idea de diseño del marco teórico, el problema de diseño y los objetivos también van tal cual la memoria. Debajo van las cuatro frases fijas, de las láminas 3, 11, 18 y 28. Los números de lámina se calculan solos, así que no quedan corridos si se agregan láminas.
 4. **Esqueleto:** una idea por lámina, con su minuto de inicio. Cada título lleva a su lámina.
-5. **Las 29 láminas,** en sus cuatro partes. Cada una trae su número en grande y, sobre el título, “Lámina N de 29” con su tema, por ejemplo “Lámina 6 de 29 · Marco teórico · 1 de 3”. Al lado van el minuto en que parte y cuánto dura. Debajo, su idea, su imagen, su primera frase y el guion completo, con las claves en negrita y numeradas abajo. La lámina 2 va por concepto y la 15 por momento, cada uno con su imagen y su paso, por ejemplo “Paso 2 de 5 · con la flecha · Preparar”. Donde corresponde, suma la frase fija, la versión corta con los segundos que ahorra y una nota, como la de las seis claves que hacen saltar la grabación de Preparar.
+5. **Las 32 láminas,** en sus cuatro partes. Cada una trae su número en grande y, sobre el título, “Lámina N de 32” con su tema, por ejemplo “Lámina 7 de 32 · Marco teórico · 1 de 3”. Al lado van el minuto en que parte y cuánto dura. Debajo, su idea, su imagen, su primera frase y el guion completo, con las claves en negrita y numeradas abajo. La lámina 2 va por concepto y la 18 por momento, cada uno con su imagen y su paso, por ejemplo “Paso 2 de 5 · con la flecha · Preparar”. Donde corresponde, suma la frase fija, la versión corta con los segundos que ahorra y una nota, como la de las seis claves que hacen saltar la grabación de Preparar.
 6. **Respaldo, si preguntan:** las 10 láminas de respaldo, de R1 a R10, en el orden en que se abren con la tecla R. Cada una trae su imagen y cuándo sirve. R10, el rol del diseño frente a la IA, trae lo que se dice.
 7. **Si preguntan por lo que se ve:** ocho preguntas que las láminas invitan a hacer, con la respuesta corta, la lámina y su código en Repaso Relevo.
 8. **Fuentes del método,** en APA 7.
@@ -40,11 +40,11 @@ Para los ensayos completos sirven también la vista del presentador (tecla P) y 
 - **En voz alta.** Lo que se dice se recuerda mejor que lo que se lee en silencio (MacLeod et al., 2010).
 - **Recordar antes de mirar.** Intentar decir la lámina antes de ver el texto fija más que releerla (Roediger y Karpicke, 2006). Por eso las formas van de más ayuda a menos.
 - **Ante otra persona.** Ensayar ante público se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015).
-- **Con el reloj.** En el Pase se pasó un minuto y medio. Por eso hay tres puntos de control y versiones cortas: unos 17 segundos entre las láminas 16 y 21, y unos 15 en la 27. Si en un ensayo completo pasa de 14:30, desde ese día se usan las versiones cortas.
+- **Con el reloj.** En el Pase se pasó un minuto y medio. Por eso hay tres puntos de control y versiones cortas: unos 23 segundos entre las láminas 19 y 24, y unos 15 en la 30. Si en un ensayo completo pasa de 14:30, desde ese día se usan las versiones cortas.
 
 ## De dónde sale
 
-El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2225 palabras, unos 14 min 19 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina al 30 % de su tamaño, de 576 × 324 px. Lo del respaldo es la nota de cada lámina de respaldo, también en `NOTAS`, sin la palabra “Respaldo” del comienzo.
+El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2278 palabras, unos 14 min 42 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina al 30 % de su tamaño, de 576 × 324 px. Lo del respaldo es la nota de cada lámina de respaldo, también en `NOTAS`, sin la palabra “Respaldo” del comienzo.
 
 Si el guion se cambia en la presentación (en el editor, el presentador o el teleprompter), el cambio queda en la nube y tapa el de `laminas.html`. Desde el 12 de diciembre la página también lo trae: al abrirse, al volver a la pestaña y cada minuto. Muestra el texto nuevo en lugar del guion del archivo, con sus párrafos, la marca “Cambiado en la presentación” y su primera frase arriba. Las claves que siguen en el texto nuevo quedan en negrita. La idea de la lámina, las claves de abajo, el minuto y la duración siguen siendo los del archivo. La página solo lee la nube: nunca guarda nada. El PDF y la página impresa (`guion.html?imprimir`) llevan el guion del archivo; para que un cambio llegue al PDF hay que pasarlo a `laminas.html` y generar de nuevo.
 
@@ -61,7 +61,7 @@ Necesita Google Chrome, Node 22 o más nuevo y Python 3 con Pillow. Reescribe `g
 1. `datos.js` saca de `laminas.html` cada lámina con su parte, su título, su guion y sus tiempos, y aparte las 10 de respaldo con su tema, su título y su nota.
 2. `claves.py` escribe la idea, las claves, las frases fijas, las versiones cortas y las notas de cada lámina, y comprueba que estén en el guion.
 3. `general.py` suma el método, los puntos de control, lo de “Tal cual”, las preguntas y las fuentes, y calcula cuánto ahorra cada versión corta.
-4. `miniaturas.sh` saca con Chrome, sin internet, una foto de cada lámina, de cada paso de las láminas 2 y 15 y de cada lámina de respaldo, 45 en total, con `foto.js`.
+4. `miniaturas.sh` saca con Chrome, sin internet, una foto de cada lámina, de cada paso de las láminas 2 y 18 y de cada lámina de respaldo, 48 en total, con `foto.js`.
 5. `armar.js` arma la página con las fotos adentro: cada lámina con su número y su etiqueta, el selector **Lámina** y el respaldo al final.
 6. Chrome imprime la página con `?imprimir` en el PDF.
 
@@ -78,6 +78,12 @@ Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches befo
 van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
+
+- **Qué cambió:** el guion tiene 2278 palabras y dura unos 14 min 42 s. Los puntos de control son la 18 a los 7:30, la 25 a los 11:20 y la 31 a los 14:20. Las claves suman las láminas del marco teórico y de la hipótesis, y la identidad suma los colores. Los números de lámina de “Tal cual” y de las preguntas ya no se escriben a mano: `general.py` los calcula. El PDF tiene 23 hojas.
+- **Cómo estaba antes:** 2225 palabras y 14 min 19 s, puntos de control en la 15, la 22 y la 28, y los números escritos a mano. El PDF tenía 21 hojas.
+- **Por qué:** el autor dijo que el guion de la lámina 12 se sentía disperso y la lámina abarrotada, pidió explicar bien el marco teórico, volver a las animaciones de líneas y flechas, quitar lo descartado y la animación del logo, explicar los colores y, por el proyector grande, letra un poco más chica, más aire y sin sombras.
 
 ### 2026-12-13 (noche) — El guion nuevo, sin “arriba” ni “abajo”
 

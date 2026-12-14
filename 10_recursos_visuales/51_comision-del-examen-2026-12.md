@@ -24,7 +24,7 @@ Solo usa información pública y profesional. No incluye datos de contacto, vida
 
 **La rúbrica.** Formulación pesa 20 %, Desarrollo de la investigación 40 % y Propuesta de diseño 40 %. La pauta del Pase marcó Ajustar en cuatro criterios: análisis bibliográfico (D5), usuario y contexto de aplicación (D6), memoria y presentación (1.1) y solución de diseño (P1).
 
-Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 29 láminas y diez de respaldo, R1 a R10. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2. Desde el 10 de diciembre, qd18, qd19 y qd20 están dentro de c9, c11 y c10, que ya preguntaban lo mismo.
+Las láminas son las del [documento 53](53_presentacion-oficial-examen-2026-12.md): 32 láminas y diez de respaldo, R1 a R10. Las preguntas llevan su número en Repaso Relevo, por ejemplo c4 o j2. Desde el 10 de diciembre, qd18, qd19 y qd20 están dentro de c9, c11 y c10, que ya preguntaban lo mismo.
 
 ## La comisión en una mirada
 
@@ -107,19 +107,19 @@ Cada punto sale de las notas atribuidas a Aarón Montoya en `feedback-e15.md` y 
 | Lo que pidió en el Seminario | Estado hoy | Dónde está | Qué puede verse débil |
 | --- | --- | --- | --- |
 | Acotar los problemas y priorizar un contexto viable (E15-03). | Resuelto. | Cap. 5: enunciado del problema y desafío. Cap. 10: alcance doméstico y personal. Láminas 3 a 5. | El marco creció con la memoria prospectiva, la *calm technology*, la interacción tangible y el sentido de agencia. Hay que poder decir el problema en una frase (qd3). |
-| Definir la plataforma y justificar Android frente a iOS (E15-13). | Resuelto. | Cap. 12, “Tecnología”. Láminas 15 y 18. Respuesta g10. | La app es solo para Android y se instala como archivo, sin tienda. |
-| Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 32. Lámina 27. | No hay precio de venta. La instalación es un archivo APK. |
-| Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 138 000 pesos, con cuatro Tags. Piloto: entre 10 100 y 12 150 pesos por hogar. Lámina 27. | No hay una lista de materiales cotizada de Relevo Home y Go. |
+| Definir la plataforma y justificar Android frente a iOS (E15-13). | Resuelto. | Cap. 12, “Tecnología”. Láminas 18 y 21. Respuesta g10. | La app es solo para Android y se instala como archivo, sin tienda. |
+| Explicar el precio de venta y la instalación (E15-15). | En parte. | Cap. 12: Tabla 2, “Del prototipo al producto” y Figura 32. Lámina 30. | No hay precio de venta. La instalación es un archivo APK. |
+| Incorporar costos, porque se proyecta un producto (E15-15). | En parte. | Tabla 2: unos 138 000 pesos, con cuatro Tags. Piloto: entre 10 100 y 12 150 pesos por hogar. Lámina 30. | No hay una lista de materiales cotizada de Relevo Home y Go. |
 | Definir el rol y el valor del diseñador (E15-16). | En parte. | Cap. 12 y Tabla 2: 255 horas de trabajo de diseño, unos 784 000 pesos valoradas como estudiante y unos 1 466 000 recién titulado. Cap. 10, “Uso de inteligencia artificial”. Anexo E. Cap. 14. Respaldo R10. | El Anexo E dice que no había experiencia previa en Kotlin. |
-| Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 11, “Objeto propio”. Figuras 29, 30 y 39. Lámina 17 y respaldo R6. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son supuestas. |
+| Explicar físicamente qué es el objeto y dónde se ubica (E15-01). | Resuelto en el texto. | Cap. 11, “Objeto propio”. Figuras 29, 30 y 39. Lámina 20 y respaldo R6. | La prueba usó un Tag comercial. Relevo, el objeto propio, no se imprimió (D-178). Las medidas de la placa son supuestas. |
 | No usar “mediación” sin definirla (E15-01). | Resuelto. | La memoria ya no usa la palabra. *Phygital*, señal y Tag están en el glosario. Lámina 2. | Nada relevante. |
 | Justificar la modalidad: luz, señal visual o sonido (E15-10). | Resuelto como argumento. No se probó con personas. | Cap. 11, “Señal”. Cap. 4. Tabla 1. Respaldo R4. | La luz se dejó también porque no era factible en el tiempo disponible (D-070). |
-| Mostrar la experiencia y no los lenguajes de programación (E15-14). | Resuelto. | Láminas 15 y 16, con la app funcionando en video. | Nada relevante. |
-| Definir el fracaso técnico y el de la experiencia: no basta una app que funcione si el objeto solo molesta (E15-04). | Resuelto como criterio. El riesgo apareció. | Cap. 13: tres condiciones para dar el ciclo por logrado, Tabla 4 y supuesto 3. Láminas 24 y 25. | El sonido del Tag molestó a quienes estaban cerca. La única persona que dijo que el objeto la ayudó más prefirió, aun así, el teléfono, por el ruido en su casa. El tercer supuesto se sostuvo solo en parte. |
+| Mostrar la experiencia y no los lenguajes de programación (E15-14). | Resuelto. | Láminas 18 y 19, con la app funcionando en video. | Nada relevante. |
+| Definir el fracaso técnico y el de la experiencia: no basta una app que funcione si el objeto solo molesta (E15-04). | Resuelto como criterio. El riesgo apareció. | Cap. 13: tres condiciones para dar el ciclo por logrado, Tabla 4 y supuesto 3. Láminas 27 y 28. | El sonido del Tag molestó a quienes estaban cerca. La única persona que dijo que el objeto la ayudó más prefirió, aun así, el teléfono, por el ruido en su casa. El tercer supuesto se sostuvo solo en parte. |
 | Mejorar la redacción, la ortografía y la factura visual (E15-20). | Resuelto. | Memoria final con figuras propias y la revisión del 2 de diciembre. | Nada relevante. |
-| Separar la función de la memoria y la de la presentación (E15-19). | Resuelto. | Documento 53: 29 láminas en cuatro partes, con el guion en la vista del presentador. | Nada relevante. |
-| Empezar mostrando qué es Relevo y volver al objeto al final (E15-18). | En parte. | Relevo se nombra en la portada y en la lámina 2. Cómo funciona llega en la lámina 15, cerca del minuto 6. | La memoria construye primero el problema, a propósito. |
-| Corregir el cronograma para mostrar todo el semestre (E15-21). | Resuelto. | Figura 20: de marzo a noviembre. Lámina 14 y respaldo R1. | Nada relevante. |
+| Separar la función de la memoria y la de la presentación (E15-19). | Resuelto. | Documento 53: 32 láminas en cuatro partes, con el guion en la vista del presentador. | Nada relevante. |
+| Empezar mostrando qué es Relevo y volver al objeto al final (E15-18). | En parte. | Relevo se nombra en la portada y en la lámina 2. Cómo funciona llega en la lámina 18, cerca del minuto 7 y medio. | La memoria construye primero el problema, a propósito. |
+| Corregir el cronograma para mostrar todo el semestre (E15-21). | Resuelto. | Figura 20: de marzo a noviembre. Lámina 17 y respaldo R1. | Nada relevante. |
 
 ### Qué mirará (especulación)
 
@@ -235,43 +235,43 @@ Son siete tipos. Cada uno dice quién la haría con más probabilidad. Las pregu
 - R: Puedo describir lo que pasó con estas tres personas. No puedo estimar un efecto.
 - D: Las 21 respuestas con el Tag son siete de cada persona, así que no son independientes. Por eso no hice pruebas de significación: muestro conteos y la mediana de cada persona. La evaluación era formativa: buscaba problemas para mejorar el diseño.
 - L: Para estimar un efecto hacen falta más personas y un orden contrabalanceado. Es la próxima prueba: seis personas y tres semanas en distinto orden.
-- Dónde: cap. 13 y 14, Tabla 3 y Anexo I. Láminas 22 a 27.
+- Dónde: cap. 13 y 14, Tabla 3 y Anexo I. Láminas 25 a 30.
 
 **j2. ¿Por qué usas la mediana de segundos y no el promedio?**
 - R: Porque los tiempos de respuesta tienen valores extremos, y la mediana no se deja arrastrar por ellos.
 - D: Un aviso visto minutos después movería mucho un promedio. Con el teléfono, la mediana fue de 63 y 69 segundos en la segunda y la tercera persona, frente a 15 y 22 con el Tag. En la primera persona fue de 7 segundos con el Tag y 4 con el teléfono.
 - L: Con siete respuestas por persona con el Tag, y entre 4 y 10 con el teléfono, ni la mediana es estable. Es una descripción.
-- Dónde: Tabla 3, cuya nota define los segundos como la mediana del tiempo hasta responder. Lámina 24.
+- Dónde: Tabla 3, cuya nota define los segundos como la mediana del tiempo hasta responder. Lámina 27.
 
 **j3. ¿Cómo mediste el recuerdo oportuno? ¿No es solo lo que la persona dice?**
 - R: Sí. Es lo que la persona declara justo después de la señal.
 - D: Recuerdo oportuno es que, al sonar la señal, la persona sepa qué quería hacer y cómo empezar antes de leerlo en la pantalla, como dice la definición del capítulo 10. En otras partes la memoria dice “antes de mirar la pantalla”: es lo mismo. Después de cada señal la app lo preguntaba, con sí, a medias o no. Además registraba sola la hora, si sonó, cómo se calló y cuánto tardó la respuesta.
 - L: Es autorreporte, y la cercanía con quien diseña puede inflarlo. No hubo una medición previa con que comparar.
-- Dónde: cap. 10 (definición), cap. 13 (Alcance) y Figura 35. Lámina 12.
+- Dónde: cap. 10 (definición), cap. 13 (Alcance) y Figura 35. Lámina 14.
 
 **j4. La encuesta tiene 53 respuestas, pero las cifras dicen 39 de 45, 43 de 47 y 42 de 43. ¿Por qué cambian los totales?**
 - R: Porque cada cifra se cuenta sobre quienes respondieron esa pregunta.
 - D: 39 de 45 se cuenta sobre quienes dieron un número de días; otras 8 no lo recordaban o respondieron en horas. 43 de 47 y 44 de 47 se cuentan sobre los 47 episodios descritos: había otra actividad y ocurrió en casa. 42 de 43 se cuenta sobre los episodios con otra actividad: nombraron un primer paso concreto.
 - L: La encuesta no es representativa. Describe a quienes respondieron, no a una población.
-- Dónde: cap. 7, nota de la Figura 10, y Anexo B (B.2 y Tabla B1). Lámina 9.
+- Dónde: cap. 7, nota de la Figura 10, y Anexo B (B.2 y Tabla B1). Lámina 11.
 
 **j9. Con el teléfono, la actividad ya estaba escrita en la pantalla. ¿Qué mide entonces saber qué querías hacer?**
 - R: Mide si la persona lo sabía antes de leerlo. Con el teléfono mide menos, porque la pantalla de la app, que aparece al sonar, ya muestra la actividad. Por eso que recordaran igual no favorece a ninguno de los dos soportes.
 - D: La notificación de esa semana era genérica: decía solo “Relevo” y “Es momento de volver a elegir”, como pedía el protocolo. La actividad y su primer paso estaban en la pantalla de la app que suena, sin el lugar. Con el Tag, el teléfono también vibraba una vez y mostraba una notificación con la actividad, salvo con la pantalla bloqueada. Con el teléfono supieron qué querían hacer y cómo empezar en las 21 respuestas, y empezaron en 13, frente a 10 con el Tag. Empezar dependió del momento más que de la señal. Lo que cambió fue notar el aviso: en 10 de 21 lo notaron tarde o no lo notaron.
 - L: La pregunta sobre el aviso se hizo solo con el teléfono. En la próxima prueba, la condición C es una notificación genérica y las tres condiciones se miden con las mismas preguntas.
-- Dónde: cap. 13 (“aunque el aviso ya trae escrita la actividad”, que vale para la pantalla de la app), Tabla 3, Anexo G.3 y Anexo I; textos de la app 3.3 (T0774 a T0782 y T0413 a T0416). Lámina 24.
+- Dónde: cap. 13 (“aunque el aviso ya trae escrita la actividad”, que vale para la pantalla de la app), Tabla 3, Anexo G.3 y Anexo I; textos de la app 3.3 (T0774 a T0782 y T0413 a T0416). Lámina 27.
 
 **j10. El relevo se preparaba poco antes de sonar. ¿No bastaba con prepararlo para recordar?**
 - R: Puede ser. Con esta prueba no lo puedo separar de la señal.
 - D: En ambas etapas las personas prepararon el relevo poco antes de que sonara. Por eso la hipótesis es compatible con los resultados, pero no está probada. Los profesores guía pidieron una comparación sin ese sesgo.
 - L: En la próxima prueba se suman algunos relevos en que el tiempo se cumple sin señal, para medir cuánto ayuda solo prepararlo.
-- Dónde: cap. 14 y Figura 40. Láminas 25 y 27.
+- Dónde: cap. 14 y Figura 40. Láminas 28 y 30.
 
 **j11. ¿Contaste todas las señales? ¿Qué pasó con los relevos que se borraron?**
 - R: Cuento las respuestas que la persona dio después de una señal.
 - D: No se cuentan los relevos eliminados antes de sonar, siete con el Tag y dos con el teléfono. Tampoco las señales que quedaron sin responder.
 - L: Eliminar un relevo también puede ser una decisión, y los conteos no la recogen. *Hazla tuya:* si sabes por qué se eliminaron, dilo.
-- Dónde: Anexo I, nota de la Tabla I7. Láminas 23 y 24.
+- Dónde: Anexo I, nota de la Tabla I7. Láminas 26 y 27.
 
 Ya estaban:
 
@@ -292,13 +292,13 @@ Ya estaban:
 - R: Porque con tres personas un porcentaje aparenta una precisión que no hay.
 - D: Una respuesta de 21 vale casi 5 puntos porcentuales. Por eso digo 19 de 21, y la figura dibuja un punto por respuesta, separado por persona, con lo que decidió cada una.
 - L: Los conteos tampoco se generalizan. Describen a estas tres personas.
-- Dónde: cap. 13, Tabla 3 y Figura 36. Láminas 23 y 24.
+- Dónde: cap. 13, Tabla 3 y Figura 36. Láminas 26 y 27.
 
 **j6. ¿Qué tipo de signo es el pitido? ¿Cómo llega a significar la actividad?** *Hazla tuya.*
 - R: Funciona como índice: señala un lugar porque suena desde ahí, junto al primer paso.
 - D: Y se vuelve símbolo por convención: la persona aprende que ese pitido es su relevo, porque lo preparó. La pregunta de la app, si supo qué quería hacer antes de leerlo en la pantalla, revisa justo si el signo se interpretó: 19 de 21 con el Tag. El logo, en cambio, es un ícono: dibuja el traspaso.
 - L: La memoria no usa estos términos. Es una lectura posterior, con la semiótica de Peirce.
-- Dónde: cap. 11 (“Señal” e “Identidad”) y cap. 13. Láminas 15 y 21.
+- Dónde: cap. 11 (“Señal” e “Identidad”) y cap. 13. Láminas 18 y 24.
 
 Ya estaban:
 
@@ -313,7 +313,7 @@ Ya estaban:
 - R: Quedan sin validar el calce de la placa, el botón y el sonido.
 - D: Primero mediría la placa del Tag con un pie de metro y volvería a generar el modelo. Después imprimiría el núcleo, que es igual en Home y Go: chasis, pulsador y tapa. Probaría que al apretar el logo haga clic sin quedar apretado, y mediría el sonido a 1 m frente al Tag sin carcasa.
 - L: No sé dónde está el zumbador del Tag. Si es un disco pegado a su carcasa, el chasis necesita un lugar para él.
-- Dónde: Anexo H (H.8) y el [documento del modelo](../06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md), “Límites”. Lámina 17 y respaldo R6.
+- Dónde: Anexo H (H.8) y el [documento del modelo](../06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md), “Límites”. Lámina 20 y respaldo R6.
 
 **lu2. ¿Cómo funciona el botón? ¿Se puede trabar o apretar de más?**
 - R: Toda la cúpula es el botón. Baja 0,45 mm y un pulsador de tres rayos empuja el botón del Tag.
@@ -325,13 +325,13 @@ Ya estaban:
 - R: Sí. Un programa en Python lee las medidas de un archivo y genera todas las piezas, con bibliotecas de código abierto: manifold3d, trimesh y numpy.
 - D: Si cambia la placa, se cambia la medida y se vuelve a generar. Relevo Go mediría 36 × 46,5 mm con una placa de 24 mm y 44 × 54,5 mm con una de 32. Otro programa comprueba que las piezas sean sólidos cerrados, que no choquen en tres posiciones y que la tapa entre girando.
 - L: Las medidas de la placa son supuestas, porque no la medí. El modelo se hizo con ayuda de Claude Code, a partir de mis bocetos (Anexo E).
-- Dónde: Anexo H (H.8), Anexo E y el documento del modelo. Lámina 17.
+- Dónde: Anexo H (H.8), Anexo E y el documento del modelo. Lámina 20.
 
 **lu4. ¿Qué cambia si fabricas cien o mil?**
 - R: Para el piloto basta la impresión 3D: unos 20 g de PLA en Home y 13 g en Go, sin soportes.
 - D: Para cien o más habría que cotizar un molde de inyección, el ensamblaje y ensayos, que solo se justifican con volumen. Por eso el producto viene después del piloto, si da evidencia.
 - L: No coticé la producción en serie, y todavía no hay precio de venta.
-- Dónde: cap. 12, “Del prototipo al producto” y Tabla 2. Lámina 27.
+- Dónde: cap. 12, “Del prototipo al producto” y Tabla 2. Lámina 30.
 
 **lu5. ¿Cuánto dura la pila y cómo se entera la persona cuando se acaba?**
 - R: Es una pila de botón CR2032. En la prueba, con el Tag siempre encendido, duró cerca de mes y medio.
@@ -361,7 +361,7 @@ Ya estaban:
 - R: La propuesta es el objeto. La notificación sirvió para comparar y hoy es el respaldo.
 - D: Del 21 de octubre al 8 de noviembre la señal llegó solo como una notificación, para comparar los dos soportes. Después de la prueba, si el Tag no responde, suena el teléfono. Y a quien no tiene un Tag, la app le dice dónde conseguirlo y mientras tanto usa la notificación.
 - L: Que el lugar ayude no está probado, porque el Tag nunca estuvo lejos de la actividad. Es lo que compara la próxima prueba.
-- Dónde: cap. 12 y 13, Tabla 4 y Anexo D (Tabla D2). Láminas 15, 26 y 27.
+- Dónde: cap. 12 y 13, Tabla 4 y Anexo D (Tabla D2). Láminas 18, 29 y 30.
 
 Ya estaban:
 
@@ -385,13 +385,13 @@ Ya estaban:
 - R: Para que alcance a quien está mirando otra cosa. La prueba mantuvo esa duración, y sugiere que una más breve bastaría.
 - D: Una señal que no se detiene insiste, y una de 3 segundos no se oiría. En la prueba, el sonido les pareció bueno o neutro en 19 de 21 respuestas, y en 14 de 23 ciclos lo callaron antes de que terminara.
 - L: La duración no se probó. Una señal más breve y más suave queda por probar con Relevo impreso.
-- Dónde: Figura 11, cap. 11 (“Señal”), cap. 13 y Anexo G (Tabla G4). Lámina 15 y respaldo R4.
+- Dónde: Figura 11, cap. 11 (“Señal”), cap. 13 y Anexo G (Tabla G4). Lámina 18 y respaldo R4.
 
 **a4. En las grabaciones suena el teléfono. ¿No era el Tag?**
-- R: Son del emulador de Android, con un perfil sin Tag: por eso suena en el teléfono. Lo dice la nota de las láminas 15 y 19.
+- R: Son del emulador de Android, con un perfil sin Tag: por eso suena en el teléfono. Lo dice la nota de las láminas 18 y 22.
 - D: Por defecto suena el Tag, y la persona también puede elegir un parlante o una notificación. Con el Tag, el Tag suena y el teléfono vibra una vez y muestra una notificación. Si el Tag no responde, suena el teléfono.
-- L: Las grabaciones son de la 4.8.2, posterior a la prueba. La pantalla “Todo listo” de la lámina 19 es de la 4.7.2, la versión de la prueba.
-- Dónde: nota de la Figura 22, Anexo G.3 y cap. 12. Láminas 15, 16 y 19.
+- L: Las grabaciones son de la 4.8.2, posterior a la prueba. La pantalla “Todo listo” de la lámina 22 es de la 4.7.2, la versión de la prueba.
+- Dónde: nota de la Figura 22, Anexo G.3 y cap. 12. Láminas 18, 19 y 22.
 
 Ya estaban:
 
@@ -410,7 +410,7 @@ Ya estaban:
 - R: La proporción de señales con recuerdo oportuno y si la persona sigue preparando relevos por su cuenta.
 - D: En la prueba ya revisaba un panel con cada señal, su respuesta y el tiempo hasta responder. Sumaría cuántas veces la persona calla la señal antes de que termine, porque habla de la molestia.
 - L: No usaría el tiempo de pantalla como meta, ni rachas. Relevo no busca que uses menos el teléfono, y una racha vuelve la intención una deuda.
-- Dónde: cap. 13, Figura 35, y criterio 4. Lámina 18.
+- Dónde: cap. 13, Figura 35, y criterio 4. Lámina 21.
 
 **j8. ¿Por qué la app guarda el tiempo total de pantalla si solo te interesan las apps elegidas?**
 - R: Para comparar el uso de las apps elegidas antes y durante la prueba, con una semana previa.
@@ -437,7 +437,7 @@ Ya estaban:
 
 **t1. ¿Qué hiciste con las prioridades que te dieron los profesores guía después del Pase?**
 - R: Las cinco quedaron en la presentación.
-- D: Lo que la prueba permite afirmar y lo que no, en la lámina 25. La comparación sin el sesgo de la preparación, en la 27. El indicador del objetivo 4, la proporción de respuestas con recuerdo oportuno, bajo ese objetivo en la lámina 13; su resultado, y en cuántas empezaron la actividad, en las láminas 23 y 24. La línea de tiempo del giro, en la 14. Y cómo validar el objeto propio, en la 27.
+- D: Lo que la prueba permite afirmar y lo que no, en la lámina 28. La comparación sin el sesgo de la preparación, en la 30. El indicador del objetivo 4, la proporción de respuestas con recuerdo oportuno, bajo ese objetivo en la lámina 16; su resultado, y en cuántas empezaron la actividad, en las láminas 26 y 27. La línea de tiempo del giro, en la 17. Y cómo validar el objeto propio, en la 30.
 - L: La comparación y la validación del objeto son planes: todavía no se hacen.
 - Dónde: [documento 53](53_presentacion-oficial-examen-2026-12.md), “Qué se hizo con el feedback del Pase”.
 
@@ -467,13 +467,13 @@ Viene de una búsqueda del 10 de diciembre sobre exámenes de grado, láminas y 
 
 El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la memoria y respondan las prioridades de los profesores guía ([documento 53](53_presentacion-oficial-examen-2026-12.md)). El 11 de diciembre, después de dos revisiones, cambiaron otras frases y tres grabaciones. Desde la noche del 12 de diciembre el guion dura 13 min 48 s. Desde el 12 de diciembre se mueven siete láminas: la 2 y la 15 con la tecla, y la 4, la 8, la 18, la 21 y la 22 al llegar. Cada lámina se entiende sola.
 
-**Una frase nueva en el guion.** Está en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Desde la noche del 12 de diciembre ya no está la de la lámina 17 sobre el modelo paramétrico: el autor pidió sacarla, porque no es un tema que maneje.
+**Una frase nueva en el guion.** Está en la vista del presentador y en el control del teléfono desde el 9 de diciembre. Desde la noche del 12 de diciembre ya no está la de la lámina 20 sobre el modelo paramétrico: el autor pidió sacarla, porque no es un tema que maneje.
 
-- Lámina 23, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.” Desde el 12 de diciembre va al final de la lámina, después de lo que decidió cada persona, y también se lee en la lámina.
+- Lámina 26, para Jacob Bustamante: “Son tres personas, así que muestro conteos y no porcentajes.” Desde el 12 de diciembre va al final de la lámina, después de lo que decidió cada persona, y también se lee en la lámina.
 
-**Dos láminas para la comisión (12 de diciembre).** Muestran lo que busca cada integrante, sin nombrar a nadie ni citar su obra. Todo sale de la memoria y de sus anexos. La noche del 12 de diciembre salieron la línea paramétrica de la lámina 17 y el respaldo del modelo paramétrico, a pedido del autor. Desde entonces las láminas de respaldo también se pueden ocultar en la configuración.
+**Dos láminas para la comisión (12 de diciembre).** Muestran lo que busca cada integrante, sin nombrar a nadie ni citar su obra. Todo sale de la memoria y de sus anexos. La noche del 12 de diciembre salieron la línea paramétrica de la lámina 20 y el respaldo del modelo paramétrico, a pedido del autor. Desde entonces las láminas de respaldo también se pueden ocultar en la configuración.
 
-- Lámina 23: una nota dice por qué hay conteos y no porcentajes. Para Jacob Bustamante.
+- Lámina 26: una nota dice por qué hay conteos y no porcentajes. Para Jacob Bustamante.
 - R10, “El rol del diseño frente a la IA”: el diseño define qué hacer, la IA ayuda a hacerlo y el diseño prueba y decide, en cada vuelta. Abajo, el costo del trabajo de diseño frente al de las herramientas (Tabla 2). Responde c5 y qb9, y el rol y el valor del diseñador que se pidió definir en el Seminario (E15-16). Jacob Bustamante enseña IA con mirada crítica.
 
 **Lámina por lámina**
@@ -481,17 +481,18 @@ El 10 de diciembre cambiaron los textos de 19 láminas, para que calcen con la m
 | Lámina | Para quién | Qué decir o tener listo |
 | --- | --- | --- |
 | 1 y 2. Portada y tres conceptos | Jacob Bustamante y Luca Dalbosco | No conocen el proyecto. Decir sin apuro que Relevo es una app y un objeto. Es también lo que pidió Aarón Montoya-Moraga en el Seminario. |
-| 9. La encuesta | Jacob Bustamante | Cada cifra se cuenta sobre quienes respondieron esa pregunta. Si pregunta por los totales, la respuesta es j4. El 21 de 43 se cuenta sobre los mismos 43 episodios que el 42 de 43. |
-| 12 y 13. Pregunta, hipótesis y método | Jacob Bustamante | Decir “recuerdo oportuno” con su definición, sin apurarse. Es lo que la prueba mide (j3). Tener R2 y R3 listos: objetivos y método. |
-| 14. Proceso | Aarón Montoya-Moraga | Es el puente con el Seminario: del lugar donde dejar el teléfono a la señal. Tener R1 listo para c1. |
-| 15. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. Si preguntan por qué suena el teléfono en las grabaciones, a4. |
-| 17. El objeto | Luca Dalbosco y Aarón Montoya-Moraga | Tener R6 listo: planos y piezas (lu1 a lu3). |
-| 18. Sistema completo | Aarón Montoya-Moraga y Jacob Bustamante | Dos órdenes por Bluetooth, sonar y callar. Sin correo ni contraseña, y cada teléfono ve solo sus datos. Tener R9 listo. |
-| 19 y 20. Criterios y decisiones | Jacob Bustamante | Cada decisión tiene un fundamento y una alternativa descartada. Es metodología proyectual. |
-| 21. Identidad | Jacob Bustamante | Si pregunta, el logo dibuja el traspaso y cada color nombra una parte (qc2 y j6). |
-| 22 a 24. La prueba | Jacob Bustamante | La frase sobre conteos, que ahora también se lee en la lámina 23. En la lámina 24, decir “mediana” con claridad (j2) y tener lista j9: la notificación de esa semana era genérica, pero la pantalla de la app mostraba la actividad. |
-| 25 y 26. Qué respondió y límites | Toda la comisión | Compatible con los resultados, pero no probada, con sus tres razones: tres personas, el teléfono siempre después y el relevo preparado poco antes de sonar (j10). Es la frase que más cuida el método. |
-| 27. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Con Relevo impreso se prueban su forma, su sonido y su ubicación, y algunos relevos se cumplen sin señal (j10). Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
+| 11. La encuesta | Jacob Bustamante | Cada cifra se cuenta sobre quienes respondieron esa pregunta. Si pregunta por los totales, la respuesta es j4. El 21 de 43 se cuenta sobre los mismos 43 episodios que el 42 de 43. |
+| 6 a 10. Marco teórico | Toda la comisión | Tres ámbitos, cada uno con su idea, su autor y su dato. La lámina 10 junta lo que pide cada uno y la idea de diseño (Figura 5): decirla tal cual. Sirve para Jacob Bustamante, que mira la metodología, y para Luca Dalbosco, que mira el rol del diseño. |
+| 14 a 16. Pregunta, hipótesis y método | Jacob Bustamante | Decir “recuerdo oportuno” con su definición, sin apurarse. Es lo que la prueba mide (j3). Tener R2 y R3 listos: objetivos y método. |
+| 17. Proceso | Aarón Montoya-Moraga | Es el puente con el Seminario: del lugar donde dejar el teléfono a la señal. Tener R1 listo para c1. |
+| 18. Cómo funciona | Luca Dalbosco y Aarón Montoya-Moraga | En “Oír la señal”, mostrar el Tag real cuando el guion lo nombra. Suena unos 30 segundos y se calla con su botón o desde la app. Si preguntan por qué suena el teléfono en las grabaciones, a4. |
+| 20. El objeto | Luca Dalbosco y Aarón Montoya-Moraga | Tener R6 listo: planos y piezas (lu1 a lu3). |
+| 21. Sistema completo | Aarón Montoya-Moraga y Jacob Bustamante | Dos órdenes por Bluetooth, sonar y callar. Sin correo ni contraseña, y cada teléfono ve solo sus datos. Tener R9 listo. |
+| 22 y 23. Criterios y decisiones | Jacob Bustamante | Cada decisión tiene su fundamento. Las alternativas descartadas ya no van en la lámina (13 de diciembre en la noche): si las preguntan, están en la Tabla 1 de la memoria y en Conceptos. Es metodología proyectual. |
+| 24. Identidad | Jacob Bustamante | El logo dibuja el traspaso y cada color nombra una parte, como en la señalética: el guion ya lo dice (qc2 y j6). |
+| 25 a 27. La prueba | Jacob Bustamante | La frase sobre conteos, que ahora también se lee en la lámina 26. En la lámina 27, decir “mediana” con claridad (j2) y tener lista j9: la notificación de esa semana era genérica, pero la pantalla de la app mostraba la actividad. |
+| 28 y 29. Qué respondió y límites | Toda la comisión | Compatible con los resultados, pero no probada, con sus tres razones: tres personas, el teléfono siempre después y el relevo preparado poco antes de sonar (j10). Es la frase que más cuida el método. |
+| 30. Lo que sigue | Luca Dalbosco y Jacob Bustamante | Seis personas, tres semanas en distinto orden, y el piloto con Relevo impreso. Con Relevo impreso se prueban su forma, su sonido y su ubicación, y algunos relevos se cumplen sin señal (j10). Para Luca Dalbosco, qué se probaría primero al imprimir (lu1). |
 | R10. El rol del diseño frente a la IA (respaldo) | Aarón Montoya-Moraga y Jacob Bustamante | Si preguntan qué hiciste tú y qué hizo la IA (c5 y qb9), o por el rol del diseñador. Primero, que el diseño define qué hacer. Después, en qué ayudó la IA y cómo se probó y se decidió lo que propuso. |
 
 ## Lo que conviene cerrar antes del examen
@@ -525,7 +526,7 @@ Sus observaciones siguen siendo útiles. Aarón Montoya-Moraga estuvo en esa com
 | Profundizar por qué no gamificar. No todo lo lúdico es punitivo (E15-12). | En parte. | Criterio 4, cap. 8 y cap. 7 (c11). |
 | Justificar cada modalidad sensorial sin usar “simple” como argumento (E15-10). | Resuelto como argumento. | Cap. 11, “Señal”, y Tabla 1 (c10). |
 | Considerar la accesibilidad y comparar luz, sonido y vibración (E15-11). | En parte. | Cap. 11, “Accesibilidad” (c10). |
-| Mostrar una maqueta o un video en la presentación (E15-22). | Resuelto. | Láminas 15 y 16, con la app funcionando en video. |
+| Mostrar una maqueta o un video en la presentación (E15-22). | Resuelto. | Láminas 18 y 19, con la app funcionando en video. |
 
 ## Fuentes
 
@@ -614,6 +615,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
+
+- **Qué cambió:** los números de lámina siguen el orden nuevo de 32 láminas. “Lámina por lámina” suma el marco teórico (6 a 10) y dice que lo descartado ya no va en la tabla de decisiones, sino en la Tabla 1 y en Conceptos.
+- **Cómo estaba antes:** los números eran los de 29 láminas y la tabla de decisiones tenía una columna de opciones descartadas.
+- **Por qué:** el autor dijo que el guion de la lámina 12 se sentía disperso y la lámina abarrotada, pidió explicar bien el marco teórico, volver a las animaciones de líneas y flechas, quitar lo descartado y la animación del logo, explicar los colores y, por el proyector grande, letra un poco más chica, más aire y sin sombras.
 
 ### 2026-12-12 (noche) — Sin lo paramétrico, con el rol del diseño frente a la IA
 

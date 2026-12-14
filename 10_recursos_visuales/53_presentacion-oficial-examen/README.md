@@ -3,7 +3,7 @@
 La presentación del examen de título vive en un sitio con ocho entradas y en dos PDF:
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con ocho entradas: la presentación, el control para el celular, el teleprompter, el editor, el video en loop, la configuración, el guion y la página que explica todo el proyecto. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
-- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 29 láminas y 10 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En siete láminas se mueve una figura, con calma, y cada lámina queda completa en menos de cuatro segundos.
+- **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 32 láminas y 10 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En las láminas con figuras, las líneas, flechas, barras y puntos se dibujan al llegar, y cada lámina queda completa en menos de cuatro segundos.
 - **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,8 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 10 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
@@ -35,7 +35,7 @@ Hasta el 8 de diciembre la presentación estaba en `index.html`. Las direcciones
 3. Llevar la presentación al proyector y pulsar **F** para la pantalla completa.
 4. Pulsar **→**, la barra espaciadora o hacer clic para pasar a la lámina siguiente. **←** vuelve. Se puede avanzar desde cualquiera de las dos ventanas, desde el celular o desde el teleprompter.
 
-**Cada lámina llega completa y quieta.** La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: los tres conceptos (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 15). Ahí cada pulsación pasa al concepto o al momento siguiente.
+**Cada lámina llega completa y quieta.** La tecla solo cambia de lámina. Hay dos excepciones, porque cada estado funciona como una lámina: los tres conceptos (lámina 2) y los cuatro momentos de “Cómo funciona Relevo” (lámina 18). Ahí cada pulsación pasa al concepto o al momento siguiente.
 
 **Al volver con ←**, la lámina anterior aparece completa y quieta, como quedó.
 
@@ -59,7 +59,7 @@ En pantalla completa, Esc vuelve del respaldo o cierra la grilla sin salir de la
 
 Al mover el mouse aparece abajo una **barra de controles**: lámina anterior y siguiente, el número de lámina, Todas, Presentador, Pantalla completa, PDF, Configuración, el punto del celular y Editar. El punto se pone verde cuando el celular está conectado. La barra se esconde sola a los dos segundos y medio, también después de un clic en sus botones, así que no se ve mientras se presenta con el teclado o un control remoto.
 
-Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#15` o `laminas.html#15.2` para el segundo momento de la lámina 15. Ese número es su lugar en el archivo: no cambia al ocultar otras láminas.
+Para abrir una lámina directo se escribe su número al final de la dirección, por ejemplo `laminas.html#18` o `laminas.html#18.2` para el segundo momento de la lámina 18. Ese número es su lugar en el archivo: no cambia al ocultar otras láminas.
 
 ## Teleprompter
 
@@ -69,7 +69,7 @@ El teleprompter es el guion en letra grande, una lámina bajo otra, que sigue a 
 - **Solo lámina** (desde el 13 de diciembre en la noche), el primer botón de la barra, oculta el texto, la marca amarilla y los botones del texto, y deja ver solo la lámina, entera y sin negro. Sigue a la presentación igual que con texto. Se guarda en la nube, como los otros ajustes: lo siguen al tiro todos los teleprompter abiertos, y se cambia también desde el celular, en la fila **Teleprompter** del control. Mientras se edita el guion no se puede usar; si llega desde otro aparato, se aplica al terminar de editar.
 - **La lámina 1 es solo la portada**, tal cual y sin texto: se ve de fondo, sin el negro encima. Al cambiar el negro con − o +, se ve un momento cómo queda. Si se mueve el texto a mano, el negro vuelve para que se lea lo que sube.
 - El texto de la lámina actual parte en la marca amarilla y sube solo, a 2,7 palabras por segundo, el ritmo con que se calculó el tiempo del guion. Al terminar la lámina se detiene: nunca se adelanta a la presentación. Con **−** y **+**, a los lados de **Velocidad**, se cambia entre 2 y 3,6 palabras por segundo, y **Avanza solo** lo apaga.
-- En la lámina 15, las seis frases que hacen saltar la grabación de Preparar van en amarillo.
+- En la lámina 18, las seis frases que hacen saltar la grabación de Preparar van en amarillo.
 - Arriba se ve en qué lámina va, el cronómetro y si se llegó a la lámina antes o después de lo que dice el guion. El cronómetro funciona como el del presentador: parte al dejar la portada y a los 14 minutos se pone rosado. Cada ventana nueva del teleprompter parte de cero, así no arrastra el tiempo de un ensayo, y un clic en el cronómetro lo pone en cero.
 - Mover el texto a mano lo detiene hasta tocar **Volver al ritmo** o hasta la lámina siguiente. **A−** y **A+**, a los lados de **Tamaño**, cambian la letra entre 60 y 180 %. El tamaño, la velocidad, **Avanza solo** y el negro se guardan en ese aparato y en la nube: un teleprompter abierto en otro aparato los toma en dos o tres segundos, y uno nuevo abre con ellos. Si ese teleprompter se está editando, el texto no se mueve: el tamaño, la velocidad y el avance llegan al terminar, y el negro, de inmediato.
 - **Editar guion** deja cambiar el texto de la lámina actual. Se guarda al escribir, en ese navegador y en la nube, igual que en el presentador, y aparece en uno o dos segundos en los otros aparatos abiertos. Mientras se edita, el texto no avanza, y ninguna tecla ni las flechas ‹ y › mueven la presentación. Si la presentación cambia de lámina, la vista se queda en el texto hasta tocar **Listo** o Esc. El control remoto (AvPág y RePág) tampoco hace nada hasta terminar, y si se sigue tecleando justo al terminar, esas teclas no cuentan. Con `?original` no aparece.
@@ -127,7 +127,7 @@ Cómo funciona:
 
 Cada lámina de la presentación se puede apagar sin borrarla. Se hace en **Configuración** (`laminas.html?configuracion`), desde el inicio, desde el botón **Configuración** de la barra o desde el editor:
 
-1. La página muestra las 29 láminas en una grilla, en orden y con el nombre de cada parte. Debajo están las 10 de respaldo, con su tema. Arriba dice cuántas están a la vista, cuánto dura su guion y cuántas de respaldo quedan.
+1. La página muestra las 32 láminas en una grilla, en orden y con el nombre de cada parte. Debajo están las 10 de respaldo, con su tema. Arriba dice cuántas están a la vista, cuánto dura su guion y cuántas de respaldo quedan.
 2. El interruptor de cada lámina la apaga o la enciende. También sirve hacer clic en la lámina. La apagada queda tenue, sin número y con la palabra “Oculta”.
 3. **Mostrar todas** las vuelve a encender.
 
@@ -169,7 +169,7 @@ Hay ocho grabaciones de la app 4.8.2, sacadas de las [capturas de la 4.8.2](../.
 | 16 · Ayuda | [`videos/app-ayuda.mp4`](videos/app-ayuda.mp4) | `07-perfil-y-ayuda`, de 0:13,6 a 0:53,8: cómo funciona Relevo y cómo usar el Tag | 35 s |
 | 16 · Ajustes | [`videos/app-ajustes.mp4`](videos/app-ajustes.mp4) | `08-ajustes`, de 0:02,6 al final: sonido, horas sin sonar, avisos, permisos y datos | 31 s |
 
-En Preparar, cuando el guion nombra una pregunta, la lista de la izquierda la marca y la grabación salta a esa pantalla. En el PDF, cada grabación es una captura de la misma versión, y la nota de la lámina 16 dice “Capturas” en vez de “Grabaciones” (clases `no-pdf` y `solo-pdf`).
+En Preparar, cuando el guion nombra una pregunta, la lista de la izquierda la marca y la grabación salta a esa pantalla. En el PDF, cada grabación es una captura de la misma versión, y la nota de la lámina 19 dice “Capturas” en vez de “Grabaciones” (clases `no-pdf` y `solo-pdf`).
 
 Las grabaciones se hicieron en el emulador de Android, así que los textos del sistema salen en inglés y el aviso suena en el teléfono, porque el perfil de prueba no tiene Tag (ver las [notas de la grabación](../../06_desarrollo_y_factibilidad/app-android/capturas/interfaz-4.8.2/README.md#lo-que-hay-que-saber)). Las láminas 15, 16 y 19 lo dicen abajo. La pantalla de “Todo listo” en Criterios (lámina 19) sigue siendo de la 4.7.2, la versión de la prueba, porque dice “15 min en Chrome”, el mismo ejemplo del dibujo de la lámina 15.
 
@@ -177,14 +177,18 @@ Las grabaciones se hicieron en el emulador de Android, así que los textos del s
 
 Los colores significan lo mismo en toda la presentación, como en el logo: amarillo, el tiempo; celeste, el primer paso, lo que la persona quiere hacer; verde, el lugar, la señal y el Tag, y rosa, la decisión. El teléfono y los datos van en tinta, y lo demás es neutro. El fondo de cada lámina es un *mesh gradient* sutil: manchas de luz suaves sobre el papel, y en la portada, el aporte y “Gracias”, manchas de los colores del logo. Ninguna superficie es de un color plano: cada una es un *mesh*, con un tono más claro arriba a la izquierda y uno más hondo abajo a la derecha, y los puntos y los círculos tienen un brillo arriba a la izquierda. Solo el logo mantiene sus colores planos. Los textos secundarios van en un gris oscuro y ningún texto mide menos de 22 px, salvo las fuentes y las notas al pie, para que se lean bien en un proyector.
 
+## Sombras y tamaño
+
+No hay sombras desde el 13 de diciembre en la noche: con un proyector grande se ven como manchas. Las superficies blancas llevan un borde fino (`--sombra` es ese borde). La letra es un poco más chica que antes y hay más aire: títulos de 60 px, bajadas de 29 px y textos de 25 a 28 px; lo más chico sigue en 20 a 22 px.
+
 ## Movimiento
 
 - La lámina nueva aparece sobre la anterior en menos de medio segundo, sin pasar por negro.
-- Casi todas las láminas llegan completas y quietas, como en el PDF. Los tres conceptos (lámina 2) y los cuatro momentos de la lámina 15 cambian con la tecla; en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra.
-- Desde el 12 de diciembre, cinco figuras se arman solas al llegar, en unos tres segundos, mientras los textos ya están: la intención que vuelve tarde (4), la señal del entorno que lleva a la intención (8), las conexiones del sistema completo (18), las piezas del logo que se pasan el turno (21) y las dos fases de la prueba (22). Al volver atrás, la lámina aparece completa.
+- Casi todas las láminas llegan completas y quietas, como en el PDF. Los tres conceptos (lámina 2) y los cuatro momentos de la lámina 18 cambian con la tecla; en Seguir en el teléfono, las barras de Chrome, Mensajes y Chrome crecen una tras otra.
+- Desde el 13 de diciembre en la noche, todas las láminas con figuras las arman al llegar, en unos tres segundos, mientras los textos ya están: las líneas y flechas se dibujan (el problema, el marco teórico, la pregunta, la hipótesis, el proceso, los criterios, el sistema), las barras crecen y los puntos se llenan (la encuesta y los resultados). La identidad queda quieta: el logo ya no se anima. Al volver atrás, la lámina aparece completa.
 - Las demás láminas llevan la clase `fija` (todas menos las de `MUEVE`, en `laminas.html`): sus `data-p`, `data-e`, `data-ritmo` y `data-figuras` no mueven nada.
-- Solo la grabación de Preparar (lámina 15) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
-- Nada se atenúa: todo queda a la vista. En la lámina 15, el momento actual lleva un anillo y su nombre en negrita. No hay subrayados ni desenfoques: lo importante va en negrita.
+- Solo la grabación de Preparar (lámina 18) sigue al guion: salta a cada pregunta cuando se nombra. Esas frases están en `ANCLAS`, dentro de `laminas.html`.
+- Nada se atenúa: todo queda a la vista. En la lámina 18, el momento actual lleva un anillo y su nombre en negrita. No hay subrayados ni desenfoques: lo importante va en negrita.
 - En el PDF y en el editor todo se ve completo y sin movimiento.
 - Si el computador tiene activado “Reducir movimiento”, todo aparece con un fundido simple.
 
@@ -218,6 +222,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
+
+- **Qué cambió:** la presentación tiene 32 láminas; los números de lámina de este README siguen el orden nuevo (Cómo funciona Relevo es la 18). “Movimiento” dice que todas las figuras se arman al llegar y que la identidad queda quieta. Se suma “Sombras y tamaño”.
+- **Cómo estaba antes:** 29 láminas, Cómo funciona Relevo era la 15 y se movían cinco figuras, entre ellas el logo.
+- **Por qué:** el autor dijo que el guion de la lámina 12 se sentía disperso y la lámina abarrotada, pidió explicar bien el marco teórico, volver a las animaciones de líneas y flechas, quitar lo descartado y la animación del logo, explicar los colores y, por el proyector grande, letra un poco más chica, más aire y sin sombras.
 
 ### 2026-12-13 (noche) — Solo lámina desde el celular
 
