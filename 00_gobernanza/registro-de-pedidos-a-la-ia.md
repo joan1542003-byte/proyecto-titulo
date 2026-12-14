@@ -489,6 +489,7 @@
 | 14 dic. | Pedido | Pidió que las láminas del marco teórico hablen más de teoría que de datos y expliquen sus conceptos de forma fácil, sobre todo la experiencia del ocio digital, que tenía muchos datos que no decían nada relevante. | La lámina 7 ya no muestra cifras: explica que el motivo de una sesión se pierde y el uso sigue por costumbre hasta un momento para volver a decidir, y que el mismo uso suma bienestar si se descansa y resta si se siente que se posterga algo. La 8 parte con la frase de las interfaces y nombra la autonomía. El guion de las tres láminas de ámbito se reescribió en palabras simples, tal como lo dice la memoria; dura unos 14 min 49 s. Las cifras de Lukoff et al. (2018) quedan en Conceptos, por si las preguntan. El autor había cambiado en la nube el guion de la lámina 7 con las cifras; con su visto bueno, la nube quedó con el guion nuevo y su inicio, “Respecto al marco teórico,”. | — |
 | 14 dic. | Error | Avisó que con la presentación en segundo plano el control no la deja cambiar y al rato se desactiva. | Causa: Chrome frena los relojes de una pestaña oculta. Sin latido a tiempo, la revisión de “7 s sin noticias” cortaba una conexión sana. La conexión ahora usa un reloj en un Worker, que Chrome no frena, y un Web Lock para que el ahorro de energía no congele la pestaña. En una prueba con una pestaña oculta y un servidor de prueba (sin tocar la nube), la versión anterior movió la presentación en 13 de 15 toques y se reconectó 4 veces; la nueva, en 15 de 15 sin reconectarse. | — |
 | 14 dic. | Pedido | Mandó la grabación de un ensayo con sus notas dichas en voz alta, sobre el guion y algunas láminas, y pidió menos revisiones. | Se transcribió en el computador. Se reescribió el guion de 25 láminas y se cambiaron tres láminas (causa 2, estado del arte y ondas del Tag en la 18). La lámina 7 se cambió también en la nube, como lo pidió en la grabación. Quedan para el autor: una foto del Tag abierto, si se oculta la lámina de objetivos y si las actividades de la app salen de la encuesta. | — |
+| 14 dic. | Pedido | Preguntó qué hace “Guardar sin internet” y pidió el video en loop descargable y a pantalla completa en un iPad de 11 pulgadas, sin barras y sin que se quede parado. | El video llena la pantalla, tiene un botón Descargar y en el iPad se repite con una sola copia que vuelve a andar sola si se detiene. | — |
 
 ## Lo que muestra el registro
 
@@ -499,6 +500,12 @@
 Los pedidos anteriores al 23 de septiembre están en el «Registro de prompts existentes» de la [trazabilidad](trazabilidad-uso-ia-2026-09-23.md).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-14 — Video en el iPad
+
+- **Qué cambió:** se suma el pedido del video en el iPad.
+- **Cómo estaba antes:** el registro llegaba hasta el ensayo grabado.
+- **Por qué:** cada pedido se registra el mismo día.
 
 ### 2026-12-14 — Ensayo grabado
 

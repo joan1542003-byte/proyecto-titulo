@@ -149,7 +149,7 @@ El respaldo se oculta igual, desde el 12 de diciembre. R abre la primera de resp
 
 [`video.html`](video.html) muestra las visuales del proyecto (2 min 6 s) en loop, sin que se note el empalme: dos copias del video se turnan. **F** o doble clic pone la pantalla completa, la barra espaciadora pausa y **Esc** vuelve al inicio. El cursor y los botones se esconden a los 1,5 segundos, y la pantalla no se apaga mientras corre.
 
-El video pesa 46 MB y va solo en el sitio publicado, no en la rama de trabajo. `publicar.sh` lo toma de `Documentos/Relevo visuales examen/relevo-visuales-web.mp4` y, si no está, conserva el que ya estaba publicado. Desde el disco, la página avisa que el video está solo en el sitio. El botón **Guardar sin internet** deja el video en el navegador de ese computador.
+El video pesa 46 MB y va solo en el sitio publicado, no en la rama de trabajo. `publicar.sh` lo toma de `Documentos/Relevo visuales examen/relevo-visuales-web.mp4` y, si no está, conserva el que ya estaba publicado. Desde el disco, la página avisa que el video está solo en el sitio. El botón **Guardar sin internet** deja el video en el navegador de ese equipo, para verlo sin conexión en la misma página; no crea un archivo. El botón **Descargar** sí lo baja como archivo (en el iPad queda en Archivos). El video llena toda la pantalla, sin barras: en un iPad recorta un poco los costados. En el iPad y el celular se repite con una sola copia y, si se queda parado sin que nadie lo pause, sigue solo.
 
 ## Sin internet
 
@@ -223,6 +223,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-14 — Video en loop en el iPad
+
+- **Qué cambió:** el video llena la pantalla, se puede descargar y en el iPad no se queda parado.
+- **Cómo estaba antes:** se veía entero con barras, solo se podía guardar en el navegador y en el iPad las dos copias podían dejarlo detenido.
+- **Por qué:** el autor lo quiere a pantalla completa en un iPad de 11 pulgadas.
 
 ### 2026-12-14 — El control funciona con la presentación en segundo plano
 
