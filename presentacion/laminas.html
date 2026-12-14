@@ -226,6 +226,7 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 /* Marco teórico (13-12-2026, noche): una lámina que lo ordena en tres ámbitos y otra con lo que pide cada uno (Figura 5).
    Los números van en un círculo de tinta; la línea que los une se dibuja al llegar. */
 #marco .amb { text-align: center; }
+#ambito1 .amb1-caso { box-sizing: border-box; padding: 26px 32px; border-radius: 24px; background: var(--g-papel2); }
 #marco .amb .num, #condiciones .pide .num { display: grid; place-items: center; border-radius: 50%; background: var(--g-tinta); color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; }
 #marco .amb .num { width: 140px; height: 140px; margin: 0 auto 34px; font-size: 56px; }
 #marco .amb .t2 { font-size: 34px; }
@@ -771,35 +772,37 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 <section class="lam" id="ambito1" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 1 de 3">
   <h1 class="t">1. La experiencia del ocio digital</h1>
-  <p class="b" style="top:200px;">Una aplicación se abre a propósito, pero puede seguir usándose por costumbre.</p>
-  <div class="abs" style="left:96px; top:340px; width:1728px;">
-    <p class="t3">¿Usaban la aplicación para algo concreto?</p>
-    <p class="c2" style="margin-top:8px;">Un estudio se lo preguntó a 45 personas al abrir una aplicación y mientras la usaban.</p>
-  </div>
-  <div class="abs" data-p="1" style="left:96px; top:500px; width:1728px;">
-    <div style="display:flex; align-items:baseline; gap:20px;"><p class="t2">Al abrirla</p><p class="c1" style="color:var(--gris);">sí, 2 de cada 3 veces</p><p class="t2 num" style="margin-left:auto; font-size:48px;">65,6 %</p></div>
-    <div style="margin-top:16px; height:32px; border-radius:16px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:65.6%; height:100%; background:var(--g-tinta); border-radius:16px;"></div></div>
-  </div>
-  <div class="abs" data-p="2" style="left:96px; top:700px; width:1728px;">
-    <div style="display:flex; align-items:baseline; gap:20px;"><p class="t2">Mientras la usaban</p><p class="c1" style="color:var(--gris);">sí, 1 de cada 2 veces</p><p class="t2 num" style="margin-left:auto; font-size:48px;">51,4 %</p></div>
-    <div style="margin-top:16px; height:32px; border-radius:16px; background:var(--g-papel2); overflow:hidden;"><div class="crece" style="width:51.4%; height:100%; background:var(--g-tinta); border-radius:16px;"></div></div>
-  </div>
-  <p class="abs fuente" style="left:96px; top:880px;">Lukoff et al. (2018, p. 22:16). Mide el propósito del propio uso, no otra actividad fuera del teléfono.</p>
+  <p class="b" style="top:200px;">El sentido de una sesión depende del motivo y del tipo de uso, no de cuántas horas dura.</p>
+  <p class="abs t3" style="left:96px; top:330px;">Del motivo a la costumbre</p>
+  <svg class="abs" style="left:96px; top:400px;" width="1728" height="120" viewBox="0 0 1728 120" fill="none" aria-hidden="true">
+    <path class="traza" data-p="1" d="M30 60 H 1080" stroke="#141312" stroke-width="5" stroke-linecap="round" style="--largo:1050"/>
+    <path class="traza" data-p="2" d="M1080 60 H 1670" stroke="#B8B1A8" stroke-width="5" stroke-linecap="round" style="--largo:590"/>
+  </svg>
+  <div class="abs circ" data-p="1" style="left:108px; top:442px; width:36px; height:36px; background:var(--g-tinta);"></div>
+  <div class="abs circ" data-p="3" style="left:1730px; top:428px; width:64px; height:64px; background:var(--g-rosa);"></div>
+  <div class="abs" data-p="1" style="left:96px; top:520px; width:520px;"><p class="c2" style="color:var(--tinta); font-weight:600;">Se abre con un motivo</p><p class="c2" style="margin-top:4px;">Como ver un video o responder un mensaje.</p></div>
+  <div class="abs" data-p="2" style="left:880px; top:520px; width:520px; text-align:center;"><p class="c2" style="color:var(--tinta); font-weight:600;">El motivo se pierde</p><p class="c2" style="margin-top:4px;">El uso sigue por costumbre.</p></div>
+  <div class="abs" data-p="3" style="left:1284px; top:520px; width:540px; text-align:right;"><p class="c2" style="color:var(--tinta); font-weight:600;">Un momento para volver a decidir</p><p class="c2" style="margin-top:4px;">El final de un video, una pausa o una señal.</p><p class="fuente" style="margin-top:8px;">Lukoff et al. (2018)</p></div>
+  <p class="abs t3" data-p="4" style="left:96px; top:700px;">El mismo uso puede descansar o pesar</p>
+  <div class="abs amb1-caso" data-p="4" style="left:96px; top:770px; width:840px;"><p class="t3" style="font-size:28px;">Si la persona descansa</p><p class="c2" style="margin-top:6px; color:var(--tinta);">El ocio suma bienestar.</p></div>
+  <div class="abs amb1-caso" data-p="5" style="left:984px; top:770px; width:840px;"><p class="t3" style="font-size:28px;">Si siente que posterga algo</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Se juzga, y ese juicio le resta bienestar.</p></div>
+  <p class="abs fuente" data-p="5" style="left:96px; top:944px;">Reinecke y Hofmann (2016)</p>
 </section>
 
 <section class="lam" id="ambito2" data-cab="Parte 2 · Lo que investigué" data-tema="Marco teórico · 2 de 3">
   <h1 class="t">2. El diseño de la atención</h1>
-  <p class="b" style="top:200px;">Elegir fortalece la motivación; las órdenes la debilitan (Ryan y Deci, 2000, p. 70).</p>
-  <div class="abs circ" data-p="1" style="left:96px; top:460px; width:150px; height:150px; background:var(--g-blanco); box-shadow:var(--sombra);"><span class="t3" style="font-size:24px;">Una ayuda</span></div>
-  <svg class="abs" style="left:246px; top:330px;" width="420" height="410" viewBox="0 0 420 410" fill="none">
+  <p class="b" style="top:200px;">Las interfaces definen qué se percibe y qué es lo más fácil de hacer a continuación.</p>
+  <div class="abs" style="left:96px; top:330px; width:1180px;"><p class="t3">Autonomía: actuar por voluntad propia</p><p class="fuente" style="margin-top:6px;">Ryan y Deci (2000, p. 70)</p></div>
+  <div class="abs circ" data-p="1" style="left:96px; top:550px; width:150px; height:150px; background:var(--g-blanco); box-shadow:var(--sombra);"><span class="t3" style="font-size:24px;">Una ayuda</span></div>
+  <svg class="abs" style="left:246px; top:420px;" width="420" height="410" viewBox="0 0 420 410" fill="none">
     <path class="traza" data-p="1" d="M0 205 C 150 205, 150 60, 400 60" stroke="#A39D96" stroke-width="3" style="--d:300ms"/>
     <path class="traza" data-p="2" d="M0 205 C 150 205, 150 350, 400 350" stroke="#141312" stroke-width="4"/>
   </svg>
-  <div class="abs" data-p="1" style="left:680px; top:340px; width:560px; --d:700ms;">
+  <div class="abs" data-p="1" style="left:680px; top:430px; width:560px; --d:700ms;">
     <p class="t3" style="color:var(--gris);">Una orden</p><p class="c2" style="margin-top:6px;">Bloquear u obligar.</p>
     <p class="c2" style="margin-top:14px; font-weight:600;">Motivación más débil</p>
   </div>
-  <div class="abs" data-p="2" style="left:680px; top:630px; width:560px; --d:400ms;">
+  <div class="abs" data-p="2" style="left:680px; top:720px; width:560px; --d:400ms;">
     <p class="t3">Una elección</p><p class="c2" style="margin-top:6px; color:var(--tinta);">Aceptar, ajustar o rechazar.</p>
     <p class="c2" style="margin-top:14px; font-weight:600; color:var(--tinta);">Motivación más fuerte</p>
   </div>
@@ -1638,9 +1641,9 @@ const NOTAS = {
   ejemplo: "Les doy un ejemplo. Antes, alguien quiere dibujar en la tarde. Durante, abre una aplicación para descansar y la intención deja de estar presente. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
   causas: "Hay tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado con la vara de la productividad, porque si el descanso se vive como tiempo perdido, se disfruta menos. Por eso, el desafío de diseño es ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.",
   marco: "Segunda parte, lo que investigué. Primero, el marco teórico. Lo ordené en tres ámbitos, y cada uno deja condiciones para una ayuda.",
-  ambito1: "El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Un estudio les preguntó a 45 personas si la usaban para algo concreto. Al abrirla, 2 de cada 3 veces sí. Mientras la usaban, solo 1 de cada 2.",
-  ambito2: "El segundo es el diseño de la atención. Elegir fortalece la motivación y las órdenes la debilitan. Una fricción, como esperar o confirmar, hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda, si vuelve a la mente a tiempo. De ese plan, Relevo toma el cómo y el dónde.",
-  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla. Una intención puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, como un objeto en un lugar, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino.",
+  ambito1: "El primero es la experiencia del ocio digital. Importa el motivo de una sesión, no cuántas horas dura. Una aplicación se abre con un motivo, pero ese motivo se pierde y el uso sigue por costumbre, hasta un momento para volver a decidir. Y el mismo uso puede descansar o pesar. Si uno descansa, suma. Si siente que posterga algo, resta.",
+  ambito2: "El segundo es el diseño de la atención. Las interfaces definen qué es lo más fácil de hacer después. El concepto clave es la autonomía, actuar por voluntad propia. Elegir fortalece la motivación y las órdenes la debilitan. Una fricción hace reconsiderar, pero puede estorbar. Y un plan ayuda si vuelve a tiempo. De ese plan, Relevo toma el cómo y el dónde.",
+  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es acordarse de hacer algo cuando llega el momento, sin que nadie lo pida. Puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino.",
   condiciones: "Cada ámbito pide algo. Mirar el sentido de cada sesión. Crear una ocasión de decidir. Y una señal en el momento oportuno. Juntas, esas condiciones dejan una idea de diseño. Devolver a tiempo lo que la persona quería hacer, desde fuera de la pantalla, desde el lugar donde la actividad comienza y con la decisión en sus manos.",
   encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. Casi todas querían hacer otra cosa y estaban en la casa. Y lo más importante, 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir un libro. Aun así, en 21 de 43 casos no empezaron. Por eso cada relevo se prepara con su primer paso.",
   situaciones: "Con eso definí el público, personas que usan el celular para descansar, en su casa, y dos situaciones de uso. El usuario principal quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. El usuario límite usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal.",
@@ -2498,7 +2501,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-13 23:10"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-14 12:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
