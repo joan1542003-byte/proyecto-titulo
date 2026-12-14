@@ -18,6 +18,9 @@ html, body { margin: 0; height: 100%; background: #FDFCFB; overflow: hidden; }
 body { font-family: var(--f); color: var(--tinta); -webkit-font-smoothing: antialiased; }
 video { position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: cover; background: #FDFCFB; } /* llena la pantalla sin barras, también en un iPad (14-12-2026) */
 body.quieto { cursor: none; }
+/* Con barras: el video entero, con barras negras donde no alcanza */
+body.entero, body.entero video { background: #000; }
+body.entero video { object-fit: contain; }
 
 .ui { position: fixed; left: 0; right: 0; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px;
   padding: calc(16px + env(safe-area-inset-top)) 18px 16px; pointer-events: none; transition: opacity 500ms ease; }
@@ -48,6 +51,7 @@ body.sin-video video { visibility: hidden; }
   <a href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Inicio</a>
   <span class="espacio"></span>
   <a id="descargar" href="videos/relevo-visuales-loop.mp4" download="Relevo visuales.mp4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Descargar</a>
+  <button type="button" id="ajuste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/></svg><span>Con barras</span></button>
   <button type="button" id="guardar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg><span>Guardar sin internet</span></button>
   <button type="button" id="completa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>Pantalla completa <kbd>F</kbd></button>
 </div>
@@ -81,7 +85,15 @@ v[0].addEventListener("error", sinVideo);
 if (v[0].error) sinVideo();
 
 /* Pantalla completa, pausa y salida */
-const completa = () => { const d = document, el = d.documentElement; if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d); else if (el.requestFullscreen) el.requestFullscreen().catch(() => {}); else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen(); };
+/* Sin barras (llena la pantalla) o con barras (el video entero). Se recuerda en este equipo. */
+const bAjuste = document.getElementById("ajuste");
+const ponerAjuste = (entero) => { document.body.classList.toggle("entero", entero); bAjuste.querySelector("span").textContent = entero ? "Sin barras" : "Con barras"; try { localStorage.setItem("relevo-video-ajuste", entero ? "entero" : "llena"); } catch (e) {} };
+let entero0 = false; try { entero0 = localStorage.getItem("relevo-video-ajuste") === "entero"; } catch (e) {}
+ponerAjuste(entero0);
+bAjuste.addEventListener("click", () => ponerAjuste(!document.body.classList.contains("entero")));
+/* En el iPad, la pantalla completa de Safari deja la batería y una X. La del reproductor del iPad no: oculta todo y,
+   con doble toque, cambia entre llenar la pantalla y verlo entero. */
+const completa = () => { if (tactil && v[i].webkitEnterFullscreen) { v[i].play().catch(() => {}); try { v[i].webkitEnterFullscreen(); return; } catch (e) {} } const d = document, el = d.documentElement; if (d.fullscreenElement || d.webkitFullscreenElement) (d.exitFullscreen || d.webkitExitFullscreen).call(d); else if (el.requestFullscreen) el.requestFullscreen().catch(() => {}); else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen(); };
 document.getElementById("completa").addEventListener("click", completa);
 addEventListener("dblclick", (e) => { if (!e.target.closest(".ui")) completa(); });
 addEventListener("keydown", (e) => {
