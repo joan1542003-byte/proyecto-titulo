@@ -79,6 +79,12 @@ van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of 
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-14 — Cambios del ensayo grabado
+
+- **Qué cambió:** el guion de 25 láminas se reescribió con las notas del ensayo grabado del autor: menos cifras dichas, frases más simples, sin “tercera parte”, sin la videollamada, sin nombrar productos ni Relevo antes de tiempo, la idea de diseño pasa a los criterios y una anécdota de la prueba en las decisiones. En las láminas, la causa 2 se llama “El contenido sigue solo”, la pregunta de diseño del estado del arte pasa a “Lo que falta” y las ondas del Tag quedan centradas y en blanco. El guion dura unos 13 min 42 s.
+- **Cómo estaba antes:** el guion del 14 de diciembre en la tarde, de unos 14 min 49 s. Los párrafos del guion en este documento siguen siendo de esa versión: el guion vigente está en `laminas.html` y en `guion.html`.
+- **Por qué:** el autor ensayó, grabó y marcó dónde se trababa y qué no decía nada.
+
 ### 2026-12-14 — El marco teórico explica conceptos
 
 - **Qué cambió:** el guion tiene 2298 palabras y dura unos 14 min 49 s; la lámina 18 parte a los 7:40 y la 25 a los 11:30. Las claves de los tres ámbitos siguen el guion nuevo.

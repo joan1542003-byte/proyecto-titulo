@@ -388,6 +388,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-14 — Cambios del ensayo grabado
+
+- **Qué cambió:** el guion de 25 láminas se reescribió con las notas del ensayo grabado del autor: menos cifras dichas, frases más simples, sin “tercera parte”, sin la videollamada, sin nombrar productos ni Relevo antes de tiempo, la idea de diseño pasa a los criterios y una anécdota de la prueba en las decisiones. En las láminas, la causa 2 se llama “El contenido sigue solo”, la pregunta de diseño del estado del arte pasa a “Lo que falta” y las ondas del Tag quedan centradas y en blanco. El guion dura unos 13 min 42 s.
+- **Cómo estaba antes:** el guion del 14 de diciembre en la tarde, de unos 14 min 49 s. Los párrafos del guion en este documento siguen siendo de esa versión: el guion vigente está en `laminas.html` y en `guion.html`.
+- **Por qué:** el autor ensayó, grabó y marcó dónde se trababa y qué no decía nada.
+
 ### 2026-12-14 — El marco teórico explica conceptos
 
 - **Qué cambió:** las láminas 7 y 8 explican conceptos. La 7 ya no muestra las cifras de Lukoff et al. (2018): cuenta que el motivo de una sesión se pierde y sigue por costumbre hasta un momento para volver a decidir, y que el mismo uso suma bienestar si se descansa y resta si se siente que se posterga algo (Reinecke y Hofmann, 2016). La 8 parte con la frase de las interfaces y nombra la autonomía. El guion de las tres láminas de ámbito se reescribió en palabras simples; dura unos 14 min 49 s y la lámina 18 parte a los 7:40. El guion de la lámina 7 parte con “Respecto al marco teórico,”, como lo dejó el autor en la nube, y la nube quedó igual al archivo.
