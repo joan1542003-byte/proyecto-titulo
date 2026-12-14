@@ -8,7 +8,7 @@ Es una página para estudiar: [`conceptos.html`](53_presentacion-oficial-examen/
 
 Arriba está **Cómo estudiar hoy**: leer una sección, taparla y explicarla en voz alta, en siete bloques de 30 minutos a 1 hora, unas cuatro horas y media más una pausa. Después vienen 16 secciones:
 
-1. **Lo central:** el proyecto en tres frases. Lo que se dice tal cual: el problema, el desafío, la pregunta y la hipótesis. Los tres supuestos con su resultado, los objetivos, el indicador, el método, la cadena de la prueba, qué se puede afirmar y qué no, y el aporte.
+1. **Lo central:** el proyecto en tres frases. Lo que se dice tal cual: el problema, el desafío, la pregunta y la hipótesis. Los tres supuestos con su resultado, los objetivos, cómo se mide el recuerdo oportuno, el método, la cadena de la prueba, qué se puede afirmar y qué no, y el aporte.
 2. **Los conceptos:** ocio digital, intenciones personales, phygital, relevo, recordatorio oportuno, señal en el lugar y los demás términos del glosario, en seis grupos.
 3. **El marco teórico:** los tres ámbitos, la experiencia del ocio digital, el diseño de la atención y recordar con objetos y lugares. De cada uno, la idea, los autores con su dato, qué le pide a una ayuda y cómo lo cumple Relevo, con una forma corta de decirlo. Cierra con la idea de diseño que sale de los tres y con lo que el marco no explica.
 4. **Los antecedentes.**
@@ -41,6 +41,12 @@ Todo sale de la memoria entregada el 2 de diciembre de 2026, con el texto del [b
 La página se escribe a mano. Si cambia la memoria o el guion, hay que cambiarla también.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Tal cual la memoria final
+
+- **Qué cambió:** el objetivo 1 dice “a partir de estudios, entrevistas, una encuesta y herramientas existentes”, el objetivo 4 y el supuesto de decisión llevan la puntuación de la memoria, la tercera causa se llama “Ocio juzgado con la vara de la productividad” y el problema dice “quería realizar”. “El indicador del objetivo 4” pasa a “Cómo se mide”, con la frase de la memoria sobre el recuerdo oportuno en la prueba, y este documento lo dice igual en “Lo central”.
+- **Cómo estaba antes:** esos textos tenían pequeñas diferencias con la memoria entregada (“con estudios”, “quería hacer”, “Ocio juzgado”) y el recuerdo oportuno se presentaba como indicador del objetivo 4.
+- **Por qué:** el autor pidió que la hipótesis, los objetivos específicos, las preguntas y los problemas estén tal cual la versión final de la memoria.
 
 ### 2026-12-13 (tarde) — Correcciones de la revisión
 

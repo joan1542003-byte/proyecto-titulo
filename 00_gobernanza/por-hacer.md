@@ -155,7 +155,7 @@ Estado de cada tarea al 21 de noviembre de 2026:
 | 4. Objeto propio | Cerrada: queda como propuesta (D-178) | — |
 | 5. Costos y presupuesto | Hecha | — |
 | 6. Semana solo con notificaciones | Cerrada | — |
-| 7. Presentación del examen | En curso: 29 láminas y 10 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 13 min 48 s y un guion para ensayar (documento 55), además de un teleprompter que se abre solo desde el inicio, sigue a las láminas y también las cambia, con la lámina proyectada de fondo. Desde el 12 de diciembre la letra se ajusta, todo lo editado se guarda en la nube y cinco láminas más se mueven al llegar; por ensayar | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
+| 7. Presentación del examen | En curso: 29 láminas y 10 de respaldo en la presentación oficial (documento 53), revisadas contra la memoria y por dos revisiones independientes, con un guion de unos 14 min 19 s, natural y con la formulación tal cual la memoria, y un guion para ensayar (documento 55), además de un teleprompter que se abre solo desde el inicio, sigue a las láminas y también las cambia, con la lámina proyectada de fondo o solo la lámina. El celular solo controla la presentación, sin guion. Desde el 12 de diciembre la letra se ajusta, todo lo editado se guarda en la nube y cinco láminas más se mueven al llegar; por ensayar | Ensayo la semana del 7 de diciembre; examen el 14 y el 15 de diciembre |
 | 8. Datos, portada y entrega | En curso | Entrega final el 2 de diciembre (entregar el 1) |
 | 9. Pendientes menores | Por hacer | Sin fecha |
 | 10. Revisión del 28 de octubre | Cerrada, salvo un punto que pasa a la tarea 9 | — |
@@ -1039,14 +1039,14 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [x] Sumar los GIF de la app a 1,2 veces su velocidad (pedido del 26 de noviembre). *Hecho: ocho grabaciones de la app 4.8.2, una en cada momento de la lámina 14 y cuatro en la lámina 15.*
 - [x] Que todo se reproduzca solo, más suave y lento, con un diseño a nivel de Apple, y que la presentación termine en “Gracias” (pedido del 26 de noviembre). *Hecho: la tecla solo cambia de lámina; el respaldo se abre con R y va en un PDF aparte.*
 - [x] Llevar al guion la lámina 24 nueva, con la pregunta y la hipótesis tal cual y lo que se cumplió y lo que no. *Hecho el 25 de noviembre: el guion dura unos 13 min 59 s.*
-- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 12 de diciembre el guion de la presentación oficial dura unos 13 min 48 s, con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
+- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 13 de diciembre en la noche el guion de la presentación oficial dura unos 14 min 19 s, con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
 
 ### C. Montaje y demostración
 
 - [ ] Decidir la segunda proyección. La propuesta es el panel en vivo, con un modo de demostración o una grabación como respaldo ([notas del autor](../01_contexto_y_fuentes/feedback-pase-2026-11-25/notas-del-autor.md#montaje-y-demostración)).
 - [ ] Armar una estación con el primer paso de una actividad, el Tag y un celular con Relevo, y preparar un relevo de un minuto para la comisión.
 - [ ] Resolver los riesgos: el Bluetooth, la pila, el tiempo mínimo de la app, internet en la sala y el ruido.
-- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Esa noche la presentación sumó un teleprompter (tecla T), que en cada lámina dice si se va antes o después del guion. El 13 de diciembre el guion pasó al inicio, con cada lámina marcada, el respaldo y el horario de los días que quedan. Falta el ensayo.*
+- [ ] Ensayar el evento completo con un guion de tiempos. *El 11 de diciembre se hizo el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md), con el minuto de cada lámina y tres puntos de control. Esa noche la presentación sumó un teleprompter (tecla T), que en cada lámina dice si se va antes o después del guion. El 13 de diciembre el guion pasó al inicio, con cada lámina marcada, el respaldo y el horario de los días que quedan. Esa noche se reescribió sin “arriba” ni “abajo”, con las cuatro partes anunciadas. Falta el ensayo con el guion nuevo.*
 
 ### D. Comisión
 
@@ -1060,6 +1060,12 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [ ] Decidir y escribir con palabras propias las cuatro respuestas que dependen del autor: el precio, el sueño, Relevo Go y el producto. En Repaso Relevo son c6, c9, lu7 y c14, con una respuesta propuesta en primera persona.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Guion natural y control sin guion
+
+- **Qué cambió:** la tabla de estado dice que el guion dura 14 min 19 s, con la formulación tal cual la memoria, que el teleprompter puede mostrar solo la lámina y que el celular solo controla la presentación. Las tareas de ajustar al tiempo y de ensayar dicen que el guion se reescribió y que falta ensayarlo.
+- **Cómo estaba antes:** decían que el guion duraba 13 min 48 s y no nombraban esos cambios.
+- **Por qué:** el autor pidió que el control solo controle la presentación, que el teleprompter pueda ocultar el texto, que la formulación esté tal cual la memoria final y que el guion suene natural.
 
 ### 2026-12-13 (tarde) — El teleprompter, solo desde el inicio
 

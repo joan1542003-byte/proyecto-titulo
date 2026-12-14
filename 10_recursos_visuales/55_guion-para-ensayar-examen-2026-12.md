@@ -10,8 +10,8 @@ Es el guion de la presentación ordenado para aprenderlo. Está en dos formatos,
 ## Qué trae
 
 1. **Cómo ensayarlo:** el método y cuándo usar cada forma, con el horario de los días que quedan.
-2. **Puntos de control:** la lámina 15 parte a los 6:40, la 22 a los 10:20 y la 28 a los 13:20, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
-3. **Tal cual:** lo único que se aprende palabra por palabra. Son la apertura, la pregunta de investigación en cuatro partes y el cierre, con una barra donde va una pausa. Debajo van las cuatro frases fijas, de las láminas 3, 9, 15 y 25.
+2. **Puntos de control:** la lámina 15 parte a los 7:20, la 22 a los 11:00 y la 28 a los 13:50, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
+3. **Tal cual:** lo único que se aprende palabra por palabra. Son la apertura, la pregunta de diseño (lámina 11), la pregunta de investigación en cuatro partes, la hipótesis completa (lámina 12) y el cierre, con una barra donde va una pausa. Una nota recuerda que el problema, el desafío, el problema de diseño y los objetivos también van tal cual la memoria. Debajo van las cuatro frases fijas, de las láminas 3, 9, 15 y 25.
 4. **Esqueleto:** una idea por lámina, con su minuto de inicio. Cada título lleva a su lámina.
 5. **Las 29 láminas,** en sus cuatro partes. Cada una trae su número en grande y, sobre el título, “Lámina N de 29” con su tema, por ejemplo “Lámina 6 de 29 · Marco teórico · 1 de 3”. Al lado van el minuto en que parte y cuánto dura. Debajo, su idea, su imagen, su primera frase y el guion completo, con las claves en negrita y numeradas abajo. La lámina 2 va por concepto y la 15 por momento, cada uno con su imagen y su paso, por ejemplo “Paso 2 de 5 · con la flecha · Preparar”. Donde corresponde, suma la frase fija, la versión corta con los segundos que ahorra y una nota, como la de las seis claves que hacen saltar la grabación de Preparar.
 6. **Respaldo, si preguntan:** las 10 láminas de respaldo, de R1 a R10, en el orden en que se abren con la tecla R. Cada una trae su imagen y cuándo sirve. R10, el rol del diseño frente a la IA, trae lo que se dice.
@@ -30,21 +30,21 @@ Al lado, **Lámina** lleva a cualquier lámina o respaldo, agrupadas por parte, 
 
 “La digo sin mirar” marca la lámina dicha entera sin abrir nada, y la barra cuenta cuántas van. Las marcas y la forma elegida quedan en ese navegador y no se suben a ninguna parte. “Empezar de nuevo” las borra.
 
-El horario cambió el 13 de diciembre, porque queda un día. El domingo 13 en la tarde se estudia la página de conceptos, sección por sección. En la noche, Texto (30 min), de pie y en voz alta, y después Claves en las láminas que se enredaron. Si el examen es el lunes 14, esa mañana Solo lámina (20 min) y lo de “Tal cual”. Si es el martes 15, el lunes Claves y Solo lámina, más un ensayo completo con cronómetro ante otra persona, y el martes solo lo de “Tal cual” y las frases fijas, en voz alta.
+El horario cambió el 13 de diciembre, porque queda un día. El domingo 13 en la tarde se estudia la página de conceptos, sección por sección. En la noche, Texto (30 min) con el guion nuevo, de pie y en voz alta, y después Claves en las láminas que se enredaron. Si el examen es el lunes 14, esa mañana Solo lámina (20 min) y lo de “Tal cual”. Si es el martes 15, el lunes Claves y Solo lámina, más un ensayo completo con cronómetro ante otra persona, y el martes solo lo de “Tal cual” y las frases fijas, en voz alta.
 
-Para los ensayos completos sirven también la vista del presentador (tecla P) y el [teleprompter](53_presentacion-oficial-examen/README.md#teleprompter), que se abre desde el inicio del sitio. Muestra el guion en letra grande al paso de las láminas y dice si se va antes o después del guion. La página lo dice en “Cómo ensayarlo”: se usa como apoyo y se mira solo si se traba.
+Para los ensayos completos sirven también la vista del presentador (tecla P) y el [teleprompter](53_presentacion-oficial-examen/README.md#teleprompter), que se abre desde el inicio del sitio. Muestra el guion en letra grande al paso de las láminas y dice si se va antes o después del guion. Con **Solo lámina** oculta el texto y deja ver solo la lámina. La página lo dice en “Cómo ensayarlo”: se usa como apoyo y se mira solo si se traba.
 
 ## Por qué así
 
-- **Por ideas, no palabra por palabra.** Los actores aprenden el sentido de cada parte y su orden, y las palabras salen de ahí (Noice y Noice, 2006). Por eso solo la apertura, la pregunta, el cierre y cuatro frases van tal cual. Esas frases son también donde se retoma si se pierde el hilo.
+- **Por ideas, no palabra por palabra.** Los actores aprenden el sentido de cada parte y su orden, y las palabras salen de ahí (Noice y Noice, 2006). Por eso solo la apertura, las dos preguntas, la hipótesis, el cierre y cuatro frases van tal cual. Esas frases son también donde se retoma si se pierde el hilo.
 - **En voz alta.** Lo que se dice se recuerda mejor que lo que se lee en silencio (MacLeod et al., 2010).
 - **Recordar antes de mirar.** Intentar decir la lámina antes de ver el texto fija más que releerla (Roediger y Karpicke, 2006). Por eso las formas van de más ayuda a menos.
 - **Ante otra persona.** Ensayar ante público se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015).
-- **Con el reloj.** En el Pase se pasó un minuto y medio. Por eso hay tres puntos de control y versiones cortas: unos 20 segundos entre las láminas 16, 17 y 21, y unos 18 en la 27. Si en un ensayo completo pasa de 14:30, desde ese día se usan las versiones cortas.
+- **Con el reloj.** En el Pase se pasó un minuto y medio. Por eso hay tres puntos de control y versiones cortas: unos 17 segundos entre las láminas 16 y 21, y unos 15 en la 27. Si en un ensayo completo pasa de 14:30, desde ese día se usan las versiones cortas.
 
 ## De dónde sale
 
-El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2142 palabras, unos 13 min 48 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina al 30 % de su tamaño, de 576 × 324 px. Lo del respaldo es la nota de cada lámina de respaldo, también en `NOTAS`, sin la palabra “Respaldo” del comienzo.
+El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2225 palabras, unos 14 min 19 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina al 30 % de su tamaño, de 576 × 324 px. Lo del respaldo es la nota de cada lámina de respaldo, también en `NOTAS`, sin la palabra “Respaldo” del comienzo.
 
 Si el guion se cambia en la presentación (en el editor, el presentador o el teleprompter), el cambio queda en la nube y tapa el de `laminas.html`. Desde el 12 de diciembre la página también lo trae: al abrirse, al volver a la pestaña y cada minuto. Muestra el texto nuevo en lugar del guion del archivo, con sus párrafos, la marca “Cambiado en la presentación” y su primera frase arriba. Las claves que siguen en el texto nuevo quedan en negrita. La idea de la lámina, las claves de abajo, el minuto y la duración siguen siendo los del archivo. La página solo lee la nube: nunca guarda nada. El PDF y la página impresa (`guion.html?imprimir`) llevan el guion del archivo; para que un cambio llegue al PDF hay que pasarlo a `laminas.html` y generar de nuevo.
 
@@ -78,6 +78,12 @@ Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches befo
 van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — El guion nuevo, sin “arriba” ni “abajo”
+
+- **Qué cambió:** la página sale del guion reescrito: natural, sin decir dónde mirar, con las cuatro partes anunciadas y los textos de la formulación tal cual la memoria. Se rehicieron las claves y las primeras frases de las 29 láminas, la frase fija de la lámina 9 y las versiones cortas de la 16, la 21 y la 27. “Tal cual” suma la pregunta de diseño (lámina 11) y la hipótesis completa (lámina 12), y una nota dice que el problema, el desafío, el problema de diseño y los objetivos también van tal cual. Los puntos de control pasan a 7:20, 11:00 y 13:50, y el total a 14 min 19 s. La pregunta probable sobre el indicador del objetivo 4 se cambió por cómo se mide el recuerdo oportuno, con la frase de la memoria. “Cómo ensayarlo” menciona “Solo lámina” del teleprompter.
+- **Cómo estaba antes:** el guion decía “arriba”, “abajo” o “a la izquierda” en 18 láminas, la hipótesis iba resumida y los objetivos, abreviados. Los puntos de control eran 6:40, 10:20 y 13:20, y el total 13 min 48 s.
+- **Por qué:** el autor sintió el guion poco natural, en especial en esos momentos, y pidió que la hipótesis, los objetivos, las preguntas y los problemas estén tal cual la versión final de la memoria, con un orden en que nadie se pierda.
 
 ### 2026-12-13 (tarde) — El teleprompter se abre desde el inicio
 

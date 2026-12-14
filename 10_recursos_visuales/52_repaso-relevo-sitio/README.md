@@ -59,6 +59,12 @@ El plan gratis de Supabase pausa el proyecto tras 7 días sin uso. El trabajo `.
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-13 (noche) — La formulación tal cual la memoria final
+
+- **Qué cambió:** en Temas, Preguntas y la Ficha, el desafío, los supuestos, el objetivo 1, el recuerdo oportuno, la pregunta de diseño y lo que pasó con cada supuesto quedan tal cual la versión final de la memoria. La asociación pasa a “compatible”, la decisión a “se sostiene” y el soporte a “se sostiene en parte”, con sus razones.
+- **Cómo estaba antes:** esos textos iban abreviados o en otras palabras: la asociación “se cumplió casi siempre”, la decisión “se cumplió”, el objetivo 1 sin “a partir de estudios, entrevistas, una encuesta y herramientas existentes” y la pregunta de diseño sin “que si la trae una notificación”.
+- **Por qué:** el autor pidió que la hipótesis, los objetivos específicos, las preguntas y los problemas estén tal cual la versión final de la memoria.
+
 ### 2026-12-13 — Acceso a la presentación
 
 - **Qué cambió:** la cabecera suma el botón Presentación, junto a “Guardado”, que abre el inicio de la presentación del examen en otra pestaña. En pantallas de menos de 480 px se ve solo su ícono, y bajo 360 px la marca va sin su nombre, para que la cabecera quepa en una fila. Una prueba automática lo revisó de 320 a 1280 px, con los estados “Guardado”, “Sin servidor” y “Sin internet”, sin tocar el servidor real.

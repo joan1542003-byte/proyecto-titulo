@@ -19,6 +19,7 @@ C["sigue"]["ahorra"] = round((pal(L["sigue"]["notas"][0]) - pal(C["sigue"]["cort
 a15 = C["app"]["ahorra"] + C["identidad"]["ahorra"]
 
 t15, t22, t28 = L["como"]["inicio"], L["prueba"]["inicio"], L["aporte"]["inicio"]
+t27 = L["sigue"]["inicio"]
 r = lambda x: mm(round(x / 10) * 10)  # a la decena de segundos, para recordarlo fácil
 
 G = {}
@@ -35,26 +36,29 @@ G["metodo"] = """<details class="caja" open>
 <p><b>Cuándo,</b> ahora que queda poco:</p>
 <ul>
 <li><b>Hoy, domingo 13, en la tarde:</b> <a href="conceptos.html">Todo el proyecto, explicado</a>, sección por sección. Así sabes qué hay detrás de cada lámina.</li>
-<li><b>Hoy en la noche (30 min):</b> Texto. Una vuelta entera, de pie y en voz alta, con la presentación abierta. Después, Claves en las láminas que se te enredaron.</li>
+<li><b>Hoy en la noche (30 min):</b> Texto, con el guion nuevo. Una vuelta entera, de pie y en voz alta, con la presentación abierta. Después, Claves en las láminas que se te enredaron.</li>
 <li><b>Si el examen es el lunes 14:</b> en la mañana, Solo lámina (20 min) y lo de “Tal cual” en voz alta. Nada nuevo.</li>
 <li><b>Si es el martes 15:</b> el lunes, Claves y Solo lámina, y un ensayo completo con cronómetro, de pie y ante otra persona. El martes, solo lo de “Tal cual” y las frases fijas.</li>
 </ul>
-<p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. Desde el inicio, la tarjeta Teleprompter abre el guion en letra grande, al paso de las láminas, que dice si vas antes o después del guion. Úsalo como apoyo y míralo solo si te trabas. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
+<p>Ensayar ante otra persona se asocia a mejores presentaciones (Smith y Frymier, 2006), y practicar con comentarios de otros mejora la presentación oral (van Ginkel et al., 2015). Para los ensayos completos, abre la presentación y pulsa P: el presentador muestra el guion y un cronómetro que se pone rosado a los 14 minutos. Desde el inicio, la tarjeta Teleprompter abre el guion en letra grande, al paso de las láminas, que dice si vas antes o después del guion. Con “Solo lámina” oculta el texto y deja ver solo la lámina. Úsalo como apoyo y míralo solo si te trabas. En el Pase te pasaste un minuto y medio: si en un ensayo completo pasas de 14:30, usa desde ese día las versiones cortas.</p>
 </details>"""
 G["control"] = [["La lámina 15 parte a los", r(t15)], ["La lámina 22 parte a los", r(t22)], ["La lámina 28 parte a los", r(t28)]]
 G["aprieta"] = (f"Los tres tiempos van redondeados para recordarlos. Mira el cronómetro solo al llegar a esas tres láminas. Si en la 15 va más de 30 segundos tarde, di las versiones cortas de la 16 y la 21: ahorras unos {a15} segundos. "
-                f"Si en la 27 pasa de los 13 minutos, di la versión corta de la 27: ahorras unos {C['sigue']['ahorra']} segundos. "
+                f"Si en la 27 pasa de los {r(t27 + 20)}, di la versión corta de la 27: ahorras unos {C['sigue']['ahorra']} segundos. "
                 f"El cronómetro se pone rosado a los 14:00, y la exposición dura 15 minutos. A tu ritmo del guion, unas 2,7 palabras por segundo, terminas en {mm(D['total'])}.")
 G["literal"] = """<p>La barra / marca una pausa breve. Lo demás se dice con tus palabras.</p>
 <ol class="literal-lista">
 <li><b>Apertura, lámina 1.</b> “Hola. Soy Johan Yantén / y les presento Relevo, / un sistema phygital / para recuperar intenciones personales durante el ocio digital.”</li>
+<li><b>La pregunta de diseño, lámina 11.</b> “¿Vuelve mejor una intención / si la trae una señal desde el lugar donde la actividad comienza / que si la trae una notificación?”</li>
 <li><b>La pregunta, lámina 12, en cuatro partes.</b> “¿Cuál es el efecto de un sistema phygital / que vincula una actividad pendiente con su lugar de inicio / sobre el recuerdo oportuno de esa actividad / durante el ocio digital?”</li>
+<li><b>La hipótesis, lámina 12.</b> “Si se diseña un sistema phygital / que vincula una actividad que la persona quiere hacer con el lugar donde comienza, / entonces la persona la recordará a tiempo durante el ocio digital, / porque una intención se recupera cuando aparece una señal asociada a ella.”</li>
 <li><b>El cierre, lámina 28.</b> “Para cerrar, este proyecto convirtió una tensión cotidiana, / entre descansar con el celular y hacer lo que uno quería, / en decisiones de diseño que se pueden comprobar.”</li>
 </ol>
+<p>El problema (lámina 3), el desafío (lámina 5), el problema de diseño (lámina 12) y los objetivos (lámina 13) también están tal cual la memoria en el guion y en las láminas: dilos con esas palabras.</p>
 <p><b>Cuatro frases fijas.</b> Son los puntos de apoyo del recorrido: si pierdes el hilo, retomas desde la siguiente.</p>
 <ol class="literal-lista">
 <li><b>Lámina 3.</b> “Lo que se pierde no son horas, sino una decisión.”</li>
-<li><b>Lámina 9.</b> “Aunque lo sabían, en 21 de 43 casos no empezaron la actividad. Por eso cada relevo se prepara con su primer paso.”</li>
+<li><b>Lámina 9.</b> “Aun así, en 21 de 43 casos no empezaron. Por eso cada relevo se prepara con su primer paso.”</li>
 <li><b>Lámina 15.</b> “Es una aplicación para Android y un objeto que suena junto al primer paso de una actividad.”</li>
 <li><b>Lámina 25.</b> “La hipótesis es compatible con los resultados, pero no está probada.”</li>
 </ol>"""
@@ -66,8 +70,8 @@ G["preguntas"] = """<p>Lo que las láminas invitan a preguntar, con la respuesta
 <dd>La notificación de esa semana era genérica: solo “Relevo” y “Es momento de volver a elegir”. La actividad estaba en la pantalla de la app que suena. Por eso se preguntó si supo qué quería hacer antes de leerlo en la pantalla. <span>Lámina 24 · j9</span></dd>
 <dt>¿Por qué la hipótesis no está probada?</dt>
 <dd>No se puede atribuir al Tag, porque con el celular recordaron igual, ni al lugar, porque el Tag nunca estuvo lejos de la actividad. Además fueron tres personas, el relevo se preparaba poco antes de sonar y el celular vino siempre después. <span>Lámina 25 · j10</span></dd>
-<dt>¿Cuál es el indicador del objetivo 4?</dt>
-<dd>La proporción de respuestas con recuerdo oportuno: supo qué quería hacer antes de leerlo en la pantalla y recordó cómo empezar. También se registró en cuántas empezó la actividad. <span>Láminas 13, 23 y 24</span></dd>
+<dt>¿Cómo se mide el recuerdo oportuno?</dt>
+<dd>Con la proporción de respuestas a la señal en que supieron qué querían hacer antes de mirar la pantalla y recordaron cómo empezar. También se registra en qué proporción de esas respuestas empezaron la actividad. <span>Láminas 22, 23 y 24 y respaldo R2</span></dd>
 <dt>Si dos de tres prefirieron que sonara el teléfono, ¿fracasó el objeto?</dt>
 <dd>No fracasó, pero el soporte se cumplió solo en parte. La segunda persona, la única que dijo que el objeto la ayudó más, prefirió el celular por el ruido en su casa. La señal que alcanza a alguien absorto también alcanza a los demás. <span>Lámina 25 · qd23</span></dd>
 <dt>¿Cómo sabrías si ayuda el lugar?</dt>

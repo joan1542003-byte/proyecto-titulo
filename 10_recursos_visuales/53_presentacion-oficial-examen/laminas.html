@@ -224,10 +224,19 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 
 /* Pregunta: la línea de los supuestos se dibuja de izquierda a derecha */
 #pregunta .linea-sup { transform: scaleX(0); transform-origin: left center; }
+/* Lámina 12 (13-12-2026): problema de diseño, pregunta, hipótesis y supuestos, en columna y tal cual la memoria */
+#pregunta .form-col { display: flex; flex-direction: column; gap: 26px; }
+#pregunta .hip-fila { display: grid; grid-template-columns: 1.35fr 70px 1fr 70px 1fr; column-gap: 22px; margin-top: 8px; }
+#pregunta .hip-fila .c1 { margin-top: 6px; }
+#pregunta .sups-cab { display: flex; align-items: center; gap: 28px; }
+#pregunta .sups-cab .linea-sup { flex: 1; height: 2px; background: var(--g-tinta); }
+#pregunta .sups-fila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 54px; margin-top: 10px; }
+#pregunta .sup .c2 { margin-top: 4px; font-size: 24px; line-height: 1.32; color: var(--tinta); }
 #pregunta .linea-sup.ver { transform: none; transition: opacity 300ms var(--ease-out), transform 700ms var(--suave); }
 
 /* Objetivos y método */
 #objetivos .obj { padding-top: 22px; border-top: 2px solid var(--linea2); }
+#objetivos .obj .c1 { font-size: 28px; } /* el objetivo 1 va completo, como en la memoria (13-12-2026) */
 #objetivos .paso-m { position: absolute; top: 30px; width: 190px; margin-left: -95px; height: 154px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; }
 #objetivos .paso-m b { order: 1; font-size: 28px; font-weight: 600; letter-spacing: -0.01em; }
 #objetivos .paso-m small { order: 2; margin-top: 4px; font-size: 19px; line-height: 1.28; color: var(--gris); text-wrap: balance; }
@@ -539,6 +548,13 @@ body.editando .lam.activa [data-ed]:focus { outline: none; box-shadow: 0 0 0 3px
 body.editando .lam.activa svg text[data-ed]:hover { outline: 2px solid rgba(62,143,191,.5); }
 body.editando .lam.activa [data-ed].cambiado:not(:focus) { box-shadow: 0 0 0 2px rgba(201,85,142,.45); }
 body.editando #lienzo { cursor: default; }
+/* Al editar (tecla E y ?editor), solo los textos reciben el clic: un dibujo o una capa encima ya no los tapa. Y los
+   textos de un paso que no se ve (las definiciones de la lámina 2, los momentos de la 15) no reciben nada: antes, al
+   hacer clic en la definición a la vista, se escribía en otra invisible que estaba encima (13-12-2026). */
+body.editando .lam.activa *, body.editor .lam * { pointer-events: none !important; }
+body.editando .lam.activa [data-ed], body.editando .lam.activa [data-ed] *, body.editor .lam [data-ed], body.editor .lam [data-ed] * { pointer-events: auto !important; }
+#definiciones:not([data-paso="0"]) .def.d0 *, #definiciones:not([data-paso="1"]) .def.d1 *, #definiciones:not([data-paso="2"]) .def.d2 *,
+#como:not([data-paso="1"]) .p1 *, #como:not([data-paso="2"]) .p2 *, #como:not([data-paso="3"]) .p3 *, #como:not([data-paso="4"]) .p4 * { pointer-events: none !important; }
 #editor-svg { position: fixed; z-index: 45; font: 600 18px var(--f); padding: 6px 10px; border: 2px solid #3E8FBF; border-radius: 8px; background: #fff; color: #141312; outline: none; box-shadow: 0 8px 24px -8px rgba(0,0,0,.35); }
 /* Panel de versiones */
 #versiones { position: fixed; left: 50%; bottom: 74px; z-index: 41; width: 440px; max-height: 60vh; overflow: auto; transform: translateX(-50%);
@@ -712,7 +728,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
       <div class="abs circ" style="left:272px; top:66px; width:108px; height:108px; background:var(--g-papel2);"><i class="icono" data-ic="circle-play" style="width:44px;height:44px; color:var(--gris);"></i></div>
       <div class="abs circ" style="left:344px; top:36px; width:64px; height:64px; background:var(--g-amarillo); box-shadow:0 0 0 6px #F6F3EF;"><i class="icono" data-ic="hourglass" style="width:30px;height:30px"></i></div>
     </div>
-    <p class="t3" style="margin-top:30px;">Ocio juzgado</p>
+    <p class="t3" style="margin-top:30px;">Ocio juzgado con la vara de la productividad</p>
     <p class="c1" style="margin-top:10px;">Si el descanso se vive como tiempo perdido, se disfruta menos.</p>
     <p class="fuente" style="margin-top:12px;">Tonietto et al. (2021)</p>
   </div>
@@ -881,51 +897,51 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <div class="abs relevo-mapa" data-p="5" style="left:1440px; top:56px; display:flex; align-items:center; gap:12px; font-size:30px; font-weight:600;">
       <svg viewBox="0 0 100 100" width="34" height="34"><path fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/><path fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/><path fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/><path fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/></svg>Relevo</div>
   </div>
-  <p class="abs c1" data-p="5" style="left:96px; top:914px; width:1728px; font-size:28px; color:var(--tinta);">Las dos más cercanas dependen del reloj. <b>Relevo, del tiempo que la persona se dio en el teléfono</b>, y suena junto al primer paso.</p>
+  <p class="abs c1" data-p="5" style="left:96px; top:906px; width:1728px; font-size:28px; color:var(--tinta); text-wrap:balance;"><b>Pregunta de diseño:</b> ¿vuelve mejor una intención si la trae una señal desde el lugar donde la actividad comienza que si la trae una notificación?</p>
   <p class="nota">Ubicación aproximada, según cada producto y Lyngs et al. (2019), que revisaron 367 herramientas.</p>
 </section>
 
 <!-- =========================================================== PARTE 3 · LA PROPUESTA -->
 <section class="lam" id="pregunta" data-cab="Parte 3 · La propuesta" data-tema="Formulación">
   <h1 class="t">Pregunta e hipótesis</h1>
-  <div class="abs preg" data-p="0" style="left:96px; top:236px; width:1728px; padding:30px 48px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
-    <p class="t3">Pregunta</p>
-    <p class="t2" style="margin-top:12px; font-size:40px;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
-    <p class="c2 def-ro" data-p="1" style="margin-top:22px; padding-top:20px; border-top:1px solid var(--linea2); --d:200ms;"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.</p>
+  <p class="b" style="top:200px; width:1728px; font-size:29px; white-space:nowrap;"><b style="color:var(--tinta)">Problema de diseño:</b> ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona.</p>
+  <div class="abs form-col" style="left:96px; top:270px; width:1728px;">
+    <div class="preg" data-p="0" style="padding:26px 48px 28px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
+      <p class="t3">Pregunta</p>
+      <p class="t2" style="margin-top:10px; font-size:38px;">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
+      <p class="c2 def-ro" style="margin-top:18px; padding-top:16px; border-top:1px solid var(--linea2);"><b style="color:var(--tinta)">Recuerdo oportuno:</b> al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla.</p>
+    </div>
+    <div class="hip" data-p="2">
+      <p class="t3">Hipótesis</p>
+      <div class="hip-fila">
+        <div><p class="t2">Si</p><p class="c1">se diseña un sistema <em>phygital</em> que vincula una actividad que la persona quiere hacer con el lugar donde comienza,</p></div>
+        <svg class="flecha" width="70" height="46" viewBox="0 0 70 46" fill="none" aria-hidden="true"><path class="traza" d="M0 23 H70 M58 11 L70 23 L58 35" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:110"/></svg>
+        <div><p class="t2">entonces</p><p class="c1">la persona la recordará a tiempo durante el ocio digital,</p></div>
+        <svg class="flecha" width="70" height="46" viewBox="0 0 70 46" fill="none" aria-hidden="true"><path class="traza" d="M0 23 H70 M58 11 L70 23 L58 35" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="--largo:110"/></svg>
+        <div><p class="t2">porque</p><p class="c1">una intención se recupera cuando aparece una señal asociada a ella.</p></div>
+      </div>
+    </div>
+    <div class="sups">
+      <div class="sups-cab"><p class="t3">Supuestos</p><div class="linea-sup" data-p="5"></div></div>
+      <div class="sups-fila">
+        <div class="sup"><p class="t3">Asociación</p><p class="c2">Al oír la señal la persona sabe que es Relevo y recuerda su actividad y cómo empezar, sin mirar el teléfono.</p></div>
+        <div class="sup"><p class="t3">Decisión</p><p class="c2">La señal devuelve la intención sin presionar; la persona elige con libertad si empezar, dejarlo para después o cambiar de idea.</p></div>
+        <div class="sup"><p class="t3">Soporte</p><p class="c2">El objeto ayuda al menos tanto como una notificación en el teléfono, sin más molestia.</p></div>
+      </div>
+    </div>
   </div>
-  <p class="abs t3" data-p="2" style="left:96px; top:556px;">Hipótesis</p>
-  <div class="abs" data-p="2" style="left:96px; top:604px; width:540px; --d:150ms;">
-    <p class="t2">Si</p>
-    <p class="c1" style="margin-top:10px;">se diseña un sistema <em>phygital</em> que vincula una actividad que la persona quiere hacer con el lugar donde comienza,</p>
-  </div>
-  <div class="abs" data-p="3" style="left:690px; top:604px; width:540px;">
-    <p class="t2">entonces</p>
-    <p class="c1" style="margin-top:10px;">la persona la recordará a tiempo durante el ocio digital,</p>
-  </div>
-  <div class="abs" data-p="4" style="left:1284px; top:604px; width:540px;">
-    <p class="t2">porque</p>
-    <p class="c1" style="margin-top:10px;">una intención se recupera cuando aparece una señal asociada a ella.</p>
-  </div>
-  <svg class="abs" style="left:596px; top:607px;" width="1240" height="40" viewBox="0 0 1240 40" fill="none"><g data-p="3"><path class="traza" d="M0 20 H70 M58 8 L70 20 L58 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g data-p="4"><path class="traza" d="M594 20 H664 M652 8 L664 20 L652 32" stroke="#141312" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-  <div class="abs" style="left:96px; top:904px; width:1728px; display:grid; grid-template-columns: repeat(3, 1fr); gap:54px;">
-    <div data-p="5" class="sup"><p class="t3">Asociación</p><p class="c2" style="margin-top:6px; font-size:24px; color:var(--tinta);">Al oír la señal, recuerda qué hacer y cómo empezar.</p></div>
-    <div data-p="6" class="sup"><p class="t3">Decisión</p><p class="c2" style="margin-top:6px; font-size:24px; color:var(--tinta);">Elige con libertad qué hacer.</p></div>
-    <div data-p="7" class="sup"><p class="t3">Soporte</p><p class="c2" style="margin-top:6px; font-size:24px; color:var(--tinta);">El objeto ayuda al menos tanto como una notificación, sin más molestia.</p></div>
-  </div>
-  <p class="abs t3" data-p="5" style="left:96px; top:855px; line-height:38px;">Supuestos</p>
-  <div class="abs linea-sup" data-p="5" style="left:284px; top:874px; width:1540px; height:2px; background:var(--g-tinta);"></div>
 </section>
 
 <section class="lam" id="objetivos" data-cab="Parte 3 · La propuesta" data-tema="Objetivos y método">
   <h1 class="t">Objetivos y método</h1>
-  <p class="abs c1" data-p="1" style="left:96px; top:206px; width:1728px; color:var(--tinta); font-size:32px;"><b>Objetivo general:</b> diseñar y evaluar Relevo, un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos.</p>
-  <div class="abs" style="left:96px; top:340px; width:1728px; display:grid; grid-template-columns: repeat(4, 1fr); gap:40px;">
-    <div data-p="2" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="eye" style="width:28px;height:28px"></i></div><p class="t2">1 · Entender</p></div><p class="c1" style="margin-top:12px;">cuándo el uso del teléfono desplaza algo que la persona quería hacer.</p></div>
+  <p class="abs c1" data-p="1" style="left:96px; top:206px; width:1728px; color:var(--tinta); font-size:30px;"><b>El objetivo general</b> es diseñar y evaluar Relevo: un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos.</p>
+  <div class="abs" style="left:96px; top:316px; width:1728px; display:grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap:36px;">
+    <div data-p="2" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="eye" style="width:28px;height:28px"></i></div><p class="t2">1 · Entender</p></div><p class="c1" style="margin-top:12px;">cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes.</p></div>
     <div data-p="3" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="pencil-line" style="width:28px;height:28px"></i></div><p class="t2">2 · Diseñar</p></div><p class="c1" style="margin-top:12px;">una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza.</p></div>
     <div data-p="4" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="arrow-right-left" style="width:28px;height:28px"></i></div><p class="t2">3 · Comparar</p></div><p class="c1" style="margin-top:12px;">el sonido del objeto junto al primer paso con una notificación en el teléfono.</p></div>
-    <div data-p="5" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="house" style="width:28px;height:28px"></i></div><p class="t2">4 · Probar</p></div><p class="c1" style="margin-top:12px;">en hogares si las personas reconocen la señal y si les resulta cómoda.</p><p class="c2" style="margin-top:10px; font-size:22px; line-height:1.3;">Indicador: la proporción de respuestas con recuerdo oportuno.</p></div>
+    <div data-p="5" class="obj"><div class="obj-cab"><div class="circ" style="width:56px; height:56px; background:var(--g-papel2);"><i class="icono" data-ic="house" style="width:28px;height:28px"></i></div><p class="t2">4 · Probar</p></div><p class="c1" style="margin-top:12px;">en hogares si las personas reconocen la señal y si les resulta cómoda.</p></div>
   </div>
-  <div class="abs metodo" data-p="6" style="left:96px; top:628px; width:1728px; height:350px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
+  <div class="abs metodo" data-p="6" style="left:96px; top:640px; width:1728px; height:350px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
     <p class="abs t3" style="left:48px; top:40px; width:420px;">Investigación a través del diseño</p>
     <p class="abs c2" style="left:48px; top:132px; width:420px; font-size:22px; line-height:1.3;">Diseñar la aplicación y el objeto fue también una forma de investigar (Zimmerman et al., 2007). La prueba es formativa: busca problemas para mejorar el diseño (Nielsen, 1993).</p>
     <svg class="abs" style="left:520px; top:0;" width="1180" height="350" viewBox="0 0 1180 350" fill="none">
@@ -1273,13 +1289,13 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <div class="abs" style="left:96px; top:228px; width:1728px; display:grid; grid-template-columns: 1fr 1fr; gap:44px; align-items:stretch;">
     <div data-p="0" style="padding:34px 40px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra);">
       <p class="c2" style="font-weight:600;">La pregunta</p>
-      <p class="c1" style="margin-top:10px;">¿Qué efecto tiene vincular una actividad con su lugar de inicio sobre el recuerdo oportuno?</p>
+      <p class="c2" style="margin-top:10px; color:var(--tinta);">¿Cuál es el efecto de un sistema <em>phygital</em> que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital?</p>
       <p class="t2" data-p="1" style="margin-top:24px;">Con el Tag hubo recuerdo oportuno<br>en 19 de 21 respuestas.</p>
       <p class="c2" data-p="2" style="margin-top:12px; color:var(--tinta);">Pero no se puede atribuir al Tag: con el teléfono recordaron igual. Tampoco al lugar: el Tag nunca estuvo lejos de la actividad.</p>
     </div>
     <div data-p="0" style="padding:34px 40px; border-radius:32px; background:var(--g-blanco); box-shadow:var(--sombra); --d:120ms;">
       <p class="c2" style="font-weight:600;">La hipótesis</p>
-      <p class="c1" style="margin-top:10px;">Si la actividad se vincula con el lugar donde comienza, la persona la recordará a tiempo.</p>
+      <p class="c2" style="margin-top:10px; color:var(--tinta);">Si el sistema vincula la actividad con el lugar donde comienza, la persona la recordará a tiempo.</p>
       <p class="t2" data-p="3" style="margin-top:24px;">Compatible con los resultados, pero no probada.</p>
       <p class="c2" data-p="3" style="margin-top:12px; color:var(--tinta); --d:300ms;">Fueron tres personas, la etapa con el teléfono vino siempre después de la del Tag y el relevo se preparaba poco antes de sonar.</p>
     </div>
@@ -1287,7 +1303,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
   <div class="abs" data-p="4" style="left:96px; top:676px; width:842px;">
     <p class="t3">Supuestos</p>
     <ul class="estado">
-      <li><b>Asociación</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se sostiene</span></li>
+      <li><b>Asociación</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Compatible</span></li>
       <li><b>Decisión</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se sostiene</span></li>
       <li><b>Soporte</b><small>El Tag molestó más a quienes estaban cerca.</small><span class="parte"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff" stroke="#141312" stroke-width="2"/><path d="M14 2a12 12 0 0 0 0 24z" fill="#141312"/></svg>En parte</span></li>
     </ul>
@@ -1297,7 +1313,7 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
     <ul class="estado">
       <li><b>Entender</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
       <li><b>Diseñar</b><small></small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
-      <li><b>Comparar</b><small>El teléfono vino siempre después.</small><span class="parte"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff" stroke="#141312" stroke-width="2"/><path d="M14 2a12 12 0 0 0 0 24z" fill="#141312"/></svg>En parte</span></li>
+      <li><b>Comparar</b><small>No permite decir cuál ayuda más.</small><span class="parte"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="#fff" stroke="#141312" stroke-width="2"/><path d="M14 2a12 12 0 0 0 0 24z" fill="#141312"/></svg>En parte</span></li>
       <li><b>Probar</b><small>La reconocieron en 19 de 21.</small><span class="si"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="url(#gp-tinta)"/><path d="M8.6 14.4l3.6 3.6 7.2-7.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Se cumplió</span></li>
     </ul>
   </div>
@@ -1398,14 +1414,15 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 <section class="lam" id="r-objetivos" data-respaldo data-cab="Respaldo" data-tema="Formulación">
   <h1 class="t">Objetivos</h1>
-  <p class="abs c1" style="left:96px; top:210px; width:1728px;"><b>General:</b> diseñar y evaluar Relevo, un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos.</p>
+  <p class="abs c1" style="left:96px; top:210px; width:1728px;"><b>El objetivo general</b> es diseñar y evaluar Relevo: un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos.</p>
   <div class="abs" style="left:96px; top:400px; width:1728px; display:grid; grid-template-columns: repeat(4, 1fr); gap:32px;">
-    <div><p class="t2">1 · Entender</p><p class="c1" style="margin-top:12px;">cuándo el uso del teléfono desplaza algo que la persona quería hacer.</p><p class="t3" style="margin-top:18px;">Se cumplió.</p></div>
+    <div><p class="t2">1 · Entender</p><p class="c1" style="margin-top:12px;">cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes.</p><p class="t3" style="margin-top:18px;">Se cumplió.</p></div>
     <div><p class="t2">2 · Diseñar</p><p class="c1" style="margin-top:12px;">una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza.</p><p class="t3" style="margin-top:18px;">Se cumplió.</p></div>
-    <div><p class="t2">3 · Comparar</p><p class="c1" style="margin-top:12px;">el sonido del objeto junto al primer paso con una notificación en el teléfono.</p><p class="t3" style="margin-top:18px;">En parte.</p></div>
+    <div><p class="t2">3 · Comparar</p><p class="c1" style="margin-top:12px;">el sonido del objeto junto al primer paso con una notificación en el teléfono.</p><p class="t3" style="margin-top:18px;">En parte.</p><p class="c2" style="margin-top:8px;">No permite decir cuál de los dos ayuda más.</p></div>
     <div><p class="t2">4 · Probar</p><p class="c1" style="margin-top:12px;">en hogares si las personas reconocen la señal y si les resulta cómoda.</p><p class="t3" style="margin-top:18px;">Se cumplió.</p></div>
   </div>
-  <p class="nota">Indicador del objetivo 4: la proporción de respuestas con recuerdo oportuno (19 de 21) y con la actividad empezada (10 de 21). El sonido les pareció bueno o neutro en 19 de 21.</p>
+  <p class="abs c2" style="left:96px; top:800px; width:1728px; color:var(--tinta);">En esa prueba, el recuerdo oportuno se mide con la proporción de respuestas a la señal en que supieron qué querían hacer antes de mirar la pantalla y recordaron cómo empezar. También se registra en qué proporción de esas respuestas empezaron la actividad.</p>
+  <p class="nota">Con el Tag: supieron qué querían hacer antes de mirar la pantalla en 19 de 21 respuestas, recordaron cómo empezar en las 21 y empezaron en 10. La reconocieron en 19 de 21 y el sonido les pareció bueno o neutro en 19.</p>
 </section>
 
 <section class="lam" id="r-metodo" data-respaldo data-cab="Respaldo" data-tema="Método">
@@ -1557,55 +1574,55 @@ const ICONOS = {"captions": "<rect width=\"18\" height=\"14\" x=\"3\" y=\"5\" rx
 /* ------------------------------------------------------------------ Guion: lo que se dice en cada lámina.
    Español hablado, simple y directo. Se lee en la vista del presentador (tecla P). */
 const NOTAS = {
-  portada: "Hola. Soy Johan Yantén y les presento Relevo, un sistema phygital para recuperar intenciones personales durante el ocio digital. Primero, tres conceptos.",
+  portada: "Hola. Soy Johan Yantén y les presento Relevo, un sistema phygital para recuperar intenciones personales durante el ocio digital. Son cuatro partes. El problema, lo que investigué, la propuesta y la prueba. Antes, tres conceptos.",
   definiciones: [
-    "El primero es ocio digital. Es lo que hacemos con el celular en nuestro tiempo disponible, para descansar, entretenernos o hablar con otros. Su valor depende de para qué lo usamos, no solo de cuánto dura.",
+    "El primero es ocio digital, lo que hacemos con el celular en nuestro tiempo disponible, para descansar, entretenernos o hablar con otros. Su valor depende del motivo, no solo de cuánto dura.",
     "El segundo es intenciones personales. Es lo que uno se propone hacer, como leer o dibujar, y quiere tener presente mientras descansa con el celular.",
-    "Y el tercero es phygital, que junta lo físico y lo digital. En Relevo es una aplicación para Android y un objeto."
+    "Y el tercero es phygital, que junta lo físico y lo digital. En Relevo, es una aplicación para Android y un objeto."
   ],
-  origen: "Les voy a contar el problema, lo que investigué, la propuesta y la prueba. El problema nace de mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile el 99,1 % de los hogares conectados tiene celular. A la derecha, el problema. Una actividad que la persona también quería hacer deja de estar presente y vuelve cuando la oportunidad ya pasó. Lo que se pierde no son horas, sino una decisión.",
-  ejemplo: "Un ejemplo. Antes, alguien quiere dibujar en la tarde. Es la barra celeste. Durante, abre una aplicación para descansar y la intención se va apagando. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
-  causas: "¿Por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado, porque si el descanso se vive como tiempo perdido, se disfruta menos. De ahí sale el desafío de diseño. Ayudar a recordar a tiempo, sin bloquear, sin decidir por la persona y sin intervenir cuando el ocio digital conserva sentido.",
-  ambito1: "Para entender el problema revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Abajo, un estudio con 45 personas. Al abrir una aplicación, tenían un motivo concreto 2 de cada 3 veces. Y mientras la usaban, solo 1 de cada 2.",
-  ambito2: "El segundo es el diseño de la atención. Cuando una ayuda da órdenes, como bloquear, la motivación se debilita. Cuando deja elegir, se fortalece. Por eso la ayuda tiene que dejar aceptar, ajustar o rechazar. A la derecha, dos herramientas. Una fricción hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda si vuelve a la mente a tiempo. Relevo arma ese plan.",
-  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar algo que uno quiere hacer cuando llega la ocasión. Una intención puede volver por dos caminos. Arriba, vigilarla todo el rato, que cuesta mucho si otra cosa nos absorbe. Abajo, que una señal del entorno, como un objeto en un lugar, la traiga de vuelta. Relevo usa este segundo camino. Juntos, los tres ámbitos piden una ayuda fuera de la pantalla, en el lugar de la actividad y que deje decidir.",
-  encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. Casi todos querían hacer otra cosa y estaban en la casa. Lo más importante está en celeste. 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir el libro. Aunque lo sabían, en 21 de 43 casos no empezaron la actividad. Por eso cada relevo se prepara con su primer paso.",
-  situaciones: "Con eso definí el público, personas de 19 a 30 años que usan el celular para descansar, en su casa, y dos situaciones de uso. A la izquierda, el usuario principal, que quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. A la derecha, el usuario límite, que usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal.",
-  referentes: "Después revisé lo que existe. A la izquierda, lo que limita el uso del celular. A la derecha, lo que recuerda lo que la persona quería hacer. Arriba, lo que funciona fuera de la pantalla. Arriba a la derecha hay solo dos, y ahí está Relevo. Esas dos dependen del reloj. Relevo, del tiempo que la persona se dio en el celular, y suena junto al primer paso.",
-  pregunta: "Con esto formulé la pregunta. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla. La hipótesis dice que, si se vincula la actividad con su lugar, la persona la recordará a tiempo, porque una intención se recupera cuando aparece una señal asociada a ella. Y supone tres cosas. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin molestar más.",
-  objetivos: "El objetivo general fue diseñar y evaluar Relevo, con una señal junto al primer paso y la decisión en manos de la persona. Los específicos son cuatro. Entender cuándo el celular desplaza algo que la persona quería hacer. Diseñar una aplicación y un objeto que lleven esa intención al lugar donde empieza. Comparar el sonido del objeto con una notificación. Y probar en hogares si reconocen la señal y si les resulta cómoda. Abajo, el método. Investigué a través del diseño: diseñar también fue una forma de investigar. Y la prueba fue formativa: buscaba problemas para mejorar el diseño.",
-  proceso: "El proyecto cambió de rumbo. En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En vez de alejar el celular, hacer que la intención vuelva a tiempo. En septiembre llegaron la señal sonora, el Tag, un llavero Bluetooth comercial, y la primera aplicación. En octubre, la prueba.",
+  origen: "Primera parte, el problema. ¿Dónde nace? De mi experiencia, porque me quedo en una aplicación más de lo que quería. De otras personas, porque a muchas les pasaba lo mismo. Y del contexto, porque en Chile el 99,1 % de los hogares conectados tiene teléfono inteligente. El problema es que, durante algunas sesiones de ocio digital, una actividad que la persona también quería realizar deja de estar presente y vuelve cuando la oportunidad ya pasó. Lo que se pierde no son horas, sino una decisión.",
+  ejemplo: "Les doy un ejemplo. Antes, alguien quiere dibujar en la tarde. Durante, abre una aplicación para descansar y la intención deja de estar presente. Después, una hora más tarde, se acuerda, pero ya es tarde para empezar. Nunca decidió no dibujar. La intención no volvió a tiempo.",
+  causas: "¿Por qué pasa esto? Por tres causas. La atención ocupada, porque la sesión absorbe la atención y la intención necesita una señal para volver. La continuidad sostenida por la interfaz, porque el contenido sigue solo. Y el ocio juzgado con la vara de la productividad, porque si el descanso se vive como tiempo perdido, se disfruta menos. Por eso, el desafío de diseño es ayudar a que la persona recuerde a tiempo algo que quería hacer, sin bloquear lo que está haciendo, sin decidir por ella y sin intervenir cuando el ocio digital conserva sentido.",
+  ambito1: "Segunda parte, lo que investigué. Para entender el problema, revisé tres ámbitos. El primero es la experiencia del ocio digital. Una aplicación se abre a propósito, pero puede seguir usándose por costumbre. Un estudio les preguntó a 45 personas si la usaban para algo concreto. Al abrirla, 2 de cada 3 veces sí. Mientras la usaban, solo 1 de cada 2.",
+  ambito2: "El segundo es el diseño de la atención. Elegir fortalece la motivación y las órdenes la debilitan. Por eso una ayuda debe dejar aceptar, ajustar o rechazar. Una fricción, como esperar o confirmar, hace reconsiderar, pero puede estorbar. Y un plan de cuándo, dónde y cómo actuar ayuda, si vuelve a la mente a tiempo. De ese plan, Relevo toma el cómo y el dónde.",
+  ambito3: "El tercero es recordar con objetos y lugares. La memoria prospectiva es recordar una acción cuando llega la ocasión de hacerla. Una intención puede volver por dos caminos. Vigilarla, que exige atención constante. O una señal del entorno, como un objeto en un lugar, que funciona aunque la atención esté en otra parte. Relevo usa este segundo camino. O sea, los tres ámbitos piden una ayuda fuera de la pantalla, en el lugar de la actividad y que deje decidir.",
+  encuesta: "Después hice ocho entrevistas y una encuesta a 53 personas de 19 a 30 años. 39 de 45 siguieron en una aplicación más de lo que querían. Casi todas querían hacer otra cosa y estaban en la casa. Y lo más importante, 42 de 43 sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir un libro. Aun así, en 21 de 43 casos no empezaron. Por eso cada relevo se prepara con su primer paso.",
+  situaciones: "Con eso definí el público, personas que usan el celular para descansar, en su casa, y dos situaciones de uso. El usuario principal quiere hacer otra cosa y la pierde de vista. Necesita recordarla a tiempo. El usuario límite usa el celular con sentido, como en una videollamada. Necesita poder no activar o ignorar la señal.",
+  referentes: "Por último, revisé lo que ya existe. Casi todas las herramientas limitan el uso o trabajan en la pantalla. Solo dos recuerdan algo desde fuera de la pantalla, The Tangible Reminder y Wobble, y las dos dependen del reloj. Relevo, del tiempo que la persona quiso darse en el celular. De ahí nace una pregunta de diseño. ¿Vuelve mejor una intención si la trae una señal desde el lugar donde la actividad comienza que si la trae una notificación?",
+  pregunta: "Tercera parte, la propuesta. Con eso, el problema de diseño es ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona. De ahí nace la pregunta que guía el proyecto. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, al sonar la señal, la persona sabe qué quería hacer y cómo empezar antes de leerlo en la pantalla. La hipótesis dice que si se diseña un sistema phygital que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella. Y se apoya en tres supuestos. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación, sin más molestia.",
+  objetivos: "El objetivo general es diseñar y evaluar Relevo, un sistema que ayude a recordar a tiempo algo que la persona quería hacer mientras descansa con el teléfono, con una señal junto al primer paso de esa actividad y la decisión en sus manos. Los específicos son cuatro. Uno, entender cuándo el uso del teléfono desplaza algo que la persona quería hacer, a partir de estudios, entrevistas, una encuesta y herramientas existentes. Dos, diseñar una aplicación y un objeto que lleven esa intención al lugar donde la actividad empieza. Tres, comparar el sonido del objeto junto al primer paso con una notificación en el teléfono. Y cuatro, probar en hogares si las personas reconocen la señal y si les resulta cómoda. El método es investigación a través del diseño, con una prueba formativa.",
+  proceso: "¿Cómo llegué a Relevo? En el Seminario, el objeto era un lugar donde dejar el celular. Después de las entrevistas y del examen de julio vino el giro. En vez de alejar el celular, la idea pasó a ser que la intención vuelva a tiempo. En septiembre llegaron la señal sonora, el Tag, un llavero Bluetooth comercial, y la primera aplicación. Y en octubre, la prueba.",
   como: [
     "Entonces, ¿cómo funciona Relevo? Es una aplicación para Android y un objeto que suena junto al primer paso de una actividad. Cada actividad preparada se llama un relevo y pasa por cuatro momentos. Preparar, seguir en el celular, oír la señal y decidir.",
-    "Primero, preparar. A la derecha está la aplicación funcionando. Qué quiere hacer, por ejemplo leer. Cómo empieza, abriendo el libro. En qué lugar, el velador. Cuándo suena, a los quince minutos en ciertas aplicaciones. Y dónde suena, el Tag por defecto. Todo con opciones, para que cueste poco. Al final deja el objeto al lado del libro.",
-    "Segundo, seguir en el celular. La persona usa su celular como siempre, y la aplicación suma solo el tiempo en las aplicaciones que eligió. Nunca ve lo que pasa dentro de ellas. A la derecha, si se dio quince minutos en Chrome, solo cuenta lo amarillo.",
-    "Tercero, oír la señal. Cuando se cumple el tiempo, el objeto suena unos treinta segundos desde el lugar de la actividad, como este Tag, al lado de los libros. El sonido avisa. El lugar y el primer paso dicen qué hacer. Se calla con su botón o desde la aplicación.",
+    "Primero, preparar, con una pregunta por pantalla. Qué quiere hacer, por ejemplo leer. Cómo empieza, abriendo el libro. En qué lugar, el velador. Cuándo suena, a los quince minutos en ciertas aplicaciones. Y dónde suena, el Tag por defecto. Al final deja el objeto al lado del libro.",
+    "Segundo, seguir en el celular. La persona lo usa como siempre y la aplicación suma solo el tiempo en las aplicaciones que eligió, sin ver lo que pasa dentro de ellas. Por ejemplo, en un relevo de quince minutos en Chrome, cuenta solo el tiempo en Chrome, en amarillo.",
+    "Tercero, oír la señal. Cuando se cumple el tiempo, el objeto suena unos treinta segundos desde el lugar de la actividad, como este Tag, al lado de los libros. El sonido avisa, y el lugar y el primer paso dicen qué hacer. Se calla con su botón o desde la aplicación.",
     "Y cuarto, decidir. Después vienen unas preguntas breves que se pueden saltar. Al final elige entre comencé la actividad, la dejé para después o cambié de idea. Las tres tienen el mismo tamaño y ninguna viene marcada, porque ninguna respuesta es mejor que otra."
   ],
   app: "La aplicación tiene más que el relevo. La primera vez pide consentimiento y explica cada permiso. Después están las actividades, la ayuda para usar el Tag y los ajustes, donde se borran los datos.",
-  objeto: "En la prueba usé el Tag comercial. La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag, en dos variantes. Relevo Home, que se deja junto al primer paso, y Relevo Go, para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D se hicieron con ayuda de Claude Code, a partir de mis bocetos. Todavía no se imprimen.",
-  sistema: "Arriba, lo que ve la persona. La aplicación hace sonar el Tag por Bluetooth, con solo dos órdenes, sonar y callar. Abajo, lo que no ve. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. A la izquierda, la privacidad. Sin correo ni contraseña, y cada celular ve solo sus datos.",
-  criterios: "¿Por qué la aplicación es así? Cada decisión responde a uno de ocho criterios salidos de lo investigado. Aquí, sobre la pantalla que resume un relevo. Prepararlo toma poco esfuerzo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena.",
+  objeto: "La propuesta es el objeto Relevo, una carcasa propia para la placa del Tag que usé en la prueba. Relevo Home se deja junto al primer paso, y Relevo Go es para actividades que cambian de lugar. En los dos, toda la cara es el botón para silenciarlo, porque en la prueba una persona nunca encontró el botón del Tag. Los modelos 3D los hice con ayuda de Claude Code y aún no se imprimen.",
+  sistema: "Ahora, el sistema completo. La persona ve la aplicación y el Tag. La aplicación lo hace sonar por Bluetooth, con solo dos órdenes, sonar y callar. Lo que no ve son los datos. Los relevos y las respuestas se guardan en Supabase, una base de datos en internet, y yo los revisaba en un panel. Y para cuidar la privacidad, no pide correo ni contraseña, y cada celular ve solo sus datos.",
+  criterios: "¿Y por qué la aplicación es así? Cada decisión responde a uno de ocho criterios, salidos de lo investigado. En la pantalla que resume un relevo se ven cinco. Prepararlo toma poco esfuerzo. La persona elige qué quiere hacer. Cada actividad empieza con un paso concreto. El objeto suma algo que el celular no da, el lugar. Y la persona decide cuándo suena.",
   decisiones: "La tabla junta cada decisión con su fundamento y lo que descarté. Por ejemplo, un sonido que termina solo, porque alcanza a quien mira una pantalla.",
-  identidad: "La identidad sale del nombre. Un relevo es pasar algo de una mano a otra, aquí de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión.",
-  prueba: "Para probarlo, tres personas usaron Relevo cinco semanas en sus casas. Arriba, las etapas. Primero con el Tag y después solo con una notificación en el celular. Abajo, cada persona y lo que quería hacer, como tocar guitarra o dibujar. Después de cada señal, la aplicación preguntaba si supo qué quería hacer, si recordó cómo empezar y qué decidió. Así medí el recuerdo oportuno, el indicador del objetivo 4.",
-  "resultados-tag": "¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de leerlo en la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. A la derecha, lo que decidió cada persona. Son tres personas, así que muestro conteos y no porcentajes.",
-  "resultados-telefono": "Con el celular recordaron igual, pero dos de tres personas respondieron más tarde. A la izquierda, la mediana de segundos que tardó cada persona en responder. La segunda y la tercera tardaron tres o cuatro veces más. A la derecha, en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Una persona lo escribió así. Con el celu veía el aviso, decía ya voy y seguía viendo el video. Abajo, en las 21 supieron qué hacer y cómo empezar. Y en 13 empezaron, frente a 10 con el Tag. Empezar dependió del momento más que de la señal.",
-  respuesta: "Entonces, ¿qué respondió el proyecto? Con el Tag hubo recuerdo oportuno en 19 de 21 respuestas. Pero no puedo atribuirlo al Tag: con el celular recordaron igual. Tampoco al lugar: el Tag nunca estuvo lejos de la actividad. La hipótesis es compatible con los resultados, pero no está probada. Fueron tres personas y el relevo se preparaba poco antes de sonar. Abajo, la asociación y la decisión se sostienen. El soporte, solo en parte, porque el Tag molestó más a quienes estaban cerca. Y comparar se cumplió en parte, porque el celular vino siempre después.",
-  hallazgos: "Quedan dos límites para el diseño. A la izquierda, la señal depende del objeto. Con el Tag, el único relevo que no sonó ocurrió fuera de la casa. Ahora, si el Tag no responde, suena el celular. A la derecha, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con la motivación y la capacidad del momento. Relevo actúa sobre la facilidad, porque deja la señal junto a un primer paso.",
-  sigue: "¿Qué sigue? A la izquierda, la próxima prueba. Seis personas, tres semanas en distinto orden, con el objeto junto al primer paso, el mismo objeto en otro lugar y una notificación genérica. Así se comparan sin que pese el orden. Con Relevo impreso se prueban su forma, su sonido y su ubicación. Y algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo. A la derecha, la factibilidad en tres etapas: prototipo, piloto y producto. Cada etapa parte solo si la anterior da evidencia.",
-  aporte: "Para cerrar, este proyecto convirtió una tensión cotidiana, entre descansar con el celular y hacer lo que uno quería, en decisiones de diseño que se pueden comprobar. Abajo, las cuatro decisiones: qué se recuerda, cuándo, dónde y con qué objeto, y con qué opciones decidir. Sin reducirla a una cuestión de disciplina.",
+  identidad: "La identidad sale del nombre. Un relevo es cuando algo pasa de una mano a otra, en este caso de la pantalla a la actividad. Por eso el logo son cuatro círculos que se pasan el turno. Amarillo, el tiempo. Celeste, el primer paso. Verde, el lugar. Y rosa, la decisión.",
+  prueba: "Cuarta parte, la prueba. Tres personas usaron Relevo cinco semanas en sus casas. Primero con el Tag y después solo con una notificación en el celular. Cada una preparó sus relevos, como tocar guitarra o dibujar. Después de cada señal, la aplicación preguntaba si supo qué quería hacer antes de leerlo en la pantalla, si recordó cómo empezar y qué decidió. Así medí el recuerdo oportuno.",
+  "resultados-tag": "¿Qué pasó con el Tag? Casi siempre recordaron a tiempo. Cada punto es una respuesta después de una señal. En 19 de 21 supieron qué querían hacer antes de leerlo en la pantalla. En las 21 recordaron cómo empezar. Y en 10 empezaron la actividad. Como son tres personas, muestro conteos y no porcentajes.",
+  "resultados-telefono": "Con el celular recordaron igual, pero dos de tres personas respondieron más tarde. Tardaron tres o cuatro veces más. Y en 10 de 21 respuestas notaron el aviso tarde o no lo notaron. Como escribió una persona, con el celu veía el aviso, decía ya voy y seguía viendo el video. Aun así, en las 21 supieron qué hacer y cómo empezar, y en 13 empezaron, frente a 10 con el Tag. O sea, empezar dependió del momento más que de la señal.",
+  respuesta: "Entonces, ¿qué respondió el proyecto? Con el Tag hubo recuerdo oportuno en 19 de 21 respuestas. Pero no se puede atribuir al Tag, porque con el celular recordaron igual. Tampoco al lugar, porque el Tag nunca estuvo lejos de la actividad. Por eso la hipótesis es compatible con los resultados, pero no está probada. Fueron tres personas, la etapa con el celular vino siempre después y el relevo se preparaba poco antes de sonar. De los supuestos, la asociación es compatible, la decisión se sostiene y el soporte, solo en parte. Y de los objetivos, comparar se cumplió solo en parte, porque no permite decir cuál ayuda más.",
+  hallazgos: "Quedan dos límites para el diseño. Primero, la señal depende del objeto. Con el Tag, el único relevo que no sonó ocurrió fuera de la casa, así que ahora, si el Tag no responde, suena el celular. Segundo, recordar no obliga a empezar. Una señal lleva a actuar solo si coincide con la motivación y la capacidad del momento. Relevo actúa sobre la facilidad, con la señal junto a un primer paso concreto, y la decisión sigue siendo de la persona.",
+  sigue: "¿Qué sigue? Primero, la próxima prueba. Seis personas pasan por tres semanas, cada una en distinto orden. Así se comparan el objeto, el lugar y la notificación sin que pese el orden. Con Relevo impreso se prueban su forma, su sonido y su ubicación. Y algunos relevos se cumplen sin señal, para medir cuánto ayuda solo prepararlo. Segundo, la factibilidad, en tres etapas. Prototipo, piloto y producto. Cada etapa parte solo si la anterior da evidencia.",
+  aporte: "Para cerrar, este proyecto convirtió una tensión cotidiana, entre descansar con el celular y hacer lo que uno quería, en decisiones de diseño que se pueden comprobar. Qué se recuerda, cuándo, dónde y con qué objeto, y con qué opciones decidir. Y lo hizo sin reducir esa tensión a una cuestión de disciplina.",
   gracias: "Muchas gracias. Quedo atento a sus preguntas.",
-  "r-seminario": "Respaldo para la pregunta de apertura: ¿qué cambió desde el Seminario? Recorrer dos o tres puntos de cada integrante, sin leer todo.",
-  "r-objetivos": "Respaldo: los objetivos y si se cumplieron. El 3, comparar, se cumplió en parte por el orden de las etapas.",
-  "r-metodo": "Respaldo: el método. Investigación a través del diseño, con evaluación formativa: buscar problemas y mejorar el diseño en cada vuelta.",
-  "r-sonido": "Respaldo: por qué la señal es un sonido y por qué dura unos 30 segundos.",
-  "r-cambios": "Respaldo: qué cambió en la aplicación gracias a la prueba.",
-  "r-planos": "Respaldo: los planos, las piezas y el material del objeto. Las medidas de la placa del Tag son supuestas.",
-  "r-chile": "Respaldo: el contexto chileno, si preguntan por la cifra del 99,1 %.",
-  "r-parra": "Respaldo: la cita de Denis Parra. Es opinión experta, no un estudio.",
-  "r-dentro": "Respaldo: qué hace cada parte del sistema en cada momento.",
-  "r-ia": "Respaldo: el rol del diseño frente a la IA. En la primera fila, el diseño define qué hacer. Es el problema, la investigación, las entrevistas y los ocho criterios, y también los bocetos y los prototipos en Figma, que dicen qué pasa, en qué pantalla y con qué palabras. En la segunda, la IA ayuda a hacerlo. Escribió el código de la app, ayudó a modelar el objeto en 3D a partir de mis bocetos, propuso fuentes, apoyó la revisión de textos y citas y ayudó a ordenar el proceso. No generó datos, participantes, citas ni resultados. En la tercera, el diseño prueba y decide. Cada versión se instaló y se probó. Cada fuente útil la leí antes de usarla. Y en cada vuelta decidí qué se incorporaba. Abajo, el mayor costo del proyecto fue el trabajo de diseño. Son 255 horas, que al ingreso mínimo valen unos 784 000 pesos, frente a unos 100 000 pesos en suscripciones de IA. O sea, la IA ahorró tiempo y recursos, pero las decisiones son mías y respondo por ellas."
+  "r-seminario": "Respaldo para la pregunta de apertura, qué cambió desde el Seminario. Recorrer dos o tres puntos de cada integrante, sin leer todo.",
+  "r-objetivos": "Estos son los objetivos y si se cumplieron. Entender, diseñar y probar se cumplieron. Comparar se cumplió en parte. Con la notificación recordaron igual y cerca de la mitad de las veces la notaron tarde o no la notaron. Por eso esa comparación no permite decir cuál de los dos ayuda más.",
+  "r-metodo": "Respaldo sobre el método. Investigación a través del diseño, con evaluación formativa, o sea, buscar problemas y mejorar el diseño en cada vuelta.",
+  "r-sonido": "Respaldo sobre la señal. Por qué es un sonido y por qué dura unos 30 segundos.",
+  "r-cambios": "Respaldo sobre lo que cambió en la aplicación gracias a la prueba.",
+  "r-planos": "Respaldo con los planos, las piezas y el material del objeto. Las medidas de la placa del Tag son supuestas.",
+  "r-chile": "Respaldo sobre el contexto chileno, si preguntan por la cifra del 99,1 %.",
+  "r-parra": "Respaldo con la cita de Denis Parra. Es opinión experta, no un estudio.",
+  "r-dentro": "Respaldo con lo que hace cada parte del sistema en cada momento.",
+  "r-ia": "El rol del diseño frente a la IA. El diseño define qué hacer. Es el problema, la investigación, las entrevistas y los ocho criterios, y también los bocetos y los prototipos en Figma, que dicen qué pasa, en qué pantalla y con qué palabras. La IA ayuda a hacerlo. Escribió el código de la app, ayudó a modelar el objeto en 3D a partir de mis bocetos, propuso fuentes, apoyó la revisión de textos y citas y ayudó a ordenar el proceso. No generó datos, participantes, citas ni resultados. Y el diseño prueba y decide. Cada versión se instaló y se probó, cada fuente útil la leí antes de usarla y en cada vuelta decidí qué se incorporaba. Por eso el mayor costo del proyecto fue el trabajo de diseño. Son 255 horas, que al ingreso mínimo valen unos 784 000 pesos, frente a unos 100 000 pesos en suscripciones de IA. O sea, la IA ahorró tiempo y recursos, pero las decisiones son mías y respondo por ellas."
 };
 
 /* ------------------------------------------------------------------ La grabación de Preparar sigue al guion
@@ -2420,7 +2437,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-13 18:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-13 21:15"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
@@ -2544,7 +2561,6 @@ function controlRemoto() {
       '<header class="rm-cab"><p id="rm-estado" data-e="">Conectando…</p><button type="button" id="rm-reloj" aria-label="Cronómetro: toca para pausar o seguir">00:00</button></header>' +
       '<section class="rm-vista" id="rm-vista"><iframe id="rm-f" title="Lámina en pantalla" tabindex="-1" aria-hidden="true"></iframe><div class="rm-velo">Pantalla en negro</div></section>' +
       '<div class="rm-pos"><p id="rm-num"></p><p id="rm-sigue"></p></div>' +
-      '<article id="rm-guion"></article>' +
       '<nav class="rm-herr" aria-label="Más acciones">' +
         '<button type="button" id="rm-lam"><i data-ic="layout-grid"></i><span>Láminas</span></button>' +
         '<button type="button" id="rm-negro" aria-pressed="false"><i data-ic="monitor-off"></i><span>Negro</span></button>' +
@@ -2580,13 +2596,11 @@ body.rm-negro .rm-velo { opacity: 1; }
 .rm-pos { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: -2px; }
 .rm-pos p { margin: 0; font: 500 14px var(--f); color: #6E6964; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #rm-num { flex: none; color: #141312; font-weight: 600; font-variant-numeric: tabular-nums; }
-#rm-guion { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; margin: 0; padding: 14px 18px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; font: 400 19px/1.5 var(--f); white-space: pre-wrap; }
-#rm-guion.ayuda { color: #6E6964; font-size: 17px; }
 .rm-herr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .rm-herr button { height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 500 15px var(--f); }
 .rm-herr button.activo { background: #141312; color: #fff; box-shadow: none; }
-.rm-mando { display: grid; grid-template-columns: 86px 1fr; gap: 10px; }
-.rm-mando button { height: 86px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 600 22px var(--f); }
+.rm-mando { flex: 1 1 auto; min-height: 86px; max-height: 220px; display: grid; grid-template-columns: 86px 1fr; gap: 10px; margin-top: auto; }
+.rm-mando button { min-height: 86px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px #E4DED6; color: #141312; font: 600 22px var(--f); }
 .rm-mando .prim { background: #141312; color: #fff; box-shadow: 0 10px 24px -14px rgba(20,19,18,.6); }
 #rm button:disabled { opacity: .35; }
 #rm button, #rm-hoja button { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; transition: transform 120ms var(--ease-out), background-color 160ms ease, opacity 160ms ease; }
@@ -2617,11 +2631,11 @@ body.rm-negro .rm-velo { opacity: 1; }
 .rm-panel footer button { width: 100%; height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; background: #F7F4F0; color: #141312; font: 500 15px var(--f); }
 #rm-aviso { position: fixed; left: 50%; top: max(10px, env(safe-area-inset-top)); z-index: 20; width: max-content; max-width: calc(100vw - 28px); margin: 0; padding: 10px 16px; border-radius: 14px; background: #141312; color: #fff; font: 500 15px/1.35 var(--f); text-align: center; opacity: 0; transform: translate(-50%, -8px); pointer-events: none; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
 #rm-aviso.ver { opacity: 1; transform: translate(-50%, 0); }
-@media (max-height: 640px) and (orientation: portrait) { #rm { gap: 9px; } .rm-mando button { height: 70px; } .rm-mando { grid-template-columns: 72px 1fr; } .rm-herr button { height: 42px; } #rm-guion { font-size: 17px; } }
+@media (max-height: 640px) and (orientation: portrait) { #rm { gap: 9px; } .rm-mando { min-height: 70px; grid-template-columns: 72px 1fr; } .rm-mando button { min-height: 70px; } .rm-herr button { height: 42px; } }
 @media (orientation: landscape) and (max-height: 560px) {
-  #rm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); grid-template-rows: auto minmax(0, 1fr) auto auto auto; grid-template-areas: "cab cab" "vista guion" "pos guion" "herr guion" "mando guion"; gap: 8px 16px; }
-  .rm-cab { grid-area: cab; min-height: 32px; } .rm-vista { grid-area: vista; aspect-ratio: auto; min-height: 0; } .rm-pos { grid-area: pos; } .rm-herr { grid-area: herr; } .rm-mando { grid-area: mando; } #rm-guion { grid-area: guion; }
-  .rm-herr button { height: 38px; } .rm-mando button { height: 60px; border-radius: 18px; } .rm-mando { grid-template-columns: 64px 1fr; }
+  #rm { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "cab cab" "vista mando" "pos herr"; gap: 8px 16px; }
+  .rm-cab { grid-area: cab; min-height: 32px; } .rm-vista { grid-area: vista; aspect-ratio: auto; min-height: 0; } .rm-pos { grid-area: pos; } .rm-herr { grid-area: herr; } .rm-mando { grid-area: mando; max-height: none; margin-top: 0; }
+  .rm-herr button { height: 38px; } .rm-mando button { min-height: 60px; border-radius: 18px; } .rm-mando { grid-template-columns: 64px 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .rm-panel, .rm-fondo { animation: none; } #rm-aviso { transform: translate(-50%, 0); } }
 `;
@@ -2672,10 +2686,10 @@ body.rm-negro .rm-velo { opacity: 1; }
   function pintarLista() {
     const p = actual();
     lista.querySelectorAll("li[data-k]").forEach((li) => {
-      const k = +li.dataset.k, nota = notaDe(ids[k], 0).texto;
+      const k = +li.dataset.k, l = lams[k], parte = (k >= N ? l.dataset.tema : l.dataset.cab) || "";
       li.querySelector("b").textContent = titulo(k);
       li.querySelector(".n").textContent = nombre(k);
-      li.querySelector("small").textContent = (oc.has(k) ? "Oculta · " : "") + nota.replace(/\s+/g, " ").slice(0, 90);
+      li.querySelector("small").textContent = (oc.has(k) ? "Oculta" + (parte ? " · " : "") : "") + parte;
       li.classList.toggle("oculta", oc.has(k));
       li.classList.toggle("actual", !!p && p[0] === k);
     });
@@ -2688,22 +2702,13 @@ body.rm-negro .rm-velo { opacity: 1; }
     const p = actual();
     document.body.classList.toggle("rm-negro", negro);
     $("rm-negro").classList.toggle("activo", negro); $("rm-negro").setAttribute("aria-pressed", String(negro));
-    const g = $("rm-guion");
     ["rm-sig", "rm-ant", "rm-negro", "rm-resp", "rm-lam"].forEach((b) => { $(b).disabled = !p; });
-    if (!p) {
-      $("rm-num").textContent = ""; $("rm-sigue").textContent = "";
-      g.className = "ayuda"; g.dataset.llave = "";
-      g.textContent = "Abre la presentación en el computador.";
-      return;
-    }
+    if (!p) { $("rm-num").textContent = "Abre la presentación en el computador."; $("rm-sigue").textContent = ""; return; }
     moverVista(p);
     const [a, b] = p, enResp = a >= N;
     $("rm-num").textContent = (oc.has(a) ? (enResp ? "Respaldo oculto" : "Lámina oculta") : (enResp ? "Respaldo " : "") + cuenta(a) + " de " + enGrupo(a)) + (pasosL[a] ? " · parte " + (b + 1) + " de " + (pasosL[a] + 1) : "");
     const s = predSig(p);
     $("rm-sigue").textContent = s ? (s[0] === a ? "Sigue la parte " + (s[1] + 1) : "Sigue " + nombre(s[0]) + " · " + titulo(s[0])) : enResp ? "Fin del respaldo" : "Última lámina";
-    const nota = notaDe(ids[a], b);
-    if (g.dataset.llave !== nota.llave || g.className) { g.className = ""; g.dataset.llave = nota.llave; g.textContent = nota.texto || "Esta lámina no tiene guion."; g.scrollTop = 0; }
-    else if (g.textContent !== (nota.texto || "Esta lámina no tiene guion.")) g.textContent = nota.texto || "Esta lámina no tiene guion.";
     $("rm-sig").disabled = !s;
     $("rm-ant").disabled = !predAnt(p);
     $("rm-resp").classList.toggle("activo", enResp);
@@ -2810,8 +2815,8 @@ body.rm-negro .rm-velo { opacity: 1; }
   addEventListener("online", pintarEstado); addEventListener("offline", pintarEstado);
   noDormir();
 
-  /* El guion trae los cambios guardados en la nube */
-  window.pintarNotas = () => { const g = $("rm-guion"); g.dataset.llave = ""; pintar(); };
+  /* Desde el 13-12-2026 el control no muestra el guion: solo mueve la presentación. La nube trae las láminas ocultas. */
+  window.pintarNotas = () => pintar();
   window.alOcultas = () => { if (!ocPC) oc = ocultasAhora(); pintar(); };
   sincronizar(true);
   setInterval(() => { if (document.visibilityState === "visible") sincronizar(true); }, 90000);
@@ -3316,11 +3321,11 @@ function teleprompter() {
   document.body.innerHTML = '<header id="tp-barra"><div id="tp-mover"><button id="tp-ant" title="Lámina anterior (←)" aria-label="Lámina anterior"><i data-ic="chevron-left"></i></button><button id="tp-sig" title="Lámina siguiente (→)" aria-label="Lámina siguiente"><i data-ic="chevron-right"></i></button></div>' +
     '<p id="tp-donde"><b id="tp-num"></b><span id="tp-tema"></span></p>' +
     '<p id="tp-tiempo"><button id="tp-reloj" title="Poner el cronómetro en cero">00:00</button><span id="tp-dif"></span></p>' +
-    '<div id="tp-botones"><button id="tp-menos" title="Letra más chica" aria-label="Letra más chica">A−</button><span id="tp-tam" title="Tamaño de la letra"></span><button id="tp-mas" title="Letra más grande" aria-label="Letra más grande">A+</button>' +
+    '<div id="tp-botones"><button id="tp-solo" aria-pressed="false" title="Ocultar el texto y ver solo la lámina">Solo lámina</button><span class="tp-txt"><span class="tp-sep"></span><button id="tp-menos" title="Letra más chica" aria-label="Letra más chica">A−</button><span id="tp-tam" title="Tamaño de la letra"></span><button id="tp-mas" title="Letra más grande" aria-label="Letra más grande">A+</button>' +
     '<span class="tp-sep"></span><button id="tp-auto" title="El texto sube al ritmo del guion">Avanza solo</button>' +
     '<button id="tp-lento" title="Más lento" aria-label="Más lento">−</button><span id="tp-ritmo" title="Velocidad del texto, en palabras por segundo"></span><button id="tp-rapido" title="Más rápido" aria-label="Más rápido">+</button>' +
     '<span class="tp-sep"></span><button id="tp-claro" title="Menos negro: se ve más la lámina" aria-label="Menos negro">−</button><span id="tp-negrura" title="Cuánto tapa el negro a la lámina de fondo"></span><button id="tp-oscuro" title="Más negro: se lee mejor el texto" aria-label="Más negro">+</button>' +
-    '<span class="tp-sep" id="tp-sep-ed"></span><button id="tp-editar" title="Cambiar el guion de esta lámina. Se guarda solo, también en la nube">Editar guion</button>' +
+    '<span class="tp-sep" id="tp-sep-ed"></span><button id="tp-editar" title="Cambiar el guion de esta lámina. Se guarda solo, también en la nube">Editar guion</button></span>' +
     '<span class="tp-sep"></span><button id="tp-completa" title="Pantalla completa (F)" aria-label="Pantalla completa"><i data-ic="maximize"></i></button></div>' +
     '<p id="tp-estado" aria-live="polite"></p></header><div id="tp-avisos"><p id="tp-en-negro" aria-live="polite" hidden>Pantalla en negro</p><p id="tp-aviso-estado" aria-hidden="true" hidden></p><p id="tp-aviso-orden" role="status" hidden></p></div>' +
     '<div id="tp-fondo" aria-hidden="true"><div id="tp-marco"><iframe id="tp-vista" tabindex="-1" title="Lo que se proyecta"></iframe><div id="tp-velo"></div><div id="tp-negro" hidden></div></div></div>' +
@@ -3340,13 +3345,18 @@ function teleprompter() {
     '#tp-mover button{pointer-events:auto;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:#2B2825;color:#F3EFEA;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform 120ms ease-out,opacity 160ms ease}' +
     '#tp-mover button:active{transform:scale(.96)}#tp-mover button:disabled{opacity:0;pointer-events:none;cursor:default}#tp-mover .icono svg{width:22px;height:22px}#tp-avisos #tp-aviso-orden{background:#F6A3CB}' +
     '@media (max-width:720px){#tp-mover{position:static;transform:none;flex:none;gap:4px;pointer-events:auto}#tp-mover button{width:40px;height:34px;border-radius:999px;box-shadow:none}#tp-mover button:disabled{opacity:.4}#tp-mover .icono svg{width:20px;height:20px}}' +
+    /* Solo lámina (13-12-2026): sin el texto, la marca amarilla ni sus ajustes; la lámina se ve entera, sin negro */
+    '.tp-txt{display:contents}body.tp-solo .tp-txt,body.tp-solo #tp-linea,body.tp-solo #tp-seguir{display:none!important}body.tp-solo #tp-rollo{visibility:hidden}' +
     '#tp-ritmo,#tp-tam,#tp-negrura{min-width:30px;text-align:center;color:#F3EFEA;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 2px}.tp-sep{width:1px;height:20px;background:#2B2825;margin:0 3px}' +
     '#tp-estado{display:flex;align-items:center;gap:8px;white-space:nowrap}#tp-estado::before{content:"";width:8px;height:8px;border-radius:50%;background:#6F6963;flex:none}' +
     '#tp-estado[data-e="ok"]::before{background:#B3E788}#tp-estado[data-e="error"]{color:#F6A3CB}#tp-estado[data-e="error"]::before{background:#F6A3CB}' +
     '#tp-avisos{position:fixed;z-index:3;top:calc(var(--barra,56px) + 12px);left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}' +
     '#tp-avisos p{margin:0;padding:6px 14px;border-radius:999px;background:#F3EFEA;color:#141312;font:600 14px var(--f);white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.35)}#tp-avisos p[hidden]{display:none}#tp-avisos #tp-aviso-estado{background:#F6A3CB}' +
-    '@media (min-width:1400px){#tp-aviso-estado{display:none}}' +
-    '@media (max-width:1399px){#tp-barra{gap:10px 12px;padding-left:14px;padding-right:14px}#tp-estado{font-size:0;gap:0}}' +
+    /* Desde el 13-12-2026, con «Solo lámina», el estado se lee entero desde 1600 px; bajo 1400 la barra se compacta y
+       «Tamaño» deja solo el número (A− y A+ ya dicen qué es), así sigue en una fila desde 1180 px, el ancho de un iPad */
+    '@media (min-width:1600px){#tp-aviso-estado{display:none}}' +
+    '@media (max-width:1599px){#tp-estado{font-size:0;gap:0}}' +
+    '@media (max-width:1399px){#tp-barra{gap:10px 12px;padding-left:14px;padding-right:14px}#tp-botones button{padding-left:10px;padding-right:10px}.tp-sep{margin:0 2px}.tp-pal{display:none}}' +
     '@media (max-width:900px){#tp-estado{order:-1}#tp-botones button{padding:7px 9px;min-width:32px}#tp-ritmo,#tp-tam,#tp-negrura{font-size:14px}}' +
     '#tp-rollo{position:fixed;z-index:1;left:0;right:0;bottom:0;top:var(--barra,56px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}#tp-rollo::-webkit-scrollbar{display:none}' +
     '#tp-texto{font-size:var(--tam,52px);max-width:24em;margin:0 auto;padding-left:6vw;padding-right:6vw}' +
@@ -3381,17 +3391,18 @@ function teleprompter() {
   /* Ajustes de este aparato: tamaño de la letra, velocidad, si el texto avanza solo y cuánto tapa el negro a la lámina
      de fondo */
   const LS_TP = "relevo-tp-ajustes", LS_TP_RELOJ = "relevo-tp-reloj";
-  let aj = { escala: 1, ritmo: 2.7, auto: true, fondo: 0.85 };
+  let aj = { escala: 1, ritmo: 2.7, auto: true, fondo: 0.85, solo: false };
   try { aj = Object.assign(aj, JSON.parse(localStorage.getItem(LS_TP)) || {}); } catch (e) {}
   aj.escala = Math.min(1.8, Math.max(0.6, +aj.escala || 1)); aj.ritmo = Math.min(3.6, Math.max(2, +aj.ritmo || 2.7)); aj.auto = aj.auto !== false;
   aj.fondo = Math.min(1, Math.max(0.5, Math.round((+aj.fondo || 0.85) * 20) / 20));
+  aj.solo = aj.solo === true; /* Solo lámina queda en este aparato: cada uno puede mostrar el texto o solo la lámina */
   const guardarAj = () => { try { localStorage.setItem(LS_TP, JSON.stringify(aj)); } catch (e) {} };
   /* Los ajustes también van a la nube (11-12-2026; el negro, desde el 12-12): el teleprompter de otro aparato abre con la
      letra, la velocidad, el avance y el negro que se dejaron aquí, y al revés. Vale lo último que se cambió. */
   const AJ_NUBE = { escala: "ajuste|tp-tam", ritmo: "ajuste|tp-vel", auto: "ajuste|tp-auto", fondo: "ajuste|tp-fondo" };
   const ajDeNube = () => {
     const e = parseFloat(valorNube("n", AJ_NUBE.escala)), r = parseFloat(valorNube("n", AJ_NUBE.ritmo)), a = valorNube("n", AJ_NUBE.auto), f = parseFloat(valorNube("n", AJ_NUBE.fondo));
-    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no", fondo: Number.isFinite(f) ? Math.min(1, Math.max(0.5, Math.round(f * 20) / 20)) : aj.fondo };
+    return { escala: Number.isFinite(e) ? Math.min(1.8, Math.max(0.6, e)) : aj.escala, ritmo: Number.isFinite(r) ? Math.min(3.6, Math.max(2, r)) : aj.ritmo, auto: a === null ? aj.auto : a !== "no", fondo: Number.isFinite(f) ? Math.min(1, Math.max(0.5, Math.round(f * 20) / 20)) : aj.fondo, solo: aj.solo };
   };
   aj = ajDeNube(); guardarAj();
 
@@ -3613,7 +3624,7 @@ function teleprompter() {
   function pintarVista() {
     if (!pos) return;
     negroFondo.hidden = !negro; $("tp-en-negro").hidden = !negro;
-    const o = String(esCubierta(pos) && !manual && !editando && Date.now() >= previa ? 0 : aj.fondo);
+    const o = String(aj.solo || (esCubierta(pos) && !manual && !editando && Date.now() >= previa) ? 0 : aj.fondo);
     /* El negro aparece de inmediato: así, al dejar la portada, la lámina siguiente nunca se ve clara bajo el texto. Se
        desvanece solo al volver a la portada o al cambiar con − y +. */
     if (velo.style.opacity !== o) {
@@ -3643,7 +3654,7 @@ function teleprompter() {
     if (e.textContent !== t) e.textContent = t;
     e.title = t === "Otra versión: recarga" ? "La presentación tiene otra versión. Recarga esta página." : t;
     e.dataset.e = k;
-    /* En pantallas de menos de 1400 px la barra muestra solo el punto: un problema se avisa bajo la barra, sin cambiar
+    /* En pantallas de menos de 1600 px la barra muestra solo el punto: un problema se avisa bajo la barra, sin cambiar
        su alto ni mover el texto */
     const av = $("tp-aviso-estado"), problema = k === "error" ? t : "";
     if (av.textContent !== problema) av.textContent = problema;
@@ -3805,7 +3816,7 @@ function teleprompter() {
   });
 
   /* Botones. Tras un clic sueltan el foco, para que la barra espaciadora siga moviendo la presentación. */
-  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").textContent = "Tamaño " + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; $("tp-negrura").textContent = "Negro " + Math.round(aj.fondo * 100) + " %"; $("tp-claro").disabled = aj.fondo <= 0.5; $("tp-oscuro").disabled = aj.fondo >= 1; pintarMover(); };
+  const pintarAj = () => { $("tp-ritmo").textContent = "Velocidad " + aj.ritmo.toFixed(1).replace(".", ","); $("tp-tam").innerHTML = '<span class="tp-pal">Tamaño </span>' + Math.round(aj.escala * 100) + " %"; botonEd.disabled = !editando && (!pos || esCubierta(pos)); botonEd.classList.toggle("activo", !!editando); botonEd.textContent = editando ? "Listo" : "Editar guion"; $("tp-auto").setAttribute("aria-pressed", String(aj.auto)); $("tp-lento").disabled = !aj.auto || aj.ritmo <= 2; $("tp-rapido").disabled = !aj.auto || aj.ritmo >= 3.6; $("tp-menos").disabled = aj.escala <= 0.6; $("tp-mas").disabled = aj.escala >= 1.8; $("tp-negrura").textContent = "Negro " + Math.round(aj.fondo * 100) + " %"; $("tp-claro").disabled = aj.fondo <= 0.5; $("tp-oscuro").disabled = aj.fondo >= 1; $("tp-solo").setAttribute("aria-pressed", String(aj.solo)); $("tp-solo").disabled = !!editando; document.body.classList.toggle("tp-solo", aj.solo); pintarMover(); };
   const boton = (id, f, cual) => { $(id).onclick = () => { f(); guardarAj(); guardarNube("n", AJ_NUBE[cual], cual === "auto" ? (aj.auto ? "si" : "no") : aj[cual]); pintarAj(); $(id).blur(); }; };
   const ritmo = (d) => { const p = progreso(); aj.ritmo = Math.min(3.6, Math.max(2, +(aj.ritmo + d).toFixed(1))); durRitmo = Math.max(1500, 1000 * palabrasActual / aj.ritmo); inicioRitmo = Date.now() - p * durRitmo; };
   boton("tp-menos", () => { aj.escala = Math.max(0.6, +(aj.escala - 0.1).toFixed(2)); medir(); }, "escala");
@@ -3821,6 +3832,8 @@ function teleprompter() {
     if (aj.auto) { const p = y1 > y0 ? Math.min(1, Math.max(0, (rollo.scrollTop - y0) / (y1 - y0))) : 0; inicioRitmo = Date.now() - p * durRitmo; } else saltar(y0, 300);
   };
   boton("tp-auto", () => { aj.auto = !aj.auto; cambiarAuto(); }, "auto");
+  /* Solo lámina: esconde el texto y deja la lámina entera, sin negro. Se recuerda en este aparato, no en la nube. */
+  $("tp-solo").onclick = () => { if (editando) return; aj.solo = !aj.solo; guardarAj(); pintarVista(); pintarAj(); $("tp-solo").blur(); };
   /* Ajustes que llegan de otro aparato: la letra se vuelve a medir y la velocidad sigue desde el mismo punto */
   function ajustesDeOtro() {
     const n = ajDeNube();
