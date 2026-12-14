@@ -224,6 +224,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-14 — Vuelve el mapa del estado del arte
+
+- **Qué cambió:** el estado del arte vuelve a ser el mapa que compara las herramientas, con la letra más grande.
+- **Cómo estaba antes:** por una hora fue de tres tarjetas.
+- **Por qué:** el autor prefirió el mapa.
+
 ### 2026-12-14 — Láminas juntas y rediseñadas
 
 - **Qué cambió:** el estado del arte (13) se rediseñó en tres grupos con letra grande y “Lo que falta” destacado; la hipótesis se escribe como una sola frase, con los supuestos explicados como lo que tiene que pasar para que se cumpla; los degradados de color quedaron más suaves. Objetivos y método se juntó con Proceso (el objetivo general y las etapas Entender, Diseñar y Probar y ajustar), y la tabla de decisiones pasó al respaldo con su ejemplo en Criterios. La presentación tiene 30 láminas y el guion unos 13 min 33 s.

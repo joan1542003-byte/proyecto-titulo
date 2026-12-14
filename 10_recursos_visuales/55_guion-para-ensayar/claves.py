@@ -43,7 +43,7 @@ lam("condiciones", "Lo que pide cada ámbito y la idea de diseño que dejan junt
 lam("encuesta", "Casi todos sabían su primer paso y aun así no empezaron.", ["Después escuché a las personas, con", "Lo más importante fue esto", "Casi todas se quedan en una", "Casi todas sabían cuál habría sido", "Y aun así, la mitad de", "El problema no es no saber", "Por eso cada relevo se prepara"],
     fija="El problema no es no saber qué hacer, sino que eso no vuelva a tiempo.")
 lam("situaciones", "El público y dos situaciones de uso.", ["Con eso definí el público, personas", "En la principal, la persona quiere", "Ahí hace falta que vuelva a", "En la situación límite, el celular", "Ahí la ayuda no debe molestar"])
-lam("referentes", "Casi todo limita o trabaja en la pantalla. De ahí, la pregunta de diseño.", ["Por último, revisé lo que ya", "Casi todas las herramientas limitan el", "Bloquean, cuentan o pausan el teléfono", "Otras recuerdan algo, pero en la", "Y muy pocas recuerdan desde fuera", "Lo que falta es una señal"],
+lam("referentes", "Casi todo limita o trabaja en la pantalla. De ahí, la pregunta de diseño.", ["Por último, revisé lo que ya", "Casi todas las herramientas limitan el", "Están pensadas para usar menos el", "Muy pocas recuerdan algo desde fuera", "Lo que falta es una señal"],
     nota="La pregunta de diseño se dice tal cual (ver “Tal cual”).")
 lam("pregunta", "Parte 3. El problema de diseño, la pregunta y qué es recuerdo oportuno.", ["Ahora, la propuesta", "El problema de diseño es ayudar", "De ahí nace la pregunta que", "¿Cuál es el efecto de un", "Recuerdo oportuno quiere decir que, con"],
     literal=True, nota="El problema de diseño y la pregunta se dicen tal cual, como en la memoria (ver “Tal cual”).")

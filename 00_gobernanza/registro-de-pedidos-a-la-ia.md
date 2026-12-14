@@ -492,6 +492,7 @@
 | 14 dic. | Pedido | Preguntó qué hace “Guardar sin internet” y pidió el video en loop descargable y a pantalla completa en un iPad de 11 pulgadas, sin barras y sin que se quede parado. | El video llena la pantalla, tiene un botón Descargar y en el iPad se repite con una sola copia que vuelve a andar sola si se detiene. | — |
 | 14 dic. | Pedido | Pidió en el video la opción con barras negras además de pantalla llena, y que en el iPad la pantalla completa no muestre la batería ni la X. | Botón Con barras / Sin barras; en el iPad, Pantalla completa abre el reproductor del iPad. | — |
 | 14 dic. | Pedido | Pidió rehacer el estado del arte (letra chica, diagramación rara), bajar el degradado de los círculos, que la hipótesis no se vea “para idiotas”, que le explicaran los supuestos y revisar qué láminas juntar. | Estado del arte en tres grupos, hipótesis en una frase, degradados más suaves. Con su visto bueno, Objetivos y método se juntó con Proceso y la tabla de decisiones pasó al respaldo con su ejemplo en Criterios. Quedan 30 láminas y unos 13 min 33 s. | — |
+| 14 dic. | Cambio | Prefirió el estado del arte anterior, el mapa que compara lo que existe. | Volvió el mapa, con la letra más grande (28 px). | — |
 
 ## Lo que muestra el registro
 
