@@ -5,8 +5,8 @@
 La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_presentacion-oficial-examen/README.md) y en internet, en https://joan1542003-byte.github.io/proyecto-titulo/presentacion/. Esa dirección abre un inicio con ocho entradas:
 
 - **Presentación** ([`laminas.html`](53_presentacion-oficial-examen/laminas.html)): 29 láminas para proyectar desde Chrome, con una vista del presentador (tecla P) que tiene el guion y un cronómetro, y ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina, y la tecla solo cambia de lámina. Los tres conceptos y los cuatro momentos de Relevo cambian con la tecla, y en cinco láminas una figura se arma sola al llegar.
-- **Control:** el celular avanza la presentación por internet y muestra la lámina y el tiempo. Desde el 13 de diciembre en la noche no muestra el guion: solo controla la presentación. No hay código QR: el celular y la presentación usan siempre el mismo canal.
-- **Teleprompter:** el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Se abre solo desde el inicio, en otra pestaña o en otro aparato; la presentación no lo muestra, ni con un botón ni con una tecla. Desde el 13 de diciembre también la cambia: sus flechas ‹ y › y las teclas del presentador mueven la presentación, como el celular, también desde otro aparato. Detrás del texto se ve la lámina que se proyecta, con un negro encima para que el texto se lea; en la lámina 1 se ve solo la portada, sin texto ni negro. Se pueden cambiar el tamaño de la letra, la velocidad, el negro y el guion, y los ajustes se guardan en la nube. El botón **Solo lámina** oculta el texto y deja ver solo la lámina, sin negro; queda guardado en ese aparato.
+- **Control:** el celular avanza la presentación por internet y muestra la lámina y el tiempo. Desde el 13 de diciembre en la noche no muestra el guion: solo controla la presentación. Su fila **Teleprompter** muestra el texto o solo la lámina en todos los teleprompter abiertos. No hay código QR: el celular y la presentación usan siempre el mismo canal.
+- **Teleprompter:** el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Se abre solo desde el inicio, en otra pestaña o en otro aparato; la presentación no lo muestra, ni con un botón ni con una tecla. Desde el 13 de diciembre también la cambia: sus flechas ‹ y › y las teclas del presentador mueven la presentación, como el celular, también desde otro aparato. Detrás del texto se ve la lámina que se proyecta, con un negro encima para que el texto se lea; en la lámina 1 se ve solo la portada, sin texto ni negro. Se pueden cambiar el tamaño de la letra, la velocidad, el negro y el guion, y los ajustes se guardan en la nube. El botón **Solo lámina** oculta el texto y deja ver solo la lámina, sin negro. Se guarda en la nube y se cambia también desde el celular.
 - **Editor:** todas las láminas con su guion al lado, para cambiar textos y el tamaño de su letra. Los cambios se guardan en la nube y llegan en uno o dos segundos a los aparatos abiertos, también al computador del examen.
 - **Video en loop** ([`video.html`](53_presentacion-oficial-examen/video.html)): las visuales del proyecto a pantalla completa, sin fin.
 - **Configuración:** un interruptor por lámina para mostrarla u ocultarla, también en las de respaldo. La oculta no sale al avanzar ni en el PDF de la barra, y las demás se numeran seguidas. Sigue en Todas (tecla G) y en el celular, por si una pregunta la necesita.
@@ -365,6 +365,12 @@ Muchas gracias. Quedo atento a sus preguntas.
 - El montaje y la demostración en vivo siguen abiertos en la [tarea 18, C](../00_gobernanza/por-hacer.md#c-montaje-y-demostración).
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Solo lámina desde el celular
+
+- **Qué cambió:** Solo lámina se guarda en la nube y el control del celular lo cambia, con la fila **Teleprompter** (Con texto y Solo lámina). Lo siguen todos los teleprompter abiertos en menos de un segundo.
+- **Cómo estaba antes:** quedaba guardado en cada aparato, sin pasar por la nube ni por el celular.
+- **Por qué:** el autor pidió ocultar el texto del teleprompter desde el celular.
 
 ### 2026-12-13 (noche) — Los textos de la lámina 2 se pueden editar
 

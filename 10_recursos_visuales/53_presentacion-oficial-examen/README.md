@@ -66,7 +66,7 @@ Para abrir una lámina directo se escribe su número al final de la dirección, 
 El teleprompter es el guion en letra grande, una lámina bajo otra, que sigue a la presentación. Se abre solo desde la tarjeta **Teleprompter** del inicio, en otra pestaña o en otro aparato, como un iPad frente a quien presenta. La presentación no lo muestra: desde el 13 de diciembre no tiene botón ni tecla para abrirlo.
 
 - **Detrás del texto se ve la lámina que se proyecta**, entera y lo más grande que cabe bajo la barra. Encima lleva un negro al 85 % para que el texto se lea. Con **−** y **+**, a los lados de **Negro**, se cambia entre 50 y 100 %. Al 100 % la lámina ya no se ve. Si la presentación está en negro, el fondo también, y bajo la barra aparece **Pantalla en negro**.
-- **Solo lámina** (desde el 13 de diciembre en la noche), el primer botón de la barra, oculta el texto, la marca amarilla y los botones del texto, y deja ver solo la lámina, entera y sin negro. Sigue a la presentación igual que con texto. Queda guardado en ese aparato, no en la nube, así un iPad puede mostrar solo la lámina y el computador, el texto. Mientras se edita el guion no se puede usar.
+- **Solo lámina** (desde el 13 de diciembre en la noche), el primer botón de la barra, oculta el texto, la marca amarilla y los botones del texto, y deja ver solo la lámina, entera y sin negro. Sigue a la presentación igual que con texto. Se guarda en la nube, como los otros ajustes: lo siguen al tiro todos los teleprompter abiertos, y se cambia también desde el celular, en la fila **Teleprompter** del control. Mientras se edita el guion no se puede usar; si llega desde otro aparato, se aplica al terminar de editar.
 - **La lámina 1 es solo la portada**, tal cual y sin texto: se ve de fondo, sin el negro encima. Al cambiar el negro con − o +, se ve un momento cómo queda. Si se mueve el texto a mano, el negro vuelve para que se lea lo que sube.
 - El texto de la lámina actual parte en la marca amarilla y sube solo, a 2,7 palabras por segundo, el ritmo con que se calculó el tiempo del guion. Al terminar la lámina se detiene: nunca se adelanta a la presentación. Con **−** y **+**, a los lados de **Velocidad**, se cambia entre 2 y 3,6 palabras por segundo, y **Avanza solo** lo apaga.
 - En la lámina 15, las seis frases que hacen saltar la grabación de Preparar van en amarillo.
@@ -85,6 +85,7 @@ El celular sirve de control remoto, por internet. No hace falta que esté en la 
 2. En el celular, abrir la misma dirección de internet y tocar **Control**. En el computador aparece “Celular conectado” y el punto de la barra se pone verde.
 3. En el celular se ve la lámina que está en pantalla, el número de lámina, cuál sigue y un cronómetro. Desde el 13 de diciembre en la noche no muestra el guion: el celular solo controla la presentación, y el guion está en el presentador y en el teleprompter. La lista de **Láminas** dice la parte de cada una. **Siguiente** avanza y la flecha vuelve. También se puede deslizar el dedo sobre la lámina.
 4. **Láminas** abre la lista para saltar a cualquiera, también a las del respaldo. **Negro** deja la pantalla en negro; con la pantalla en negro, Siguiente o la flecha solo la devuelven, sin avanzar. **Respaldo** abre el respaldo y, adentro, **Volver** regresa a donde se estaba.
+5. La fila **Teleprompter** tiene dos botones: **Con texto** y **Solo lámina**. Muestran cómo está el teleprompter y lo cambian en todos los que estén abiertos, en un segundo más o menos. Tocar otra vez el que ya está marcado no cambia nada.
 
 El cronómetro parte con el primer avance, se pone rosado a los 14 minutos y vuelve a cero al abrir el control con la presentación en la portada, o si la portada queda a la vista 20 segundos, así no arrastra el tiempo de un ensayo. Un paso atrás sin querer hasta la portada no lo borra. Tocarlo lo pausa o lo sigue; en Láminas está **Reiniciar cronómetro**. Mientras la página está abierta, la pantalla del celular no se apaga.
 
@@ -217,6 +218,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-13 (noche) — Solo lámina desde el celular
+
+- **Qué cambió:** **Solo lámina** se guarda en la nube. Los teleprompter abiertos lo siguen y el control del celular suma la fila **Teleprompter**, con **Con texto** y **Solo lámina**. En un celular horizontal angosto, los botones Láminas, Negro y Respaldo quedan sin ícono para caber. Una prueba con un celular, la presentación y dos teleprompter en Chrome, con una nube falsa, midió menos de un segundo entre el toque y el cambio, en los dos sentidos.
+- **Cómo estaba antes:** Solo lámina quedaba guardado en cada aparato y no se podía cambiar desde el celular. En un celular horizontal de 667 px, el botón Respaldo se salía de la pantalla.
+- **Por qué:** el autor pidió que, al ocultar el texto desde el celular, se oculte en el teleprompter que esté abierto.
 
 ### 2026-12-13 (noche) — Editar los textos tapados
 
