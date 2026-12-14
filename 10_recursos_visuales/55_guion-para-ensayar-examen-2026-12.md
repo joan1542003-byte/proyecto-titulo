@@ -10,7 +10,7 @@ Es el guion de la presentación ordenado para aprenderlo. Está en dos formatos,
 ## Qué trae
 
 1. **Cómo ensayarlo:** el método y cuándo usar cada forma, con el horario de los días que quedan.
-2. **Puntos de control:** la lámina 18 parte a los 7:30, la 25 a los 11:20 y la 31 a los 14:20, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
+2. **Puntos de control:** la lámina 18 parte a los 7:40, la 25 a los 11:20 y la 31 a los 14:20, redondeados para recordarlos. Debajo dice qué acortar si va tarde.
 3. **Tal cual:** lo único que se aprende palabra por palabra. Son la apertura, la pregunta de diseño (lámina 13), la pregunta de investigación en cuatro partes (lámina 14), la hipótesis completa (lámina 15) y el cierre, con una barra donde va una pausa. Una nota recuerda que el problema, el desafío, la idea de diseño del marco teórico, el problema de diseño y los objetivos también van tal cual la memoria. Debajo van las cuatro frases fijas, de las láminas 3, 11, 18 y 28. Los números de lámina se calculan solos, así que no quedan corridos si se agregan láminas.
 4. **Esqueleto:** una idea por lámina, con su minuto de inicio. Cada título lleva a su lámina.
 5. **Las 32 láminas,** en sus cuatro partes. Cada una trae su número en grande y, sobre el título, “Lámina N de 32” con su tema, por ejemplo “Lámina 7 de 32 · Marco teórico · 1 de 3”. Al lado van el minuto en que parte y cuánto dura. Debajo, su idea, su imagen, su primera frase y el guion completo, con las claves en negrita y numeradas abajo. La lámina 2 va por concepto y la 18 por momento, cada uno con su imagen y su paso, por ejemplo “Paso 2 de 5 · con la flecha · Preparar”. Donde corresponde, suma la frase fija, la versión corta con los segundos que ahorra y una nota, como la de las seis claves que hacen saltar la grabación de Preparar.
@@ -44,7 +44,7 @@ Para los ensayos completos sirven también la vista del presentador (tecla P) y 
 
 ## De dónde sale
 
-El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2278 palabras, unos 14 min 42 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina al 30 % de su tamaño, de 576 × 324 px. Lo del respaldo es la nota de cada lámina de respaldo, también en `NOTAS`, sin la palabra “Respaldo” del comienzo.
+El guion es el de la presentación, tal cual: las notas de cada lámina en `laminas.html`, en la constante `NOTAS`. Son 2294 palabras, unos 14 min 48 s a 2,7 palabras por segundo, los mismos minutos del documento 53. Lo que se escribió aparte para ensayar es la idea de cada lámina, las claves, las frases fijas, las versiones cortas, las notas, las preguntas y el método. Las claves y las frases fijas son trozos del guion. Al generar la página se comprueba que cada una esté en el guion de su lámina, y si una no está, se detiene y dice cuál. Las respuestas cortas se revisaron contra la memoria y Repaso Relevo. Las imágenes son fotos de cada lámina al 30 % de su tamaño, de 576 × 324 px. Lo del respaldo es la nota de cada lámina de respaldo, también en `NOTAS`, sin la palabra “Respaldo” del comienzo.
 
 Si el guion se cambia en la presentación (en el editor, el presentador o el teleprompter), el cambio queda en la nube y tapa el de `laminas.html`. Desde el 12 de diciembre la página también lo trae: al abrirse, al volver a la pestaña y cada minuto. Muestra el texto nuevo en lugar del guion del archivo, con sus párrafos, la marca “Cambiado en la presentación” y su primera frase arriba. Las claves que siguen en el texto nuevo quedan en negrita. La idea de la lámina, las claves de abajo, el minuto y la duración siguen siendo los del archivo. La página solo lee la nube: nunca guarda nada. El PDF y la página impresa (`guion.html?imprimir`) llevan el guion del archivo; para que un cambio llegue al PDF hay que pasarlo a `laminas.html` y generar de nuevo.
 
@@ -78,6 +78,12 @@ Smith, T. y Frymier, A. B. (2006). Get ‘real’: Does practicing speeches befo
 van Ginkel, S., Gulikers, J., Biemans, H. y Mulder, M. (2015). Towards a set of design principles for developing oral presentation competence: A synthesis of research in higher education. *Educational Research Review*, *14*, 62–80. https://doi.org/10.1016/j.edurev.2015.02.002
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-14 — El marco teórico explica conceptos
+
+- **Qué cambió:** el guion tiene 2294 palabras y dura unos 14 min 48 s; la lámina 18 parte a los 7:40. Las claves de los tres ámbitos siguen el guion nuevo.
+- **Cómo estaba antes:** 2278 palabras, 14 min 42 s y la lámina 18 a los 7:30.
+- **Por qué:** el autor pidió que las láminas del marco teórico hablen de conceptos y no de datos, explicados de forma fácil, sobre todo la experiencia del ocio digital.
 
 ### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
 

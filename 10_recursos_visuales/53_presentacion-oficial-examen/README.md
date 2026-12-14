@@ -4,7 +4,7 @@ La presentación del examen de título vive en un sitio con ocho entradas y en d
 
 - **En internet:** https://joan1542003-byte.github.io/proyecto-titulo/presentacion/ (desde el 8 de diciembre de 2026). Abre en un inicio con ocho entradas: la presentación, el control para el celular, el teleprompter, el editor, el video en loop, la configuración, el guion y la página que explica todo el proyecto. Se publica en GitHub Pages con [`publicar.sh`](../52_repaso-relevo-sitio/publicar.sh). El sitio no aparece en buscadores y no tiene código QR.
 - **[`laminas.html`](laminas.html):** la presentación animada, para proyectar. Tiene 32 láminas y 10 de respaldo, con ocho grabaciones de la app 4.8.2 a 1,2 veces su velocidad. Lo que se lee llega con la lámina. En las láminas con figuras, las líneas, flechas, barras y puntos se dibujan al llegar, y cada lámina queda completa en menos de cuatro segundos.
-- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 35 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 6,8 MB, bajo los 15 MB pedidos.
+- **[`presentacion-relevo-examen.pdf`](presentacion-relevo-examen.pdf):** el respaldo oficial. Tiene 38 páginas, una por lámina y por estado, y termina en “Gracias”. Pesa 4,2 MB, bajo los 15 MB pedidos.
 - **[`respaldo-para-preguntas.pdf`](respaldo-para-preguntas.pdf):** las 10 láminas de respaldo, aparte. No se muestran salvo que la comisión pregunte por ese tema.
 
 La estructura, el guion completo y la coreografía de cada lámina están en el [documento 53](../53_presentacion-oficial-examen-2026-12.md).
@@ -222,6 +222,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-14 — El marco teórico explica conceptos
+
+- **Qué cambió:** el PDF oficial se reimprimió con las láminas 7 y 8 nuevas; tiene 38 páginas y pesa 4,2 MB.
+- **Cómo estaba antes:** decía 35 páginas y 6,8 MB, cifras de antes del 13 de diciembre en la noche.
+- **Por qué:** el autor pidió que el marco teórico hable de conceptos y no de datos.
 
 ### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
 
