@@ -222,7 +222,7 @@ body.pdf .lam { background: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABA
 #referentes .ref-ej { margin: 30px 0 0; font-size: 26px; line-height: 1.45; color: var(--gris); }
 #referentes .ref-falta { box-sizing: border-box; padding: 40px 48px; border-radius: 28px; background: var(--g-verde-suave); }
 #referentes .ref-falta .t3 { color: var(--verde-o); }
-#referentes .punto { position: absolute; display: flex; align-items: center; gap: 12px; font-size: 24px; white-space: nowrap; }
+#referentes .punto { position: absolute; display: flex; align-items: center; gap: 12px; font-size: 28px; white-space: nowrap; }
 #referentes .punto::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--g-tinta); flex: none; }
 #referentes .punto.der { flex-direction: row-reverse; }
 #referentes .relevo-mapa svg { transform-origin: 50% 50%; }
@@ -938,13 +938,30 @@ body.pdf #aviso-tel, body.editor #aviso-tel { display: none !important; }
 
 <section class="lam" id="referentes" data-cab="Parte 2 · Lo que investigué" data-tema="Estado del arte">
   <h1 class="t">Casi todas las herramientas limitan el uso o trabajan en la pantalla</h1>
-  <div class="abs ref-grid" style="left:96px; top:250px; width:1728px;">
-    <div class="ref" data-p="1"><p class="t3">Limitan el uso</p><p class="c1">Bloquean, cuentan o pausan el teléfono.</p><p class="ref-ej">Screen Time, Bienestar digital, one sec, Pause Point, Brick, Unpluq, kSafe y Focusaur</p></div>
-    <div class="ref" data-p="2"><p class="t3">Recuerdan, pero en la pantalla</p><p class="c1">El aviso llega al mismo teléfono que distrae.</p><p class="ref-ej">MindPhone y Place-Its</p></div>
-    <div class="ref" data-p="3"><p class="t3">Recuerdan desde fuera de la pantalla</p><p class="c1">Avisan con un objeto, pero a una hora fija.</p><p class="ref-ej">The Tangible Reminder y Wobble</p></div>
+  <div class="abs" style="left:96px; top:270px; width:1728px; height:620px;">
+    <div class="abs vacio" data-p="4" style="left:864px; top:0; width:864px; height:330px; background:var(--g-verde-suave); border-radius:0 28px 0 0;"></div>
+    <svg class="abs" style="left:0; top:0;" width="1728" height="620" viewBox="0 0 1728 620" fill="none">
+      <path class="traza" data-p="0" d="M0 330 H1728" stroke="#141312" stroke-width="2" style="--largo:1728"/>
+      <path class="traza" data-p="0" d="M864 0 V620" stroke="#141312" stroke-width="2" style="--largo:620; --d:200ms"/>
+    </svg>
+    <p class="abs c3" data-p="1" style="left:8px; top:290px; font-size:28px; color:var(--tinta); font-weight:600;">Limita el uso del teléfono</p>
+    <p class="abs c3" data-p="1" style="right:8px; top:290px; font-size:28px; color:var(--tinta); font-weight:600; text-align:right; --d:120ms;">Recuerda lo que la persona quería hacer</p>
+    <p class="abs c3" data-p="2" style="left:880px; top:8px; font-size:28px; color:var(--tinta); font-weight:600;">Fuera de la pantalla</p>
+    <p class="abs c3" data-p="2" style="left:880px; top:580px; font-size:28px; color:var(--tinta); font-weight:600; --d:120ms;">En la pantalla</p>
+    <div class="punto" data-p="3" style="left:190px; top:70px; --d:0ms;">kSafe y dejar el teléfono lejos</div>
+    <div class="punto" data-p="3" style="left:120px; top:150px; --d:40ms;">Brick y Unpluq</div>
+    <div class="punto" data-p="3" style="left:520px; top:210px; --d:80ms;">Focusaur</div>
+    <div class="punto" data-p="3" style="left:150px; top:480px; --d:120ms;">Screen Time y Bienestar digital</div>
+    <div class="punto" data-p="3" style="left:430px; top:400px; --d:160ms;">one sec y Pause Point</div>
+    <div class="punto" data-p="3" style="left:1000px; top:430px; --d:200ms;">MindPhone</div>
+    <div class="punto" data-p="3" style="left:1240px; top:380px; --d:240ms;">Place-Its</div>
+    <div class="punto" data-p="4" style="left:1060px; top:190px; --d:60ms;">The Tangible Reminder</div>
+    <div class="punto" data-p="4" style="left:1410px; top:140px; --d:120ms;">Wobble</div>
+    <div class="abs relevo-mapa" data-p="5" style="left:1440px; top:56px; display:flex; align-items:center; gap:12px; font-size:30px; font-weight:600;">
+      <svg viewBox="0 0 100 100" width="34" height="34"><path fill="#FFD54A" d="M75.261 14.757A29 29 0 1 0 35.757 54.261A35.5 35.5 0 0 1 75.261 14.757Z"/><path fill="#9DD6F4" d="M85.243 75.261A29 29 0 1 0 45.739 35.757A35.5 35.5 0 0 1 85.243 75.261Z"/><path fill="#B3E788" d="M24.739 85.243A29 29 0 1 0 64.243 45.739A35.5 35.5 0 0 1 24.739 85.243Z"/><path fill="#F6A3CB" d="M14.757 24.739A29 29 0 1 0 54.261 64.243A35.5 35.5 0 0 1 14.757 24.739Z"/></svg>Relevo</div>
   </div>
-  <div class="abs ref-falta" data-p="4" style="left:96px; top:716px; width:1728px;"><p class="t3">Lo que falta</p><p class="t2" style="margin-top:12px;">Una señal desde el lugar donde la actividad comienza, que no dependa del reloj.</p></div>
-  <p class="nota">Según cada producto y Lyngs et al. (2019), que revisaron 367 herramientas.</p>
+  <p class="abs c1" data-p="5" style="left:96px; top:906px; width:1728px; font-size:28px; color:var(--tinta); text-wrap:balance;"><b>Lo que falta:</b> una señal desde el lugar donde la actividad comienza, que no dependa del reloj.</p>
+  <p class="nota">Ubicación aproximada, según cada producto y Lyngs et al. (2019), que revisaron 367 herramientas.</p>
 </section>
 
 <!-- =========================================================== PARTE 3 · LA PROPUESTA -->
@@ -1611,7 +1628,7 @@ const NOTAS = {
   condiciones: "Cada ámbito le pide algo a una ayuda. Mirar el sentido de cada sesión. Dar una ocasión para decidir. Y una señal en el momento justo.",
   encuesta: "Después escuché a las personas, con ocho entrevistas y una encuesta. Lo más importante fue esto. Casi todas se quedan en una aplicación más de lo que querían, casi siempre en la casa y queriendo hacer otra cosa. Casi todas sabían cuál habría sido su primer paso, o sea, la acción breve con que empieza una actividad, como abrir un libro. Y aun así, la mitad de las veces no empezaron. El problema no es no saber qué hacer, sino que eso no vuelva a tiempo. Por eso cada relevo se prepara con su primer paso.",
   situaciones: "Con eso definí el público, personas que usan el celular para descansar en su casa, y dos situaciones. En la principal, la persona quiere hacer otra cosa y la pierde de vista. Ahí hace falta que vuelva a tiempo. En la situación límite, el celular tiene sentido, como un pódcast al comer. Ahí la ayuda no debe molestar, así que la persona puede no activarla o dejar pasar la señal.",
-  referentes: "Por último, revisé lo que ya existe. Casi todas las herramientas limitan el uso. Bloquean, cuentan o pausan el teléfono. Otras recuerdan algo, pero en la pantalla, en el mismo teléfono que distrae. Y muy pocas recuerdan desde fuera de la pantalla, con un objeto, pero a una hora fija. Lo que falta es una señal desde el lugar donde la actividad comienza, que no dependa del reloj.",
+  referentes: "Por último, revisé lo que ya existe. Casi todas las herramientas limitan el uso o trabajan dentro de la pantalla, con bloqueos, contadores o pausas. Están pensadas para usar menos el celular, no para que vuelva lo que uno quería hacer. Muy pocas recuerdan algo desde fuera de la pantalla, y las que lo hacen dependen de una hora fija. Lo que falta es una señal desde el lugar donde la actividad comienza, que no dependa del reloj.",
   pregunta: "Ahora, la propuesta. El problema de diseño es ayudar a que una intención propia vuelva a tiempo, con el teléfono libre y la decisión en manos de la persona. De ahí nace la pregunta que guía el proyecto. ¿Cuál es el efecto de un sistema phygital que vincula una actividad pendiente con su lugar de inicio sobre el recuerdo oportuno de esa actividad durante el ocio digital? Recuerdo oportuno quiere decir que, con la señal, la persona sabe qué quería hacer y cómo empezar, sin tener que mirar el celular.",
   hipotesis: "La hipótesis es esta. Si se diseña un sistema phygital que vincula una actividad que la persona quiere hacer con el lugar donde comienza, entonces la persona la recordará a tiempo durante el ocio digital, porque una intención se recupera cuando aparece una señal asociada a ella. Para que se cumpla, tienen que pasar tres cosas, los supuestos. Asociación, que al oír la señal sepa qué hacer. Decisión, que elija con libertad. Y soporte, que el objeto ayude al menos tanto como una notificación. En la prueba revisé cada uno.",
   proceso: "El objetivo general es diseñar y evaluar Relevo. ¿Cómo llegué a él? Primero, entender. Al principio era un objeto donde dejar el celular, para alejarlo. Con las entrevistas, la idea cambió. Ya no se trataba de alejar el celular, sino de que la intención vuelva a tiempo. Después, diseñar. En septiembre llegaron la señal sonora, el Tag y la primera aplicación. Y al final, probar y ajustar. En octubre comenzó la prueba, y con lo que pasó cambié la aplicación.",
@@ -2488,7 +2505,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-14 22:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-14 23:00"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
