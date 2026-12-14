@@ -92,6 +92,7 @@ El cronómetro parte con el primer avance, se pone rosado a los 14 minutos y vue
 Cómo funciona:
 
 - El computador y el celular se hablan por Realtime de Supabase, en el mismo proyecto de los cambios de texto (`repaso-relevo`), siempre en el mismo canal (`relevo-presentacion-control`). No se guarda nada en el servidor.
+- La presentación sigue obedeciendo al celular aunque su pestaña quede en segundo plano. Chrome frena los relojes de una pestaña oculta: uno por segundo y, pasados unos minutos, uno por minuto. Por eso el latido de la conexión y la respuesta al celular usan un reloj en un Worker, que Chrome no frena. Además, la presentación, el control y el teleprompter piden un Web Lock, para que el ahorro de energía de Chrome no congele la pestaña.
 - Cada orden del celular dice desde qué lámina se mandó. Si la presentación ya estaba en otra, no se mueve. Así, un toque atrasado no salta dos láminas.
 - Si hay dos presentaciones abiertas, el celular y el inicio lo avisan, para cerrar una. Recargar la página no cuenta como otra; una pestaña duplicada sí.
 - Si la presentación no responde en tres segundos y medio, el celular lo avisa y abre una conexión nueva, así el toque siguiente llega. Si se corta internet, los dos se reconectan solos, y al volver de bloqueados o dormidos abren una conexión nueva. Si una conexión queda muerta sin cerrarse, cada uno lo nota en menos de 10 segundos y abre otra. Si el computador tiene otra versión de la página, el celular y el presentador lo avisan: hay que recargar. Si la presentación se recarga, vuelve a la misma lámina y el celular y la ventana del presentador la encuentran solos. Las teclas, el mouse y un control de diapositivas siguen funcionando igual.
@@ -222,6 +223,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 - `fuentes/`: Instrument Sans en cinco pesos, con licencia SIL Open Font License dentro de cada archivo.
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-14 — El control funciona con la presentación en segundo plano
+
+- **Qué cambió:** se explica que la conexión con el celular usa un reloj en un Worker y un Web Lock.
+- **Cómo estaba antes:** con la pestaña de la presentación oculta, Chrome frenaba los relojes. La revisión de “7 s sin noticias” cortaba una conexión sana y, al rato, el celular dejaba de mover la presentación.
+- **Por qué:** el autor notó que con la presentación en segundo plano el control se desactivaba.
 
 ### 2026-12-14 — El marco teórico explica conceptos
 
