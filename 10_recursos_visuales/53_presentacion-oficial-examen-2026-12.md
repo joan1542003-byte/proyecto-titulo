@@ -14,7 +14,7 @@ La presentación está en la carpeta [`53_presentacion-oficial-examen`](53_prese
 
 Hay además un **PDF de respaldo** ([`presentacion-relevo-examen.pdf`](53_presentacion-oficial-examen/presentacion-relevo-examen.pdf)) de 35 páginas y 6,8 MB, bajo los 15 MB pedidos, con una página por lámina y por estado, y el **respaldo para preguntas** ([`respaldo-para-preguntas.pdf`](53_presentacion-oficial-examen/respaldo-para-preguntas.pdf)): 10 láminas que se abren con la tecla R solo si la comisión pregunta por ese tema.
 
-El guion dura unos **14 min 48 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md). Para aprender el guion y ensayarlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+El guion dura unos **14 min 49 s** a 2,7 palabras por segundo, bajo los 15 minutos de exposición del instructivo. Cómo presentar, las teclas, el control, el editor, cómo ocultar láminas y cómo rehacer el PDF están en el [README de la carpeta](53_presentacion-oficial-examen/README.md). Para aprender el guion y ensayarlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
 
 ## Cómo se planteó
 
@@ -43,7 +43,7 @@ Los puntos son los de la [tarea 18, B](../00_gobernanza/por-hacer.md#b-presentac
 | Mostrar de dónde salen los criterios: primero la interfaz y después una tabla. | Lámina 22: los ocho criterios señalados sobre la pantalla “Todo listo”. Lámina 23: la Tabla 1 de la memoria, con cada decisión, su fundamento y lo descartado. |
 | Una línea de tiempo corta, del objeto del Seminario a Relevo. | Lámina 17: once hitos, de marzo a noviembre, con los tres del giro marcados, y el giro en una línea: en vez de alejar el teléfono, hacer que la intención vuelva a tiempo. |
 | Una lámina de respaldo “Del Seminario a hoy”. | R1: cada observación de la comisión del 20 de julio y dónde se responde. El respaldo va después de “Gracias” solo si se abre con R, y en un PDF aparte. |
-| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 14 min 48 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
+| Ajustar al tiempo: en el Pase se pasó un minuto y medio. | El guion dura 14 min 49 s y no hay pausas para hacer aparecer cosas. El cronómetro del presentador y el del celular se ponen rosados a los 14 minutos. |
 | El PDF de menos de 15 MB es el respaldo oficial. | 35 páginas, 6,8 MB, y el respaldo para preguntas en otro PDF. |
 
 El 26 de noviembre el autor sumó otros pedidos:
@@ -180,7 +180,7 @@ Qué se ve en cada lámina. Desde el 9 de diciembre todo lo que se lee llega con
 
 Es lo que el autor dice en cada lámina. Está también en la vista del presentador (tecla P) y en el teleprompter (desde el inicio); el control del celular ya no lo muestra. Desde el 13 de diciembre en la noche no dice dónde mirar (“arriba”, “a la izquierda”): cada lámina se nombra por lo que muestra, y cada parte se anuncia al empezar (“Primera parte, el problema”). El problema, el desafío, la idea de diseño del marco teórico, la pregunta de diseño, el problema de diseño, la pregunta, la hipótesis y los objetivos se dicen tal cual la memoria. Lo de cada lámina aparece solo, así que se pulsa solo para cambiar de lámina, de concepto en la lámina 2 o de momento en la lámina 18. Los minutos son estimados, a 2,7 palabras por segundo y un segundo por cada pulsación.
 
-**Si el tiempo aprieta.** Hay tres puntos de control, redondeados para recordarlos: la lámina 18 parte a los 7:40, la 25 a los 11:20 y la 31 a los 14:20. Si al llegar a la 18 va más de 30 segundos tarde, en la 19 basta la primera frase y en la 24 bastan el logo y sus colores. Si al llegar a la 30 pasa de los 14:10, basta decir la próxima prueba y que cada etapa parte solo si la anterior da evidencia. Las versiones cortas, con lo que ahorra cada una, están en el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
+**Si el tiempo aprieta.** Hay tres puntos de control, redondeados para recordarlos: la lámina 18 parte a los 7:40, la 25 a los 11:30 y la 31 a los 14:20. Si al llegar a la 18 va más de 30 segundos tarde, en la 19 basta la primera frase y en la 24 bastan el logo y sus colores. Si al llegar a la 30 pasa de los 14:10, basta decir la próxima prueba y que cada etapa parte solo si la anterior da evidencia. Las versiones cortas, con lo que ahorra cada una, están en el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
 
 ### Apertura (desde el minuto 0:00)
 
@@ -218,7 +218,7 @@ Segunda parte, lo que investigué. Primero, el marco teórico. Lo ordené en tre
 
 **7. La experiencia del ocio digital**
 
-El primero es la experiencia del ocio digital. Importa el motivo de una sesión, no cuántas horas dura. Una aplicación se abre con un motivo, pero ese motivo se pierde y el uso sigue por costumbre, hasta un momento para volver a decidir. Y el mismo uso puede descansar o pesar. Si uno descansa, suma. Si siente que posterga algo, resta.
+Respecto al marco teórico, el primero es la experiencia del ocio digital. Importa el motivo de una sesión, no cuántas horas dura. Una aplicación se abre con un motivo, pero ese motivo se pierde y el uso sigue por costumbre, hasta un momento para volver a decidir. Y el mismo uso puede descansar o pesar. Si uno descansa, suma. Si siente que posterga algo, resta.
 
 **8. El diseño de la atención**
 
@@ -380,7 +380,7 @@ Muchas gracias. Quedo atento a sus preguntas.
 ## Pendiente
 
 - Ensayar completo, en voz alta, de pie y con el cronómetro, como dice el [plan de estudio](52_plan-de-estudio-examen-2026-12.md): el sábado ante otra persona y el domingo tranquilo. Comprobar que la grabación de Preparar salta a cada pregunta a tiempo. La meta es llegar al aporte, la lámina 31, cerca de los 14:20; el cronómetro se pone rosado a los 14 minutos para avisar que queda el final. En el Pase se pasó un minuto y medio. Si va tarde, sirven los puntos de control de “Si el tiempo aprieta”, al comienzo del guion. Para aprenderlo está el [guion para ensayar](55_guion-para-ensayar-examen-2026-12.md).
-- Ensayar una vez el guion nuevo del 13 de diciembre en la noche, con el marco teórico en cuatro láminas, la pregunta y la hipótesis separadas y los colores explicados. Dura unos 14 min 48 s en el archivo (unos 14:30 con los cambios del autor en la nube): llega al aporte, la lámina 31, cerca de los 14:20.
+- Ensayar una vez el guion nuevo del 13 de diciembre en la noche, con el marco teórico en cuatro láminas, la pregunta y la hipótesis separadas y los colores explicados. Dura unos 14 min 49 s en el archivo (unos 14:30 con los cambios del autor en la nube): llega al aporte, la lámina 31, cerca de los 14:20.
 - Probar una vez el control con el propio celular, en el computador del examen o en el propio. Si el teleprompter se va a leer en otro aparato, probarlo una vez ahí: se probó con un iPad simulado, no con uno real.
 - El día del examen, antes de empezar, abrir la presentación con internet en el computador donde se va a presentar: trae los textos cambiados desde otros equipos y deja todo guardado por si después falla la red.
 - Las respuestas preparadas para la comisión siguen en el [documento 49](49_guion-presentacion-examen-2026-12.md) y, para la comisión actual, en el [documento 51](51_comision-del-examen-2026-12.md), que desde el 10 de diciembre suma las preguntas que abre esta revisión.
@@ -390,7 +390,7 @@ Muchas gracias. Quedo atento a sus preguntas.
 
 ### 2026-12-14 — El marco teórico explica conceptos
 
-- **Qué cambió:** las láminas 7 y 8 explican conceptos. La 7 ya no muestra las cifras de Lukoff et al. (2018): cuenta que el motivo de una sesión se pierde y sigue por costumbre hasta un momento para volver a decidir, y que el mismo uso suma bienestar si se descansa y resta si se siente que se posterga algo (Reinecke y Hofmann, 2016). La 8 parte con la frase de las interfaces y nombra la autonomía. El guion de las tres láminas de ámbito se reescribió en palabras simples; dura unos 14 min 48 s y la lámina 18 parte a los 7:40.
+- **Qué cambió:** las láminas 7 y 8 explican conceptos. La 7 ya no muestra las cifras de Lukoff et al. (2018): cuenta que el motivo de una sesión se pierde y sigue por costumbre hasta un momento para volver a decidir, y que el mismo uso suma bienestar si se descansa y resta si se siente que se posterga algo (Reinecke y Hofmann, 2016). La 8 parte con la frase de las interfaces y nombra la autonomía. El guion de las tres láminas de ámbito se reescribió en palabras simples; dura unos 14 min 49 s y la lámina 18 parte a los 7:40. El guion de la lámina 7 parte con “Respecto al marco teórico,”, como lo dejó el autor en la nube, y la nube quedó igual al archivo.
 - **Cómo estaba antes:** la lámina 7 mostraba dos barras (65,6 % y 51,4 %) y la 8 partía con la cita de Ryan y Deci; el guion duraba unos 14 min 42 s.
 - **Por qué:** el autor pidió que las láminas del marco teórico hablen de conceptos y no de datos, explicados de forma fácil, sobre todo la experiencia del ocio digital.
 

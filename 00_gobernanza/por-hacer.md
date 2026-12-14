@@ -1039,7 +1039,7 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 - [x] Sumar los GIF de la app a 1,2 veces su velocidad (pedido del 26 de noviembre). *Hecho: ocho grabaciones de la app 4.8.2, una en cada momento de la lámina 14 y cuatro en la lámina 15.*
 - [x] Que todo se reproduzca solo, más suave y lento, con un diseño a nivel de Apple, y que la presentación termine en “Gracias” (pedido del 26 de noviembre). *Hecho: la tecla solo cambia de lámina; el respaldo se abre con R y va en un PDF aparte.*
 - [x] Llevar al guion la lámina 24 nueva, con la pregunta y la hipótesis tal cual y lo que se cumplió y lo que no. *Hecho el 25 de noviembre: el guion dura unos 13 min 59 s.*
-- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 13 de diciembre en la noche el guion de la presentación oficial dura unos 14 min 48 s (unos 14:36 con los cambios del autor en la nube), con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
+- [ ] Ajustar al tiempo. En el Pase se pasó un minuto y medio. *Desde el 13 de diciembre en la noche el guion de la presentación oficial dura unos 14 min 49 s (unos 14:37 con los cambios del autor en la nube), con puntos de control y versiones cortas por si el tiempo aprieta, y el cronómetro del presentador se pone rosado a los 14 minutos. Falta ensayarla completa en voz alta, con el [guion para ensayar](../10_recursos_visuales/55_guion-para-ensayar-examen-2026-12.md).*
 
 ### C. Montaje y demostración
 
@@ -1063,7 +1063,7 @@ Cada uno tiene su texto propuesto en la [respuesta a los profesores](../08_memor
 
 ### 2026-12-14 — El marco teórico explica conceptos
 
-- **Qué cambió:** el ajuste al tiempo dice que el guion dura unos 14 min 48 s.
+- **Qué cambió:** el ajuste al tiempo dice que el guion dura unos 14 min 49 s.
 - **Cómo estaba antes:** decía 14 min 42 s.
 - **Por qué:** el autor pidió que las láminas del marco teórico hablen de conceptos y no de datos, explicados de forma fácil, sobre todo la experiencia del ocio digital.
 
