@@ -55,7 +55,7 @@ G["literal"] = """<p>La barra / marca una pausa breve. Lo demás se dice con tus
 <li><b>La hipótesis, lámina §hipotesis§.</b> “Si se diseña un sistema phygital / que vincula una actividad que la persona quiere hacer con el lugar donde comienza, / entonces la persona la recordará a tiempo durante el ocio digital, / porque una intención se recupera cuando aparece una señal asociada a ella.”</li>
 <li><b>El cierre, lámina §aporte§.</b> “Para cerrar, este proyecto convirtió una tensión cotidiana, / entre descansar con el celular y hacer lo que uno quería, / en decisiones de diseño que se pueden comprobar.”</li>
 </ol>
-<p>El problema (lámina §origen§), el desafío (lámina §causas§), la idea de diseño (lámina §condiciones§), el problema de diseño (lámina §pregunta§) y los objetivos (lámina §objetivos§) también están tal cual la memoria en el guion y en las láminas: dilos con esas palabras.</p>
+<p>El problema (lámina §origen§), el desafío (lámina §causas§), la idea de diseño (lámina §criterios§), el problema de diseño (lámina §pregunta§) y el objetivo general (lámina §proceso§) también están tal cual la memoria en el guion y en las láminas: dilos con esas palabras.</p>
 <p><b>Cuatro frases fijas.</b> Son los puntos de apoyo del recorrido: si pierdes el hilo, retomas desde la siguiente.</p>
 <ol class="literal-lista">
 <li><b>Lámina §origen§.</b> “Lo que se pierde no son horas, sino una decisión.”</li>

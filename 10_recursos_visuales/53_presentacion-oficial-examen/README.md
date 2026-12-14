@@ -224,6 +224,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-14 — Láminas juntas y rediseñadas
+
+- **Qué cambió:** el estado del arte (13) se rediseñó en tres grupos con letra grande y “Lo que falta” destacado; la hipótesis se escribe como una sola frase, con los supuestos explicados como lo que tiene que pasar para que se cumpla; los degradados de color quedaron más suaves. Objetivos y método se juntó con Proceso (el objetivo general y las etapas Entender, Diseñar y Probar y ajustar), y la tabla de decisiones pasó al respaldo con su ejemplo en Criterios. La presentación tiene 30 láminas y el guion unos 13 min 33 s.
+- **Cómo estaba antes:** 32 láminas; el estado del arte era un mapa con nombres chicos, la hipótesis iba en columnas Si, entonces y porque, y objetivos y decisiones tenían lámina propia.
+- **Por qué:** el autor pidió letra más grande, una hipótesis que se vea bien, menos degradado y juntar láminas que no aportaban por sí solas.
+
 ### 2026-12-14 — Con barras o sin barras
 
 - **Qué cambió:** se puede elegir entre ver el video entero con barras negras o llenar la pantalla, y en el iPad la pantalla completa usa el reproductor del iPad.
