@@ -493,6 +493,7 @@
 | 14 dic. | Pedido | Pidió en el video la opción con barras negras además de pantalla llena, y que en el iPad la pantalla completa no muestre la batería ni la X. | Botón Con barras / Sin barras; en el iPad, Pantalla completa abre el reproductor del iPad. | — |
 | 14 dic. | Pedido | Pidió rehacer el estado del arte (letra chica, diagramación rara), bajar el degradado de los círculos, que la hipótesis no se vea “para idiotas”, que le explicaran los supuestos y revisar qué láminas juntar. | Estado del arte en tres grupos, hipótesis en una frase, degradados más suaves. Con su visto bueno, Objetivos y método se juntó con Proceso y la tabla de decisiones pasó al respaldo con su ejemplo en Criterios. Quedan 30 láminas y unos 13 min 33 s. | — |
 | 14 dic. | Cambio | Prefirió el estado del arte anterior, el mapa que compara lo que existe. | Volvió el mapa, con la letra más grande (28 px). | — |
+| 14 dic. | Cambio | Aclaró que la lámina de letra chica y diagramación rara era la 14, Problema de diseño y pregunta. | Se rediseñó con letra grande, sin la flecha, y la definición de recuerdo oportuno en un recuadro. | — |
 
 ## Lo que muestra el registro
 

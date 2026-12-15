@@ -224,6 +224,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-14 — Problema de diseño y pregunta más legible
+
+- **Qué cambió:** la lámina 14 tiene letra grande (40 y 48 px), sin flecha, y la definición de recuerdo oportuno va en un recuadro de 30 px.
+- **Cómo estaba antes:** rótulos chicos, una flecha y la definición en letra pequeña.
+- **Por qué:** el autor la encontró chica y rara.
+
 ### 2026-12-14 — Vuelve el mapa del estado del arte
 
 - **Qué cambió:** el estado del arte vuelve a ser el mapa que compara las herramientas, con la letra más grande.
