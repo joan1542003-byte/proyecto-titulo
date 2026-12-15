@@ -2009,10 +2009,17 @@ function medios() {
   clips.forEach((v) => {
     const anc = v.closest("[data-p]");
     const visible = !grilla && v.isConnected && v.closest(".lam") === lams[i] && (!v.dataset.en || +v.dataset.en === paso) && (!anc || anc.classList.contains("ver"));
-    if (visible && !v._en) { v._en = true; try { v.currentTime = 0; } catch (e) {} const p = v.play(); if (p) p.catch(() => {}); }
+    if (visible && !v._en) { v._en = true; try { v.currentTime = 0; } catch (e) {} tocar(v); }
     else if (!visible && v._en) { v._en = false; v.pause(); }
   });
 }
+/* Si el navegador no deja partir el video (Safari en ahorro de energía, o un avance desde el control),
+   se insiste cada segundo y con el primer toque, clic o tecla. */
+function tocar(v) { v.muted = true; v.defaultMuted = true; v.playsInline = true; const p = v.play(); if (p) p.catch(() => {}); }
+function revivir() { clips.forEach((v) => { if (v._en && v.paused && !v.ended) tocar(v); }); }
+setInterval(revivir, 1000);
+["pointerdown", "keydown", "touchstart"].forEach((ev) => addEventListener(ev, revivir, { capture: true, passive: true }));
+document.addEventListener("visibilitychange", () => { if (!document.hidden) revivir(); });
 document.querySelectorAll(".pasos-app[data-clip]").forEach((ol) => {
   const v = document.getElementById(ol.dataset.clip); if (!v) return;
   const filas = [...ol.querySelectorAll("li")];
@@ -2507,7 +2514,7 @@ addEventListener("storage", (e) => { if (e.key !== LS_CAMBIOS || SIN_CAMBIOS) re
    El celular manda órdenes con el lugar desde donde las manda, y la presentación responde dónde quedó. Si hay dos
    presentaciones abiertas, el celular lo avisa. Las teclas y el control de diapositivas siguen igual. */
 const CANAL = "relevo-presentacion-control";
-const VERSION_PRES = "2026-12-14 23:30"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
+const VERSION_PRES = "2026-12-15 videos"; /* se pone al armar la página: el celular y el presentador avisan si el computador tiene otra */
 const LS_RELOJ = "relevo-control-reloj";
 /* Cada presentación abierta tiene un nombre. Al recargar conserva el suyo (sessionStorage), para que el celular
    y el inicio no crean que hay dos abiertas (9-12-2026). */
