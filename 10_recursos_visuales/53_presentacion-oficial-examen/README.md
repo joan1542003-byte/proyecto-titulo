@@ -224,6 +224,12 @@ En el PDF, el fondo de papel es una imagen JPEG que se arma junto con la página
 
 ## Registro de cambios (disclaimer)
 
+### 2026-12-15 — Las grabaciones de la app reintentan partir
+
+- **Qué cambió:** si el navegador bloquea un video (Safari en ahorro de energía o un avance desde el control), se vuelve a intentar cada segundo y con el primer toque, clic o tecla.
+- **Cómo estaba antes:** se intentaba una sola vez al llegar a la lámina.
+- **Por qué:** el autor vio las grabaciones quietas antes del examen.
+
 ### 2026-12-14 — Problema de diseño y pregunta más legible
 
 - **Qué cambió:** la lámina 14 tiene letra grande (40 y 48 px), sin flecha, y la definición de recuerdo oportuno va en un recuadro de 30 px.

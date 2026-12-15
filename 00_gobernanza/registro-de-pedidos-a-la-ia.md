@@ -494,6 +494,7 @@
 | 14 dic. | Pedido | Pidió rehacer el estado del arte (letra chica, diagramación rara), bajar el degradado de los círculos, que la hipótesis no se vea “para idiotas”, que le explicaran los supuestos y revisar qué láminas juntar. | Estado del arte en tres grupos, hipótesis en una frase, degradados más suaves. Con su visto bueno, Objetivos y método se juntó con Proceso y la tabla de decisiones pasó al respaldo con su ejemplo en Criterios. Quedan 30 láminas y unos 13 min 33 s. | — |
 | 14 dic. | Cambio | Prefirió el estado del arte anterior, el mapa que compara lo que existe. | Volvió el mapa, con la letra más grande (28 px). | — |
 | 14 dic. | Cambio | Aclaró que la lámina de letra chica y diagramación rara era la 14, Problema de diseño y pregunta. | Se rediseñó con letra grande, sin la flecha, y la definición de recuerdo oportuno en un recuadro. | — |
+| 15 dic. | Pedido | Urgente, una hora antes del examen: las grabaciones de la app no se movían. | En Chrome corrían. Se agregó un reintento: si el navegador no deja partir un video, se insiste cada segundo y con el primer toque, clic o tecla. | — |
 
 ## Lo que muestra el registro
 
