@@ -168,6 +168,8 @@ Se descartaron homónimos sin vínculo con el diseño.
 
 ## Luca Dalbosco
 
+**Actualización del 15 de diciembre.** Su perfil de LinkedIn, que mostró el autor, lo presenta como Profesor Adjunto de la Universidad Diego Portales. Confirma su vínculo con la UDP, aunque no tenga ficha en sus sitios oficiales.
+
 **Identidad.** Casi seguro es la persona de Santiago que trabaja en diseño de producto y diseño computacional, con formación en Ingeniería en Diseño en la Universidad Adolfo Ibáñez (UAI). Coinciden el nombre, la ciudad y la disciplina, pero no aparece en ningún sitio oficial de la UDP. Su vínculo con la UDP es la comisión, que informó el autor el 9 de diciembre. Por eso sus datos llegan como máximo a confianza media. Otra persona con el mismo nombre se formó en Venecia y trabaja en escenografía.
 
 ### Perfil público
@@ -615,6 +617,12 @@ Consultadas y descartadas
 - `06_desarrollo_y_factibilidad/testigo-impresion-3d/version-1-home-y-go/README.md`
 
 ## Registro de cambios (disclaimer)
+
+### 2026-12-15 — Luca Dalbosco, profesor adjunto
+
+- **Qué cambió:** se agregó que su LinkedIn lo presenta como Profesor Adjunto de la UDP.
+- **Cómo estaba antes:** se decía que no había vínculo público con la UDP.
+- **Por qué:** el autor lo vio en su perfil el día del examen.
 
 ### 2026-12-13 (noche) — Marco teórico en cuatro láminas, pregunta e hipótesis separadas
 

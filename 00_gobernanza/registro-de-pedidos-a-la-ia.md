@@ -495,6 +495,7 @@
 | 14 dic. | Cambio | Prefirió el estado del arte anterior, el mapa que compara lo que existe. | Volvió el mapa, con la letra más grande (28 px). | — |
 | 14 dic. | Cambio | Aclaró que la lámina de letra chica y diagramación rara era la 14, Problema de diseño y pregunta. | Se rediseñó con letra grande, sin la flecha, y la definición de recuerdo oportuno en un recuadro. | — |
 | 15 dic. | Pedido | Urgente, una hora antes del examen: las grabaciones de la app no se movían. | En Chrome corrían. Se agregó un reintento: si el navegador no deja partir un video, se insiste cada segundo y con el primer toque, clic o tecla. | — |
+| 15 dic. | Información | Rindió el examen de título: nota 5,9. Antes mostró que Luca Dalbosco es Profesor Adjunto de la UDP. | Se actualizó el documento 51. | — |
 
 ## Lo que muestra el registro
 
